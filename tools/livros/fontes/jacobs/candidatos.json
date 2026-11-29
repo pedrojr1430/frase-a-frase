@@ -1,0 +1,934 @@
+[
+ {
+  "id": "english_fairy_tales_joy_librivox",
+  "titulo": "English Fairy Tales",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 3453453,
+  "duracao": "5:35:29",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of English Fairy Tales, collected by Joseph Jacobs.  Read by Joy Chan.\n\nA collection of traditional English fairy tales. (description by Joy Chan)\n\nFor further information, including links to online text, reader information, RSS feeds, CD cover or other formats (if available), please go to the LibriVox <a href=\"http://librivox.org/english-fairy-tales-collected-by-joseph-jacobs/\" rel=\"ugc nofollow\">catalog page</a> for this recording.\n\n<a href=\"https://archive.org/download/english_fairy_tales_joy_librivox/EnglishFairyTales",
+  "mp3": [
+   {
+    "nome": "english_fairy_tales_00_64kb.mp3",
+    "titulo": "00 - Preface",
+    "dur": "09:28",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_01_64kb.mp3",
+    "titulo": "01 - Tom Tit Tot",
+    "dur": "11:19",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_02_64kb.mp3",
+    "titulo": "02 - The Three Sillies",
+    "dur": "08:50",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_03_64kb.mp3",
+    "titulo": "03 - The Rose Tree",
+    "dur": "06:57",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_04_64kb.mp3",
+    "titulo": "04 - The Old Woman and Her Pig",
+    "dur": "05:22",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_05_64kb.mp3",
+    "titulo": "05 - How Jack Went to Seek His Fortune",
+    "dur": "04:56",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_06_64kb.mp3",
+    "titulo": "06 - Mr. Vinegar",
+    "dur": "08:04",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_07_64kb.mp3",
+    "titulo": "07 - Nix Nought Nothing",
+    "dur": "11:42",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_08_64kb.mp3",
+    "titulo": "08 - Jack Hannaford",
+    "dur": "04:43",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_09_64kb.mp3",
+    "titulo": "09 - Binnorie",
+    "dur": "05:47",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_10_64kb.mp3",
+    "titulo": "10 - Mouse and Mouser",
+    "dur": "02:53",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_11_64kb.mp3",
+    "titulo": "11 - Cap o' Rushes",
+    "dur": "08:48",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_12_64kb.mp3",
+    "titulo": "12 - Teeny-tiny",
+    "dur": "03:02",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_13_64kb.mp3",
+    "titulo": "13 - Jack and the Beanstalk",
+    "dur": "15:08",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_14_64kb.mp3",
+    "titulo": "14 - The Story of the Three Little Pigs",
+    "dur": "06:06",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_15_64kb.mp3",
+    "titulo": "15 - The Master and His Pupil",
+    "dur": "05:11",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_16_64kb.mp3",
+    "titulo": "16 - Titty Mouse and Tatty Mouse",
+    "dur": "05:33",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_17_64kb.mp3",
+    "titulo": "17 - Jack and His Golden Snuff-Box",
+    "dur": "19:22",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_18_64kb.mp3",
+    "titulo": "18 - The Story of the Three Bears",
+    "dur": "08:02",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_19_64kb.mp3",
+    "titulo": "19 - Jack the Giant-Killer",
+    "dur": "22:55",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_20_64kb.mp3",
+    "titulo": "20 - Henny Penny",
+    "dur": "05:25",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_21_64kb.mp3",
+    "titulo": "21 - Childe Rowland",
+    "dur": "11:11",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_22_64kb.mp3",
+    "titulo": "22 - Molly Whuppie",
+    "dur": "09:18",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_23_64kb.mp3",
+    "titulo": "23 - The Red Ettin",
+    "dur": "09:36",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_24_64kb.mp3",
+    "titulo": "24 - The Golden Arm",
+    "dur": "02:05",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_25_64kb.mp3",
+    "titulo": "25 - The History of Tom Thumb",
+    "dur": "11:20",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_26_64kb.mp3",
+    "titulo": "26 - Mr. Fox",
+    "dur": "06:45",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_27_64kb.mp3",
+    "titulo": "27 - Lazy Jack",
+    "dur": "04:31",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_28_64kb.mp3",
+    "titulo": "28 - Johnny-Cake",
+    "dur": "05:39",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_29_64kb.mp3",
+    "titulo": "29 - Earl Mar's Daughter",
+    "dur": "06:56",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_30_64kb.mp3",
+    "titulo": "30 - Mr. Miacca",
+    "dur": "04:17",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_31_64kb.mp3",
+    "titulo": "31 - Whittington and His Cat",
+    "dur": "18:12",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_32_64kb.mp3",
+    "titulo": "32 - The Strange Visitor",
+    "dur": "04:46",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_33_64kb.mp3",
+    "titulo": "33 - The Laidly Worm of Spindleston Heugh",
+    "dur": "07:53",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_34_64kb.mp3",
+    "titulo": "34 - The Cat and the Mouse",
+    "dur": "02:45",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_35_64kb.mp3",
+    "titulo": "35 - The Fish and the Ring",
+    "dur": "07:02",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_36_64kb.mp3",
+    "titulo": "36 - The Magpie's Next",
+    "dur": "03:12",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_37_64kb.mp3",
+    "titulo": "37 - Kate Crackernuts",
+    "dur": "07:28",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_38_64kb.mp3",
+    "titulo": "38 - The Cauld Lad of Hilton",
+    "dur": "02:58",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_39_64kb.mp3",
+    "titulo": "39 - The Ass, the Table, and the Stick",
+    "dur": "07:07",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_40_64kb.mp3",
+    "titulo": "40 - Fairy Ointment",
+    "dur": "04:55",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_41_64kb.mp3",
+    "titulo": "41 - The Well of the World's End",
+    "dur": "06:34",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_42_64kb.mp3",
+    "titulo": "42 - Master of All Masters",
+    "dur": "02:30",
+    "autor": ""
+   },
+   {
+    "nome": "english_fairy_tales_43_64kb.mp3",
+    "titulo": "43 - The Three Heads of the Well",
+    "dur": "08:56",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "english_fairy_tales_1711_librivox",
+  "titulo": "English Fairy Tales",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 81984,
+  "duracao": "8:17:34",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of English Fairy Tales by Flora Annie Steel. <br /> Read in English by Robin Lamb; Lynda Marie Neilson; AmyMc; BettyB; Allison Virginia; Emma Charlotte; Elizabeth P.; Patrick Saville; Annyiee Hill; HR Craddock; Franziska Paul; Filip Hofman; Jennifer Dallman; Sonia; David Kowarsky<br /> This is a selection of the most well-known fairy tales told in England. It contains such very famous stories as Jack and the Beanstalk, and Little Red Riding-hood, but also some stories that are not included in every other collection of fai",
+  "mp3": [
+   {
+    "nome": "englishfairytales_01_steel_64kb.mp3",
+    "titulo": "01 - St. George of Merrie England",
+    "dur": "21:07",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_02_steel_64kb.mp3",
+    "titulo": "02 - The Story of the Three Bears",
+    "dur": "10:07",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_03_steel_64kb.mp3",
+    "titulo": "03 - Tom-Tit-Tot",
+    "dur": "15:04",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_04_steel_64kb.mp3",
+    "titulo": "04 - The Golden Snuff-Box",
+    "dur": "22:18",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_05_steel_64kb.mp3",
+    "titulo": "05 - Tattercoats",
+    "dur": "08:35",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_06_steel_64kb.mp3",
+    "titulo": "06 - The Three Feathers",
+    "dur": "14:13",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_07_steel_64kb.mp3",
+    "titulo": "07 - Lazy Jack",
+    "dur": "05:44",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_08_steel_64kb.mp3",
+    "titulo": "08 - Jack the Giant-Killer, part 1",
+    "dur": "14:33",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_09_steel_64kb.mp3",
+    "titulo": "09 - Jack the Giant-Killer, part 2",
+    "dur": "25:07",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_10_steel_64kb.mp3",
+    "titulo": "10 - The Three Sillies",
+    "dur": "09:28",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_11_steel_64kb.mp3",
+    "titulo": "11 - The Golden Ball",
+    "dur": "06:19",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_12_steel_64kb.mp3",
+    "titulo": "12 - The Two Sisters",
+    "dur": "10:56",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_13_steel_64kb.mp3",
+    "titulo": "13 - The Laidly Worm",
+    "dur": "11:03",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_14_steel_64kb.mp3",
+    "titulo": "14 - Titty Mouse and Tatty Mouse",
+    "dur": "06:12",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_15_steel_64kb.mp3",
+    "titulo": "15 - Jack and the Beanstalk",
+    "dur": "25:40",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_16_steel_64kb.mp3",
+    "titulo": "16 - The Black Bull of Norroway",
+    "dur": "16:41",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_17_steel_64kb.mp3",
+    "titulo": "17 - Catskin",
+    "dur": "09:07",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_18_steel_64kb.mp3",
+    "titulo": "18 - The Three Little Pigs",
+    "dur": "09:23",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_19_steel_64kb.mp3",
+    "titulo": "19 - Nix Naught Nothing",
+    "dur": "18:56",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_20_steel_64kb.mp3",
+    "titulo": "20 - Mr. and Mrs. Vinegar",
+    "dur": "12:40",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_21_steel_64kb.mp3",
+    "titulo": "21 - The True History of Sir Thomas Thumb",
+    "dur": "16:02",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_22_steel_64kb.mp3",
+    "titulo": "22 - Henny-Penny",
+    "dur": "07:18",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_23_steel_64kb.mp3",
+    "titulo": "23 - The Three Heads of the Well",
+    "dur": "15:05",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_24_steel_64kb.mp3",
+    "titulo": "24 - Mr. Fox",
+    "dur": "12:15",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_25_steel_64kb.mp3",
+    "titulo": "25 - Dick Whittington and his Cat",
+    "dur": "15:53",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_26_steel_64kb.mp3",
+    "titulo": "26 - The Old Woman and her Pig",
+    "dur": "05:55",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_27_steel_64kb.mp3",
+    "titulo": "27 - The Wee Bannock",
+    "dur": "12:14",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_28_steel_64kb.mp3",
+    "titulo": "28 - HowJack Went out to Seek his Fortune",
+    "dur": "07:07",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_29_steel_64kb.mp3",
+    "titulo": "29 - The Bogey-Beast",
+    "dur": "06:19",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_30_steel_64kb.mp3",
+    "titulo": "30 - Little Red Riding-Hood",
+    "dur": "05:49",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_31_steel_64kb.mp3",
+    "titulo": "31 - Childe Rowland",
+    "dur": "17:37",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_32_steel_64kb.mp3",
+    "titulo": "32 - The Wise Men of Gotham",
+    "dur": "11:04",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_33_steel_64kb.mp3",
+    "titulo": "33 - Caporushes",
+    "dur": "14:56",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_34_steel_64kb.mp3",
+    "titulo": "34 - The Babes in the Wood",
+    "dur": "08:02",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_35_steel_64kb.mp3",
+    "titulo": "35 - The Red Ettin",
+    "dur": "10:22",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_36_steel_64kb.mp3",
+    "titulo": "36 - The Fish and the Ring",
+    "dur": "10:50",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_37_steel_64kb.mp3",
+    "titulo": "37 - Lawkamercyme",
+    "dur": "02:04",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_38_steel_64kb.mp3",
+    "titulo": "38 - Master of All Masters",
+    "dur": "03:01",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_39_steel_64kb.mp3",
+    "titulo": "39 - Molly Whuppie and the Double-Faced Giant",
+    "dur": "18:34",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_40_steel_64kb.mp3",
+    "titulo": "40 - The Ass, the Table, and the Stick",
+    "dur": "07:00",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_41_steel_64kb.mp3",
+    "titulo": "41 - The Well of the World's End",
+    "dur": "06:33",
+    "autor": ""
+   },
+   {
+    "nome": "englishfairytales_42_steel_64kb.mp3",
+    "titulo": "42 - The Rose Tree",
+    "dur": "10:11",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "english_fairy_tales_1907_librivox",
+  "titulo": "English Fairy Tales",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 79836,
+  "duracao": "3:46:05",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of English Fairy Tales by Ernest Rhys; Grace Rhys. <br /> Read in English by Jacqueline Harp; Stephen Wilson ; shelleturner; Melissa Jane; Aaron Nosan; melaniebjensen; Stephen Harvey; Ruth Logrono; John-Paul Nelson; Mary Frances; Christopher Oram; Foon<br /> This is a collection of old-fashioned English fairy tales. This collection, written by Ernest Rhys, founder of the Everyman's Library series of classic books, and his wife Grace, contain all the classic English fairy tales, such as Jack the Giant Killer and Tom Tit T",
+  "mp3": [
+   {
+    "nome": "fairytales_00_rhys_64kb.mp3",
+    "titulo": "00 - Introduction",
+    "dur": "02:43",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_01_rhys_64kb.mp3",
+    "titulo": "01 - Jack the Giant-Killer",
+    "dur": "28:19",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_02_rhys_64kb.mp3",
+    "titulo": "02 - The History of Tom Thumb",
+    "dur": "17:36",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_03_rhys_64kb.mp3",
+    "titulo": "03 - The Imp Tree",
+    "dur": "07:32",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_04_rhys_64kb.mp3",
+    "titulo": "04 - The Three Bears",
+    "dur": "08:28",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_05_rhys_64kb.mp3",
+    "titulo": "05 - 'Tom Tit Tot'",
+    "dur": "10:29",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_06_rhys_64kb.mp3",
+    "titulo": "06 - The Lambton Worm",
+    "dur": "07:30",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_07_rhys_64kb.mp3",
+    "titulo": "07 - The Fairy Horn",
+    "dur": "03:16",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_08_rhys_64kb.mp3",
+    "titulo": "08 - The Pixi Flower",
+    "dur": "04:04",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_09_rhys_64kb.mp3",
+    "titulo": "09 - Tom Hickathrift",
+    "dur": "10:32",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_10_rhys_64kb.mp3",
+    "titulo": "10 - The Black Bull of Norroway",
+    "dur": "07:03",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_11_rhys_64kb.mp3",
+    "titulo": "11 - The Green Knight",
+    "dur": "39:24",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_12_rhys_64kb.mp3",
+    "titulo": "12 - Robin Goodfellow",
+    "dur": "09:49",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_13_rhys_64kb.mp3",
+    "titulo": "13 - The Princess of Colchester",
+    "dur": "14:17",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_14_rhys_64kb.mp3",
+    "titulo": "14 - Lazy Jack",
+    "dur": "03:51",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_15_rhys_64kb.mp3",
+    "titulo": "15 - The Giant of St. Michael's",
+    "dur": "10:06",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_16_rhys_64kb.mp3",
+    "titulo": "16 - Jack and the Bean-stalk",
+    "dur": "20:18",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_17_rhys_64kb.mp3",
+    "titulo": "17 - Dick Whittington and his Cat",
+    "dur": "20:42",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "moreenglishfairytales_1507_librivox",
+  "titulo": "More English Fairy Tales",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 28561,
+  "duracao": "5:28:07",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of More English Fairy Tales by Joseph Jacobs. <br /> Read in English by Jeff Dumas; CJager; Roohi; Maria Kasper; Steve C; Lydia; Zames Curran; Daniel Nunan; Douglas Taylor; J. E. Vorble; Shakira Searle; Florence S. Thompson; Hamlet; Janaketch; Ray Kasper; Matt Butcher; Kathleen Costa<br /><br /> \"This volume will come, I fancy, as a surprise both to my brother folk-lorists and to the public in general. It might naturally have been thought that my former volume (English Fairy Tales) had almost exhausted the scanty remains ",
+  "mp3": [
+   {
+    "nome": "moreenglishfairytales_01_jacobs_64kb.mp3",
+    "titulo": "01 - THE PIED PIPER OF FRANCHVILLE",
+    "dur": "08:21",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_02_jacobs_64kb.mp3",
+    "titulo": "02 - HEREAFTERTHIS",
+    "dur": "07:07",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_03_jacobs_64kb.mp3",
+    "titulo": "03 - THE GOLDEN BALL",
+    "dur": "06:05",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_04_jacobs_64kb.mp3",
+    "titulo": "04 - MY OWN SELF",
+    "dur": "06:58",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_05_jacobs_64kb.mp3",
+    "titulo": "05 - THE BLACK BULL OF NORROWAY",
+    "dur": "12:15",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_06_jacobs_64kb.mp3",
+    "titulo": "06 - YALLERY BROWN",
+    "dur": "14:21",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_07_jacobs_64kb.mp3",
+    "titulo": "07 - THREE FEATHERS",
+    "dur": "08:30",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_08_jacobs_64kb.mp3",
+    "titulo": "08 - SIR GAMMER VANS",
+    "dur": "04:17",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_09_jacobs_64kb.mp3",
+    "titulo": "09 - TOM HICKATHRIFT",
+    "dur": "15:44",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_10_jacobs_64kb.mp3",
+    "titulo": "10 - THE HEDLEY KOW",
+    "dur": "05:15",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_11_jacobs_64kb.mp3",
+    "titulo": "11 - GOBBORN SEER",
+    "dur": "07:25",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_12_jacobs_64kb.mp3",
+    "titulo": "12 - LAWKAMERCYME",
+    "dur": "01:53",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_13_jacobs_64kb.mp3",
+    "titulo": "13 - TATTERCOATS",
+    "dur": "07:17",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_14_jacobs_64kb.mp3",
+    "titulo": "14 - THE WEE BANNOCK",
+    "dur": "07:43",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_15_jacobs_64kb.mp3",
+    "titulo": "15 - JOHNNY GLOKE",
+    "dur": "05:53",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_16_jacobs_64kb.mp3",
+    "titulo": "16 - COAT O' CLAY",
+    "dur": "11:33",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_17_jacobs_64kb.mp3",
+    "titulo": "17 - THE THREE COWS",
+    "dur": "03:49",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_18_jacobs_64kb.mp3",
+    "titulo": "18 - THE BLINDED GIANT",
+    "dur": "03:14",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_19_jacobs_64kb.mp3",
+    "titulo": "19 - SCRAPEFOOT",
+    "dur": "06:44",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_20_jacobs_64kb.mp3",
+    "titulo": "20 - THE PEDLAR OF SWAFFHAM",
+    "dur": "04:45",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_21_jacobs_64kb.mp3",
+    "titulo": "21 - THE OLD WITCH",
+    "dur": "07:02",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_22_jacobs_64kb.mp3",
+    "titulo": "22 - THE THREE WISHES",
+    "dur": "03:12",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_23_jacobs_64kb.mp3",
+    "titulo": "23 - THE BURIED MOON",
+    "dur": "12:46",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_24_jacobs_64kb.mp3",
+    "titulo": "24 - A SON OF ADAM",
+    "dur": "03:05",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_25_jacobs_64kb.mp3",
+    "titulo": "25 - THE CHILDREN IN THE WOOD",
+    "dur": "06:08",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_26_jacobs_64kb.mp3",
+    "titulo": "26 - THE HOBYAHS",
+    "dur": "05:45",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_27_jacobs_64kb.mp3",
+    "titulo": "27 - A POTTLE O' BRAINS",
+    "dur": "13:00",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_28_jacobs_64kb.mp3",
+    "titulo": "28 - THE KING OF ENGLAND AND HIS THREE SONS",
+    "dur": "24:44",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_29_jacobs_64kb.mp3",
+    "titulo": "29 - KING JOHN AND THE ABBOT OF CANTERBURY",
+    "dur": "06:17",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_30_jacobs_64kb.mp3",
+    "titulo": "30 - RUSHEN COATIE",
+    "dur": "09:25",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_31_jacobs_64kb.mp3",
+    "titulo": "31 - THE KING 'O THE CATS",
+    "dur": "04:13",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_32_jacobs_64kb.mp3",
+    "titulo": "32 - TAMLANE",
+    "dur": "07:34",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_33_jacobs_64kb.mp3",
+    "titulo": "33 - THE STARS IN THE SKY",
+    "dur": "07:09",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_34_jacobs_64kb.mp3",
+    "titulo": "34 - NEWS!",
+    "dur": "02:39",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_35_jacobs_64kb.mp3",
+    "titulo": "35 - PUDDOCK, MOUSIE AND RATTON",
+    "dur": "02:15",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_36_jacobs_64kb.mp3",
+    "titulo": "36 - THE LITTLE BULL-CALF",
+    "dur": "07:54",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_37_jacobs_64kb.mp3",
+    "titulo": "37 - THE WEE, WEE MANNIE",
+    "dur": "04:44",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_38_jacobs_64kb.mp3",
+    "titulo": "38 - HABETROT AND SCANTLIE MAB",
+    "dur": "08:50",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_39_jacobs_64kb.mp3",
+    "titulo": "39 - OLD MOTHER WIGGLE-WAGGLE",
+    "dur": "03:11",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_40_jacobs_64kb.mp3",
+    "titulo": "40 - STUPID'S CRIES",
+    "dur": "03:52",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_41_jacobs_64kb.mp3",
+    "titulo": "41 - CATSKIN",
+    "dur": "10:28",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_42_jacobs_64kb.mp3",
+    "titulo": "42 - THE LAMBTON WORM",
+    "dur": "08:54",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_43_jacobs_64kb.mp3",
+    "titulo": "43 - THE WISE MEN OF GOTHAM",
+    "dur": "09:15",
+    "autor": ""
+   },
+   {
+    "nome": "moreenglishfairytales_44_jacobs_64kb.mp3",
+    "titulo": "44 - THE PRINCESS OF CANTERBURY",
+    "dur": "06:20",
+    "autor": ""
+   }
+  ]
+ }
+]

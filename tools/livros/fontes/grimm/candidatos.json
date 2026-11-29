@@ -1,0 +1,774 @@
+[
+ {
+  "id": "grimms_english_librivox",
+  "titulo": "Grimms' Fairy Tales",
+  "nota": 4.33,
+  "avaliacoes": 5,
+  "downloads": 5632420,
+  "duracao": "10:32:32",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">Librivox</a> recording of Fairy Tales by the Brother Grimm.\n\nA classic collection of oral German folklore, brought together for posterity by the scholarly brothers Grimm in the 1800s, this epitome of fairy tales includes many of the world's best known stories. In these dark foreboding woods, you will find: Rapunzel, Hansel and Gretel, Rumpelstiltskin, Lily and the Lion (better known as Beauty and the Beast), and Snow White and Rose Red, among other timeless works. These tales were later heavily revised and sanitised, but here are presented clos",
+  "mp3": [
+   {
+    "nome": "grimm_01_goldenbird_64kb.mp3",
+    "titulo": "01 - The Golden Bird",
+    "dur": "15:50",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_02_hans_in_luck_64kb.mp3",
+    "titulo": "02 - Hans in Luck",
+    "dur": "16:29",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_03_jorindajorindel_64kb.mp3",
+    "titulo": "03 - Jorinda and Jorindel",
+    "dur": "07:19",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_04_travellingmusicians_64kb.mp3",
+    "titulo": "04 - The Travelling Musicians",
+    "dur": "08:46",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_05_oldsultan_64kb.mp3",
+    "titulo": "05 - Old Sultan",
+    "dur": "05:00",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_06_thestraw_64kb.mp3",
+    "titulo": "06 - The Straw, the Coal, and the Bean",
+    "dur": "02:51",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_07_briarrose_64kb.mp3",
+    "titulo": "07 - Briar Rose",
+    "dur": "08:31",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_08_dogandsparrow_64kb.mp3",
+    "titulo": "08 - The Dog and the Sparrow",
+    "dur": "07:56",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_09_twelveprincesses_64kb.mp3",
+    "titulo": "09 - The Twelve Dancing Princesses",
+    "dur": "09:51",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_10_fishermanandwife_64kb.mp3",
+    "titulo": "10 - The Fisherman and his Wife",
+    "dur": "14:57",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_11_willowwrenbear_64kb.mp3",
+    "titulo": "11 - The Willow-Wren and the Bear",
+    "dur": "07:37",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_12_frogprince_64kb.mp3",
+    "titulo": "12 - The Frog Prince",
+    "dur": "07:24",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_13_catmousepartnership_64kb.mp3",
+    "titulo": "13 - The Cat and Mouse in Partnership",
+    "dur": "05:27",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_14_goosegirl_64kb.mp3",
+    "titulo": "14 - The Goose Girl",
+    "dur": "13:58",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_15_chanticleer_and_partlet_64kb.mp3",
+    "titulo": "15 - The Adventures of Chanticleer and Partlet",
+    "dur": "12:13",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_16_rapunzel_64kb.mp3",
+    "titulo": "16 - Rapunzel",
+    "dur": "08:48",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_17_fundevogel_64kb.mp3",
+    "titulo": "17 - Fundevogel",
+    "dur": "05:13",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_18_valianttailor_64kb.mp3",
+    "titulo": "18 - The Valiant Little Tailor",
+    "dur": "18:00",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_19_hanselgretel_64kb.mp3",
+    "titulo": "19 - Hansel and Gretel",
+    "dur": "21:15",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_20_mousebirdsausage_64kb.mp3",
+    "titulo": "20 - The Mouse, The Bird, and The Sausage",
+    "dur": "04:31",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_21_motherholle_64kb.mp3",
+    "titulo": "21 - Mother Holle",
+    "dur": "09:09",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_22_littleredcap_64kb.mp3",
+    "titulo": "22 - Little Red-Cap",
+    "dur": "07:46",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_23_robberbridegroom_64kb.mp3",
+    "titulo": "23 - The Robber Bridegroom",
+    "dur": "11:11",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_24_tom_thumb_64kb.mp3",
+    "titulo": "24 - Tom Thumb",
+    "dur": "16:08",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_25_rumpelstiltskin_64kb.mp3",
+    "titulo": "25 - Rumpelstiltskin",
+    "dur": "07:46",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_26_clevergretel_64kb.mp3",
+    "titulo": "26 - Clever Gretel",
+    "dur": "05:52",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_27_oldmanandgrandson_64kb.mp3",
+    "titulo": "27 - The Old Man and His Grandson",
+    "dur": "01:40",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_28_littlepeasant_64kb.mp3",
+    "titulo": "28 - The Little Peasant",
+    "dur": "10:50",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_29_frederickandcatherine_64kb.mp3",
+    "titulo": "29 - Frederick and Catherine",
+    "dur": "09:45",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_30_sweetheartroland_64kb.mp3",
+    "titulo": "30 - Sweetheart Roland",
+    "dur": "11:01",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_31_snowdrop_64kb.mp3",
+    "titulo": "31 - Snowdrop",
+    "dur": "16:40",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_32_thepink_64kb.mp3",
+    "titulo": "32 - The Pink",
+    "dur": "11:25",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_33_cleverelsie_64kb.mp3",
+    "titulo": "33 - Clever Elsie",
+    "dur": "07:58",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_34_miserinbush_64kb.mp3",
+    "titulo": "34 - The Miser in the Bush",
+    "dur": "07:49",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_35_ashputtel_64kb.mp3",
+    "titulo": "35 - Ashputtel",
+    "dur": "14:02",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_36_whitesnake_64kb.mp3",
+    "titulo": "36 - The White Snake",
+    "dur": "08:54",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_37_wolfkids_64kb.mp3",
+    "titulo": "37 - The Wolf and the Seven Little Kids",
+    "dur": "07:20",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_38_queenbee_64kb.mp3",
+    "titulo": "38 - The Queen Bee",
+    "dur": "04:50",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_39_theelves_64kb.mp3",
+    "titulo": "39 - The Elves and the Shoemaker",
+    "dur": "04:45",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_40_junipertree_64kb.mp3",
+    "titulo": "40 - The Juniper Tree",
+    "dur": "17:16",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_41_turnip_64kb.mp3",
+    "titulo": "41 - The Turnip",
+    "dur": "07:34",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_42_cleverhans_64kb.mp3",
+    "titulo": "42 - Clever Hans",
+    "dur": "06:34",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_43_thethreelanguages_64kb.mp3",
+    "titulo": "43 - The Three Languages",
+    "dur": "06:23",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_44_foxcat_64kb.mp3",
+    "titulo": "44 - The Fox and The Cat",
+    "dur": "02:32",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_45_fourcleverbrothers_64kb.mp3",
+    "titulo": "45 - The Four Clever Brothers",
+    "dur": "08:14",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_46_lilyandthelion_64kb.mp3",
+    "titulo": "46 - Lily and The Lion",
+    "dur": "14:07",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_47_foxhorse_64kb.mp3",
+    "titulo": "47 - The Fox and the Horse",
+    "dur": "03:27",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_48_bluelight_64kb.mp3",
+    "titulo": "48 - The Blue Light",
+    "dur": "10:59",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_49_theraven_64kb.mp3",
+    "titulo": "49 - The Raven",
+    "dur": "20:14",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_50_goldengoose_64kb.mp3",
+    "titulo": "50 - The Golden Goose",
+    "dur": "10:11",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_51_the_water_of_life_64kb.mp3",
+    "titulo": "51 - The Water of Life",
+    "dur": "18:09",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_52_twelvehuntsmen_64kb.mp3",
+    "titulo": "52 - The Twelve Huntsmen",
+    "dur": "07:12",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_53_goldenmountain_64kb.mp3",
+    "titulo": "53 - The King of The Golden Mountain",
+    "dur": "13:17",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_54_drKnowall_64kb.mp3",
+    "titulo": "54 - Doctor Knowall",
+    "dur": "04:18",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_55_sevenravens_64kb.mp3",
+    "titulo": "55 - The Seven Ravens",
+    "dur": "07:14",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_56_theweddingofmrsfox_64kb.mp3",
+    "titulo": "56 - The Wedding of Mrs Fox",
+    "dur": "04:56",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_57_the_salad_64kb.mp3",
+    "titulo": "57 - The Salad",
+    "dur": "14:40",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_58_youthfear_64kb.mp3",
+    "titulo": "58 - The Story of The Youth...",
+    "dur": "19:40",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_59_king_grisly_beard_64kb.mp3",
+    "titulo": "59 - King Grisly-Beard",
+    "dur": "11:16",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_60_ironhans_64kb.mp3",
+    "titulo": "60 - Iron Hans",
+    "dur": "16:27",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_61_catskin_64kb.mp3",
+    "titulo": "61 - Cat-skin",
+    "dur": "12:08",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_62_snowwhiterosered_64kb.mp3",
+    "titulo": "62 - Snow White and Rose Red",
+    "dur": "16:22",
+    "autor": ""
+   },
+   {
+    "nome": "grimm_63_appendix_64kb.mp3",
+    "titulo": "63 - Appendix - About the Brothers Grimm",
+    "dur": "02:09",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "grimmsfairytales_2104_librivox",
+  "titulo": "Grimms' Fairy Tales (Version 3)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 55476,
+  "duracao": "9:56:16",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Grimms' Fairy Tales (Version 3) by Jacob & Wilhelm Grimm. (Translated by Marian Edwardes; Edgar Taylor.)<br /> Read in English by Cliff Stone<br /> Grimms' Fairy Tales, originally known as the Children's and Household Tales, is a German collection of fairy tales or folk lore by the Grimm brothers or \"Brothers Grimm\", Jacob and Wilhelm, first published on 20 December 1812. - Summary by Cliff Stone<br /> For further information, including links to online text, reader information, RSS feeds, CD cover or other formats (if",
+  "mp3": [
+   {
+    "nome": "fairytales_01_grimm_64kb.mp3",
+    "titulo": "01 - The Golden Bird",
+    "dur": "886.33",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_02_grimm_64kb.mp3",
+    "titulo": "02 - Hans in Luck",
+    "dur": "853.42",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_03_grimm_64kb.mp3",
+    "titulo": "03 - Jorinda and Jorindel",
+    "dur": "450.56",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_04_grimm_64kb.mp3",
+    "titulo": "04 - The Travelling Musicians",
+    "dur": "490.34",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_05_grimm_64kb.mp3",
+    "titulo": "05 - Old Sultan",
+    "dur": "318.46",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_06_grimm_64kb.mp3",
+    "titulo": "06 - The Straw, The Coal, and the Bean",
+    "dur": "211.85",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_07_grimm_64kb.mp3",
+    "titulo": "07 - Briar Rose",
+    "dur": "548.1",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_08_grimm_64kb.mp3",
+    "titulo": "08 - The Dog and the Sparrow",
+    "dur": "504.63",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_09_grimm_64kb.mp3",
+    "titulo": "09 - The Twelve Dancing Princesses",
+    "dur": "569.68",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_10_grimm_64kb.mp3",
+    "titulo": "10 - The Fisherman and his Wife",
+    "dur": "793.36",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_11_grimm_64kb.mp3",
+    "titulo": "11 - The Willow-Wren and the Bear",
+    "dur": "357.09",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_12_grimm_64kb.mp3",
+    "titulo": "12 - The Frog-Prince",
+    "dur": "419.79",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_13_grimm_64kb.mp3",
+    "titulo": "13 - Cat and Mouse in Partnership",
+    "dur": "370.73",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_14_grimm_64kb.mp3",
+    "titulo": "14 - The Goose-Girl",
+    "dur": "783.2",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_15_grimm_64kb.mp3",
+    "titulo": "15 - The Adventures of Chanticleer and Partlet",
+    "dur": "663.56",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_16_grimm_64kb.mp3",
+    "titulo": "16 - Rapunzel",
+    "dur": "519.29",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_17_grimm_64kb.mp3",
+    "titulo": "17 - Fundevogel",
+    "dur": "350.22",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_18_grimm_64kb.mp3",
+    "titulo": "18 - The Valiant Little Tailor",
+    "dur": "1146.49",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_19_grimm_64kb.mp3",
+    "titulo": "19 - Hansel and Gretel",
+    "dur": "1026.48",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_20_grimm_64kb.mp3",
+    "titulo": "20 - The Mouse, the Bird, and the Sausage",
+    "dur": "265.35",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_21_grimm_64kb.mp3",
+    "titulo": "21 - Mother Holle",
+    "dur": "459.86",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_22_grimm_64kb.mp3",
+    "titulo": "22 - Little Red-Cap (Little Red Riding Hood)",
+    "dur": "505.55",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_23_grimm_64kb.mp3",
+    "titulo": "23 - The Robber Bridegroom",
+    "dur": "540.81",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_24_grimm_64kb.mp3",
+    "titulo": "24 - Tom Thumb",
+    "dur": "889.57",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_25_grimm_64kb.mp3",
+    "titulo": "25 - Rumplestiltskin",
+    "dur": "440.61",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_26_grimm_64kb.mp3",
+    "titulo": "26 - Clever Gretel",
+    "dur": "346.54",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_27_grimm_64kb.mp3",
+    "titulo": "27 - The Old Man and his Grandson",
+    "dur": "114.29",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_28_grimm_64kb.mp3",
+    "titulo": "28 - The Little Peasant",
+    "dur": "721.63",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_29_grimm_64kb.mp3",
+    "titulo": "29 - Frederick and Catherine",
+    "dur": "661.71",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_30_grimm_64kb.mp3",
+    "titulo": "30 - Sweetheart Roland",
+    "dur": "534.13",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_31_grimm_64kb.mp3",
+    "titulo": "31 - Snowdrop",
+    "dur": "847.75",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_32_grimm_64kb.mp3",
+    "titulo": "32 - The Pink",
+    "dur": "601.78",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_33_grimm_64kb.mp3",
+    "titulo": "33 - Clever Elsie",
+    "dur": "481.91",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_34_grimm_64kb.mp3",
+    "titulo": "34 - The Miser in the Bush",
+    "dur": "419.03",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_35_grimm_64kb.mp3",
+    "titulo": "35 - Ashputtel",
+    "dur": "880.54",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_36_grimm_64kb.mp3",
+    "titulo": "36 - The White Snake",
+    "dur": "561.4",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_37_grimm_64kb.mp3",
+    "titulo": "37 - The Wolf and the Seven Little Kids",
+    "dur": "401.84",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_38_grimm_64kb.mp3",
+    "titulo": "38 - The Queen Bee",
+    "dur": "307.25",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_39_grimm_64kb.mp3",
+    "titulo": "39 - The Elves and the Shoemaker",
+    "dur": "275.1",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_40_grimm_64kb.mp3",
+    "titulo": "40 - The Juniper-Tree",
+    "dur": "1070.58",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_41_grimm_64kb.mp3",
+    "titulo": "41 - The Turnip",
+    "dur": "413.81",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_42_grimm_64kb.mp3",
+    "titulo": "42 - Clever Hans",
+    "dur": "387.84",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_43_grimm_64kb.mp3",
+    "titulo": "43 - The Three Languages",
+    "dur": "340.24",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_44_grimm_64kb.mp3",
+    "titulo": "44 - The Fox and the Cat",
+    "dur": "132.05",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_45_grimm_64kb.mp3",
+    "titulo": "45 - The Four Clever Brothers",
+    "dur": "572.87",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_46_grimm_64kb.mp3",
+    "titulo": "46 - Lily and the Lion",
+    "dur": "816.43",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_47_grimm_64kb.mp3",
+    "titulo": "47 - The Fox and the Horse",
+    "dur": "190.98",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_48_grimm_64kb.mp3",
+    "titulo": "48 - The Blue light",
+    "dur": "608",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_49_grimm_64kb.mp3",
+    "titulo": "49 - The Raven",
+    "dur": "828.29",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_50_grimm_64kb.mp3",
+    "titulo": "50 - The Golden Goose",
+    "dur": "564.09",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_51_grimm_64kb.mp3",
+    "titulo": "51 - The Water of Life",
+    "dur": "939.31",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_52_grimm_64kb.mp3",
+    "titulo": "52 - The Twelve Huntsmen",
+    "dur": "392.41",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_53_grimm_64kb.mp3",
+    "titulo": "53 - The King of the Golden Mountain",
+    "dur": "829.2",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_54_grimm_64kb.mp3",
+    "titulo": "54 - Doctor Knowall",
+    "dur": "284.5",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_55_grimm_64kb.mp3",
+    "titulo": "55 - The Seven Ravens",
+    "dur": "347.61",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_56_grimm_64kb.mp3",
+    "titulo": "56 - The Weddings of Mrs Fox",
+    "dur": "316.45",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_57_grimm_64kb.mp3",
+    "titulo": "57 - The Salad",
+    "dur": "725.39",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_58_grimm_64kb.mp3",
+    "titulo": "58 - The Story of the youth who went forth to learn what fear was",
+    "dur": "1317.93",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_59_grimm_64kb.mp3",
+    "titulo": "59 - King Grisly-Beard",
+    "dur": "524.7",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_60_grimm_64kb.mp3",
+    "titulo": "60 - Iron Hans",
+    "dur": "1098.68",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_61_grimm_64kb.mp3",
+    "titulo": "61 - Cat-Skin",
+    "dur": "710.45",
+    "autor": ""
+   },
+   {
+    "nome": "fairytales_62_grimm_64kb.mp3",
+    "titulo": "62 - Snow-White and Rose-Red",
+    "dur": "844.56",
+    "autor": ""
+   }
+  ]
+ }
+]
