@@ -1,8 +1,45 @@
 {
   "livros": [
-    { "id": "aesop", "nivel": "Básico", "gutenberg": 19994, "busca": "aesop for children" },
-    { "id": "oz", "nivel": "Intermediário", "gutenberg": 55, "busca": "wonderful wizard of oz" },
-    { "id": "sherlock", "nivel": "Avançado", "gutenberg": 1661, "busca": "adventures of sherlock holmes" }
+    {
+      "id": "aesop",
+      "nivel": "Básico",
+      "gutenberg": 19994,
+      "busca": "aesop for children"
+    },
+    {
+      "id": "oz",
+      "nivel": "Intermediário",
+      "gutenberg": 55,
+      "busca": "wonderful wizard of oz"
+    },
+    {
+      "id": "sherlock",
+      "nivel": "Avançado",
+      "gutenberg": 1661,
+      "busca": "adventures of sherlock holmes"
+    }
   ],
-  "capitulos": []
+  "capitulos": [
+    {
+      "livro": "aesop",
+      "n": 3,
+      "titulo": "Fables 9-12",
+      "archive": "aesopforchildren_1308_librivox",
+      "mp3": "theaesopforchildren_03_aesop_64kb.mp3"
+    },
+    {
+      "livro": "oz",
+      "n": 1,
+      "titulo": "The Cyclone",
+      "archive": "wizardofoz_pc_librivox",
+      "mp3": "wonderfulwizardofoz_01_baum_64kb.mp3"
+    },
+    {
+      "livro": "sherlock",
+      "n": 1,
+      "titulo": "A Scandal in Bohemia",
+      "archive": "adventures_sherlockholmes_1007_librivox",
+      "mp3": "adventuresherlockholmes_01_doyle_64kb.mp3"
+    }
+  ]
 }
