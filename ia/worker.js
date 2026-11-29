@@ -183,6 +183,33 @@ export default {
     const level = LEVELS[body.level] ? body.level : 'A1';
     const en = body.lang === 'en';
 
+    // Dicionário (protótipo, 29/11/2026): explica em português o sentido de uma palavra numa frase em inglês.
+    // Para remover: apague este bloco inteiro (até o "return json({ explicacao" abaixo).
+    if (body.explicar && typeof body.explicar.palavra === 'string') {
+      const palavra = body.explicar.palavra.trim().slice(0, 40);
+      const frase = String(body.explicar.frase || '').trim().slice(0, 400);
+      if (!palavra) return json({ error: 'bad_request' }, 400);
+      const modelo = env.MODEL || 'gpt-5-mini';
+      const pedido = {
+        model: modelo,
+        messages: [
+          { role: 'system', content: 'Você é a Lía, a IA própria do app Frase a Frase, professora de inglês para brasileiros. Responda sempre em português do Brasil, em texto simples, sem markdown, em no máximo 4 frases curtas: 1) o que a palavra ou expressão significa nesta frase; 2) se for parte de uma expressão (phrasal verb, idiom), diga qual; 3) a tradução natural da frase inteira para o português. Nunca diga que é humana e não cite empresas nem modelos.' },
+          { role: 'user', content: 'Palavra: "' + palavra + '"\nFrase: "' + (frase || palavra) + '"' }
+        ],
+        max_completion_tokens: 400
+      };
+      if (/^gpt-5/.test(modelo)) pedido.reasoning_effort = 'minimal';
+      const rx = await fetch('https://api.openai.com/v1/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + apiKey },
+        body: JSON.stringify(pedido)
+      });
+      if (!rx.ok) { console.log('OpenAI explicar', rx.status, (await rx.text()).slice(0, 300)); return json({ error: 'upstream', status: rx.status }, 502); }
+      const dx = await rx.json();
+      const tx = (dx.choices && dx.choices[0] && dx.choices[0].message && dx.choices[0].message.content) || '';
+      return json({ explicacao: String(tx).trim().slice(0, 900) });
+    }
+
     // Voz da Lía: transforma o texto da resposta em áudio (mp3).
     if (typeof body.tts === 'string') {
       const input = body.tts.trim().slice(0, 600);
