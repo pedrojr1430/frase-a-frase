@@ -1,6 +1,6 @@
-@Chapter one of The Wonderful Wizard of Oz.
+@Chapter 1 of The Wonderful Wizard of Oz.
 @This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information or to volunteer, please visit librivox.org.
-@The Wonderful Wizard of Oz, by L. Frank Baum. Chapter one.
+@The Wonderful Wizard of Oz, by L. Frank Baum. Chapter 1.
 The Cyclone
 Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer's wife.
 Their house was small, for the lumber to build it had to be carried by wagon many miles.
@@ -58,4 +58,4 @@ Hour after hour passed away, and slowly Dorothy got over her fright; but she fel
 At first she had wondered if she would be dashed to pieces when the house fell again; but as the hours passed and nothing terrible happened, she stopped worrying and resolved to wait calmly and see what the future would bring.
 At last she crawled over the swaying floor to her bed, and lay down upon it; and Toto followed and lay down beside her.
 In spite of the swaying of the house and the wailing of the wind, Dorothy soon closed her eyes and fell fast asleep.
-@End of chapter one.
+@End of chapter 1.

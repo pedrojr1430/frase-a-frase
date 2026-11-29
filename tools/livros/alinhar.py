@@ -98,14 +98,22 @@ def alinhar(cap):
 
 
 def main():
-    cfg = json.load(open(os.path.join(AQUI, 'piloto.json'), encoding='utf-8'))
-    for cap in cfg.get('capitulos', []):
+    # capitulos.json (montar.py) é a lista completa; piloto.json fica como reserva
+    arq = os.path.join(AQUI, 'capitulos.json')
+    caps = json.load(open(arq, encoding='utf-8')) if os.path.exists(arq) else \
+        json.load(open(os.path.join(AQUI, 'piloto.json'), encoding='utf-8')).get('capitulos', [])
+    so = sys.argv[1:]  # opcional: só estes livros
+    if so:
+        caps = [c for c in caps if c['livro'] in so]
+    for cap in caps:
         try:
             alinhar(cap)
         except Exception as e:
             log('== ERRO %s cap %s: %s' % (cap.get('livro'), cap.get('n'), e))
     if REL:
-        open(os.path.join(AQUI, 'relatorio.txt'), 'a', encoding='utf-8').write('\n'.join(REL) + '\n')
+        os.makedirs(os.path.join(AQUI, 'relatorios'), exist_ok=True)
+        nome = '-'.join(so) if so else 'todos'
+        open(os.path.join(AQUI, 'relatorios', nome + '.txt'), 'w', encoding='utf-8').write('\n'.join(REL) + '\n')
 
 
 if __name__ == '__main__':

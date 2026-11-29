@@ -12,6 +12,11 @@ permissions:
 jobs:
   alinhar:
     runs-on: ubuntu-22.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        livro: [aesop, potter, justso, oz, alice, sherlock, ohenry, gatsby]
     steps:
       - uses: actions/checkout@v5
 
@@ -25,19 +30,51 @@ jobs:
           sudo apt-get install -y -qq ffmpeg espeak libespeak-dev > /dev/null
           pip install -q "numpy<2" "setuptools<70" wheel
           pip install -q --no-build-isolation aeneas==1.7.3.0
-          python -m aeneas.diagnostics || true
 
-      - name: Etapa 1 — textos e gravações
+      - name: Alinhar ${{ matrix.livro }}
+        run: python tools/livros/alinhar.py ${{ matrix.livro }}
+
+      - name: Guardar resultado
+        run: |
+          mkdir -p saida/data/en/livros saida/relatorios
+          [ -d data/en/livros/${{ matrix.livro }} ] && cp -r data/en/livros/${{ matrix.livro }} saida/data/en/livros/ || true
+          cp tools/livros/relatorios/*.txt saida/relatorios/ 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: livro-${{ matrix.livro }}
+          path: saida
+          if-no-files-found: ignore
+
+  salvar:
+    needs: alinhar
+    if: always()
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Etapa 1 — gravações de livros novos
         run: python tools/livros/descobrir.py
 
-      - name: Etapa 2 — alinhamento
-        run: python tools/livros/alinhar.py
+      - uses: actions/download-artifact@v4
+        with:
+          path: baixado
+          pattern: livro-*
+          merge-multiple: true
 
-      - name: Salvar resultado no branch
+      - name: Salvar no branch
         run: |
+          mkdir -p data/en/livros tools/livros/relatorios
+          [ -d baixado/data/en/livros ] && cp -r baixado/data/en/livros/. data/en/livros/ || true
+          cp baixado/relatorios/*.txt tools/livros/relatorios/ 2>/dev/null || true
           git config user.name "frase-a-frase-bot"
           git config user.email "actions@users.noreply.github.com"
           git add tools/livros; git add data/en/livros 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Livros: resultado do alinhamento"
+          git pull --rebase -q || true
           git push

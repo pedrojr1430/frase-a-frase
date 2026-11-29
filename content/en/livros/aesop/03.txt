@@ -1,4 +1,4 @@
-@Fables nine to twelve of The Aesop for Children.
+@Fables 9 to 12 of The Aesop for Children.
 @This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information or to volunteer, please visit librivox.org.
 HERCULES AND THE WAGONER
 A Farmer was driving his wagon along a miry country road after a heavy rain.
@@ -46,4 +46,4 @@ Now he sat down and looked at the grapes in disgust.
 "Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for."
 And off he walked very, very scornfully.
 There are many who pretend to despise and belittle that which is beyond their reach.
-@End of fables nine to twelve.
+@End of fables 9 to 12.
