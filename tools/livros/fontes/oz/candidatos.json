@@ -1,0 +1,956 @@
+[
+ {
+  "id": "wizard_of_oz",
+  "titulo": "The Wonderful Wizard of Oz",
+  "nota": 5,
+  "avaliacoes": 4,
+  "downloads": 3531809,
+  "duracao": "3:44:51",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">Librivox</a> recording of The Wonderful Wizard of Oz.\n\nThe timeless story of the Wizard Of Oz. Follow Dorothy as she leaves Kansas for Oz on a cyclone. She meets many strange, and wonderful people and creatures along the way. Enjoy it again with your children and family. Summary by J. Hall\n\nFor further information, including links to online text, reader information, RSS feeds, CD cover or other formats (if available), please go to the LibriVox <a href=\"http://librivox.org/the-wonderful-wizard-of-oz/\" rel=\"ugc nofollow\">catalog page</a> for this",
+  "mp3": [
+   {
+    "nome": "wizardofoz_00_baum_64kb.mp3",
+    "titulo": "00 - Introduction",
+    "dur": "01:34",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - TheCyclone",
+    "dur": "06:24",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - The Council with the Munchkins",
+    "dur": "11:42",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - How Dorothy Saved the Scarecrow",
+    "dur": "11:22",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - The Road Through the Forest",
+    "dur": "07:58",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - The Rescue of the Tin Woodman",
+    "dur": "11:19",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - The Cowardly Lion",
+    "dur": "08:47",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - The Journey to the Great Oz",
+    "dur": "10:08",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - The Deadly Poppy Field",
+    "dur": "10:55",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - The Queen of the Field Mice",
+    "dur": "07:44",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - The Guardian of the Gates",
+    "dur": "10:56",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - The Emerald City of Oz",
+    "dur": "19:24",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - The Search for the Wicked Witch",
+    "dur": "20:22",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - The Rescue",
+    "dur": "06:54",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - The Winged Monkeys",
+    "dur": "10:32",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - The Discovery of Oz the Terrible",
+    "dur": "15:13",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - The Magic Art of the Great Humbug",
+    "dur": "05:40",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - How the Balloon Was Launched",
+    "dur": "06:34",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Away to the South",
+    "dur": "06:46",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Attacked by the Fighting Trees",
+    "dur": "05:54",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - The Dainty China Country",
+    "dur": "09:07",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - The Lion Becomes the King of Beasts",
+    "dur": "05:34",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - The Country of the Quadlings",
+    "dur": "05:46",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - Glinda The Good Witch Grants Dorothy's Wish",
+    "dur": "07:16",
+    "autor": ""
+   },
+   {
+    "nome": "wizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Home Again",
+    "dur": "01:00",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "wizardofoz_1001_librivox",
+  "titulo": "The Wonderful Wizard of Oz (Dramatic Reading)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 667988,
+  "duracao": "4:25:22",
+  "descricao": "This is a <a href=\"http://librivox.org\" rel=\"ugc nofollow\">LibriVox</a> collaborative recording of The Wonderful Wizard of Oz, by L. Frank Baum. \n\nThe timeless story of the Wizard Of Oz. Follow Dorothy as she leaves Kansas for Oz on a cyclone. She meets many strange, and wonderful people and creatures along the way. Enjoy it again with your children and family. (Summary by J. Hall) \n\nCharacters:\n\n    Aunt Em: jenny\n    Dorothy: Sibella\n    The Scarecrow: Kaffen\n    The Tin Woodman: DSayers\n    The Cowardly Lion: padraigo\n    The Witch of the North: jenny\n    Munchkin 1: Annoying Twit\n    Munch",
+  "mp3": [
+   {
+    "nome": "wonderfulwizardofoz_00_baum_64kb.mp3",
+    "titulo": "00 - Introduction",
+    "dur": "01:33",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - The Cyclone",
+    "dur": "07:15",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - The Council with the Munchkins",
+    "dur": "13:13",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - How Dorothy Saved the Scarecrow",
+    "dur": "11:22",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - The Road Through the Forest",
+    "dur": "08:48",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - The Rescue of the Tin Woodman",
+    "dur": "13:32",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - The Cowardly Lion",
+    "dur": "11:48",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - The Journey to the Great Oz",
+    "dur": "11:18",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - The Deadly Poppy Field",
+    "dur": "12:10",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - The Queen of the Field Mice",
+    "dur": "10:01",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - The Guardian of the Gates",
+    "dur": "11:59",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - The Emerald City of Oz",
+    "dur": "25:45",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - The Search for the Wicked Witch",
+    "dur": "22:57",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - The Rescue",
+    "dur": "07:59",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - The Winged Monkeys",
+    "dur": "12:18",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - The Discovery of Oz, the Terrible",
+    "dur": "20:20",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - The Magic Art of the Great Humbug",
+    "dur": "06:29",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - How the Balloon Was Launched",
+    "dur": "07:26",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Away to the South",
+    "dur": "08:13",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Attacked by the Fighting Trees",
+    "dur": "06:50",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - The Dainty China Country",
+    "dur": "08:52",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - The Lion Becomes the King of Beasts",
+    "dur": "06:44",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - The Country of the Quadlings",
+    "dur": "06:27",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - Glinda the Good Witch Grants Dorothy's Wish",
+    "dur": "08:19",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Home Again",
+    "dur": "01:17",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_25_baum_64kb.mp3",
+    "titulo": "25 - Credits for The Wizard of Oz",
+    "dur": "02:25",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "wizardofoz_pc_librivox",
+  "titulo": "The Wonderful Wizard of Oz (solo version 2)",
+  "nota": 5,
+  "avaliacoes": 1,
+  "downloads": 663560,
+  "duracao": "4:06:19",
+  "descricao": "<a href=\"http://librivox.org\" rel=\"ugc nofollow\">LibriVox</a> recording of <i>The Wonderful Wizard of Oz</i> by L. Frank Baum.  Read by Phil Chenevert.\n\nThe story chronicles the adventures of a girl named Dorothy Gale in the Land of Oz. As Baum says in the introduction \"It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.\" And it succeeds wonderfully. It is one of the best-known stories in American popular culture and has been widely translated. This is the first of thirteen more Oz books. (Summary by Wikipedi",
+  "mp3": [
+   {
+    "nome": "wonderfulwizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - The Cyclone",
+    "dur": "07:31",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - The Council With the Munchkins",
+    "dur": "12:08",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - How Dorothy Saved the Scarecrow",
+    "dur": "12:03",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - The Road Through the Forest",
+    "dur": "08:53",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - The Rescue of the Tin Woodman",
+    "dur": "12:11",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - The Cowardly Lion",
+    "dur": "09:26",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - The Journey to the Great Oz",
+    "dur": "11:25",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - The Deadly Poppy Field",
+    "dur": "12:08",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - The Queen of the Field Mice",
+    "dur": "08:53",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - The Guardian of the Gates",
+    "dur": "12:23",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - The Emerald City of Oz",
+    "dur": "22:30",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - The Search for the Wicked Witch",
+    "dur": "22:41",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - The Rescue",
+    "dur": "07:14",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - The Winged Monkeys",
+    "dur": "11:27",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - The Discovery of Oz, the Terrible",
+    "dur": "16:52",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - The Magic Art of the Great Humbug",
+    "dur": "06:04",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - How The Balloon Was Launched",
+    "dur": "07:09",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Away to the South",
+    "dur": "07:23",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Attacked by the Fighting Trees",
+    "dur": "06:27",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - The Dainty China Country",
+    "dur": "09:39",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - The Lion Becomes the King of Beasts",
+    "dur": "06:10",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - The Country of the Quadlings",
+    "dur": "06:12",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - Glinda The Good Witch Grants Dorothy's Wish",
+    "dur": "08:28",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Home Again",
+    "dur": "01:02",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "wizardofoz_1712_librivox",
+  "titulo": "The Wonderful Wizard of Oz (version 7)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 338796,
+  "duracao": "3:49:38",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Wonderful Wizard of Oz by L. Frank Baum. <br /><br /> Read in English by Lyn Stanley.<br /><br /> \"The Wonderful Wizard of Oz\" was written solely to pleasure children of today. It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heart-aches and nightmares are left out. Summary by L. Frank Baum.<br /><br /> For further information, including links to online text, reader information, RSS feeds, CD cover or other formats (if available), please go to the <a href=\"http://lib",
+  "mp3": [
+   {
+    "nome": "wonderfulwizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - The Cyclone",
+    "dur": "08:07",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - The Council with the Munchkins",
+    "dur": "11:31",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - How Dorothy Saved the Scarecrow",
+    "dur": "10:57",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - The Road Through the Forest",
+    "dur": "08:48",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - The Rescue of the Tin Woodman",
+    "dur": "11:34",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - The Cowardly Lion",
+    "dur": "09:11",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - The Journey to the Great Oz",
+    "dur": "10:47",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - The Deadly Poppy Field",
+    "dur": "10:38",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - The Queen of the Field Mice",
+    "dur": "08:13",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - The Guardian of the Gates",
+    "dur": "10:59",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - The Wonderful Emerald City of Oz",
+    "dur": "20:30",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - The Search for the Wicked Witch",
+    "dur": "20:22",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - How the Four were Reunited",
+    "dur": "06:47",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - The Winged Monkeys",
+    "dur": "10:37",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - The Discovery of Oz the Terrible",
+    "dur": "16:06",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - The Magic Art of the Great Humbug",
+    "dur": "05:43",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - How the Balloon was Launched",
+    "dur": "06:44",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Away to the South",
+    "dur": "07:10",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Attacked by the Fighting Trees",
+    "dur": "06:01",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - The Dainty China Country",
+    "dur": "09:10",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - The Lion Becomes the King of Beasts",
+    "dur": "05:37",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - The Country of the Quadlings",
+    "dur": "05:41",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - The Good Witch grants Dorothy's Wish",
+    "dur": "07:23",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Home Again",
+    "dur": "00:53",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "wonderfulwizardofoz_v8_2205_librivox",
+  "titulo": "The Wonderful Wizard of Oz",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 140852,
+  "duracao": "03:47:07",
+  "descricao": "<div><a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Wonderful Wizard of Oz by L. Frank Baum. <br /></div><div><br /></div><div> Read in English by T. Craft</div><div><br /></div><div> Dorothy, a farm girl is whisked away from her home by a cyclone. She lands in the marvelous land of Oz, where she finds out she has saved the Munchkins from The Wicked Witch of the East. She is given the witch's Silver Slippers and told to go to the Wonderful Wizard of Oz for he is the only one who can send her back home. With the help of a Scarecrow, a Woodsman of Tin and a Cowa",
+  "mp3": [
+   {
+    "nome": "wonderfulwizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - Chapter I. The Cyclone",
+    "dur": "376.48",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - Chapter II. The Council with the Munchkins",
+    "dur": "747.31",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - Chapter III. How Dorothy Saved the Scarecrow",
+    "dur": "672.47",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - Chapter IV. The Road Through the Forest",
+    "dur": "490.74",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - Chapter V. The Rescue of the Tin Woodman",
+    "dur": "714.76",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - Chapter VI. The Cowardly Lion",
+    "dur": "569.55",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - Chapter VII. The Journey to the Great Oz",
+    "dur": "629.94",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - Chapter VIII. The Deadly Poppy Field",
+    "dur": "713.46",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - Chapter IX. The Queen of the Field Mice",
+    "dur": "514.3",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - Chapter X. The Guardian of the Gates",
+    "dur": "740.41",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - Chapter XI. The Emerald City of Oz",
+    "dur": "1256.57",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - Chapter XII. The Search for the Wicked Witch",
+    "dur": "1150.51",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - Chapter XIII. The Rescue",
+    "dur": "400.12",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - Chapter XIV. The Winged Monkeys",
+    "dur": "654.5",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - Chapter XV. The Discovery of Oz, the Terrible",
+    "dur": "939.23",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - Chapter XVI. The Magic Art of the Great Humbug",
+    "dur": "328.78",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - Chapter XVII. How the Balloon Was Launched",
+    "dur": "375.95",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Chapter XVIII. Away to the South",
+    "dur": "401.21",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Chapter XIX. Attacked by the Fighting Trees",
+    "dur": "340.09",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - Chapter XX. The Dainty China Country",
+    "dur": "516.99",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - Chapter XXI. The Lion Becomes the King of Beasts",
+    "dur": "323.27",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - Chapter XXII. The Country of the Quadlings",
+    "dur": "306.31",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - Chapter XXIII. Glinda The Good Witch Grants Dorothy’s Wish",
+    "dur": "408.29",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Chapter XXIV. Home Again",
+    "dur": "58.72",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "wonderful_wizard_of_oz_version_9_2308_librivox",
+  "titulo": "The Wonderful Wizard of Oz (version 9)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 57986,
+  "duracao": "4:05:31",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Wonderful Wizard of Oz (version 9) by L. Frank Baum. <br /> Read in English by valroth.<br /> In the introduction of L. Frank Baum’s most enduring tale, the author writes that The Wonderful Wizard of Oz was “... a modernized fairy tale in which the wonderment and joy are retained and the heartaches and nightmares are left out” (Baum, 1900). More than a century later, Baum’s story (with the help of the enchanting 1939 Hollywood movie) still resonates in the hearts of “today’s children”—and in those of the older one",
+  "mp3": [
+   {
+    "nome": "wonderfulwizardofoz_00_baum_64kb.mp3",
+    "titulo": "00 - Introduction",
+    "dur": "01:50",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_01_baum_64kb.mp3",
+    "titulo": "01 - Chapter I. The Cyclone",
+    "dur": "07:10",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_02_baum_64kb.mp3",
+    "titulo": "02 - Chapter II. The Council with the Munchkins",
+    "dur": "12:21",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_03_baum_64kb.mp3",
+    "titulo": "03 - Chapter III. How Dorothy Saved the Scarecrow",
+    "dur": "11:41",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_04_baum_64kb.mp3",
+    "titulo": "04 - Chapter IV. The Road Through the Forest",
+    "dur": "08:36",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_05_baum_64kb.mp3",
+    "titulo": "05 - Chapter V. The Rescue of the Tin Woodman",
+    "dur": "12:20",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_06_baum_64kb.mp3",
+    "titulo": "06 - Chapter VI. The Cowardly Lion",
+    "dur": "09:20",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_07_baum_64kb.mp3",
+    "titulo": "07 - Chapter VII. The Journey to the Great Oz",
+    "dur": "10:35",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_08_baum_64kb.mp3",
+    "titulo": "08 - Chapter VIII. The Deadly Poppy Field",
+    "dur": "11:24",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_09_baum_64kb.mp3",
+    "titulo": "09 - Chapter IX. The Queen of the Field Mice",
+    "dur": "08:40",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_10_baum_64kb.mp3",
+    "titulo": "10 - Chapter X. The Guardian of the Gates",
+    "dur": "12:06",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_11_baum_64kb.mp3",
+    "titulo": "11 - Chapter XI. The Wonderful Emerald City of Oz",
+    "dur": "22:50",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_12_baum_64kb.mp3",
+    "titulo": "12 - Chapter XII. The Search for the Wicked Witch",
+    "dur": "22:39",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_13_baum_64kb.mp3",
+    "titulo": "13 - Chapter XIII. How the Four Were Reunited",
+    "dur": "07:35",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_14_baum_64kb.mp3",
+    "titulo": "14 - Chapter XIV. The Winged Monkeys",
+    "dur": "11:44",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_15_baum_64kb.mp3",
+    "titulo": "15 - Chapter XV. The Discovery of Oz the Terrible",
+    "dur": "16:53",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_16_baum_64kb.mp3",
+    "titulo": "16 - Chapter XVI. The Magic Art of the Great Humbug",
+    "dur": "06:13",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_17_baum_64kb.mp3",
+    "titulo": "17 - Chapter XVII. How the Balloon was Launched",
+    "dur": "07:04",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_18_baum_64kb.mp3",
+    "titulo": "18 - Chapter XVIII. Away to the South",
+    "dur": "07:30",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_19_baum_64kb.mp3",
+    "titulo": "19 - Chapter XIX. Attacked by the Fighting Trees",
+    "dur": "06:21",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_20_baum_64kb.mp3",
+    "titulo": "20 - Chapter XX. The Dainty China Country",
+    "dur": "09:43",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_21_baum_64kb.mp3",
+    "titulo": "21 - Chapter XXI. The Lion Becomes the King of Beasts",
+    "dur": "05:55",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_22_baum_64kb.mp3",
+    "titulo": "22 - Chapter XXII. The Country of the Quadlings",
+    "dur": "06:02",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_23_baum_64kb.mp3",
+    "titulo": "23 - Chapter XXIII. The Good Witch Grants Dorothy’s Wish",
+    "dur": "08:03",
+    "autor": ""
+   },
+   {
+    "nome": "wonderfulwizardofoz_24_baum_64kb.mp3",
+    "titulo": "24 - Chapter XXIV. Home Again",
+    "dur": "00:57",
+    "autor": ""
+   }
+  ]
+ }
+]

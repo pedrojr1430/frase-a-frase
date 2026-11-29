@@ -1,0 +1,584 @@
+[
+ {
+  "id": "adventures_holmes",
+  "titulo": "The Adventures of Sherlock Holmes",
+  "nota": 3.89,
+  "avaliacoes": 36,
+  "downloads": 17684434,
+  "duracao": "10:17:59",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">Librivox</a> recording of the Adventures of Sherlock Holmes.\n\nThe Adventures of Sherlock Holmes is a collection of twelve stories by Arthur Conan Doyle, featuring his famous detective. They were originally published in the Strand Magazine from July 1891 to June 1892. The title character was named after famous American poet Oliver Wendell Holmes, Sr. (Summary from Wikipedia)\n\nFor further information, including links to online text, reader information, RSS feeds, CD cover,m4b or other formats (if available), please go to the LibriVox <a href=\"htt",
+  "mp3": [
+   {
+    "nome": "adventureholmes_01_doyle_64kb.mp3",
+    "titulo": "01 - A Scandal in Bohemia",
+    "dur": "65:06",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_02_doyle_64kb.mp3",
+    "titulo": "02 - The Red-Headed League",
+    "dur": "59:06",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_03_doyle_64kb.mp3",
+    "titulo": "03 - A Case of Identity",
+    "dur": "45:19",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_04_doyle_64kb.mp3",
+    "titulo": "04 - The Boscombe Valley Mystery",
+    "dur": "53:00",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_05_doyle_64kb.mp3",
+    "titulo": "05 - The Five Orange Pips",
+    "dur": "41:19",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_06_doyle_64kb.mp3",
+    "titulo": "06 - The Man with the Twisted Lip",
+    "dur": "51:35",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_07_doyle_64kb.mp3",
+    "titulo": "07 - The Adventure of the Blue Carbuncle",
+    "dur": "41:33",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_08_doyle_64kb.mp3",
+    "titulo": "08 - The Adventure of the Speckled Band",
+    "dur": "54:17",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_09_doyle_64kb.mp3",
+    "titulo": "09 - The Adventure of the Engineer's Thumb",
+    "dur": "42:03",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_10_doyle_64kb.mp3",
+    "titulo": "10 - The Adventure of the Noble Bachelor",
+    "dur": "44:52",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_11_doyle_64kb.mp3",
+    "titulo": "11 - The Adventure of the Beryl Coronet",
+    "dur": "60:25",
+    "autor": ""
+   },
+   {
+    "nome": "adventureholmes_12_doyle_64kb.mp3",
+    "titulo": "12 - The Adventure of the Copper Beeches",
+    "dur": "59:24",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "adventures_sherlockholmes_1007_librivox",
+  "titulo": "The Adventures of Sherlock Holmes",
+  "nota": 4.82,
+  "avaliacoes": 13,
+  "downloads": 8768752,
+  "duracao": "11:14:43",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Adventures of Sherlock Holmes, by Sir Arthur Conan Doyle. Read by Mark F. Smith.\n\nDr. Watson chronicles here some of the more interesting detective cases that he and his good friend, Mr. Sherlock Holmes, have encountered during their association. We see the cases unfold as he does, scratch our heads as does he while the evidence is collected, and then marvel at the impeccable observations, remarkable insight, and doggedness which Holmes displays as he teases apart the tangled clues.<br /><br /><div>Packaged as twel",
+  "mp3": [
+   {
+    "nome": "adventuresherlockholmes_01_doyle_64kb.mp3",
+    "titulo": "01 - A Scandal in Bohemia",
+    "dur": "57:54",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_02_doyle_64kb.mp3",
+    "titulo": "02 - The Red-Headed League",
+    "dur": "60:00",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_03_doyle_64kb.mp3",
+    "titulo": "03 - A Case of Identity",
+    "dur": "45:17",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_04_doyle_64kb.mp3",
+    "titulo": "04 - The Bascombe Valley Mystery",
+    "dur": "62:58",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_05_doyle_64kb.mp3",
+    "titulo": "05 - The Five Orange Pips",
+    "dur": "46:50",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_06_doyle_64kb.mp3",
+    "titulo": "06 - The Man With the Twisted Lip",
+    "dur": "59:44",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_07_doyle_64kb.mp3",
+    "titulo": "07 - The Adventure of the Blue Carbuncle",
+    "dur": "51:41",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_08_doyle_64kb.mp3",
+    "titulo": "08 - The Adventure of the Speckled Band",
+    "dur": "62:47",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_09_doyle_64kb.mp3",
+    "titulo": "09 - The Adventure of the Engineer's Thumb",
+    "dur": "52:49",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_10_doyle_64kb.mp3",
+    "titulo": "10 - The Adventure of the Noble Bachelor",
+    "dur": "52:36",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_11_doyle_64kb.mp3",
+    "titulo": "11 - The Adventure of the Beryl Coronet",
+    "dur": "59:19",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresherlockholmes_12_doyle_64kb.mp3",
+    "titulo": "12 - The Adventure of the Copper Beeches",
+    "dur": "62:45",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "adventures_sherlock_holmes_rg_librivox",
+  "titulo": "The Adventures of Sherlock Holmes (Version 2)",
+  "nota": 5,
+  "avaliacoes": 5,
+  "downloads": 5086910,
+  "duracao": "13:29:27",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of <i>The Adventures of Sherlock Holmes</i>, by Sir Arthur Conan Doyle. \nRead by <a href=\"http://golding.wordpress.com\" rel=\"ugc nofollow\">Ruth Golding</a>.\n\nA collection of twelve short stories featuring Conan Doyle's legendary detective, originally published as single stories in <i>Strand Magazine</i> and subsequently collected into a single volume.\n\nThere is not always a crime committed nor a culprit to find, and when there is, Holmes does not invariably get his man. However, his extraordinary powers of deduction gener",
+  "mp3": [
+   {
+    "nome": "adventuresholmes_01_doyle_64kb.mp3",
+    "titulo": "01 - A Scandal in Bohemia, Part 1",
+    "dur": "27:50",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_02_doyle_64kb.mp3",
+    "titulo": "02 - A Scandal in Bohemia, Part 2",
+    "dur": "39:10",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_03_doyle_64kb.mp3",
+    "titulo": "03 - The Red-Headed League, Part 1",
+    "dur": "36:22",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_04_doyle_64kb.mp3",
+    "titulo": "04 - The Red-Headed League, Part 2",
+    "dur": "32:10",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_05_doyle_64kb.mp3",
+    "titulo": "05 - A Case of Identity, Part 1",
+    "dur": "26:35",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_06_doyle_64kb.mp3",
+    "titulo": "06 - A Case of Identity, Part 2",
+    "dur": "28:08",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_07_doyle_64kb.mp3",
+    "titulo": "07 - The Boscombe Valley Mystery, Part 1",
+    "dur": "40:35",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_08_doyle_64kb.mp3",
+    "titulo": "08 - The Boscombe Valley Mystery, Part 2",
+    "dur": "33:12",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_09_doyle_64kb.mp3",
+    "titulo": "09 - The Five Orange Pips, Part 1",
+    "dur": "31:04",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_10_doyle_64kb.mp3",
+    "titulo": "10 - The Five Orange Pips, Part 2",
+    "dur": "24:34",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_11_doyle_64kb.mp3",
+    "titulo": "11 - The Man with the Twisted Lip, Part 1",
+    "dur": "39:41",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_12_doyle_64kb.mp3",
+    "titulo": "12 - The Man with the Twisted Lip, Part 2",
+    "dur": "32:57",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_13_doyle_64kb.mp3",
+    "titulo": "13 - The Adventure of the Blue Carbuncle, Part 1",
+    "dur": "29:22",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_14_doyle_64kb.mp3",
+    "titulo": "14 - The Adventure of the Blue Carbuncle, Part 2",
+    "dur": "34:30",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_15_doyle_64kb.mp3",
+    "titulo": "15 - The Adventure of the Speckled Band, Part 1",
+    "dur": "36:03",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_16_doyle_64kb.mp3",
+    "titulo": "16 - The Adventure of the Speckled Band, Part 2",
+    "dur": "40:02",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_17_doyle_64kb.mp3",
+    "titulo": "17 - The Adventure of the Engineer's Thumb, Part 1",
+    "dur": "31:19",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_18_doyle_64kb.mp3",
+    "titulo": "18 - The Adventure of the Engineer's Thumb, Part 2",
+    "dur": "29:24",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_19_doyle_64kb.mp3",
+    "titulo": "19 - The Adventure of the Noble Bachelor, Part 1",
+    "dur": "35:16",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_20_doyle_64kb.mp3",
+    "titulo": "20 - The Adventure of the Noble Bachelor, Part 2",
+    "dur": "30:53",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_21_doyle_64kb.mp3",
+    "titulo": "21 - The Adventure of the Beryl Coronet, Part 1",
+    "dur": "34:57",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_22_doyle_64kb.mp3",
+    "titulo": "22 - The Adventure of the Beryl Coronet, Part 2",
+    "dur": "40:01",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_23_doyle_64kb.mp3",
+    "titulo": "23 - The Adventure of the Copper Beeches, Part 1",
+    "dur": "32:04",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresholmes_24_doyle_64kb.mp3",
+    "titulo": "24 - The Adventure of the Copper Beeches, Part 2",
+    "dur": "43:18",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "adventuressherlockholmes_v4_1501_librivox",
+  "titulo": "The Adventures of Sherlock Holmes (version 4)",
+  "nota": 5,
+  "avaliacoes": 4,
+  "downloads": 3128255,
+  "duracao": "10:56:13",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Adventures of Sherlock Holmes (version 4) by Sir Arthur Conan Doyle. <br /> Read in English by David Clarke<br /><br />  The Adventures of Sherlock Holmes is a collection of 12 short stories that were originally illustrated by Sidney Paget. These are the first set of short stories that were published and followed the publishing of his first 2 novels, A Study in Scarlet and The Sign of the Four. - Summary by David Clarke<br /><br />  For further information, including links to online text, reader information, RSS fe",
+  "mp3": [
+   {
+    "nome": "adventuresofsherlockholmes_01_doyle_64kb.mp3",
+    "titulo": "01 - A Scandal in Bohemia",
+    "dur": "55:12",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_02_doyle_64kb.mp3",
+    "titulo": "02 - The Red Headed League",
+    "dur": "58:45",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_03_doyle_64kb.mp3",
+    "titulo": "03 - A Case of Identity",
+    "dur": "42:59",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_04_doyle_64kb.mp3",
+    "titulo": "04 - The Boscombe Valley Mystery",
+    "dur": "60:58",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_05_doyle_64kb.mp3",
+    "titulo": "05 - The Five Orange Pips",
+    "dur": "48:00",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_06_doyle_64kb.mp3",
+    "titulo": "06 - The Man With the Twisted Lip",
+    "dur": "57:57",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_07_doyle_64kb.mp3",
+    "titulo": "07 - The Adventure of the Blue Carbuncle",
+    "dur": "49:11",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_08_doyle_64kb.mp3",
+    "titulo": "08 - The Adventure of the Speckled Band",
+    "dur": "60:30",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_09_doyle_64kb.mp3",
+    "titulo": "09 - The Adventure of The Engineer's Thumb",
+    "dur": "49:54",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_10_doyle_64kb.mp3",
+    "titulo": "10 - The Adventure of the Noble Bachelor",
+    "dur": "51:13",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_11_doyle_64kb.mp3",
+    "titulo": "11 - The Adventure of the Beryl Coronet",
+    "dur": "60:05",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockholmes_12_doyle_64kb.mp3",
+    "titulo": "12 - The Adventure of the Copper Beeches",
+    "dur": "61:19",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "the_adventures_of_sherlock_holmes_v5_1904_librivox",
+  "titulo": "The Adventures of Sherlock Holmes (version 5)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 558442,
+  "duracao": "9:35:41",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Adventures of Sherlock Holmes (version 5) by Sir Arthur Conan Doyle. <br /> Read in English by StudioMike<br /> The Adventures of Sherlock Holmes is a collection of twelve short stories by Sir Arthur Conan Doyle, featuring his fictional detective Sherlock Holmes. Each of the stories are told in a first-person style from the point of view of Dr. Watson, Holmes' associate and sidekick. The stories detail Holmes and Watson's various adventures in solving cases that befuddle others within law enforcement. This book is",
+  "mp3": [
+   {
+    "nome": "adventuresofsherlockhomes_01_conandoyle_64kb.mp3",
+    "titulo": "01 - A Scandal In Bohemia Part 1",
+    "dur": "21:12",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_02_conandoyle_64kb.mp3",
+    "titulo": "02 - A Scandal In Bohemia Part 2",
+    "dur": "20:56",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_03_conandoyle_64kb.mp3",
+    "titulo": "03 - A Scandal In Bohemia Part 3",
+    "dur": "06:50",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_04_conandoyle_64kb.mp3",
+    "titulo": "04 - The Red Headed League",
+    "dur": "48:15",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_05_conandoyle_64kb.mp3",
+    "titulo": "05 - A Case of Identity",
+    "dur": "36:30",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_06_conandoyle_64kb.mp3",
+    "titulo": "06 - The Boscombe Valley Mystery",
+    "dur": "52:05",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_07_conandoyle_64kb.mp3",
+    "titulo": "07 - The Five Orange Pips",
+    "dur": "41:15",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_08_conandoyle_64kb.mp3",
+    "titulo": "08 - The Man With the Twisted Lip",
+    "dur": "50:40",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_09_conandoyle_64kb.mp3",
+    "titulo": "09 - The Adventure of the Blue Carbuncle",
+    "dur": "43:21",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_10_conandoyle_64kb.mp3",
+    "titulo": "10 - The Adventure of the Speckled Band",
+    "dur": "53:21",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_11_conandoyle_64kb.mp3",
+    "titulo": "11 - The Adventure of the Engineer's Thumb",
+    "dur": "46:25",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_12_conandoyle_64kb.mp3",
+    "titulo": "12 - The Adventure of the Noble Bachelor",
+    "dur": "45:40",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_13_conandoyle_64kb.mp3",
+    "titulo": "13 - The Adventure of the Beryl Coronet",
+    "dur": "53:51",
+    "autor": ""
+   },
+   {
+    "nome": "adventuresofsherlockhomes_14_conandoyle_64kb.mp3",
+    "titulo": "14 - The Adventure of the Copper Beeches",
+    "dur": "55:15",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "advofsherlockholmes_2010_librivox",
+  "titulo": "The Adventures of Sherlock Holmes (Version 6 dramatic reading)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 332358,
+  "duracao": "9:45:00",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of The Adventures of Sherlock Holmes (Version 6 dramatic reading) by Sir Arthur Conan Doyle. <br /> Read in English by Peter Yearsley; Beth Thomas (1974-2020); Larry Wilson; johnnyenglish; Bernd Ungerer; Amelia Chesley; Nemo; Algy Pug; Max Körlinge; chuckconvr; Adrian Stephens; Leanne Yau; Rafe Ball; Lola Janie; Foon; KHand; Tomas Peter; Rob Marland; TJ Burns; Zames Curran; thestorygirl<br /> A collection of short Sherlock Holmes stories by Sir Arthur Conan Doyle. Dedicated to Beth Thomas. Summary by kathrinee. <br /><br",
+  "mp3": [
+   {
+    "nome": "sherlockholmes_01_doyle_64kb.mp3",
+    "titulo": "01 - Story 1: A Scandal in Bohemia",
+    "dur": "2827.18",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_02_doyle_64kb.mp3",
+    "titulo": "02 - Story 2: The Red-Headed League",
+    "dur": "2834.1",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_03_doyle_64kb.mp3",
+    "titulo": "03 - Story 3: A Case of Identity",
+    "dur": "2136.37",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_04_doyle_64kb.mp3",
+    "titulo": "04 - Story 4: The Boscombe Valley Mystery",
+    "dur": "3192.5",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_05_doyle_64kb.mp3",
+    "titulo": "05 - Story 5: The Five Orange Pips",
+    "dur": "2498.66",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_06_doyle_64kb.mp3",
+    "titulo": "06 - Story 6: The Man with the Twisted Lip",
+    "dur": "3239.6",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_07_doyle_64kb.mp3",
+    "titulo": "07 - Story 7: The Adventure of the Blue Carbuncle",
+    "dur": "2736.33",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_08_doyle_64kb.mp3",
+    "titulo": "08 - Story 8: The Adventure of the Speckled Band",
+    "dur": "3205.83",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_09_doyle_64kb.mp3",
+    "titulo": "09 - Story 9: The adventure of the Engineer's Thumb",
+    "dur": "2605.69",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_10_doyle_64kb.mp3",
+    "titulo": "10 - Story 10: The Adventure of the Noble Bachelor",
+    "dur": "2925.79",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_11_doyle_64kb.mp3",
+    "titulo": "11 - Story 11: The Adventure of the Beryl Coronet",
+    "dur": "3347.54",
+    "autor": ""
+   },
+   {
+    "nome": "sherlockholmes_12_doyle_64kb.mp3",
+    "titulo": "12 - Story 12: The Adventure of the Copper Beeches",
+    "dur": "3549.49",
+    "autor": ""
+   }
+  ]
+ }
+]
