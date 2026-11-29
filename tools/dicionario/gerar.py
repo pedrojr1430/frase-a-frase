@@ -45,19 +45,25 @@ def main():
             e = json.loads(l)
         except Exception:
             continue
-        w = str(e.get('word', '')).lower()
+        orig = str(e.get('word', ''))
+        w = orig.lower()
         if w not in alvo or e.get('lang_code', 'en') != 'en':
+            continue
+        if orig != w and orig != 'I':  # nomes próprios, siglas (COW, Went)
+            continue
+        if e.get('pos') in ('name', 'abbrev', 'symbol', 'character', 'suffix', 'prefix'):
             continue
         d = dic.setdefault(w, {'i': '', 'b': '', 's': []})
         if not d['i']:
             ipa = next((s['ipa'] for s in e.get('sounds', []) if s.get('ipa')), '')
             d['i'] = ipa
         senses = e.get('senses', [])
+        FLEX = {'past', 'plural', 'participle', 'present', 'third-person', 'gerund', 'comparative', 'superlative', 'simple', 'singular'}
         for s in senses:
-            fo = s.get('form_of') or s.get('alt_of')
-            if fo and not d['b']:
-                lema = str(fo[0].get('word', '')).lower()
-                if lema and lema != w:
+            fo = s.get('form_of')  # só formas flexionadas (went → go); alt_of (grafias, siglas) fica de fora
+            if fo and not d['b'] and FLEX & set(s.get('tags', [])):
+                lema = str(fo[0].get('word', ''))
+                if lema and lema == lema.lower() and lema != w and ' ' not in lema:
                     d['b'] = lema
         trs = []
         for t in e.get('translations', []):
@@ -72,7 +78,7 @@ def main():
             g = (s.get('glosses') or [''])[0]
             if g:
                 gloss = curto(g); break
-        if (trs or gloss) and len(d['s']) < 3:
+        if (trs or gloss) and len(d['s']) < 6:
             d['s'].append([CLASSE.get(e.get('pos', ''), e.get('pos', '')), trs[:4], gloss, ''])
         if n % 500000 == 0:
             print('en', n, len(dic))
@@ -87,8 +93,9 @@ def main():
             e = json.loads(l)
         except Exception:
             continue
-        w = str(e.get('word', '')).lower()
-        if w not in alvo or e.get('lang_code') != 'en':
+        orig = str(e.get('word', ''))
+        w = orig.lower()
+        if w not in alvo or e.get('lang_code') != 'en' or (orig != w and orig != 'I'):
             continue
         g = next(((s.get('glosses') or [''])[0] for s in e.get('senses', []) if s.get('glosses')), '')
         if not g:
@@ -98,7 +105,7 @@ def main():
         alvo_s = next((s for s in d['s'] if s[0] == cls and not s[3]), None)
         if alvo_s:
             alvo_s[3] = curto(g, 110)
-        elif len(d['s']) < 3:
+        elif len(d['s']) < 6:
             d['s'].append([cls, [], '', curto(g, 110)])
         m += 1
     print('pt definições', m)
@@ -107,6 +114,8 @@ def main():
     os.makedirs(SAIDA, exist_ok=True)
     por = {}
     for w, d in dic.items():
+        # primeiro os sentidos com tradução/definição em português; no máximo 3
+        d['s'] = sorted(d['s'], key=lambda x: (0 if x[1] else 1) + (0 if x[3] else 1))[:3]
         if not d['s'] and not d['b']:
             continue
         x = {k: v for k, v in d.items() if v}
