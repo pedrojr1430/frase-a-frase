@@ -45,6 +45,7 @@ def limpar(p):
 def frases(p):
     for a in ABREV:
         p = p.replace(a + '. ', a + '§ ')
+    p = re.sub(r'\b([A-HJ-Z])\. (?=[A-Z])', r'\1§ ', p)  # iniciais: "O. Henry", "L. Frank Baum", "W. Smiley"
     partes = re.split(r'(?<=[.!?])(["\'”’)]?)\s+(?=["“\'‘(]?[A-Z0-9])', p)
     out, buf = [], ''
     # re.split com grupo devolve [texto, aspas, texto, aspas, ...]

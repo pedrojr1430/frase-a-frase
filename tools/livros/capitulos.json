@@ -861,7 +861,7 @@
   "archive": "alices_adventures_1003",
   "mp3": "alices_adventures_04_carroll_64kb.mp3",
   "dur": 936,
-  "frases": 125
+  "frases": 124
  },
  {
   "livro": "alice",
@@ -870,7 +870,7 @@
   "archive": "alices_adventures_1003",
   "mp3": "alices_adventures_05_carroll_64kb.mp3",
   "dur": 831,
-  "frases": 135
+  "frases": 134
  },
  {
   "livro": "alice",
@@ -915,7 +915,7 @@
   "archive": "alices_adventures_1003",
   "mp3": "alices_adventures_10_carroll_64kb.mp3",
   "dur": 830,
-  "frases": 164
+  "frases": 163
  },
  {
   "livro": "alice",
@@ -951,7 +951,7 @@
   "archive": "adventures_sherlockholmes_1007_librivox",
   "mp3": "adventuresherlockholmes_02_doyle_64kb.mp3",
   "dur": 3600,
-  "frases": 564
+  "frases": 561
  },
  {
   "livro": "sherlock",
@@ -978,7 +978,7 @@
   "archive": "adventures_sherlockholmes_1007_librivox",
   "mp3": "adventuresherlockholmes_05_doyle_64kb.mp3",
   "dur": 2810,
-  "frases": 472
+  "frases": 455
  },
  {
   "livro": "sherlock",
@@ -996,7 +996,7 @@
   "archive": "adventures_sherlockholmes_1007_librivox",
   "mp3": "adventuresherlockholmes_07_doyle_64kb.mp3",
   "dur": 3101,
-  "frases": 547
+  "frases": 545
  },
  {
   "livro": "sherlock",
@@ -1023,7 +1023,7 @@
   "archive": "adventures_sherlockholmes_1007_librivox",
   "mp3": "adventuresherlockholmes_10_doyle_64kb.mp3",
   "dur": 3156,
-  "frases": 530
+  "frases": 529
  },
  {
   "livro": "sherlock",
@@ -1050,7 +1050,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_01_ohenry_64kb.mp3",
   "dur": 1004,
-  "frases": 176
+  "frases": 175
  },
  {
   "livro": "ohenry",
@@ -1059,7 +1059,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_02_ohenry_64kb.mp3",
   "dur": 769,
-  "frases": 155
+  "frases": 154
  },
  {
   "livro": "ohenry",
@@ -1068,7 +1068,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_03_ohenry_64kb.mp3",
   "dur": 794,
-  "frases": 110
+  "frases": 100
  },
  {
   "livro": "ohenry",
@@ -1095,7 +1095,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_06_ohenry_64kb.mp3",
   "dur": 762,
-  "frases": 167
+  "frases": 165
  },
  {
   "livro": "ohenry",
@@ -1104,7 +1104,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_07_ohenry_64kb.mp3",
   "dur": 954,
-  "frases": 184
+  "frases": 181
  },
  {
   "livro": "ohenry",
@@ -1113,7 +1113,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_08_ohenry_64kb.mp3",
   "dur": 660,
-  "frases": 116
+  "frases": 115
  },
  {
   "livro": "ohenry",
@@ -1158,7 +1158,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_13_ohenry_64kb.mp3",
   "dur": 844,
-  "frases": 189
+  "frases": 187
  },
  {
   "livro": "ohenry",
@@ -1212,7 +1212,7 @@
   "archive": "four_million_librivox",
   "mp3": "fourmillion_19_ohenry_64kb.mp3",
   "dur": 881,
-  "frases": 129
+  "frases": 128
  },
  {
   "livro": "ohenry",
@@ -1284,7 +1284,7 @@
   "archive": "greatgatsby_2101_librivox",
   "mp3": "greatgatsby_02_fitzgerald_64kb.mp3",
   "dur": 1779,
-  "frases": 303
+  "frases": 296
  },
  {
   "livro": "gatsby",
@@ -1302,7 +1302,7 @@
   "archive": "greatgatsby_2101_librivox",
   "mp3": "greatgatsby_04_fitzgerald_64kb.mp3",
   "dur": 2238,
-  "frases": 376
+  "frases": 364
  },
  {
   "livro": "gatsby",
@@ -1329,7 +1329,7 @@
   "archive": "greatgatsby_2101_librivox",
   "mp3": "greatgatsby_07_fitzgerald_64kb.mp3",
   "dur": 3776,
-  "frases": 773
+  "frases": 769
  },
  {
   "livro": "gatsby",
@@ -1338,7 +1338,7 @@
   "archive": "greatgatsby_2101_librivox",
   "mp3": "greatgatsby_08_fitzgerald_64kb.mp3",
   "dur": 1857,
-  "frases": 270
+  "frases": 268
  },
  {
   "livro": "gatsby",
@@ -1347,7 +1347,7 @@
   "archive": "greatgatsby_2101_librivox",
   "mp3": "greatgatsby_09_fitzgerald_64kb.mp3",
   "dur": 2116,
-  "frases": 362
+  "frases": 359
  },
  {
   "livro": "voa",
@@ -1363,7 +1363,7 @@
   "titulo": "The Celebrated Jumping Frog of Calaveras County — Mark Twain",
   "audio": "https://voa-audio.voanews.eu/vle/2015/03/16/8a728485-a26d-4efd-b74e-507e6091f9a3.mp3",
   "dur": 0,
-  "frases": 107
+  "frases": 103
  },
  {
   "livro": "voa",
@@ -1371,7 +1371,7 @@
   "titulo": "The Ransom of Red Chief — O. Henry",
   "audio": "https://voa-audio.voanews.eu/vle/2015/12/15/3ef8f162-92ad-4de9-9f5e-c5da2e32e132.mp3",
   "dur": 0,
-  "frases": 139
+  "frases": 138
  },
  {
   "livro": "voa",
@@ -1379,7 +1379,7 @@
   "titulo": "One Thousand Dollars — O. Henry",
   "audio": "https://voa-audio.voanews.eu/vle/2014/11/13/da072bc4-057e-4530-bd12-1b4f647dcc28.mp3",
   "dur": 0,
-  "frases": 147
+  "frases": 146
  },
  {
   "livro": "voa",
@@ -1387,6 +1387,6 @@
   "titulo": "Two Thanksgiving Day Gentlemen — O. Henry",
   "audio": "https://voa-audio.voanews.eu/vle/2016/11/18/f636fd09-be66-4538-a68b-46000e542332.mp3",
   "dur": 0,
-  "frases": 157
+  "frases": 155
  }
 ]

@@ -1,6 +1,6 @@
 @The Adventure Of The Noble Bachelor, from The Adventures of Sherlock Holmes, by Sir Arthur Conan Doyle.
 @This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information or to volunteer, please visit librivox.org.
-THE ADVENTURE OF THE NOBLE BACHELOR
+X. THE ADVENTURE OF THE NOBLE BACHELOR
 The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves.
 Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama.
 As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode.
@@ -521,8 +521,7 @@ The initials were, of course, of the highest importance, but more valuable still
 "By the select prices.
 Eight shillings for a bed and eightpence for a glass of sherry pointed to one of the most expensive hotels.
 There are not many in London which charge at that rate.
-In the second one which I visited in Northumberland Avenue, I learned by an inspection of the book that Francis H.
-Moulton, an American gentleman, had left only the day before, and on looking over the entries against him, I came upon the very items which I had seen in the duplicate bill.
+In the second one which I visited in Northumberland Avenue, I learned by an inspection of the book that Francis H. Moulton, an American gentleman, had left only the day before, and on looking over the entries against him, I came upon the very items which I had seen in the duplicate bill.
 His letters were to be forwarded to 226 Gordon Square; so thither I travelled, and being fortunate enough to find the loving couple at home, I ventured to give them some paternal advice and to point out to them that it would be better in every way that they should make their position a little clearer both to the general public and to Lord St. Simon in particular.
 I invited them to meet him here, and, as you see, I made him keep the appointment."
 "But with no very good result," I remarked.
