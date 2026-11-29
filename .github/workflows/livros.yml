@@ -3,7 +3,7 @@ name: Livros (alinhamento)
 on:
   push:
     branches: ['livros-piloto', 'livros/**']
-    paths: ['tools/livros/**', 'content/en/livros/**', '.github/workflows/livros.yml']
+    paths: ['tools/livros/**', 'tools/podcasts_arte.py', 'content/en/livros/**', '.github/workflows/livros.yml']
   workflow_dispatch:
 
 permissions:
@@ -63,6 +63,11 @@ jobs:
       - name: Capas candidatas (Wikimedia Commons)
         run: python tools/livros/capas.py || true
 
+      - name: Capas dos podcasts (feed oficial)
+        run: |
+          pip install -q pillow
+          python tools/podcasts_arte.py || true
+
       - uses: actions/download-artifact@v4
         with:
           path: baixado
@@ -77,6 +82,7 @@ jobs:
           git config user.name "frase-a-frase-bot"
           git config user.email "actions@users.noreply.github.com"
           git add tools/livros; git add data/en/livros 2>/dev/null || true
+          git add assets/podcasts tools/podcasts_arte.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Livros: resultado do alinhamento"
           git pull --rebase -q || true
