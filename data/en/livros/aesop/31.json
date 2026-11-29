@@ -1,0 +1,391 @@
+{
+"audio": "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_31_aesop_64kb.mp3",
+"duracao": 340.0,
+"assinatura": "94a01297c93a",
+"frases": [
+{
+"i": 0,
+"ini": 14.54,
+"fim": 19.96,
+"en": "THE STAG, THE SHEEP, AND THE WOLF"
+},
+{
+"i": 1,
+"ini": 19.96,
+"fim": 25.12,
+"en": "One day a Stag came to a Sheep and asked her to lend him a measure of wheat."
+},
+{
+"i": 2,
+"ini": 25.12,
+"fim": 31.28,
+"en": "The Sheep knew him for a very swift runner, who could easily take himself out of reach, were he so inclined."
+},
+{
+"i": 3,
+"ini": 31.28,
+"fim": 35.04,
+"en": "So she asked him if he knew someone who would answer for him."
+},
+{
+"i": 4,
+"ini": 35.04,
+"fim": 40.88,
+"en": "\"Yes, yes,\" answered the Stag confidently, \"the Wolf has promised to be my surety.\""
+},
+{
+"i": 5,
+"ini": 40.88,
+"fim": 44.08,
+"en": "\"The Wolf!\" exclaimed the Sheep indignantly."
+},
+{
+"i": 6,
+"ini": 44.08,
+"fim": 47.08,
+"en": "\"Do you think I would trust you on such security?"
+},
+{
+"i": 7,
+"ini": 47.08,
+"fim": 48.26,
+"en": "I know the Wolf!"
+},
+{
+"i": 8,
+"ini": 48.26,
+"fim": 51.44,
+"en": "He takes what he wants and runs off with it without paying."
+},
+{
+"i": 9,
+"ini": 51.44,
+"fim": 59.16,
+"en": "As for you, you can use your legs so well that I should have little chance of collecting the debt if I had to catch you for it!\""
+},
+{
+"i": 10,
+"ini": 59.16,
+"fim": 62.28,
+"en": "Two blacks do not make a white."
+},
+{
+"i": 11,
+"ini": 62.28,
+"fim": 64.8,
+"en": "THE ANIMALS AND THE PLAGUE"
+},
+{
+"i": 12,
+"ini": 64.8,
+"fim": 69.22,
+"en": "Once upon a time a severe plague raged among the animals."
+},
+{
+"i": 13,
+"ini": 69.22,
+"fim": 77.0,
+"en": "Many died, and those who lived were so ill, that they cared for neither food nor drink, and dragged themselves about listlessly."
+},
+{
+"i": 14,
+"ini": 77.0,
+"fim": 85.32,
+"en": "No longer could a fat young hen tempt Master Fox to dinner, nor a tender lamb rouse greedy Sir Wolf's appetite."
+},
+{
+"i": 15,
+"ini": 85.32,
+"fim": 89.6,
+"en": "At last the Lion decided to call a council."
+},
+{
+"i": 16,
+"ini": 89.6,
+"fim": 92.92,
+"en": "When all the animals were gathered together he arose and said:"
+},
+{
+"i": 17,
+"ini": 92.92,
+"fim": 99.2,
+"en": "\"Dear friends, I believe the gods have sent this plague upon us as a punishment for our sins."
+},
+{
+"i": 18,
+"ini": 99.2,
+"fim": 103.54,
+"en": "Therefore, the most guilty one of us must be offered in sacrifice."
+},
+{
+"i": 19,
+"ini": 103.54,
+"fim": 108.08,
+"en": "Perhaps we may thus obtain forgiveness and cure for all."
+},
+{
+"i": 20,
+"ini": 108.08,
+"fim": 110.92,
+"en": "\"I will confess all my sins first."
+},
+{
+"i": 21,
+"ini": 110.92,
+"fim": 114.68,
+"en": "I admit that I have been very greedy and have devoured many sheep."
+},
+{
+"i": 22,
+"ini": 114.68,
+"fim": 116.58,
+"en": "They had done me no harm."
+},
+{
+"i": 23,
+"ini": 116.58,
+"fim": 119.48,
+"en": "I have eaten goats and bulls and stags."
+},
+{
+"i": 24,
+"ini": 119.48,
+"fim": 122.94,
+"en": "To tell the truth, I even ate up a shepherd now and then."
+},
+{
+"i": 25,
+"ini": 122.94,
+"fim": 126.98,
+"en": "\"Now, if I am the most guilty, I am ready to be sacrificed."
+},
+{
+"i": 26,
+"ini": 126.98,
+"fim": 131.16,
+"en": "But I think it best that each one confess his sins as I have done."
+},
+{
+"i": 27,
+"ini": 131.16,
+"fim": 134.92,
+"en": "Then we can decide in all justice who is the most guilty.\""
+},
+{
+"i": 28,
+"ini": 134.92,
+"fim": 138.1,
+"en": "\"Your majesty,\" said the Fox, \"you are too good."
+},
+{
+"i": 29,
+"ini": 138.1,
+"fim": 142.0,
+"en": "Can it be a crime to eat sheep, such stupid mutton heads?"
+},
+{
+"i": 30,
+"ini": 142.0,
+"fim": 143.46,
+"en": "No, no, your majesty."
+},
+{
+"i": 31,
+"ini": 143.46,
+"fim": 146.2,
+"en": "You have done them great honor by eating them up."
+},
+{
+"i": 32,
+"ini": 146.2,
+"fim": 153.24,
+"en": "\"And so far as shepherds are concerned, we all know they belong to that puny race that pretends to be our masters.\""
+},
+{
+"i": 33,
+"ini": 153.24,
+"fim": 156.06,
+"en": "All the animals applauded the Fox loudly."
+},
+{
+"i": 34,
+"ini": 156.06,
+"fim": 167.4,
+"en": "Then, though the Tiger, the Bear, the Wolf, and all the savage beasts recited the most wicked deeds, all were excused and made to appear very saint-like and innocent."
+},
+{
+"i": 35,
+"ini": 167.4,
+"fim": 169.8,
+"en": "It was now the Ass's turn to confess."
+},
+{
+"i": 36,
+"ini": 169.8,
+"fim": 181.48,
+"en": "\"I remember,\" he said guiltily, \"that one day as I was passing a field belonging to some priests, I was so tempted by the tender grass and my hunger, that I could not resist nibbling a bit of it."
+},
+{
+"i": 37,
+"ini": 181.48,
+"fim": 183.84,
+"en": "I had no right to do it, I admit — \""
+},
+{
+"i": 38,
+"ini": 183.84,
+"fim": 187.3,
+"en": "A great uproar among the beasts interrupted him."
+},
+{
+"i": 39,
+"ini": 187.3,
+"fim": 190.86,
+"en": "Here was the culprit who had brought misfortune on all of them!"
+},
+{
+"i": 40,
+"ini": 190.86,
+"fim": 194.78,
+"en": "What a horrible crime it was to eat grass that belonged to someone else!"
+},
+{
+"i": 41,
+"ini": 194.78,
+"fim": 199.02,
+"en": "It was enough to hang anyone for, much more an Ass."
+},
+{
+"i": 42,
+"ini": 199.02,
+"fim": 210.64,
+"en": "Immediately they all fell upon him, the Wolf in the lead, and soon had made an end to him, sacrificing him to the gods then and there, and without the formality of an altar."
+},
+{
+"i": 43,
+"ini": 210.64,
+"fim": 215.7,
+"en": "The weak are made to suffer for the misdeeds of the powerful."
+},
+{
+"i": 44,
+"ini": 215.7,
+"fim": 218.4,
+"en": "THE SHEPHERD AND THE LION"
+},
+{
+"i": 45,
+"ini": 218.4,
+"fim": 223.2,
+"en": "A Shepherd, counting his Sheep one day, discovered that a number of them were missing."
+},
+{
+"i": 46,
+"ini": 223.2,
+"fim": 230.44,
+"en": "Much irritated, he very loudly and boastfully declared that he would catch the thief and punish him as he deserved."
+},
+{
+"i": 47,
+"ini": 230.44,
+"fim": 239.3,
+"en": "The Shepherd suspected a Wolf of the deed and so set out toward a rocky region among the hills, where there were caves infested by Wolves."
+},
+{
+"i": 48,
+"ini": 239.3,
+"fim": 248.86,
+"en": "But before starting out he made a vow to Jupiter that if he would help him find the thief he would offer a fat Calf as a sacrifice."
+},
+{
+"i": 49,
+"ini": 248.86,
+"fim": 259.7,
+"en": "The Shepherd searched a long time without finding any Wolves, but just as he was passing near a large cave on the mountain side, a huge Lion stalked out, carrying a Sheep."
+},
+{
+"i": 50,
+"ini": 259.7,
+"fim": 262.92,
+"en": "In great terror the Shepherd fell on his knees."
+},
+{
+"i": 51,
+"ini": 262.92,
+"fim": 266.82,
+"en": "\"Alas, O Jupiter, man does not know what he asks!"
+},
+{
+"i": 52,
+"ini": 266.82,
+"fim": 270.26,
+"en": "To find the thief I offered to sacrifice a fat Calf."
+},
+{
+"i": 53,
+"ini": 270.26,
+"fim": 275.76,
+"en": "Now I promise you a full-grown Bull, if you but make the thief go away!\""
+},
+{
+"i": 54,
+"ini": 275.76,
+"fim": 280.48,
+"en": "We are often not so eager for what we seek, after we have found it."
+},
+{
+"i": 55,
+"ini": 280.48,
+"fim": 285.46,
+"en": "Do not foolishly ask for things that would bring ruin if they were granted."
+},
+{
+"i": 56,
+"ini": 285.46,
+"fim": 288.4,
+"en": "THE DOG AND HIS REFLECTION"
+},
+{
+"i": 57,
+"ini": 288.4,
+"fim": 294.96,
+"en": "A Dog, to whom the butcher had thrown a bone, was hurrying home with his prize as fast as he could go."
+},
+{
+"i": 58,
+"ini": 294.96,
+"fim": 302.54,
+"en": "As he crossed a narrow footbridge, he happened to look down and saw himself reflected in the quiet water as if in a mirror."
+},
+{
+"i": 59,
+"ini": 302.54,
+"fim": 307.84,
+"en": "But the greedy Dog thought he saw a real Dog carrying a bone much bigger than his own."
+},
+{
+"i": 60,
+"ini": 307.84,
+"fim": 310.76,
+"en": "If he had stopped to think he would have known better."
+},
+{
+"i": 61,
+"ini": 310.76,
+"fim": 318.84,
+"en": "But instead of thinking, he dropped his bone and sprang at the Dog in the river, only to find himself swimming for dear life to reach the shore."
+},
+{
+"i": 62,
+"ini": 318.84,
+"fim": 328.06,
+"en": "At last he managed to scramble out, and as he stood sadly thinking about the good bone he had lost, he realized what a stupid Dog he had been."
+},
+{
+"i": 63,
+"ini": 328.06,
+"fim": 331.14,
+"en": "It is very foolish to be greedy."
+}
+]
+}

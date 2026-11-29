@@ -1,0 +1,865 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_09_carroll_64kb.mp3",
+"duracao": 910.8,
+"assinatura": "37fc4fc97ec5",
+"frases": [
+{
+"i": 0,
+"ini": 8.14,
+"fim": 9.44,
+"en": "CHAPTER IX."
+},
+{
+"i": 1,
+"ini": 9.44,
+"fim": 12.5,
+"en": "The Mock Turtle's Story"
+},
+{
+"i": 2,
+"ini": 12.5,
+"fim": 24.86,
+"en": "'You can't think how glad I am to see you again, you dear old thing!' said the Duchess, as she tucked her arm affectionately into Alice's, and they walked off together."
+},
+{
+"i": 3,
+"ini": 24.86,
+"fim": 35.64,
+"en": "Alice was very glad to find her in such a pleasant temper, and thought to herself that perhaps it was only the pepper that had made her so savage when they met in the kitchen."
+},
+{
+"i": 4,
+"ini": 35.64,
+"fim": 44.8,
+"en": "'When I'M a Duchess,' she said to herself, (not in a very hopeful tone though), 'I won't have any pepper in my kitchen AT ALL."
+},
+{
+"i": 5,
+"ini": 44.8,
+"fim": 64.0,
+"en": "Soup does very well without — Maybe it's always pepper that makes people hot-tempered,' she went on, very much pleased at having found out a new kind of rule, 'and vinegar that makes them sour — and camomile that makes them bitter — and — and barley-sugar and such things that make children sweet-tempered."
+},
+{
+"i": 6,
+"ini": 64.0,
+"fim": 69.0,
+"en": "I only wish people knew that: then they wouldn't be so stingy about it, you know — '"
+},
+{
+"i": 7,
+"ini": 69.0,
+"fim": 76.2,
+"en": "She had quite forgotten the Duchess by this time, and was a little startled when she heard her voice close to her ear."
+},
+{
+"i": 8,
+"ini": 76.2,
+"fim": 81.12,
+"en": "'You're thinking about something, my dear, and that makes you forget to talk."
+},
+{
+"i": 9,
+"ini": 81.12,
+"fim": 86.74,
+"en": "I can't tell you just now what the moral of that is, but I shall remember it in a bit.'"
+},
+{
+"i": 10,
+"ini": 86.74,
+"fim": 90.7,
+"en": "'Perhaps it hasn't one,' Alice ventured to remark."
+},
+{
+"i": 11,
+"ini": 90.7,
+"fim": 93.4,
+"en": "'Tut, tut, child!' said the Duchess."
+},
+{
+"i": 12,
+"ini": 93.4,
+"fim": 96.42,
+"en": "'Everything's got a moral, if only you can find it.'"
+},
+{
+"i": 13,
+"ini": 96.42,
+"fim": 102.88,
+"en": "And she squeezed herself up closer to Alice's side as she spoke."
+},
+{
+"i": 14,
+"ini": 102.88,
+"fim": 117.84,
+"en": "Alice did not much like keeping so close to her: first, because the Duchess was VERY ugly; and secondly, because she was exactly the right height to rest her chin upon Alice's shoulder, and it was an uncomfortably sharp chin."
+},
+{
+"i": 15,
+"ini": 117.84,
+"fim": 123.4,
+"en": "However, she did not like to be rude, so she bore it as well as she could."
+},
+{
+"i": 16,
+"ini": 123.4,
+"fim": 129.5,
+"en": "'The game's going on rather better now,' she said, by way of keeping up the conversation a little."
+},
+{
+"i": 17,
+"ini": 129.5,
+"fim": 137.46,
+"en": "''Tis so,' said the Duchess: 'and the moral of that is — \"Oh, 'tis love, 'tis love, that makes the world go round!\"'"
+},
+{
+"i": 18,
+"ini": 137.46,
+"fim": 144.86,
+"en": "'Somebody said,' Alice whispered, 'that it's done by everybody minding their own business!'"
+},
+{
+"i": 19,
+"ini": 144.86,
+"fim": 146.28,
+"en": "'Ah, well!"
+},
+{
+"i": 20,
+"ini": 146.28,
+"fim": 160.04,
+"en": "It means much the same thing,' said the Duchess, digging her sharp little chin into Alice's shoulder as she added, 'and the moral of THAT is — \"Take care of the sense, and the sounds will take care of themselves.\"'"
+},
+{
+"i": 21,
+"ini": 160.04,
+"fim": 163.9,
+"en": "'How fond she is of finding morals in things!'"
+},
+{
+"i": 22,
+"ini": 163.9,
+"fim": 165.52,
+"en": "Alice thought to herself."
+},
+{
+"i": 23,
+"ini": 165.52,
+"fim": 176.52,
+"en": "'I dare say you're wondering why I don't put my arm round your waist,' the Duchess said after a pause: 'the reason is, that I'm doubtful about the temper of your flamingo."
+},
+{
+"i": 24,
+"ini": 176.52,
+"fim": 178.98,
+"en": "Shall I try the experiment?'"
+},
+{
+"i": 25,
+"ini": 178.98,
+"fim": 187.96,
+"en": "'HE might bite,' Alice cautiously replied, not feeling at all anxious to have the experiment tried."
+},
+{
+"i": 26,
+"ini": 187.96,
+"fim": 191.96,
+"en": "'Very true,' said the Duchess: 'flamingoes and mustard both bite."
+},
+{
+"i": 27,
+"ini": 191.96,
+"fim": 196.9,
+"en": "And the moral of that is — \"Birds of a feather flock together.\"'"
+},
+{
+"i": 28,
+"ini": 196.9,
+"fim": 202.12,
+"en": "'Only mustard isn't a bird,' Alice remarked."
+},
+{
+"i": 29,
+"ini": 202.12,
+"fim": 207.78,
+"en": "'Right, as usual,' said the Duchess: 'what a clear way you have of putting things!'"
+},
+{
+"i": 30,
+"ini": 207.78,
+"fim": 212.6,
+"en": "'It's a mineral, I THINK,' said Alice."
+},
+{
+"i": 31,
+"ini": 212.6,
+"fim": 220.28,
+"en": "'Of course it is,' said the Duchess, who seemed ready to agree to everything that Alice said; 'there's a large mustard-mine near here."
+},
+{
+"i": 32,
+"ini": 220.28,
+"fim": 226.84,
+"en": "And the moral of that is — \"The more there is of mine, the less there is of yours.\"'"
+},
+{
+"i": 33,
+"ini": 226.84,
+"fim": 232.38,
+"en": "'Oh, I know!' exclaimed Alice, who had not attended to this last remark, 'it's a vegetable."
+},
+{
+"i": 34,
+"ini": 232.38,
+"fim": 235.6,
+"en": "It doesn't look like one, but it is.'"
+},
+{
+"i": 35,
+"ini": 235.6,
+"fim": 259.58,
+"en": "'I quite agree with you,' said the Duchess; 'and the moral of that is — \"Be what you would seem to be\" — or if you'd like it put more simply — \"Never imagine yourself not to be otherwise than what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared to them to be otherwise.\"'"
+},
+{
+"i": 36,
+"ini": 259.58,
+"fim": 270.08,
+"en": "'I think I should understand that better,' Alice said very politely, 'if I had it written down: but I can't quite follow it as you say it.'"
+},
+{
+"i": 37,
+"ini": 270.08,
+"fim": 276.3,
+"en": "'That's nothing to what I could say if I chose,' the Duchess replied, in a pleased tone."
+},
+{
+"i": 38,
+"ini": 276.3,
+"fim": 280.76,
+"en": "'Pray don't trouble yourself to say it any longer than that,' said Alice."
+},
+{
+"i": 39,
+"ini": 280.76,
+"fim": 283.84,
+"en": "'Oh, don't talk about trouble!' said the Duchess."
+},
+{
+"i": 40,
+"ini": 283.84,
+"fim": 288.08,
+"en": "'I make you a present of everything I've said as yet.'"
+},
+{
+"i": 41,
+"ini": 288.08,
+"fim": 290.24,
+"en": "'A cheap sort of present!' thought Alice."
+},
+{
+"i": 42,
+"ini": 290.24,
+"fim": 293.18,
+"en": "'I'm glad they don't give birthday presents like that!'"
+},
+{
+"i": 43,
+"ini": 293.18,
+"fim": 297.16,
+"en": "But she did not venture to say it out loud."
+},
+{
+"i": 44,
+"ini": 297.16,
+"fim": 303.76,
+"en": "'Thinking again?' the Duchess asked, with another dig of her sharp little chin."
+},
+{
+"i": 45,
+"ini": 303.76,
+"fim": 309.3,
+"en": "'I've a right to think,' said Alice sharply, for she was beginning to feel a little worried."
+},
+{
+"i": 46,
+"ini": 309.3,
+"fim": 316.16,
+"en": "'Just about as much right,' said the Duchess, 'as pigs have to fly; and the m — '"
+},
+{
+"i": 47,
+"ini": 316.16,
+"fim": 328.88,
+"en": "But here, to Alice's great surprise, the Duchess's voice died away, even in the middle of her favourite word 'moral,' and the arm that was linked into hers began to tremble."
+},
+{
+"i": 48,
+"ini": 328.88,
+"fim": 335.84,
+"en": "Alice looked up, and there stood the Queen in front of them, with her arms folded, frowning like a thunderstorm."
+},
+{
+"i": 49,
+"ini": 335.84,
+"fim": 342.32,
+"en": "'A fine day, your Majesty!' the Duchess began in a low, weak voice."
+},
+{
+"i": 50,
+"ini": 342.32,
+"fim": 352.8,
+"en": "'Now, I give you fair warning,' shouted the Queen, stamping on the ground as she spoke; 'either you or your head must be off, and that in about half no time!"
+},
+{
+"i": 51,
+"ini": 352.8,
+"fim": 354.7,
+"en": "Take your choice!'"
+},
+{
+"i": 52,
+"ini": 354.7,
+"fim": 359.48,
+"en": "The Duchess took her choice, and was gone in a moment."
+},
+{
+"i": 53,
+"ini": 359.48,
+"fim": 370.34,
+"en": "'Let's go on with the game,' the Queen said to Alice; and Alice was too much frightened to say a word, but slowly followed her back to the croquet-ground."
+},
+{
+"i": 54,
+"ini": 370.34,
+"fim": 385.92,
+"en": "The other guests had taken advantage of the Queen's absence, and were resting in the shade: however, the moment they saw her, they hurried back to the game, the Queen merely remarking that a moment's delay would cost them their lives."
+},
+{
+"i": 55,
+"ini": 385.92,
+"fim": 394.24,
+"en": "All the time they were playing the Queen never left off quarrelling with the other players, and shouting 'Off with his head!' or 'Off with her head!'"
+},
+{
+"i": 56,
+"ini": 394.24,
+"fim": 412.38,
+"en": "Those whom she sentenced were taken into custody by the soldiers, who of course had to leave off being arches to do this, so that by the end of half an hour or so there were no arches left, and all the players, except the King, the Queen, and Alice, were in custody and under sentence of execution."
+},
+{
+"i": 57,
+"ini": 412.38,
+"fim": 420.32,
+"en": "Then the Queen left off, quite out of breath, and said to Alice, 'Have you seen the Mock Turtle yet?'"
+},
+{
+"i": 58,
+"ini": 420.32,
+"fim": 422.28,
+"en": "'No,' said Alice."
+},
+{
+"i": 59,
+"ini": 422.28,
+"fim": 425.98,
+"en": "'I don't even know what a Mock Turtle is.'"
+},
+{
+"i": 60,
+"ini": 425.98,
+"fim": 430.52,
+"en": "'It's the thing Mock Turtle Soup is made from,' said the Queen."
+},
+{
+"i": 61,
+"ini": 430.52,
+"fim": 433.48,
+"en": "'I never saw one, or heard of one,' said Alice."
+},
+{
+"i": 62,
+"ini": 433.48,
+"fim": 438.2,
+"en": "'Come on, then,' said the Queen, 'and he shall tell you his history,'"
+},
+{
+"i": 63,
+"ini": 438.2,
+"fim": 447.64,
+"en": "As they walked off together, Alice heard the King say in a low voice, to the company generally, 'You are all pardoned.'"
+},
+{
+"i": 64,
+"ini": 447.64,
+"fim": 457.84,
+"en": "'Come, THAT'S a good thing!' she said to herself, for she had felt quite unhappy at the number of executions the Queen had ordered."
+},
+{
+"i": 65,
+"ini": 457.84,
+"fim": 461.76,
+"en": "They very soon came upon a Gryphon, lying fast asleep in the sun."
+},
+{
+"i": 66,
+"ini": 461.76,
+"fim": 466.08,
+"en": "(IF you don't know what a Gryphon is, look at the picture.)"
+},
+{
+"i": 67,
+"ini": 466.08,
+"fim": 472.24,
+"en": "'Up, lazy thing!' said the Queen, 'and take this young lady to see the Mock Turtle, and to hear his history."
+},
+{
+"i": 68,
+"ini": 472.24,
+"fim": 479.88,
+"en": "I must go back and see after some executions I have ordered'; and she walked off, leaving Alice alone with the Gryphon."
+},
+{
+"i": 69,
+"ini": 479.88,
+"fim": 490.64,
+"en": "Alice did not quite like the look of the creature, but on the whole she thought it would be quite as safe to stay with it as to go after that savage Queen: so she waited."
+},
+{
+"i": 70,
+"ini": 490.64,
+"fim": 497.86,
+"en": "The Gryphon sat up and rubbed its eyes: then it watched the Queen till she was out of sight: then it chuckled."
+},
+{
+"i": 71,
+"ini": 497.86,
+"fim": 502.56,
+"en": "'What fun!' said the Gryphon, half to itself, half to Alice."
+},
+{
+"i": 72,
+"ini": 502.56,
+"fim": 505.52,
+"en": "'What IS the fun?' said Alice."
+},
+{
+"i": 73,
+"ini": 505.52,
+"fim": 507.6,
+"en": "'Why, SHE,' said the Gryphon."
+},
+{
+"i": 74,
+"ini": 507.6,
+"fim": 511.32,
+"en": "'It's all her fancy, that: they never executes nobody, you know."
+},
+{
+"i": 75,
+"ini": 511.32,
+"fim": 512.72,
+"en": "Come on!'"
+},
+{
+"i": 76,
+"ini": 512.72,
+"fim": 522.82,
+"en": "'Everybody says \"come on!\" here,' thought Alice, as she went slowly after it: 'I never was so ordered about in all my life, never!'"
+},
+{
+"i": 77,
+"ini": 522.82,
+"fim": 537.12,
+"en": "They had not gone far before they saw the Mock Turtle in the distance, sitting sad and lonely on a little ledge of rock, and, as they came nearer, Alice could hear him sighing as if his heart would break."
+},
+{
+"i": 78,
+"ini": 537.12,
+"fim": 539.34,
+"en": "She pitied him deeply."
+},
+{
+"i": 79,
+"ini": 539.34,
+"fim": 551.02,
+"en": "'What is his sorrow?' she asked the Gryphon, and the Gryphon answered, very nearly in the same words as before, 'It's all his fancy, that: he hasn't got no sorrow, you know."
+},
+{
+"i": 80,
+"ini": 551.02,
+"fim": 552.54,
+"en": "Come on!'"
+},
+{
+"i": 81,
+"ini": 552.54,
+"fim": 560.96,
+"en": "So they went up to the Mock Turtle, who looked at them with large eyes full of tears, but said nothing."
+},
+{
+"i": 82,
+"ini": 560.96,
+"fim": 566.22,
+"en": "'This here young lady,' said the Gryphon, 'she wants for to know your history, she do.'"
+},
+{
+"i": 83,
+"ini": 566.22,
+"fim": 575.5,
+"en": "'I'll tell it her,' said the Mock Turtle in a deep, hollow tone: 'sit down, both of you, and don't speak a word till I've finished.'"
+},
+{
+"i": 84,
+"ini": 575.5,
+"fim": 579.98,
+"en": "So they sat down, and nobody spoke for some minutes."
+},
+{
+"i": 85,
+"ini": 579.98,
+"fim": 586.34,
+"en": "Alice thought to herself, 'I don't see how he can EVEN finish, if he doesn't begin.'"
+},
+{
+"i": 86,
+"ini": 586.34,
+"fim": 588.76,
+"en": "But she waited patiently."
+},
+{
+"i": 87,
+"ini": 588.76,
+"fim": 597.24,
+"en": "'Once,' said the Mock Turtle at last, with a deep sigh, 'I was a real Turtle.'"
+},
+{
+"i": 88,
+"ini": 597.24,
+"fim": 610.0,
+"en": "These words were followed by a very long silence, broken only by an occasional exclamation of 'Hjckrrh!' from the Gryphon, and the constant heavy sobbing of the Mock Turtle."
+},
+{
+"i": 89,
+"ini": 610.0,
+"fim": 621.98,
+"en": "Alice was very nearly getting up and saying, 'Thank you, sir, for your interesting story,' but she could not help thinking there MUST be more to come, so she sat still and said nothing."
+},
+{
+"i": 90,
+"ini": 621.98,
+"fim": 632.86,
+"en": "'When we were little,' the Mock Turtle went on at last, more calmly, though still sobbing a little now and then, 'we went to school in the sea."
+},
+{
+"i": 91,
+"ini": 632.86,
+"fim": 636.9,
+"en": "The master was an old Turtle — we used to call him Tortoise — '"
+},
+{
+"i": 92,
+"ini": 636.9,
+"fim": 639.86,
+"en": "'Why did you call him Tortoise, if he wasn't one?'"
+},
+{
+"i": 93,
+"ini": 639.86,
+"fim": 641.22,
+"en": "Alice asked."
+},
+{
+"i": 94,
+"ini": 641.22,
+"fim": 648.18,
+"en": "'We called him Tortoise because he taught us,' said the Mock Turtle angrily: 'really you are very dull!'"
+},
+{
+"i": 95,
+"ini": 648.18,
+"fim": 660.34,
+"en": "'You ought to be ashamed of yourself for asking such a simple question,' added the Gryphon; and then they both sat silent and looked at poor Alice, who felt ready to sink into the earth."
+},
+{
+"i": 96,
+"ini": 660.34,
+"fim": 664.96,
+"en": "At last the Gryphon said to the Mock Turtle, 'Drive on, old fellow!"
+},
+{
+"i": 97,
+"ini": 664.96,
+"fim": 669.48,
+"en": "Don't be all day about it!' and he went on in these words:"
+},
+{
+"i": 98,
+"ini": 669.48,
+"fim": 674.9,
+"en": "'Yes, we went to school in the sea, though you mayn't believe it — '"
+},
+{
+"i": 99,
+"ini": 674.9,
+"fim": 678.44,
+"en": "'I never said I didn't!' interrupted Alice."
+},
+{
+"i": 100,
+"ini": 678.44,
+"fim": 681.02,
+"en": "'You did,' said the Mock Turtle."
+},
+{
+"i": 101,
+"ini": 681.02,
+"fim": 685.0,
+"en": "'Hold your tongue!' added the Gryphon, before Alice could speak again."
+},
+{
+"i": 102,
+"ini": 685.0,
+"fim": 687.6,
+"en": "The Mock Turtle went on."
+},
+{
+"i": 103,
+"ini": 687.6,
+"fim": 693.32,
+"en": "'We had the best of educations — in fact, we went to school every day — '"
+},
+{
+"i": 104,
+"ini": 693.32,
+"fim": 699.66,
+"en": "'I'VE been to a day-school, too,' said Alice; 'you needn't be so proud as all that.'"
+},
+{
+"i": 105,
+"ini": 699.66,
+"fim": 704.12,
+"en": "'With extras?' asked the Mock Turtle a little anxiously."
+},
+{
+"i": 106,
+"ini": 704.12,
+"fim": 707.7,
+"en": "'Yes,' said Alice, 'we learned French and music.'"
+},
+{
+"i": 107,
+"ini": 707.7,
+"fim": 710.2,
+"en": "'And washing?' said the Mock Turtle."
+},
+{
+"i": 108,
+"ini": 710.2,
+"fim": 713.46,
+"en": "'Certainly not!' said Alice indignantly."
+},
+{
+"i": 109,
+"ini": 713.46,
+"fim": 719.4,
+"en": "'Ah! then yours wasn't a really good school,' said the Mock Turtle in a tone of great relief."
+},
+{
+"i": 110,
+"ini": 719.4,
+"fim": 726.56,
+"en": "'Now at OURS they had at the end of the bill, \"French, music, AND WASHING — extra.\"'"
+},
+{
+"i": 111,
+"ini": 726.56,
+"fim": 731.48,
+"en": "'You couldn't have wanted it much,' said Alice; 'living at the bottom of the sea.'"
+},
+{
+"i": 112,
+"ini": 731.48,
+"fim": 736.08,
+"en": "'I couldn't afford to learn it.' said the Mock Turtle with a sigh."
+},
+{
+"i": 113,
+"ini": 736.08,
+"fim": 738.56,
+"en": "'I only took the regular course.'"
+},
+{
+"i": 114,
+"ini": 738.56,
+"fim": 741.5,
+"en": "'What was that?' inquired Alice."
+},
+{
+"i": 115,
+"ini": 741.5,
+"fim": 753.84,
+"en": "'Reeling and Writhing, of course, to begin with,' the Mock Turtle replied; 'and then the different branches of Arithmetic — Ambition, Distraction, Uglification, and Derision.'"
+},
+{
+"i": 116,
+"ini": 753.84,
+"fim": 757.5,
+"en": "'I never heard of \"Uglification,\"' Alice ventured to say."
+},
+{
+"i": 117,
+"ini": 757.5,
+"fim": 758.9,
+"en": "'What is it?'"
+},
+{
+"i": 118,
+"ini": 758.9,
+"fim": 763.12,
+"en": "The Gryphon lifted up both its paws in surprise."
+},
+{
+"i": 119,
+"ini": 763.12,
+"fim": 763.76,
+"en": "'What!"
+},
+{
+"i": 120,
+"ini": 763.76,
+"fim": 766.24,
+"en": "Never heard of uglifying!' it exclaimed."
+},
+{
+"i": 121,
+"ini": 766.24,
+"fim": 769.04,
+"en": "'You know what to beautify is, I suppose?'"
+},
+{
+"i": 122,
+"ini": 769.04,
+"fim": 774.74,
+"en": "'Yes,' said Alice doubtfully: 'it means — to — make — anything — prettier.'"
+},
+{
+"i": 123,
+"ini": 774.74,
+"fim": 783.16,
+"en": "'Well, then,' the Gryphon went on, 'if you don't know what to uglify is, you ARE a simpleton.'"
+},
+{
+"i": 124,
+"ini": 783.16,
+"fim": 792.06,
+"en": "Alice did not feel encouraged to ask any more questions about it, so she turned to the Mock Turtle, and said 'What else had you to learn?'"
+},
+{
+"i": 125,
+"ini": 792.06,
+"fim": 812.4,
+"en": "'Well, there was Mystery,' the Mock Turtle replied, counting off the subjects on his flappers, ' — Mystery, ancient and modern, with Seaography: then Drawling — the Drawling-master was an old conger-eel, that used to come once a week: HE taught us Drawling, Stretching, and Fainting in Coils.'"
+},
+{
+"i": 126,
+"ini": 812.4,
+"fim": 815.28,
+"en": "'What was THAT like?' said Alice."
+},
+{
+"i": 127,
+"ini": 815.28,
+"fim": 819.56,
+"en": "'Well, I can't show it you myself,' the Mock Turtle said: 'I'm too stiff."
+},
+{
+"i": 128,
+"ini": 819.56,
+"fim": 821.92,
+"en": "And the Gryphon never learnt it.'"
+},
+{
+"i": 129,
+"ini": 821.92,
+"fim": 826.12,
+"en": "'Hadn't time,' said the Gryphon: 'I went to the Classics master, though."
+},
+{
+"i": 130,
+"ini": 826.12,
+"fim": 828.76,
+"en": "He was an old crab, HE was.'"
+},
+{
+"i": 131,
+"ini": 828.76,
+"fim": 836.2,
+"en": "'I never went to him,' the Mock Turtle said with a sigh: 'he taught Laughing and Grief, they used to say.'"
+},
+{
+"i": 132,
+"ini": 836.2,
+"fim": 844.22,
+"en": "'So he did, so he did,' said the Gryphon, sighing in his turn; and both creatures hid their faces in their paws."
+},
+{
+"i": 133,
+"ini": 844.22,
+"fim": 851.72,
+"en": "'And how many hours a day did you do lessons?' said Alice, in a hurry to change the subject."
+},
+{
+"i": 134,
+"ini": 851.72,
+"fim": 857.62,
+"en": "'Ten hours the first day,' said the Mock Turtle: 'nine the next, and so on.'"
+},
+{
+"i": 135,
+"ini": 857.62,
+"fim": 861.26,
+"en": "'What a curious plan!' exclaimed Alice."
+},
+{
+"i": 136,
+"ini": 861.26,
+"fim": 868.4,
+"en": "'That's the reason they're called lessons,' the Gryphon remarked: 'because they lessen from day to day.'"
+},
+{
+"i": 137,
+"ini": 868.4,
+"fim": 874.64,
+"en": "This was quite a new idea to Alice, and she thought it over a little before she made her next remark."
+},
+{
+"i": 138,
+"ini": 874.64,
+"fim": 879.82,
+"en": "'Then the eleventh day must have been a holiday?'"
+},
+{
+"i": 139,
+"ini": 879.82,
+"fim": 882.74,
+"en": "'Of course it was,' said the Mock Turtle."
+},
+{
+"i": 140,
+"ini": 882.74,
+"fim": 885.48,
+"en": "'And how did you manage on the twelfth?'"
+},
+{
+"i": 141,
+"ini": 885.48,
+"fim": 887.52,
+"en": "Alice went on eagerly."
+},
+{
+"i": 142,
+"ini": 887.52,
+"fim": 897.0,
+"en": "'That's enough about lessons,' the Gryphon interrupted in a very decided tone: 'tell her something about the games now.'"
+}
+]
+}

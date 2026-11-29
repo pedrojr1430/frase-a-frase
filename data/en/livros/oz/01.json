@@ -1,7 +1,7 @@
 {
 "audio": "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3",
 "duracao": 451.3,
-"assinatura": "1acde4c80c01",
+"assinatura": "da350223f8b0",
 "frases": [
 {
 "i": 0,
@@ -324,12 +324,12 @@
 {
 "i": 53,
 "ini": 398.18,
-"fim": 411.96,
+"fim": 411.46,
 "en": "Hour after hour passed away, and slowly Dorothy got over her fright; but she felt quite lonely, and the wind shrieked so loudly all about her that she nearly became deaf."
 },
 {
 "i": 54,
-"ini": 411.96,
+"ini": 411.46,
 "fim": 426.12,
 "en": "At first she had wondered if she would be dashed to pieces when the house fell again; but as the hours passed and nothing terrible happened, she stopped worrying and resolved to wait calmly and see what the future would bring."
 },

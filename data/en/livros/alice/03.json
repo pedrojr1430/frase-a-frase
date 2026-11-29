@@ -1,0 +1,823 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_03_carroll_64kb.mp3",
+"duracao": 632.6,
+"assinatura": "694ace60616a",
+"frases": [
+{
+"i": 0,
+"ini": 9.1,
+"fim": 9.76,
+"en": "CHAPTER III."
+},
+{
+"i": 1,
+"ini": 9.76,
+"fim": 13.1,
+"en": "A Caucus-Race and a Long Tale"
+},
+{
+"i": 2,
+"ini": 13.1,
+"fim": 26.72,
+"en": "They were indeed a queer-looking party that assembled on the bank — the birds with draggled feathers, the animals with their fur clinging close to them, and all dripping wet, cross, and uncomfortable."
+},
+{
+"i": 3,
+"ini": 26.72,
+"fim": 40.38,
+"en": "The first question of course was, how to get dry again: they had a consultation about this, and after a few minutes it seemed quite natural to Alice to find herself talking familiarly with them, as if she had known them all her life."
+},
+{
+"i": 4,
+"ini": 40.38,
+"fim": 61.8,
+"en": "Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, 'I am older than you, and must know better'; and this Alice would not allow without knowing how old it was, and, as the Lory positively refused to tell its age, there was no more to be said."
+},
+{
+"i": 5,
+"ini": 61.8,
+"fim": 68.16,
+"en": "At last the Mouse, who seemed to be a person of authority among them, called out, 'Sit down, all of you, and listen to me!"
+},
+{
+"i": 6,
+"ini": 68.16,
+"fim": 70.34,
+"en": "I'LL soon make you dry enough!'"
+},
+{
+"i": 7,
+"ini": 70.34,
+"fim": 75.2,
+"en": "They all sat down at once, in a large ring, with the Mouse in the middle."
+},
+{
+"i": 8,
+"ini": 75.2,
+"fim": 83.64,
+"en": "Alice kept her eyes anxiously fixed on it, for she felt sure she would catch a bad cold if she did not get dry very soon."
+},
+{
+"i": 9,
+"ini": 83.64,
+"fim": 88.06,
+"en": "'Ahem!' said the Mouse with an important air, 'are you all ready?"
+},
+{
+"i": 10,
+"ini": 88.06,
+"fim": 90.44,
+"en": "This is the driest thing I know."
+},
+{
+"i": 11,
+"ini": 90.44,
+"fim": 92.48,
+"en": "Silence all round, if you please!"
+},
+{
+"i": 12,
+"ini": 92.48,
+"fim": 105.04,
+"en": "\"William the Conqueror, whose cause was favoured by the pope, was soon submitted to by the English, who wanted leaders, and had been of late much accustomed to usurpation and conquest."
+},
+{
+"i": 13,
+"ini": 105.04,
+"fim": 109.62,
+"en": "Edwin and Morcar, the earls of Mercia and Northumbria — \"'"
+},
+{
+"i": 14,
+"ini": 109.62,
+"fim": 112.94,
+"en": "'Ugh!' said the Lory, with a shiver."
+},
+{
+"i": 15,
+"ini": 112.94,
+"fim": 119.44,
+"en": "'I beg your pardon!' said the Mouse, frowning, but very politely: 'Did you speak?'"
+},
+{
+"i": 16,
+"ini": 119.44,
+"fim": 123.1,
+"en": "'Not I!' said the Lory hastily."
+},
+{
+"i": 17,
+"ini": 123.1,
+"fim": 126.58,
+"en": "'I thought you did,' said the Mouse. ' — I proceed."
+},
+{
+"i": 18,
+"ini": 126.58,
+"fim": 138.32,
+"en": "\"Edwin and Morcar, the earls of Mercia and Northumbria, declared for him: and even Stigand, the patriotic archbishop of Canterbury, found it advisable — \"'"
+},
+{
+"i": 19,
+"ini": 138.32,
+"fim": 140.84,
+"en": "'Found WHAT?' said the Duck."
+},
+{
+"i": 20,
+"ini": 140.84,
+"fim": 147.96,
+"en": "'Found IT,' the Mouse replied rather crossly: 'of course you know what \"it\" means.'"
+},
+{
+"i": 21,
+"ini": 147.96,
+"fim": 153.58,
+"en": "'I know what \"it\" means well enough, when I find a thing,' said the Duck: 'it's generally a frog or a worm."
+},
+{
+"i": 22,
+"ini": 153.58,
+"fim": 156.86,
+"en": "The question is, what did the archbishop find?'"
+},
+{
+"i": 23,
+"ini": 156.86,
+"fim": 166.94,
+"en": "The Mouse did not notice this question, but hurriedly went on, '\" — found it advisable to go with Edgar Atheling to meet William and offer him the crown."
+},
+{
+"i": 24,
+"ini": 166.94,
+"fim": 169.52,
+"en": "William's conduct at first was moderate."
+},
+{
+"i": 25,
+"ini": 169.52,
+"fim": 178.24,
+"en": "But the insolence of his Normans — \" How are you getting on now, my dear?' it continued, turning to Alice as it spoke."
+},
+{
+"i": 26,
+"ini": 178.24,
+"fim": 183.64,
+"en": "'As wet as ever,' said Alice in a melancholy tone: 'it doesn't seem to dry me at all.'"
+},
+{
+"i": 27,
+"ini": 183.64,
+"fim": 193.82,
+"en": "'In that case,' said the Dodo solemnly, rising to its feet, 'I move that the meeting adjourn, for the immediate adoption of more energetic remedies — '"
+},
+{
+"i": 28,
+"ini": 193.82,
+"fim": 196.8,
+"en": "'Speak English!' said the Eaglet."
+},
+{
+"i": 29,
+"ini": 196.8,
+"fim": 201.4,
+"en": "'I don't know the meaning of half those long words, and, what's more, I don't believe you do either!'"
+},
+{
+"i": 30,
+"ini": 201.4,
+"fim": 207.9,
+"en": "And the Eaglet bent down its head to hide a smile: some of the other birds tittered audibly."
+},
+{
+"i": 31,
+"ini": 207.9,
+"fim": 217.14,
+"en": "'What I was going to say,' said the Dodo in an offended tone, 'was, that the best thing to get us dry would be a Caucus-race.'"
+},
+{
+"i": 32,
+"ini": 217.14,
+"fim": 230.56,
+"en": "'What IS a Caucus-race?' said Alice; not that she wanted much to know, but the Dodo had paused as if it thought that SOMEBODY ought to speak, and no one else seemed inclined to say anything."
+},
+{
+"i": 33,
+"ini": 230.56,
+"fim": 234.58,
+"en": "'Why,' said the Dodo, 'the best way to explain it is to do it.'"
+},
+{
+"i": 34,
+"ini": 234.58,
+"fim": 242.24,
+"en": "(And, as you might like to try the thing yourself, some winter day, I will tell you how the Dodo managed it.)"
+},
+{
+"i": 35,
+"ini": 242.24,
+"fim": 252.4,
+"en": "First it marked out a race-course, in a sort of circle, ('the exact shape doesn't matter,' it said,) and then all the party were placed along the course, here and there."
+},
+{
+"i": 36,
+"ini": 252.4,
+"fim": 261.62,
+"en": "There was no 'One, two, three, and away,' but they began running when they liked, and left off when they liked, so that it was not easy to know when the race was over."
+},
+{
+"i": 37,
+"ini": 261.62,
+"fim": 274.52,
+"en": "However, when they had been running half an hour or so, and were quite dry again, the Dodo suddenly called out 'The race is over!' and they all crowded round it, panting, and asking, 'But who has won?'"
+},
+{
+"i": 38,
+"ini": 274.52,
+"fim": 287.94,
+"en": "This question the Dodo could not answer without a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in which you usually see Shakespeare, in the pictures of him), while the rest waited in silence."
+},
+{
+"i": 39,
+"ini": 287.94,
+"fim": 294.42,
+"en": "At last the Dodo said, 'EVERYBODY has won, and all must have prizes.'"
+},
+{
+"i": 40,
+"ini": 294.42,
+"fim": 299.28,
+"en": "'But who is to give the prizes?' quite a chorus of voices asked."
+},
+{
+"i": 41,
+"ini": 299.28,
+"fim": 309.08,
+"en": "'Why, SHE, of course,' said the Dodo, pointing to Alice with one finger; and the whole party at once crowded round her, calling out in a confused way, 'Prizes!"
+},
+{
+"i": 42,
+"ini": 309.08,
+"fim": 311.04,
+"en": "Prizes!'"
+},
+{
+"i": 43,
+"ini": 311.04,
+"fim": 322.32,
+"en": "Alice had no idea what to do, and in despair she put her hand in her pocket, and pulled out a box of comfits, (luckily the salt water had not got into it), and handed them round as prizes."
+},
+{
+"i": 44,
+"ini": 322.32,
+"fim": 326.08,
+"en": "There was exactly one a-piece all round."
+},
+{
+"i": 45,
+"ini": 326.08,
+"fim": 329.26,
+"en": "'But she must have a prize herself, you know,' said the Mouse."
+},
+{
+"i": 46,
+"ini": 329.26,
+"fim": 332.44,
+"en": "'Of course,' the Dodo replied very gravely."
+},
+{
+"i": 47,
+"ini": 332.44,
+"fim": 336.66,
+"en": "'What else have you got in your pocket?' he went on, turning to Alice."
+},
+{
+"i": 48,
+"ini": 336.66,
+"fim": 339.86,
+"en": "'Only a thimble,' said Alice sadly."
+},
+{
+"i": 49,
+"ini": 339.86,
+"fim": 342.34,
+"en": "'Hand it over here,' said the Dodo."
+},
+{
+"i": 50,
+"ini": 342.34,
+"fim": 356.88,
+"en": "Then they all crowded round her once more, while the Dodo solemnly presented the thimble, saying 'We beg your acceptance of this elegant thimble'; and, when it had finished this short speech, they all cheered."
+},
+{
+"i": 51,
+"ini": 356.88,
+"fim": 370.8,
+"en": "Alice thought the whole thing very absurd, but they all looked so grave that she did not dare to laugh; and, as she could not think of anything to say, she simply bowed, and took the thimble, looking as solemn as she could."
+},
+{
+"i": 52,
+"ini": 370.8,
+"fim": 381.82,
+"en": "The next thing was to eat the comfits: this caused some noise and confusion, as the large birds complained that they could not taste theirs, and the small ones choked and had to be patted on the back."
+},
+{
+"i": 53,
+"ini": 381.82,
+"fim": 388.78,
+"en": "However, it was over at last, and they sat down again in a ring, and begged the Mouse to tell them something more."
+},
+{
+"i": 54,
+"ini": 388.78,
+"fim": 400.7,
+"en": "'You promised to tell me your history, you know,' said Alice, 'and why it is you hate — C and D,' she added in a whisper, half afraid that it would be offended again."
+},
+{
+"i": 55,
+"ini": 400.7,
+"fim": 407.18,
+"en": "'Mine is a long and a sad tale!' said the Mouse, turning to Alice, and sighing."
+},
+{
+"i": 56,
+"ini": 407.18,
+"fim": 415.26,
+"en": "'It IS a long tail, certainly,' said Alice, looking down with wonder at the Mouse's tail; 'but why do you call it sad?'"
+},
+{
+"i": 57,
+"ini": 415.26,
+"fim": 422.46,
+"en": "And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this: —"
+},
+{
+"i": 58,
+"ini": 422.46,
+"fim": 423.64,
+"en": "'Fury said to a"
+},
+{
+"i": 59,
+"ini": 423.64,
+"fim": 424.56,
+"en": "mouse, That he"
+},
+{
+"i": 60,
+"ini": 424.56,
+"fim": 425.0,
+"en": "met in the"
+},
+{
+"i": 61,
+"ini": 425.0,
+"fim": 425.8,
+"en": "house,"
+},
+{
+"i": 62,
+"ini": 425.8,
+"fim": 427.16,
+"en": "\"Let us"
+},
+{
+"i": 63,
+"ini": 427.16,
+"fim": 427.96,
+"en": "both go to"
+},
+{
+"i": 64,
+"ini": 427.96,
+"fim": 431.12,
+"en": "law: I will"
+},
+{
+"i": 65,
+"ini": 431.12,
+"fim": 433.04,
+"en": "prosecute"
+},
+{
+"i": 66,
+"ini": 433.04,
+"fim": 433.68,
+"en": "YOU. — Come,"
+},
+{
+"i": 67,
+"ini": 433.68,
+"fim": 435.24,
+"en": "I'll take no"
+},
+{
+"i": 68,
+"ini": 435.24,
+"fim": 436.6,
+"en": "denial; We"
+},
+{
+"i": 69,
+"ini": 436.6,
+"fim": 437.24,
+"en": "must have a"
+},
+{
+"i": 70,
+"ini": 437.24,
+"fim": 439.28,
+"en": "trial: For"
+},
+{
+"i": 71,
+"ini": 439.28,
+"fim": 439.96,
+"en": "really this"
+},
+{
+"i": 72,
+"ini": 439.96,
+"fim": 440.4,
+"en": "morning I've"
+},
+{
+"i": 73,
+"ini": 440.4,
+"fim": 440.72,
+"en": "nothing"
+},
+{
+"i": 74,
+"ini": 440.72,
+"fim": 441.62,
+"en": "to do.\""
+},
+{
+"i": 75,
+"ini": 441.62,
+"fim": 442.36,
+"en": "Said the"
+},
+{
+"i": 76,
+"ini": 442.36,
+"fim": 442.96,
+"en": "mouse to the"
+},
+{
+"i": 77,
+"ini": 442.96,
+"fim": 443.76,
+"en": "cur, \"Such"
+},
+{
+"i": 78,
+"ini": 443.76,
+"fim": 444.24,
+"en": "a trial,"
+},
+{
+"i": 79,
+"ini": 444.24,
+"fim": 444.84,
+"en": "dear Sir,"
+},
+{
+"i": 80,
+"ini": 444.84,
+"fim": 445.08,
+"en": "With"
+},
+{
+"i": 81,
+"ini": 445.08,
+"fim": 445.64,
+"en": "no jury"
+},
+{
+"i": 82,
+"ini": 445.64,
+"fim": 446.04,
+"en": "or judge,"
+},
+{
+"i": 83,
+"ini": 446.04,
+"fim": 446.36,
+"en": "would be"
+},
+{
+"i": 84,
+"ini": 446.36,
+"fim": 446.8,
+"en": "wasting"
+},
+{
+"i": 85,
+"ini": 446.8,
+"fim": 447.04,
+"en": "our"
+},
+{
+"i": 86,
+"ini": 447.04,
+"fim": 447.76,
+"en": "breath.\""
+},
+{
+"i": 87,
+"ini": 447.76,
+"fim": 448.48,
+"en": "\"I'll be"
+},
+{
+"i": 88,
+"ini": 448.48,
+"fim": 449.12,
+"en": "judge, I'll"
+},
+{
+"i": 89,
+"ini": 449.12,
+"fim": 449.76,
+"en": "be jury,\""
+},
+{
+"i": 90,
+"ini": 449.76,
+"fim": 449.96,
+"en": "Said"
+},
+{
+"i": 91,
+"ini": 449.96,
+"fim": 450.24,
+"en": "cunning"
+},
+{
+"i": 92,
+"ini": 450.24,
+"fim": 451.24,
+"en": "old Fury:"
+},
+{
+"i": 93,
+"ini": 451.24,
+"fim": 451.56,
+"en": "\"I'll"
+},
+{
+"i": 94,
+"ini": 451.56,
+"fim": 452.04,
+"en": "try the"
+},
+{
+"i": 95,
+"ini": 452.04,
+"fim": 452.32,
+"en": "whole"
+},
+{
+"i": 96,
+"ini": 452.32,
+"fim": 453.12,
+"en": "cause,"
+},
+{
+"i": 97,
+"ini": 453.12,
+"fim": 453.24,
+"en": "and"
+},
+{
+"i": 98,
+"ini": 453.24,
+"fim": 453.72,
+"en": "condemn"
+},
+{
+"i": 99,
+"ini": 453.72,
+"fim": 453.84,
+"en": "you"
+},
+{
+"i": 100,
+"ini": 453.84,
+"fim": 454.04,
+"en": "to"
+},
+{
+"i": 101,
+"ini": 454.04,
+"fim": 455.52,
+"en": "death.\"'"
+},
+{
+"i": 102,
+"ini": 455.52,
+"fim": 460.0,
+"en": "'You are not attending!' said the Mouse to Alice severely."
+},
+{
+"i": 103,
+"ini": 460.0,
+"fim": 461.72,
+"en": "'What are you thinking of?'"
+},
+{
+"i": 104,
+"ini": 461.72,
+"fim": 467.68,
+"en": "'I beg your pardon,' said Alice very humbly: 'you had got to the fifth bend, I think?'"
+},
+{
+"i": 105,
+"ini": 467.68,
+"fim": 472.56,
+"en": "'I had NOT!' cried the Mouse, sharply and very angrily."
+},
+{
+"i": 106,
+"ini": 472.56,
+"fim": 477.72,
+"en": "'A knot!' said Alice, always ready to make herself useful, and looking anxiously about her."
+},
+{
+"i": 107,
+"ini": 477.72,
+"fim": 479.8,
+"en": "'Oh, do let me help to undo it!'"
+},
+{
+"i": 108,
+"ini": 479.8,
+"fim": 483.36,
+"en": "'I shall do nothing of the sort,' said the Mouse, getting up and walking away."
+},
+{
+"i": 109,
+"ini": 483.36,
+"fim": 486.64,
+"en": "'You insult me by talking such nonsense!'"
+},
+{
+"i": 110,
+"ini": 486.64,
+"fim": 489.6,
+"en": "'I didn't mean it!' pleaded poor Alice."
+},
+{
+"i": 111,
+"ini": 489.6,
+"fim": 492.9,
+"en": "'But you're so easily offended, you know!'"
+},
+{
+"i": 112,
+"ini": 492.9,
+"fim": 495.98,
+"en": "The Mouse only growled in reply."
+},
+{
+"i": 113,
+"ini": 495.98,
+"fim": 498.72,
+"en": "'Please come back and finish your story!'"
+},
+{
+"i": 114,
+"ini": 498.72,
+"fim": 508.86,
+"en": "Alice called after it; and the others all joined in chorus, 'Yes, please do!' but the Mouse only shook its head impatiently, and walked a little quicker."
+},
+{
+"i": 115,
+"ini": 508.86,
+"fim": 517.76,
+"en": "'What a pity it wouldn't stay!' sighed the Lory, as soon as it was quite out of sight; and an old Crab took the opportunity of saying to her daughter 'Ah, my dear!"
+},
+{
+"i": 116,
+"ini": 517.76,
+"fim": 521.0,
+"en": "Let this be a lesson to you never to lose YOUR temper!'"
+},
+{
+"i": 117,
+"ini": 521.0,
+"fim": 524.48,
+"en": "'Hold your tongue, Ma!' said the young Crab, a little snappishly."
+},
+{
+"i": 118,
+"ini": 524.48,
+"fim": 527.8,
+"en": "'You're enough to try the patience of an oyster!'"
+},
+{
+"i": 119,
+"ini": 527.8,
+"fim": 534.52,
+"en": "'I wish I had our Dinah here, I know I do!' said Alice aloud, addressing nobody in particular."
+},
+{
+"i": 120,
+"ini": 534.52,
+"fim": 537.04,
+"en": "'She'd soon fetch it back!'"
+},
+{
+"i": 121,
+"ini": 537.04,
+"fim": 542.08,
+"en": "'And who is Dinah, if I might venture to ask the question?' said the Lory."
+},
+{
+"i": 122,
+"ini": 542.08,
+"fim": 547.88,
+"en": "Alice replied eagerly, for she was always ready to talk about her pet: 'Dinah's our cat."
+},
+{
+"i": 123,
+"ini": 547.88,
+"fim": 551.32,
+"en": "And she's such a capital one for catching mice you can't think!"
+},
+{
+"i": 124,
+"ini": 551.32,
+"fim": 553.96,
+"en": "And oh, I wish you could see her after the birds!"
+},
+{
+"i": 125,
+"ini": 553.96,
+"fim": 557.2,
+"en": "Why, she'll eat a little bird as soon as look at it!'"
+},
+{
+"i": 126,
+"ini": 557.2,
+"fim": 561.7,
+"en": "This speech caused a remarkable sensation among the party."
+},
+{
+"i": 127,
+"ini": 561.7,
+"fim": 578.44,
+"en": "Some of the birds hurried off at once: one old Magpie began wrapping itself up very carefully, remarking, 'I really must be getting home; the night-air doesn't suit my throat!' and a Canary called out in a trembling voice to its children, 'Come away, my dears!"
+},
+{
+"i": 128,
+"ini": 578.44,
+"fim": 581.02,
+"en": "It's high time you were all in bed!'"
+},
+{
+"i": 129,
+"ini": 581.02,
+"fim": 586.98,
+"en": "On various pretexts they all moved off, and Alice was soon left alone."
+},
+{
+"i": 130,
+"ini": 586.98,
+"fim": 592.28,
+"en": "'I wish I hadn't mentioned Dinah!' she said to herself in a melancholy tone."
+},
+{
+"i": 131,
+"ini": 592.28,
+"fim": 596.64,
+"en": "'Nobody seems to like her, down here, and I'm sure she's the best cat in the world!"
+},
+{
+"i": 132,
+"ini": 596.64,
+"fim": 597.92,
+"en": "Oh, my dear Dinah!"
+},
+{
+"i": 133,
+"ini": 597.92,
+"fim": 600.88,
+"en": "I wonder if I shall ever see you any more!'"
+},
+{
+"i": 134,
+"ini": 600.88,
+"fim": 606.82,
+"en": "And here poor Alice began to cry again, for she felt very lonely and low-spirited."
+},
+{
+"i": 135,
+"ini": 606.82,
+"fim": 619.64,
+"en": "In a little while, however, she again heard a little pattering of footsteps in the distance, and she looked up eagerly, half hoping that the Mouse had changed his mind, and was coming back to finish his story."
+}
+]
+}

@@ -1,0 +1,991 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_10_carroll_64kb.mp3",
+"duracao": 830.7,
+"assinatura": "b1e0ff726031",
+"frases": [
+{
+"i": 0,
+"ini": 11.66,
+"fim": 13.12,
+"en": "CHAPTER X."
+},
+{
+"i": 1,
+"ini": 13.12,
+"fim": 13.84,
+"en": "The Lobster Quadrille"
+},
+{
+"i": 2,
+"ini": 13.84,
+"fim": 18.0,
+"en": "The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes."
+},
+{
+"i": 3,
+"ini": 18.0,
+"fim": 23.72,
+"en": "He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice."
+},
+{
+"i": 4,
+"ini": 23.72,
+"fim": 31.0,
+"en": "'Same as if he had a bone in his throat,' said the Gryphon: and it set to work shaking him and punching him in the back."
+},
+{
+"i": 5,
+"ini": 31.0,
+"fim": 37.96,
+"en": "At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again: —"
+},
+{
+"i": 6,
+"ini": 37.96,
+"fim": 63.76,
+"en": "'You may not have lived much under the sea — ' ('I haven't,' said Alice) — 'and perhaps you were never even introduced to a lobster — ' (Alice began to say 'I once tasted — ' but checked herself hastily, and said 'No, never') ' — so you can have no idea what a delightful thing a Lobster Quadrille is!'"
+},
+{
+"i": 7,
+"ini": 63.76,
+"fim": 65.82,
+"en": "'No, indeed,' said Alice."
+},
+{
+"i": 8,
+"ini": 65.82,
+"fim": 68.6,
+"en": "'What sort of a dance is it?'"
+},
+{
+"i": 9,
+"ini": 68.6,
+"fim": 73.28,
+"en": "'Why,' said the Gryphon, 'you first form into a line along the sea-shore — '"
+},
+{
+"i": 10,
+"ini": 73.28,
+"fim": 75.44,
+"en": "'Two lines!' cried the Mock Turtle."
+},
+{
+"i": 11,
+"ini": 75.44,
+"fim": 81.54,
+"en": "'Seals, turtles, salmon, and so on; then, when you've cleared all the jelly-fish out of the way — '"
+},
+{
+"i": 12,
+"ini": 81.54,
+"fim": 85.96,
+"en": "'THAT generally takes some time,' interrupted the Gryphon."
+},
+{
+"i": 13,
+"ini": 85.96,
+"fim": 88.36,
+"en": "' — you advance twice — '"
+},
+{
+"i": 14,
+"ini": 88.36,
+"fim": 92.0,
+"en": "'Each with a lobster as a partner!' cried the Gryphon."
+},
+{
+"i": 15,
+"ini": 92.0,
+"fim": 97.34,
+"en": "'Of course,' the Mock Turtle said: 'advance twice, set to partners — '"
+},
+{
+"i": 16,
+"ini": 97.34,
+"fim": 102.44,
+"en": "' — change lobsters, and retire in same order,' continued the Gryphon."
+},
+{
+"i": 17,
+"ini": 102.44,
+"fim": 106.88,
+"en": "'Then, you know,' the Mock Turtle went on, 'you throw the — '"
+},
+{
+"i": 18,
+"ini": 106.88,
+"fim": 110.7,
+"en": "'The lobsters!' shouted the Gryphon, with a bound into the air."
+},
+{
+"i": 19,
+"ini": 110.7,
+"fim": 114.36,
+"en": "' — as far out to sea as you can — '"
+},
+{
+"i": 20,
+"ini": 114.36,
+"fim": 117.68,
+"en": "'Swim after them!' screamed the Gryphon."
+},
+{
+"i": 21,
+"ini": 117.68,
+"fim": 122.86,
+"en": "'Turn a somersault in the sea!' cried the Mock Turtle, capering wildly about."
+},
+{
+"i": 22,
+"ini": 122.86,
+"fim": 127.58,
+"en": "'Change lobsters again!' yelled the Gryphon at the top of its voice."
+},
+{
+"i": 23,
+"ini": 127.58,
+"fim": 144.46,
+"en": "'Back to land again, and that's all the first figure,' said the Mock Turtle, suddenly dropping his voice; and the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice."
+},
+{
+"i": 24,
+"ini": 144.46,
+"fim": 149.52,
+"en": "'It must be a very pretty dance,' said Alice timidly."
+},
+{
+"i": 25,
+"ini": 149.52,
+"fim": 152.9,
+"en": "'Would you like to see a little of it?' said the Mock Turtle."
+},
+{
+"i": 26,
+"ini": 152.9,
+"fim": 155.98,
+"en": "'Very much indeed,' said Alice."
+},
+{
+"i": 27,
+"ini": 155.98,
+"fim": 160.18,
+"en": "'Come, let's try the first figure!' said the Mock Turtle to the Gryphon."
+},
+{
+"i": 28,
+"ini": 160.18,
+"fim": 162.52,
+"en": "'We can do without lobsters, you know."
+},
+{
+"i": 29,
+"ini": 162.52,
+"fim": 164.32,
+"en": "Which shall sing?'"
+},
+{
+"i": 30,
+"ini": 164.32,
+"fim": 166.68,
+"en": "'Oh, YOU sing,' said the Gryphon."
+},
+{
+"i": 31,
+"ini": 166.68,
+"fim": 168.96,
+"en": "'I've forgotten the words.'"
+},
+{
+"i": 32,
+"ini": 168.96,
+"fim": 185.12,
+"en": "So they began solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and waving their forepaws to mark the time, while the Mock Turtle sang this, very slowly and sadly: —"
+},
+{
+"i": 33,
+"ini": 185.12,
+"fim": 189.34,
+"en": "'\"Will you walk a little faster?\" said a whiting to a snail."
+},
+{
+"i": 34,
+"ini": 189.34,
+"fim": 193.46,
+"en": "\"There's a porpoise close behind us, and he's treading on my tail."
+},
+{
+"i": 35,
+"ini": 193.46,
+"fim": 197.8,
+"en": "See how eagerly the lobsters and the turtles all advance!"
+},
+{
+"i": 36,
+"ini": 197.8,
+"fim": 201.9,
+"en": "They are waiting on the shingle — will you come and join the dance?"
+},
+{
+"i": 37,
+"ini": 201.9,
+"fim": 206.64,
+"en": "Will you, won't you, will you, won't you, will you join the dance?"
+},
+{
+"i": 38,
+"ini": 206.64,
+"fim": 211.38,
+"en": "Will you, won't you, will you, won't you, won't you join the dance?"
+},
+{
+"i": 39,
+"ini": 211.38,
+"fim": 219.14,
+"en": "\"You can really have no notion how delightful it will be When they take us up and throw us, with the lobsters, out to sea!\""
+},
+{
+"i": 40,
+"ini": 219.14,
+"fim": 229.06,
+"en": "But the snail replied \"Too far, too far!\" and gave a look askance — Said he thanked the whiting kindly, but he would not join the dance."
+},
+{
+"i": 41,
+"ini": 229.06,
+"fim": 233.66,
+"en": "Would not, could not, would not, could not, would not join the dance."
+},
+{
+"i": 42,
+"ini": 233.66,
+"fim": 238.56,
+"en": "Would not, could not, would not, could not, could not join the dance."
+},
+{
+"i": 43,
+"ini": 238.56,
+"fim": 242.58,
+"en": "'\"What matters it how far we go?\" his scaly friend replied."
+},
+{
+"i": 44,
+"ini": 242.58,
+"fim": 245.92,
+"en": "\"There is another shore, you know, upon the other side."
+},
+{
+"i": 45,
+"ini": 245.92,
+"fim": 253.26,
+"en": "The further off from England the nearer is to France — Then turn not pale, beloved snail, but come and join the dance."
+},
+{
+"i": 46,
+"ini": 253.26,
+"fim": 257.44,
+"en": "Will you, won't you, will you, won't you, will you join the dance?"
+},
+{
+"i": 47,
+"ini": 257.44,
+"fim": 262.66,
+"en": "Will you, won't you, will you, won't you, won't you join the dance?\"'"
+},
+{
+"i": 48,
+"ini": 262.66,
+"fim": 274.78,
+"en": "'Thank you, it's a very interesting dance to watch,' said Alice, feeling very glad that it was over at last: 'and I do so like that curious song about the whiting!'"
+},
+{
+"i": 49,
+"ini": 274.78,
+"fim": 280.44,
+"en": "'Oh, as to the whiting,' said the Mock Turtle, 'they — you've seen them, of course?'"
+},
+{
+"i": 50,
+"ini": 280.44,
+"fim": 287.6,
+"en": "'Yes,' said Alice, 'I've often seen them at dinn — ' she checked herself hastily."
+},
+{
+"i": 51,
+"ini": 287.6,
+"fim": 294.96,
+"en": "'I don't know where Dinn may be,' said the Mock Turtle, 'but if you've seen them so often, of course you know what they're like.'"
+},
+{
+"i": 52,
+"ini": 294.96,
+"fim": 299.02,
+"en": "'I believe so,' Alice replied thoughtfully."
+},
+{
+"i": 53,
+"ini": 299.02,
+"fim": 304.26,
+"en": "'They have their tails in their mouths — and they're all over crumbs.'"
+},
+{
+"i": 54,
+"ini": 304.26,
+"fim": 309.64,
+"en": "'You're wrong about the crumbs,' said the Mock Turtle: 'crumbs would all wash off in the sea."
+},
+{
+"i": 55,
+"ini": 309.64,
+"fim": 322.3,
+"en": "But they HAVE their tails in their mouths; and the reason is — ' here the Mock Turtle yawned and shut his eyes. — 'Tell her about the reason and all that,' he said to the Gryphon."
+},
+{
+"i": 56,
+"ini": 322.3,
+"fim": 327.56,
+"en": "'The reason is,' said the Gryphon, 'that they WOULD go with the lobsters to the dance."
+},
+{
+"i": 57,
+"ini": 327.56,
+"fim": 329.78,
+"en": "So they got thrown out to sea."
+},
+{
+"i": 58,
+"ini": 329.78,
+"fim": 331.96,
+"en": "So they had to fall a long way."
+},
+{
+"i": 59,
+"ini": 331.96,
+"fim": 334.48,
+"en": "So they got their tails fast in their mouths."
+},
+{
+"i": 60,
+"ini": 334.48,
+"fim": 336.12,
+"en": "So they couldn't get them out again."
+},
+{
+"i": 61,
+"ini": 336.12,
+"fim": 337.24,
+"en": "That's all.'"
+},
+{
+"i": 62,
+"ini": 337.24,
+"fim": 341.0,
+"en": "'Thank you,' said Alice, 'it's very interesting."
+},
+{
+"i": 63,
+"ini": 341.0,
+"fim": 344.3,
+"en": "I never knew so much about a whiting before.'"
+},
+{
+"i": 64,
+"ini": 344.3,
+"fim": 347.98,
+"en": "'I can tell you more than that, if you like,' said the Gryphon."
+},
+{
+"i": 65,
+"ini": 347.98,
+"fim": 350.38,
+"en": "'Do you know why it's called a whiting?'"
+},
+{
+"i": 66,
+"ini": 350.38,
+"fim": 352.96,
+"en": "'I never thought about it,' said Alice."
+},
+{
+"i": 67,
+"ini": 352.96,
+"fim": 353.98,
+"en": "'Why?'"
+},
+{
+"i": 68,
+"ini": 353.98,
+"fim": 360.72,
+"en": "'IT DOES THE BOOTS AND SHOES.' the Gryphon replied very solemnly."
+},
+{
+"i": 69,
+"ini": 360.72,
+"fim": 363.48,
+"en": "Alice was thoroughly puzzled."
+},
+{
+"i": 70,
+"ini": 363.48,
+"fim": 368.54,
+"en": "'Does the boots and shoes!' she repeated in a wondering tone."
+},
+{
+"i": 71,
+"ini": 368.54,
+"fim": 372.36,
+"en": "'Why, what are YOUR shoes done with?' said the Gryphon."
+},
+{
+"i": 72,
+"ini": 372.36,
+"fim": 374.98,
+"en": "'I mean, what makes them so shiny?'"
+},
+{
+"i": 73,
+"ini": 374.98,
+"fim": 380.32,
+"en": "Alice looked down at them, and considered a little before she gave her answer."
+},
+{
+"i": 74,
+"ini": 380.32,
+"fim": 383.32,
+"en": "'They're done with blacking, I believe.'"
+},
+{
+"i": 75,
+"ini": 383.32,
+"fim": 390.34,
+"en": "'Boots and shoes under the sea,' the Gryphon went on in a deep voice, 'are done with a whiting."
+},
+{
+"i": 76,
+"ini": 390.34,
+"fim": 392.4,
+"en": "Now you know.'"
+},
+{
+"i": 77,
+"ini": 392.4,
+"fim": 394.94,
+"en": "'And what are they made of?'"
+},
+{
+"i": 78,
+"ini": 394.94,
+"fim": 398.04,
+"en": "Alice asked in a tone of great curiosity."
+},
+{
+"i": 79,
+"ini": 398.04,
+"fim": 405.98,
+"en": "'Soles and eels, of course,' the Gryphon replied rather impatiently: 'any shrimp could have told you that.'"
+},
+{
+"i": 80,
+"ini": 405.98,
+"fim": 417.68,
+"en": "'If I'd been the whiting,' said Alice, whose thoughts were still running on the song, 'I'd have said to the porpoise, \"Keep back, please: we don't want YOU with us!\"'"
+},
+{
+"i": 81,
+"ini": 417.68,
+"fim": 424.86,
+"en": "'They were obliged to have him with them,' the Mock Turtle said: 'no wise fish would go anywhere without a porpoise.'"
+},
+{
+"i": 82,
+"ini": 424.86,
+"fim": 428.98,
+"en": "'Wouldn't it really?' said Alice in a tone of great surprise."
+},
+{
+"i": 83,
+"ini": 428.98,
+"fim": 437.86,
+"en": "'Of course not,' said the Mock Turtle: 'why, if a fish came to ME, and told me he was going a journey, I should say \"With what porpoise?\"'"
+},
+{
+"i": 84,
+"ini": 437.86,
+"fim": 441.64,
+"en": "'Don't you mean \"purpose\"?' said Alice."
+},
+{
+"i": 85,
+"ini": 441.64,
+"fim": 446.6,
+"en": "'I mean what I say,' the Mock Turtle replied in an offended tone."
+},
+{
+"i": 86,
+"ini": 446.6,
+"fim": 452.4,
+"en": "And the Gryphon added 'Come, let's hear some of YOUR adventures.'"
+},
+{
+"i": 87,
+"ini": 452.4,
+"fim": 463.08,
+"en": "'I could tell you my adventures — beginning from this morning,' said Alice a little timidly: 'but it's no use going back to yesterday, because I was a different person then.'"
+},
+{
+"i": 88,
+"ini": 463.08,
+"fim": 466.4,
+"en": "'Explain all that,' said the Mock Turtle."
+},
+{
+"i": 89,
+"ini": 466.4,
+"fim": 467.72,
+"en": "'No, no!"
+},
+{
+"i": 90,
+"ini": 467.72,
+"fim": 474.78,
+"en": "The adventures first,' said the Gryphon in an impatient tone: 'explanations take such a dreadful time.'"
+},
+{
+"i": 91,
+"ini": 474.78,
+"fim": 480.92,
+"en": "So Alice began telling them her adventures from the time when she first saw the White Rabbit."
+},
+{
+"i": 92,
+"ini": 480.92,
+"fim": 493.28,
+"en": "She was a little nervous about it just at first, the two creatures got so close to her, one on each side, and opened their eyes and mouths so VERY wide, but she gained courage as she went on."
+},
+{
+"i": 93,
+"ini": 493.28,
+"fim": 509.16,
+"en": "Her listeners were perfectly quiet till she got to the part about her repeating 'YOU ARE OLD, FATHER WILLIAM,' to the Caterpillar, and the words all coming different, and then the Mock Turtle drew a long breath, and said 'That's very curious.'"
+},
+{
+"i": 94,
+"ini": 509.16,
+"fim": 513.84,
+"en": "'It's all about as curious as it can be,' said the Gryphon."
+},
+{
+"i": 95,
+"ini": 513.84,
+"fim": 518.36,
+"en": "'It all came different!' the Mock Turtle repeated thoughtfully."
+},
+{
+"i": 96,
+"ini": 518.36,
+"fim": 521.52,
+"en": "'I should like to hear her try and repeat something now."
+},
+{
+"i": 97,
+"ini": 521.52,
+"fim": 522.16,
+"en": "Tell her to begin.'"
+},
+{
+"i": 98,
+"ini": 522.16,
+"fim": 528.8,
+"en": "He looked at the Gryphon as if he thought it had some kind of authority over Alice."
+},
+{
+"i": 99,
+"ini": 528.8,
+"fim": 535.34,
+"en": "'Stand up and repeat \"'TIS THE VOICE OF THE SLUGGARD,\"' said the Gryphon."
+},
+{
+"i": 100,
+"ini": 535.34,
+"fim": 544.06,
+"en": "'How the creatures order one about, and make one repeat lessons!' thought Alice; 'I might as well be at school at once.'"
+},
+{
+"i": 101,
+"ini": 544.06,
+"fim": 555.38,
+"en": "However, she got up, and began to repeat it, but her head was so full of the Lobster Quadrille, that she hardly knew what she was saying, and the words came very queer indeed: —"
+},
+{
+"i": 102,
+"ini": 555.38,
+"fim": 559.56,
+"en": "''Tis the voice of the Lobster; I heard him declare,"
+},
+{
+"i": 103,
+"ini": 559.56,
+"fim": 562.44,
+"en": "\"You have baked me too brown, I must sugar my hair.\""
+},
+{
+"i": 104,
+"ini": 562.44,
+"fim": 566.32,
+"en": "As a duck with its eyelids, so he with his nose"
+},
+{
+"i": 105,
+"ini": 566.32,
+"fim": 570.7,
+"en": "Trims his belt and his buttons, and turns out his toes.'"
+},
+{
+"i": 106,
+"ini": 570.7,
+"fim": 573.12,
+"en": "[later editions continued as follows"
+},
+{
+"i": 107,
+"ini": 573.12,
+"fim": 574.48,
+"en": "When the sands are all dry, he is gay as a lark,"
+},
+{
+"i": 108,
+"ini": 574.48,
+"fim": 577.36,
+"en": "And will talk in contemptuous tones of the Shark,"
+},
+{
+"i": 109,
+"ini": 577.36,
+"fim": 580.86,
+"en": "But, when the tide rises and sharks are around,"
+},
+{
+"i": 110,
+"ini": 580.86,
+"fim": 584.38,
+"en": "His voice has a timid and tremulous sound.]"
+},
+{
+"i": 111,
+"ini": 584.38,
+"fim": 589.48,
+"en": "'That's different from what I used to say when I was a child,' said the Gryphon."
+},
+{
+"i": 112,
+"ini": 589.48,
+"fim": 595.9,
+"en": "'Well, I never heard it before,' said the Mock Turtle; 'but it sounds uncommon nonsense.'"
+},
+{
+"i": 113,
+"ini": 595.9,
+"fim": 604.86,
+"en": "Alice said nothing; she had sat down with her face in her hands, wondering if anything would EVER happen in a natural way again."
+},
+{
+"i": 114,
+"ini": 604.86,
+"fim": 608.94,
+"en": "'I should like to have it explained,' said the Mock Turtle."
+},
+{
+"i": 115,
+"ini": 608.94,
+"fim": 611.52,
+"en": "'She can't explain it,' said the Gryphon hastily."
+},
+{
+"i": 116,
+"ini": 611.52,
+"fim": 613.74,
+"en": "'Go on with the next verse.'"
+},
+{
+"i": 117,
+"ini": 613.74,
+"fim": 617.32,
+"en": "'But about his toes?' the Mock Turtle persisted."
+},
+{
+"i": 118,
+"ini": 617.32,
+"fim": 621.0,
+"en": "'How COULD he turn them out with his nose, you know?'"
+},
+{
+"i": 119,
+"ini": 621.0,
+"fim": 623.94,
+"en": "'It's the first position in dancing.'"
+},
+{
+"i": 120,
+"ini": 623.94,
+"fim": 631.88,
+"en": "Alice said; but was dreadfully puzzled by the whole thing, and longed to change the subject."
+},
+{
+"i": 121,
+"ini": 631.88,
+"fim": 638.72,
+"en": "'Go on with the next verse,' the Gryphon repeated impatiently: 'it begins \"I passed by his garden.\"'"
+},
+{
+"i": 122,
+"ini": 638.72,
+"fim": 647.86,
+"en": "Alice did not dare to disobey, though she felt sure it would all come wrong, and she went on in a trembling voice: —"
+},
+{
+"i": 123,
+"ini": 647.86,
+"fim": 655.52,
+"en": "'I passed by his garden, and marked, with one eye, How the Owl and the Panther were sharing a pie — '"
+},
+{
+"i": 124,
+"ini": 655.52,
+"fim": 656.4,
+"en": "[later editions continued as follows"
+},
+{
+"i": 125,
+"ini": 656.4,
+"fim": 659.06,
+"en": "The Panther took pie-crust, and gravy, and meat,"
+},
+{
+"i": 126,
+"ini": 659.06,
+"fim": 662.44,
+"en": "While the Owl had the dish as its share of the treat."
+},
+{
+"i": 127,
+"ini": 662.44,
+"fim": 665.4,
+"en": "When the pie was all finished, the Owl, as a boon,"
+},
+{
+"i": 128,
+"ini": 665.4,
+"fim": 668.1,
+"en": "Was kindly permitted to pocket the spoon:"
+},
+{
+"i": 129,
+"ini": 668.1,
+"fim": 671.28,
+"en": "While the Panther received knife and fork with a growl,"
+},
+{
+"i": 130,
+"ini": 671.28,
+"fim": 674.04,
+"en": "And concluded the banquet — ]"
+},
+{
+"i": 131,
+"ini": 674.04,
+"fim": 681.4,
+"en": "'What IS the use of repeating all that stuff,' the Mock Turtle interrupted, 'if you don't explain it as you go on?"
+},
+{
+"i": 132,
+"ini": 681.4,
+"fim": 684.9,
+"en": "It's by far the most confusing thing I ever heard!'"
+},
+{
+"i": 133,
+"ini": 684.9,
+"fim": 691.74,
+"en": "'Yes, I think you'd better leave off,' said the Gryphon: and Alice was only too glad to do so."
+},
+{
+"i": 134,
+"ini": 691.74,
+"fim": 696.74,
+"en": "'Shall we try another figure of the Lobster Quadrille?' the Gryphon went on."
+},
+{
+"i": 135,
+"ini": 696.74,
+"fim": 699.74,
+"en": "'Or would you like the Mock Turtle to sing you a song?'"
+},
+{
+"i": 136,
+"ini": 699.74,
+"fim": 710.7,
+"en": "'Oh, a song, please, if the Mock Turtle would be so kind,' Alice replied, so eagerly that the Gryphon said, in a rather offended tone, 'Hm!"
+},
+{
+"i": 137,
+"ini": 710.7,
+"fim": 712.58,
+"en": "No accounting for tastes!"
+},
+{
+"i": 138,
+"ini": 712.58,
+"fim": 715.98,
+"en": "Sing her \"Turtle Soup,\" will you, old fellow?'"
+},
+{
+"i": 139,
+"ini": 715.98,
+"fim": 724.46,
+"en": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this: —"
+},
+{
+"i": 140,
+"ini": 724.46,
+"fim": 728.1,
+"en": "'Beautiful Soup, so rich and green,"
+},
+{
+"i": 141,
+"ini": 728.1,
+"fim": 730.18,
+"en": "Waiting in a hot tureen!"
+},
+{
+"i": 142,
+"ini": 730.18,
+"fim": 733.08,
+"en": "Who for such dainties would not stoop?"
+},
+{
+"i": 143,
+"ini": 733.08,
+"fim": 736.22,
+"en": "Soup of the evening, beautiful Soup!"
+},
+{
+"i": 144,
+"ini": 736.22,
+"fim": 739.48,
+"en": "Soup of the evening, beautiful Soup!"
+},
+{
+"i": 145,
+"ini": 739.48,
+"fim": 741.8,
+"en": "Beau — ootiful Soo — oop!"
+},
+{
+"i": 146,
+"ini": 741.8,
+"fim": 743.84,
+"en": "Beau — ootiful Soo — oop!"
+},
+{
+"i": 147,
+"ini": 743.84,
+"fim": 746.68,
+"en": "Soo — oop of the e — e — evening,"
+},
+{
+"i": 148,
+"ini": 746.68,
+"fim": 749.46,
+"en": "Beautiful, beautiful Soup!"
+},
+{
+"i": 149,
+"ini": 749.46,
+"fim": 751.7,
+"en": "'Beautiful Soup!"
+},
+{
+"i": 150,
+"ini": 751.7,
+"fim": 753.4,
+"en": "Who cares for fish,"
+},
+{
+"i": 151,
+"ini": 753.4,
+"fim": 755.52,
+"en": "Game, or any other dish?"
+},
+{
+"i": 152,
+"ini": 755.52,
+"fim": 758.2,
+"en": "Who would not give all else for two"
+},
+{
+"i": 153,
+"ini": 758.2,
+"fim": 760.8,
+"en": "Pennyworth only of beautiful Soup?"
+},
+{
+"i": 154,
+"ini": 760.8,
+"fim": 764.0,
+"en": "Pennyworth only of beautiful Soup?"
+},
+{
+"i": 155,
+"ini": 764.0,
+"fim": 765.64,
+"en": "Beau — ootiful Soo — oop!"
+},
+{
+"i": 156,
+"ini": 765.64,
+"fim": 767.34,
+"en": "Beau — ootiful Soo — oop!"
+},
+{
+"i": 157,
+"ini": 767.34,
+"fim": 769.4,
+"en": "Soo — oop of the e — e — evening,"
+},
+{
+"i": 158,
+"ini": 769.4,
+"fim": 773.58,
+"en": "Beautiful, beauti — FUL SOUP!'"
+},
+{
+"i": 159,
+"ini": 773.58,
+"fim": 784.42,
+"en": "'Chorus again!' cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of 'The trial's beginning!' was heard in the distance."
+},
+{
+"i": 160,
+"ini": 784.42,
+"fim": 792.7,
+"en": "'Come on!' cried the Gryphon, and, taking Alice by the hand, it hurried off, without waiting for the end of the song."
+},
+{
+"i": 161,
+"ini": 792.7,
+"fim": 794.78,
+"en": "'What trial is it?'"
+},
+{
+"i": 162,
+"ini": 794.78,
+"fim": 808.0,
+"en": "Alice panted as she ran; but the Gryphon only answered 'Come on!' and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words: —"
+},
+{
+"i": 163,
+"ini": 808.0,
+"fim": 820.9,
+"en": "'Soo — oop of the e — e — evening, Beautiful, beautiful Soup!'"
+}
+]
+}

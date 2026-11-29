@@ -1,0 +1,3661 @@
+{
+"audio": "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_11_doyle_64kb.mp3",
+"duracao": 3559.9,
+"assinatura": "4b90bef38c09",
+"frases": [
+{
+"i": 0,
+"ini": 19.7,
+"fim": 23.24,
+"en": "THE ADVENTURE OF THE BERYL CORONET"
+},
+{
+"i": 1,
+"ini": 23.24,
+"fim": 32.18,
+"en": "\"Holmes,\" said I as I stood one morning in our bow-window looking down the street, \"here is a madman coming along."
+},
+{
+"i": 2,
+"ini": 32.18,
+"fim": 36.66,
+"en": "It seems rather sad that his relatives should allow him to come out alone.\""
+},
+{
+"i": 3,
+"ini": 36.66,
+"fim": 44.42,
+"en": "My friend rose lazily from his armchair and stood with his hands in the pockets of his dressing-gown, looking over my shoulder."
+},
+{
+"i": 4,
+"ini": 44.42,
+"fim": 53.46,
+"en": "It was a bright, crisp February morning, and the snow of the day before still lay deep upon the ground, shimmering brightly in the wintry sun."
+},
+{
+"i": 5,
+"ini": 53.46,
+"fim": 65.82,
+"en": "Down the centre of Baker Street it had been ploughed into a brown crumbly band by the traffic, but at either side and on the heaped-up edges of the foot-paths it still lay as white as when it fell."
+},
+{
+"i": 6,
+"ini": 65.82,
+"fim": 73.94,
+"en": "The grey pavement had been cleaned and scraped, but was still dangerously slippery, so that there were fewer passengers than usual."
+},
+{
+"i": 7,
+"ini": 73.94,
+"fim": 83.74,
+"en": "Indeed, from the direction of the Metropolitan Station no one was coming save the single gentleman whose eccentric conduct had drawn my attention."
+},
+{
+"i": 8,
+"ini": 83.74,
+"fim": 93.06,
+"en": "He was a man of about fifty, tall, portly, and imposing, with a massive, strongly marked face and a commanding figure."
+},
+{
+"i": 9,
+"ini": 93.06,
+"fim": 103.26,
+"en": "He was dressed in a sombre yet rich style, in black frock-coat, shining hat, neat brown gaiters, and well-cut pearl-grey trousers."
+},
+{
+"i": 10,
+"ini": 103.26,
+"fim": 117.46,
+"en": "Yet his actions were in absurd contrast to the dignity of his dress and features, for he was running hard, with occasional little springs, such as a weary man gives who is little accustomed to set any tax upon his legs."
+},
+{
+"i": 11,
+"ini": 117.46,
+"fim": 126.18,
+"en": "As he ran he jerked his hands up and down, waggled his head, and writhed his face into the most extraordinary contortions."
+},
+{
+"i": 12,
+"ini": 126.18,
+"fim": 129.32,
+"en": "\"What on earth can be the matter with him?\""
+},
+{
+"i": 13,
+"ini": 129.32,
+"fim": 130.4,
+"en": "I asked."
+},
+{
+"i": 14,
+"ini": 130.4,
+"fim": 133.4,
+"en": "\"He is looking up at the numbers of the houses.\""
+},
+{
+"i": 15,
+"ini": 133.4,
+"fim": 138.72,
+"en": "\"I believe that he is coming here,\" said Holmes, rubbing his hands."
+},
+{
+"i": 16,
+"ini": 138.72,
+"fim": 140.1,
+"en": "\"Here?\""
+},
+{
+"i": 17,
+"ini": 140.1,
+"fim": 144.76,
+"en": "\"Yes; I rather think he is coming to consult me professionally."
+},
+{
+"i": 18,
+"ini": 144.76,
+"fim": 147.62,
+"en": "I think that I recognise the symptoms."
+},
+{
+"i": 19,
+"ini": 147.62,
+"fim": 150.12,
+"en": "Ha! did I not tell you?\""
+},
+{
+"i": 20,
+"ini": 150.12,
+"fim": 158.7,
+"en": "As he spoke, the man, puffing and blowing, rushed at our door and pulled at our bell until the whole house resounded with the clanging."
+},
+{
+"i": 21,
+"ini": 158.7,
+"fim": 171.92,
+"en": "A few moments later he was in our room, still puffing, still gesticulating, but with so fixed a look of grief and despair in his eyes that our smiles were turned in an instant to horror and pity."
+},
+{
+"i": 22,
+"ini": 171.92,
+"fim": 181.0,
+"en": "For a while he could not get his words out, but swayed his body and plucked at his hair like one who has been driven to the extreme limits of his reason."
+},
+{
+"i": 23,
+"ini": 181.0,
+"fim": 191.64,
+"en": "Then, suddenly springing to his feet, he beat his head against the wall with such force that we both rushed upon him and tore him away to the centre of the room."
+},
+{
+"i": 24,
+"ini": 191.64,
+"fim": 204.4,
+"en": "Sherlock Holmes pushed him down into the easy-chair and, sitting beside him, patted his hand and chatted with him in the easy, soothing tones which he knew so well how to employ."
+},
+{
+"i": 25,
+"ini": 204.4,
+"fim": 209.14,
+"en": "\"You have come to me to tell your story, have you not?\" said he."
+},
+{
+"i": 26,
+"ini": 209.14,
+"fim": 211.54,
+"en": "\"You are fatigued with your haste."
+},
+{
+"i": 27,
+"ini": 211.54,
+"fim": 220.04,
+"en": "Pray wait until you have recovered yourself, and then I shall be most happy to look into any little problem which you may submit to me.\""
+},
+{
+"i": 28,
+"ini": 220.04,
+"fim": 225.68,
+"en": "The man sat for a minute or more with a heaving chest, fighting against his emotion."
+},
+{
+"i": 29,
+"ini": 225.68,
+"fim": 233.08,
+"en": "Then he passed his handkerchief over his brow, set his lips tight, and turned his face towards us."
+},
+{
+"i": 30,
+"ini": 233.08,
+"fim": 237.46,
+"en": "\"No doubt you think me mad?\" said he."
+},
+{
+"i": 31,
+"ini": 237.46,
+"fim": 242.4,
+"en": "\"I see that you have had some great trouble,\" responded Holmes."
+},
+{
+"i": 32,
+"ini": 242.4,
+"fim": 250.76,
+"en": "\"God knows I have! — a trouble which is enough to unseat my reason, so sudden and so terrible is it."
+},
+{
+"i": 33,
+"ini": 250.76,
+"fim": 257.6,
+"en": "Public disgrace I might have faced, although I am a man whose character has never yet borne a stain."
+},
+{
+"i": 34,
+"ini": 257.6,
+"fim": 268.56,
+"en": "Private affliction also is the lot of every man; but the two coming together, and in so frightful a form, have been enough to shake my very soul."
+},
+{
+"i": 35,
+"ini": 268.56,
+"fim": 271.42,
+"en": "Besides, it is not I alone."
+},
+{
+"i": 36,
+"ini": 271.42,
+"fim": 277.46,
+"en": "The very noblest in the land may suffer unless some way be found out of this horrible affair.\""
+},
+{
+"i": 37,
+"ini": 277.46,
+"fim": 286.82,
+"en": "\"Pray compose yourself, sir,\" said Holmes, \"and let me have a clear account of who you are and what it is that has befallen you.\""
+},
+{
+"i": 38,
+"ini": 286.82,
+"fim": 293.5,
+"en": "\"My name,\" answered our visitor, \"is probably familiar to your ears."
+},
+{
+"i": 39,
+"ini": 293.5,
+"fim": 300.5,
+"en": "I am Alexander Holder, of the banking firm of Holder & Stevenson, of Threadneedle Street.\""
+},
+{
+"i": 40,
+"ini": 300.5,
+"fim": 309.72,
+"en": "The name was indeed well known to us as belonging to the senior partner in the second largest private banking concern in the City of London."
+},
+{
+"i": 41,
+"ini": 309.72,
+"fim": 316.56,
+"en": "What could have happened, then, to bring one of the foremost citizens of London to this most pitiable pass?"
+},
+{
+"i": 42,
+"ini": 316.56,
+"fim": 323.58,
+"en": "We waited, all curiosity, until with another effort he braced himself to tell his story."
+},
+{
+"i": 43,
+"ini": 323.58,
+"fim": 334.46,
+"en": "\"I feel that time is of value,\" said he; \"that is why I hastened here when the police inspector suggested that I should secure your co-operation."
+},
+{
+"i": 44,
+"ini": 334.46,
+"fim": 341.68,
+"en": "I came to Baker Street by the Underground and hurried from there on foot, for the cabs go slowly through this snow."
+},
+{
+"i": 45,
+"ini": 341.68,
+"fim": 350.48,
+"en": "That is why I was so out of breath, for I am a man who takes very little exercise."
+},
+{
+"i": 46,
+"ini": 350.48,
+"fim": 357.06,
+"en": "I feel better now, and I will put the facts before you as shortly and yet as clearly as I can."
+},
+{
+"i": 47,
+"ini": 357.06,
+"fim": 372.92,
+"en": "\"It is, of course, well known to you that in a successful banking business as much depends upon our being able to find remunerative investments for our funds as upon our increasing our connection and the number of our depositors."
+},
+{
+"i": 48,
+"ini": 372.92,
+"fim": 380.54,
+"en": "One of our most lucrative means of laying out money is in the shape of loans, where the security is unimpeachable."
+},
+{
+"i": 49,
+"ini": 380.54,
+"fim": 393.78,
+"en": "We have done a good deal in this direction during the last few years, and there are many noble families to whom we have advanced large sums upon the security of their pictures, libraries, or plate."
+},
+{
+"i": 50,
+"ini": 393.78,
+"fim": 401.24,
+"en": "\"Yesterday morning I was seated in my office at the bank when a card was brought in to me by one of the clerks."
+},
+{
+"i": 51,
+"ini": 401.24,
+"fim": 420.14,
+"en": "I started when I saw the name, for it was that of none other than — well, perhaps even to you I had better say no more than that it was a name which is a household word all over the earth — one of the highest, noblest, most exalted names in England."
+},
+{
+"i": 52,
+"ini": 420.14,
+"fim": 432.64,
+"en": "I was overwhelmed by the honour and attempted, when he entered, to say so, but he plunged at once into business with the air of a man who wishes to hurry quickly through a disagreeable task."
+},
+{
+"i": 53,
+"ini": 432.64,
+"fim": 439.7,
+"en": "\"'Mr. Holder,' said he, 'I have been informed that you are in the habit of advancing money.'"
+},
+{
+"i": 54,
+"ini": 439.7,
+"fim": 443.18,
+"en": "\"'The firm does so when the security is good.'"
+},
+{
+"i": 55,
+"ini": 443.18,
+"fim": 444.48,
+"en": "I answered."
+},
+{
+"i": 56,
+"ini": 444.48,
+"fim": 451.98,
+"en": "\"'It is absolutely essential to me,' said he, 'that I should have 50,000 pounds at once."
+},
+{
+"i": 57,
+"ini": 451.98,
+"fim": 463.7,
+"en": "I could, of course, borrow so trifling a sum ten times over from my friends, but I much prefer to make it a matter of business and to carry out that business myself."
+},
+{
+"i": 58,
+"ini": 463.7,
+"fim": 470.82,
+"en": "In my position you can readily understand that it is unwise to place one's self under obligations.'"
+},
+{
+"i": 59,
+"ini": 470.82,
+"fim": 474.26,
+"en": "\"'For how long, may I ask, do you want this sum?'"
+},
+{
+"i": 60,
+"ini": 474.26,
+"fim": 475.68,
+"en": "I asked."
+},
+{
+"i": 61,
+"ini": 475.68,
+"fim": 486.26,
+"en": "\"'Next Monday I have a large sum due to me, and I shall then most certainly repay what you advance, with whatever interest you think it right to charge."
+},
+{
+"i": 62,
+"ini": 486.26,
+"fim": 491.18,
+"en": "But it is very essential to me that the money should be paid at once.'"
+},
+{
+"i": 63,
+"ini": 491.18,
+"fim": 502.1,
+"en": "\"'I should be happy to advance it without further parley from my own private purse,' said I, 'were it not that the strain would be rather more than it could bear."
+},
+{
+"i": 64,
+"ini": 502.1,
+"fim": 514.74,
+"en": "If, on the other hand, I am to do it in the name of the firm, then in justice to my partner I must insist that, even in your case, every businesslike precaution should be taken.'"
+},
+{
+"i": 65,
+"ini": 514.74,
+"fim": 523.62,
+"en": "\"'I should much prefer to have it so,' said he, raising up a square, black morocco case which he had laid beside his chair."
+},
+{
+"i": 66,
+"ini": 523.62,
+"fim": 527.7,
+"en": "'You have doubtless heard of the Beryl Coronet?'"
+},
+{
+"i": 67,
+"ini": 527.7,
+"fim": 532.62,
+"en": "\"'One of the most precious public possessions of the empire,' said I."
+},
+{
+"i": 68,
+"ini": 532.62,
+"fim": 534.64,
+"en": "\"'Precisely.'"
+},
+{
+"i": 69,
+"ini": 534.64,
+"fim": 544.08,
+"en": "He opened the case, and there, imbedded in soft, flesh-coloured velvet, lay the magnificent piece of jewellery which he had named."
+},
+{
+"i": 70,
+"ini": 544.08,
+"fim": 551.42,
+"en": "'There are thirty-nine enormous beryls,' said he, 'and the price of the gold chasing is incalculable."
+},
+{
+"i": 71,
+"ini": 551.42,
+"fim": 557.0,
+"en": "The lowest estimate would put the worth of the coronet at double the sum which I have asked."
+},
+{
+"i": 72,
+"ini": 557.0,
+"fim": 560.78,
+"en": "I am prepared to leave it with you as my security.'"
+},
+{
+"i": 73,
+"ini": 560.78,
+"fim": 568.62,
+"en": "\"I took the precious case into my hands and looked in some perplexity from it to my illustrious client."
+},
+{
+"i": 74,
+"ini": 568.62,
+"fim": 572.04,
+"en": "\"'You doubt its value?' he asked."
+},
+{
+"i": 75,
+"ini": 572.04,
+"fim": 573.24,
+"en": "\"'Not at all."
+},
+{
+"i": 76,
+"ini": 573.24,
+"fim": 574.98,
+"en": "I only doubt — '"
+},
+{
+"i": 77,
+"ini": 574.98,
+"fim": 577.76,
+"en": "\"'The propriety of my leaving it."
+},
+{
+"i": 78,
+"ini": 577.76,
+"fim": 580.56,
+"en": "You may set your mind at rest about that."
+},
+{
+"i": 79,
+"ini": 580.56,
+"fim": 587.88,
+"en": "I should not dream of doing so were it not absolutely certain that I should be able in four days to reclaim it."
+},
+{
+"i": 80,
+"ini": 587.88,
+"fim": 590.12,
+"en": "It is a pure matter of form."
+},
+{
+"i": 81,
+"ini": 590.12,
+"fim": 592.9,
+"en": "Is the security sufficient?'"
+},
+{
+"i": 82,
+"ini": 592.9,
+"fim": 594.62,
+"en": "\"'Ample.'"
+},
+{
+"i": 83,
+"ini": 594.62,
+"fim": 603.74,
+"en": "\"'You understand, Mr. Holder, that I am giving you a strong proof of the confidence which I have in you, founded upon all that I have heard of you."
+},
+{
+"i": 84,
+"ini": 603.74,
+"fim": 621.14,
+"en": "I rely upon you not only to be discreet and to refrain from all gossip upon the matter but, above all, to preserve this coronet with every possible precaution because I need not say that a great public scandal would be caused if any harm were to befall it."
+},
+{
+"i": 85,
+"ini": 621.14,
+"fim": 631.8,
+"en": "Any injury to it would be almost as serious as its complete loss, for there are no beryls in the world to match these, and it would be impossible to replace them."
+},
+{
+"i": 86,
+"ini": 631.8,
+"fim": 639.22,
+"en": "I leave it with you, however, with every confidence, and I shall call for it in person on Monday morning.'"
+},
+{
+"i": 87,
+"ini": 639.22,
+"fim": 650.14,
+"en": "\"Seeing that my client was anxious to leave, I said no more but, calling for my cashier, I ordered him to pay over fifty 1000 pound notes."
+},
+{
+"i": 88,
+"ini": 650.14,
+"fim": 663.24,
+"en": "When I was alone once more, however, with the precious case lying upon the table in front of me, I could not but think with some misgivings of the immense responsibility which it entailed upon me."
+},
+{
+"i": 89,
+"ini": 663.24,
+"fim": 672.26,
+"en": "There could be no doubt that, as it was a national possession, a horrible scandal would ensue if any misfortune should occur to it."
+},
+{
+"i": 90,
+"ini": 672.26,
+"fim": 676.36,
+"en": "I already regretted having ever consented to take charge of it."
+},
+{
+"i": 91,
+"ini": 676.36,
+"fim": 684.64,
+"en": "However, it was too late to alter the matter now, so I locked it up in my private safe and turned once more to my work."
+},
+{
+"i": 92,
+"ini": 684.64,
+"fim": 691.34,
+"en": "\"When evening came I felt that it would be an imprudence to leave so precious a thing in the office behind me."
+},
+{
+"i": 93,
+"ini": 691.34,
+"fim": 696.5,
+"en": "Bankers' safes had been forced before now, and why should not mine be?"
+},
+{
+"i": 94,
+"ini": 696.5,
+"fim": 701.52,
+"en": "If so, how terrible would be the position in which I should find myself!"
+},
+{
+"i": 95,
+"ini": 701.52,
+"fim": 711.86,
+"en": "I determined, therefore, that for the next few days I would always carry the case backward and forward with me, so that it might never be really out of my reach."
+},
+{
+"i": 96,
+"ini": 711.86,
+"fim": 718.48,
+"en": "With this intention, I called a cab and drove out to my house at Streatham, carrying the jewel with me."
+},
+{
+"i": 97,
+"ini": 718.48,
+"fim": 725.0,
+"en": "I did not breathe freely until I had taken it upstairs and locked it in the bureau of my dressing-room."
+},
+{
+"i": 98,
+"ini": 725.0,
+"fim": 732.24,
+"en": "\"And now a word as to my household, Mr. Holmes, for I wish you to thoroughly understand the situation."
+},
+{
+"i": 99,
+"ini": 732.24,
+"fim": 738.04,
+"en": "My groom and my page sleep out of the house, and may be set aside altogether."
+},
+{
+"i": 100,
+"ini": 738.04,
+"fim": 746.18,
+"en": "I have three maid-servants who have been with me a number of years and whose absolute reliability is quite above suspicion."
+},
+{
+"i": 101,
+"ini": 746.18,
+"fim": 752.9,
+"en": "Another, Lucy Parr, the second waiting-maid, has only been in my service a few months."
+},
+{
+"i": 102,
+"ini": 752.9,
+"fim": 758.32,
+"en": "She came with an excellent character, however, and has always given me satisfaction."
+},
+{
+"i": 103,
+"ini": 758.32,
+"fim": 764.76,
+"en": "She is a very pretty girl and has attracted admirers who have occasionally hung about the place."
+},
+{
+"i": 104,
+"ini": 764.76,
+"fim": 771.82,
+"en": "That is the only drawback which we have found to her, but we believe her to be a thoroughly good girl in every way."
+},
+{
+"i": 105,
+"ini": 771.82,
+"fim": 773.96,
+"en": "\"So much for the servants."
+},
+{
+"i": 106,
+"ini": 773.96,
+"fim": 779.16,
+"en": "My family itself is so small that it will not take me long to describe it."
+},
+{
+"i": 107,
+"ini": 779.16,
+"fim": 782.64,
+"en": "I am a widower and have an only son, Arthur."
+},
+{
+"i": 108,
+"ini": 782.64,
+"fim": 788.14,
+"en": "He has been a disappointment to me, Mr. Holmes — a grievous disappointment."
+},
+{
+"i": 109,
+"ini": 788.14,
+"fim": 791.22,
+"en": "I have no doubt that I am myself to blame."
+},
+{
+"i": 110,
+"ini": 791.22,
+"fim": 793.68,
+"en": "People tell me that I have spoiled him."
+},
+{
+"i": 111,
+"ini": 793.68,
+"fim": 795.76,
+"en": "Very likely I have."
+},
+{
+"i": 112,
+"ini": 795.76,
+"fim": 799.82,
+"en": "When my dear wife died I felt that he was all I had to love."
+},
+{
+"i": 113,
+"ini": 799.82,
+"fim": 804.76,
+"en": "I could not bear to see the smile fade even for a moment from his face."
+},
+{
+"i": 114,
+"ini": 804.76,
+"fim": 806.96,
+"en": "I have never denied him a wish."
+},
+{
+"i": 115,
+"ini": 806.96,
+"fim": 813.56,
+"en": "Perhaps it would have been better for both of us had I been sterner, but I meant it for the best."
+},
+{
+"i": 116,
+"ini": 813.56,
+"fim": 820.84,
+"en": "\"It was naturally my intention that he should succeed me in my business, but he was not of a business turn."
+},
+{
+"i": 117,
+"ini": 820.84,
+"fim": 828.96,
+"en": "He was wild, wayward, and, to speak the truth, I could not trust him in the handling of large sums of money."
+},
+{
+"i": 118,
+"ini": 828.96,
+"fim": 840.68,
+"en": "When he was young he became a member of an aristocratic club, and there, having charming manners, he was soon the intimate of a number of men with long purses and expensive habits."
+},
+{
+"i": 119,
+"ini": 840.68,
+"fim": 854.38,
+"en": "He learned to play heavily at cards and to squander money on the turf, until he had again and again to come to me and implore me to give him an advance upon his allowance, that he might settle his debts of honour."
+},
+{
+"i": 120,
+"ini": 854.38,
+"fim": 866.36,
+"en": "He tried more than once to break away from the dangerous company which he was keeping, but each time the influence of his friend, Sir George Burnwell, was enough to draw him back again."
+},
+{
+"i": 121,
+"ini": 866.36,
+"fim": 881.3,
+"en": "\"And, indeed, I could not wonder that such a man as Sir George Burnwell should gain an influence over him, for he has frequently brought him to my house, and I have found myself that I could hardly resist the fascination of his manner."
+},
+{
+"i": 122,
+"ini": 881.3,
+"fim": 893.72,
+"en": "He is older than Arthur, a man of the world to his finger-tips, one who had been everywhere, seen everything, a brilliant talker, and a man of great personal beauty."
+},
+{
+"i": 123,
+"ini": 893.72,
+"fim": 907.92,
+"en": "Yet when I think of him in cold blood, far away from the glamour of his presence, I am convinced from his cynical speech and the look which I have caught in his eyes that he is one who should be deeply distrusted."
+},
+{
+"i": 124,
+"ini": 907.92,
+"fim": 915.38,
+"en": "So I think, and so, too, thinks my little Mary, who has a woman's quick insight into character."
+},
+{
+"i": 125,
+"ini": 915.38,
+"fim": 918.52,
+"en": "\"And now there is only she to be described."
+},
+{
+"i": 126,
+"ini": 918.52,
+"fim": 928.92,
+"en": "She is my niece; but when my brother died five years ago and left her alone in the world I adopted her, and have looked upon her ever since as my daughter."
+},
+{
+"i": 127,
+"ini": 928.92,
+"fim": 940.16,
+"en": "She is a sunbeam in my house — sweet, loving, beautiful, a wonderful manager and housekeeper, yet as tender and quiet and gentle as a woman could be."
+},
+{
+"i": 128,
+"ini": 940.16,
+"fim": 942.14,
+"en": "She is my right hand."
+},
+{
+"i": 129,
+"ini": 942.14,
+"fim": 945.12,
+"en": "I do not know what I could do without her."
+},
+{
+"i": 130,
+"ini": 945.12,
+"fim": 949.08,
+"en": "In only one matter has she ever gone against my wishes."
+},
+{
+"i": 131,
+"ini": 949.08,
+"fim": 956.64,
+"en": "Twice my boy has asked her to marry him, for he loves her devotedly, but each time she has refused him."
+},
+{
+"i": 132,
+"ini": 956.64,
+"fim": 969.88,
+"en": "I think that if anyone could have drawn him into the right path it would have been she, and that his marriage might have changed his whole life; but now, alas! it is too late — forever too late!"
+},
+{
+"i": 133,
+"ini": 969.88,
+"fim": 977.82,
+"en": "\"Now, Mr. Holmes, you know the people who live under my roof, and I shall continue with my miserable story."
+},
+{
+"i": 134,
+"ini": 977.82,
+"fim": 991.34,
+"en": "\"When we were taking coffee in the drawing-room that night after dinner, I told Arthur and Mary my experience, and of the precious treasure which we had under our roof, suppressing only the name of my client."
+},
+{
+"i": 135,
+"ini": 991.34,
+"fim": 1000.04,
+"en": "Lucy Parr, who had brought in the coffee, had, I am sure, left the room; but I cannot swear that the door was closed."
+},
+{
+"i": 136,
+"ini": 1000.04,
+"fim": 1007.5,
+"en": "Mary and Arthur were much interested and wished to see the famous coronet, but I thought it better not to disturb it."
+},
+{
+"i": 137,
+"ini": 1007.5,
+"fim": 1010.72,
+"en": "\"'Where have you put it?' asked Arthur."
+},
+{
+"i": 138,
+"ini": 1010.72,
+"fim": 1012.94,
+"en": "\"'In my own bureau.'"
+},
+{
+"i": 139,
+"ini": 1012.94,
+"fim": 1018.38,
+"en": "\"'Well, I hope to goodness the house won't be burgled during the night.' said he."
+},
+{
+"i": 140,
+"ini": 1018.38,
+"fim": 1021.26,
+"en": "\"'It is locked up,' I answered."
+},
+{
+"i": 141,
+"ini": 1021.26,
+"fim": 1024.72,
+"en": "\"'Oh, any old key will fit that bureau."
+},
+{
+"i": 142,
+"ini": 1024.72,
+"fim": 1029.42,
+"en": "When I was a youngster I have opened it myself with the key of the box-room cupboard.'"
+},
+{
+"i": 143,
+"ini": 1029.42,
+"fim": 1034.52,
+"en": "\"He often had a wild way of talking, so that I thought little of what he said."
+},
+{
+"i": 144,
+"ini": 1034.52,
+"fim": 1039.72,
+"en": "He followed me to my room, however, that night with a very grave face."
+},
+{
+"i": 145,
+"ini": 1039.72,
+"fim": 1046.98,
+"en": "\"'Look here, dad,' said he with his eyes cast down, 'can you let me have 200 pounds?'"
+},
+{
+"i": 146,
+"ini": 1046.98,
+"fim": 1049.0,
+"en": "\"'No, I cannot!'"
+},
+{
+"i": 147,
+"ini": 1049.0,
+"fim": 1050.64,
+"en": "I answered sharply."
+},
+{
+"i": 148,
+"ini": 1050.64,
+"fim": 1054.34,
+"en": "'I have been far too generous with you in money matters.'"
+},
+{
+"i": 149,
+"ini": 1054.34,
+"fim": 1063.18,
+"en": "\"'You have been very kind,' said he, 'but I must have this money, or else I can never show my face inside the club again.'"
+},
+{
+"i": 150,
+"ini": 1063.18,
+"fim": 1065.4,
+"en": "\"'And a very good thing, too!'"
+},
+{
+"i": 151,
+"ini": 1065.4,
+"fim": 1066.36,
+"en": "I cried."
+},
+{
+"i": 152,
+"ini": 1066.36,
+"fim": 1071.18,
+"en": "\"'Yes, but you would not have me leave it a dishonoured man,' said he."
+},
+{
+"i": 153,
+"ini": 1071.18,
+"fim": 1073.64,
+"en": "'I could not bear the disgrace."
+},
+{
+"i": 154,
+"ini": 1073.64,
+"fim": 1080.5,
+"en": "I must raise the money in some way, and if you will not let me have it, then I must try other means.'"
+},
+{
+"i": 155,
+"ini": 1080.5,
+"fim": 1085.62,
+"en": "\"I was very angry, for this was the third demand during the month."
+},
+{
+"i": 156,
+"ini": 1085.62,
+"fim": 1093.04,
+"en": "'You shall not have a farthing from me,' I cried, on which he bowed and left the room without another word."
+},
+{
+"i": 157,
+"ini": 1093.04,
+"fim": 1099.92,
+"en": "\"When he was gone I unlocked my bureau, made sure that my treasure was safe, and locked it again."
+},
+{
+"i": 158,
+"ini": 1099.92,
+"fim": 1109.52,
+"en": "Then I started to go round the house to see that all was secure — a duty which I usually leave to Mary but which I thought it well to perform myself that night."
+},
+{
+"i": 159,
+"ini": 1109.52,
+"fim": 1117.76,
+"en": "As I came down the stairs I saw Mary herself at the side window of the hall, which she closed and fastened as I approached."
+},
+{
+"i": 160,
+"ini": 1117.76,
+"fim": 1126.68,
+"en": "\"'Tell me, dad,' said she, looking, I thought, a little disturbed, 'did you give Lucy, the maid, leave to go out to-night?'"
+},
+{
+"i": 161,
+"ini": 1126.68,
+"fim": 1128.5,
+"en": "\"'Certainly not.'"
+},
+{
+"i": 162,
+"ini": 1128.5,
+"fim": 1131.28,
+"en": "\"'She came in just now by the back door."
+},
+{
+"i": 163,
+"ini": 1131.28,
+"fim": 1139.0,
+"en": "I have no doubt that she has only been to the side gate to see someone, but I think that it is hardly safe and should be stopped.'"
+},
+{
+"i": 164,
+"ini": 1139.0,
+"fim": 1143.32,
+"en": "\"'You must speak to her in the morning, or I will if you prefer it."
+},
+{
+"i": 165,
+"ini": 1143.32,
+"fim": 1146.16,
+"en": "Are you sure that everything is fastened?'"
+},
+{
+"i": 166,
+"ini": 1146.16,
+"fim": 1148.18,
+"en": "\"'Quite sure, dad.'"
+},
+{
+"i": 167,
+"ini": 1148.18,
+"fim": 1150.16,
+"en": "\"'Then, good-night.'"
+},
+{
+"i": 168,
+"ini": 1150.16,
+"fim": 1155.3,
+"en": "I kissed her and went up to my bedroom again, where I was soon asleep."
+},
+{
+"i": 169,
+"ini": 1155.3,
+"fim": 1165.72,
+"en": "\"I am endeavouring to tell you everything, Mr. Holmes, which may have any bearing upon the case, but I beg that you will question me upon any point which I do not make clear.\""
+},
+{
+"i": 170,
+"ini": 1165.72,
+"fim": 1170.56,
+"en": "\"On the contrary, your statement is singularly lucid.\""
+},
+{
+"i": 171,
+"ini": 1170.56,
+"fim": 1176.7,
+"en": "\"I come to a part of my story now in which I should wish to be particularly so."
+},
+{
+"i": 172,
+"ini": 1176.7,
+"fim": 1185.02,
+"en": "I am not a very heavy sleeper, and the anxiety in my mind tended, no doubt, to make me even less so than usual."
+},
+{
+"i": 173,
+"ini": 1185.02,
+"fim": 1189.98,
+"en": "About two in the morning, then, I was awakened by some sound in the house."
+},
+{
+"i": 174,
+"ini": 1189.98,
+"fim": 1198.04,
+"en": "It had ceased ere I was wide awake, but it had left an impression behind it as though a window had gently closed somewhere."
+},
+{
+"i": 175,
+"ini": 1198.04,
+"fim": 1200.7,
+"en": "I lay listening with all my ears."
+},
+{
+"i": 176,
+"ini": 1200.7,
+"fim": 1206.88,
+"en": "Suddenly, to my horror, there was a distinct sound of footsteps moving softly in the next room."
+},
+{
+"i": 177,
+"ini": 1206.88,
+"fim": 1213.78,
+"en": "I slipped out of bed, all palpitating with fear, and peeped round the corner of my dressing-room door."
+},
+{
+"i": 178,
+"ini": 1213.78,
+"fim": 1214.88,
+"en": "\"'Arthur!'"
+},
+{
+"i": 179,
+"ini": 1214.88,
+"fim": 1218.12,
+"en": "I screamed, 'you villain! you thief!"
+},
+{
+"i": 180,
+"ini": 1218.12,
+"fim": 1220.9,
+"en": "How dare you touch that coronet?'"
+},
+{
+"i": 181,
+"ini": 1220.9,
+"fim": 1232.34,
+"en": "\"The gas was half up, as I had left it, and my unhappy boy, dressed only in his shirt and trousers, was standing beside the light, holding the coronet in his hands."
+},
+{
+"i": 182,
+"ini": 1232.34,
+"fim": 1236.62,
+"en": "He appeared to be wrenching at it, or bending it with all his strength."
+},
+{
+"i": 183,
+"ini": 1236.62,
+"fim": 1240.94,
+"en": "At my cry he dropped it from his grasp and turned as pale as death."
+},
+{
+"i": 184,
+"ini": 1240.94,
+"fim": 1243.48,
+"en": "I snatched it up and examined it."
+},
+{
+"i": 185,
+"ini": 1243.48,
+"fim": 1247.6,
+"en": "One of the gold corners, with three of the beryls in it, was missing."
+},
+{
+"i": 186,
+"ini": 1247.6,
+"fim": 1249.26,
+"en": "\"'You blackguard!'"
+},
+{
+"i": 187,
+"ini": 1249.26,
+"fim": 1252.26,
+"en": "I shouted, beside myself with rage."
+},
+{
+"i": 188,
+"ini": 1252.26,
+"fim": 1253.98,
+"en": "'You have destroyed it!"
+},
+{
+"i": 189,
+"ini": 1253.98,
+"fim": 1256.3,
+"en": "You have dishonoured me forever!"
+},
+{
+"i": 190,
+"ini": 1256.3,
+"fim": 1258.82,
+"en": "Where are the jewels which you have stolen?'"
+},
+{
+"i": 191,
+"ini": 1258.82,
+"fim": 1261.38,
+"en": "\"'Stolen!' he cried."
+},
+{
+"i": 192,
+"ini": 1261.38,
+"fim": 1262.76,
+"en": "\"'Yes, thief!'"
+},
+{
+"i": 193,
+"ini": 1262.76,
+"fim": 1265.6,
+"en": "I roared, shaking him by the shoulder."
+},
+{
+"i": 194,
+"ini": 1265.6,
+"fim": 1267.34,
+"en": "\"'There are none missing."
+},
+{
+"i": 195,
+"ini": 1267.34,
+"fim": 1270.24,
+"en": "There cannot be any missing,' said he."
+},
+{
+"i": 196,
+"ini": 1270.24,
+"fim": 1272.38,
+"en": "\"'There are three missing."
+},
+{
+"i": 197,
+"ini": 1272.38,
+"fim": 1274.08,
+"en": "And you know where they are."
+},
+{
+"i": 198,
+"ini": 1274.08,
+"fim": 1276.92,
+"en": "Must I call you a liar as well as a thief?"
+},
+{
+"i": 199,
+"ini": 1276.92,
+"fim": 1280.46,
+"en": "Did I not see you trying to tear off another piece?'"
+},
+{
+"i": 200,
+"ini": 1280.46,
+"fim": 1285.82,
+"en": "\"'You have called me names enough,' said he, 'I will not stand it any longer."
+},
+{
+"i": 201,
+"ini": 1285.82,
+"fim": 1290.96,
+"en": "I shall not say another word about this business, since you have chosen to insult me."
+},
+{
+"i": 202,
+"ini": 1290.96,
+"fim": 1295.3,
+"en": "I will leave your house in the morning and make my own way in the world.'"
+},
+{
+"i": 203,
+"ini": 1295.3,
+"fim": 1298.4,
+"en": "\"'You shall leave it in the hands of the police!'"
+},
+{
+"i": 204,
+"ini": 1298.4,
+"fim": 1301.36,
+"en": "I cried half-mad with grief and rage."
+},
+{
+"i": 205,
+"ini": 1301.36,
+"fim": 1304.48,
+"en": "'I shall have this matter probed to the bottom.'"
+},
+{
+"i": 206,
+"ini": 1304.48,
+"fim": 1311.62,
+"en": "\"'You shall learn nothing from me,' said he with a passion such as I should not have thought was in his nature."
+},
+{
+"i": 207,
+"ini": 1311.62,
+"fim": 1316.48,
+"en": "'If you choose to call the police, let the police find what they can.'"
+},
+{
+"i": 208,
+"ini": 1316.48,
+"fim": 1322.12,
+"en": "\"By this time the whole house was astir, for I had raised my voice in my anger."
+},
+{
+"i": 209,
+"ini": 1322.12,
+"fim": 1333.82,
+"en": "Mary was the first to rush into my room, and, at the sight of the coronet and of Arthur's face, she read the whole story and, with a scream, fell down senseless on the ground."
+},
+{
+"i": 210,
+"ini": 1333.82,
+"fim": 1339.86,
+"en": "I sent the house-maid for the police and put the investigation into their hands at once."
+},
+{
+"i": 211,
+"ini": 1339.86,
+"fim": 1350.34,
+"en": "When the inspector and a constable entered the house, Arthur, who had stood sullenly with his arms folded, asked me whether it was my intention to charge him with theft."
+},
+{
+"i": 212,
+"ini": 1350.34,
+"fim": 1358.64,
+"en": "I answered that it had ceased to be a private matter, but had become a public one, since the ruined coronet was national property."
+},
+{
+"i": 213,
+"ini": 1358.64,
+"fim": 1362.56,
+"en": "I was determined that the law should have its way in everything."
+},
+{
+"i": 214,
+"ini": 1362.56,
+"fim": 1367.48,
+"en": "\"'At least,' said he, 'you will not have me arrested at once."
+},
+{
+"i": 215,
+"ini": 1367.48,
+"fim": 1372.74,
+"en": "It would be to your advantage as well as mine if I might leave the house for five minutes.'"
+},
+{
+"i": 216,
+"ini": 1372.74,
+"fim": 1379.32,
+"en": "\"'That you may get away, or perhaps that you may conceal what you have stolen,' said I."
+},
+{
+"i": 217,
+"ini": 1379.32,
+"fim": 1395.18,
+"en": "And then, realising the dreadful position in which I was placed, I implored him to remember that not only my honour but that of one who was far greater than I was at stake; and that he threatened to raise a scandal which would convulse the nation."
+},
+{
+"i": 218,
+"ini": 1395.18,
+"fim": 1400.9,
+"en": "He might avert it all if he would but tell me what he had done with the three missing stones."
+},
+{
+"i": 219,
+"ini": 1400.9,
+"fim": 1409.54,
+"en": "\"'You may as well face the matter,' said I; 'you have been caught in the act, and no confession could make your guilt more heinous."
+},
+{
+"i": 220,
+"ini": 1409.54,
+"fim": 1418.34,
+"en": "If you but make such reparation as is in your power, by telling us where the beryls are, all shall be forgiven and forgotten.'"
+},
+{
+"i": 221,
+"ini": 1418.34,
+"fim": 1425.06,
+"en": "\"'Keep your forgiveness for those who ask for it,' he answered, turning away from me with a sneer."
+},
+{
+"i": 222,
+"ini": 1425.06,
+"fim": 1429.62,
+"en": "I saw that he was too hardened for any words of mine to influence him."
+},
+{
+"i": 223,
+"ini": 1429.62,
+"fim": 1431.96,
+"en": "There was but one way for it."
+},
+{
+"i": 224,
+"ini": 1431.96,
+"fim": 1435.46,
+"en": "I called in the inspector and gave him into custody."
+},
+{
+"i": 225,
+"ini": 1435.46,
+"fim": 1452.16,
+"en": "A search was made at once not only of his person but of his room and of every portion of the house where he could possibly have concealed the gems; but no trace of them could be found, nor would the wretched boy open his mouth for all our persuasions and our threats."
+},
+{
+"i": 226,
+"ini": 1452.16,
+"fim": 1463.66,
+"en": "This morning he was removed to a cell, and I, after going through all the police formalities, have hurried round to you to implore you to use your skill in unravelling the matter."
+},
+{
+"i": 227,
+"ini": 1463.66,
+"fim": 1468.64,
+"en": "The police have openly confessed that they can at present make nothing of it."
+},
+{
+"i": 228,
+"ini": 1468.64,
+"fim": 1471.96,
+"en": "You may go to any expense which you think necessary."
+},
+{
+"i": 229,
+"ini": 1471.96,
+"fim": 1475.5,
+"en": "I have already offered a reward of 1000 pounds."
+},
+{
+"i": 230,
+"ini": 1475.5,
+"fim": 1478.22,
+"en": "My God, what shall I do!"
+},
+{
+"i": 231,
+"ini": 1478.22,
+"fim": 1482.38,
+"en": "I have lost my honour, my gems, and my son in one night."
+},
+{
+"i": 232,
+"ini": 1482.38,
+"fim": 1484.7,
+"en": "Oh, what shall I do!\""
+},
+{
+"i": 233,
+"ini": 1484.7,
+"fim": 1494.7,
+"en": "He put a hand on either side of his head and rocked himself to and fro, droning to himself like a child whose grief has got beyond words."
+},
+{
+"i": 234,
+"ini": 1494.7,
+"fim": 1502.54,
+"en": "Sherlock Holmes sat silent for some few minutes, with his brows knitted and his eyes fixed upon the fire."
+},
+{
+"i": 235,
+"ini": 1502.54,
+"fim": 1506.58,
+"en": "\"Do you receive much company?\" he asked."
+},
+{
+"i": 236,
+"ini": 1506.58,
+"fim": 1511.74,
+"en": "\"None save my partner with his family and an occasional friend of Arthur's."
+},
+{
+"i": 237,
+"ini": 1511.74,
+"fim": 1515.28,
+"en": "Sir George Burnwell has been several times lately."
+},
+{
+"i": 238,
+"ini": 1515.28,
+"fim": 1517.5,
+"en": "No one else, I think.\""
+},
+{
+"i": 239,
+"ini": 1517.5,
+"fim": 1520.64,
+"en": "\"Do you go out much in society?\""
+},
+{
+"i": 240,
+"ini": 1520.64,
+"fim": 1522.36,
+"en": "\"Arthur does."
+},
+{
+"i": 241,
+"ini": 1522.36,
+"fim": 1524.3,
+"en": "Mary and I stay at home."
+},
+{
+"i": 242,
+"ini": 1524.3,
+"fim": 1526.7,
+"en": "We neither of us care for it.\""
+},
+{
+"i": 243,
+"ini": 1526.7,
+"fim": 1529.92,
+"en": "\"That is unusual in a young girl.\""
+},
+{
+"i": 244,
+"ini": 1529.92,
+"fim": 1532.42,
+"en": "\"She is of a quiet nature."
+},
+{
+"i": 245,
+"ini": 1532.42,
+"fim": 1534.72,
+"en": "Besides, she is not so very young."
+},
+{
+"i": 246,
+"ini": 1534.72,
+"fim": 1536.8,
+"en": "She is four-and-twenty.\""
+},
+{
+"i": 247,
+"ini": 1536.8,
+"fim": 1542.16,
+"en": "\"This matter, from what you say, seems to have been a shock to her also.\""
+},
+{
+"i": 248,
+"ini": 1542.16,
+"fim": 1543.6,
+"en": "\"Terrible!"
+},
+{
+"i": 249,
+"ini": 1543.6,
+"fim": 1546.26,
+"en": "She is even more affected than I.\""
+},
+{
+"i": 250,
+"ini": 1546.26,
+"fim": 1550.4,
+"en": "\"You have neither of you any doubt as to your son's guilt?\""
+},
+{
+"i": 251,
+"ini": 1550.4,
+"fim": 1556.4,
+"en": "\"How can we have when I saw him with my own eyes with the coronet in his hands.\""
+},
+{
+"i": 252,
+"ini": 1556.4,
+"fim": 1559.98,
+"en": "\"I hardly consider that a conclusive proof."
+},
+{
+"i": 253,
+"ini": 1559.98,
+"fim": 1563.3,
+"en": "Was the remainder of the coronet at all injured?\""
+},
+{
+"i": 254,
+"ini": 1563.3,
+"fim": 1565.96,
+"en": "\"Yes, it was twisted.\""
+},
+{
+"i": 255,
+"ini": 1565.96,
+"fim": 1570.42,
+"en": "\"Do you not think, then, that he might have been trying to straighten it?\""
+},
+{
+"i": 256,
+"ini": 1570.42,
+"fim": 1572.18,
+"en": "\"God bless you!"
+},
+{
+"i": 257,
+"ini": 1572.18,
+"fim": 1575.2,
+"en": "You are doing what you can for him and for me."
+},
+{
+"i": 258,
+"ini": 1575.2,
+"fim": 1577.52,
+"en": "But it is too heavy a task."
+},
+{
+"i": 259,
+"ini": 1577.52,
+"fim": 1579.8,
+"en": "What was he doing there at all?"
+},
+{
+"i": 260,
+"ini": 1579.8,
+"fim": 1583.7,
+"en": "If his purpose were innocent, why did he not say so?\""
+},
+{
+"i": 261,
+"ini": 1583.7,
+"fim": 1585.26,
+"en": "\"Precisely."
+},
+{
+"i": 262,
+"ini": 1585.26,
+"fim": 1589.4,
+"en": "And if it were guilty, why did he not invent a lie?"
+},
+{
+"i": 263,
+"ini": 1589.4,
+"fim": 1592.86,
+"en": "His silence appears to me to cut both ways."
+},
+{
+"i": 264,
+"ini": 1592.86,
+"fim": 1596.32,
+"en": "There are several singular points about the case."
+},
+{
+"i": 265,
+"ini": 1596.32,
+"fim": 1600.66,
+"en": "What did the police think of the noise which awoke you from your sleep?\""
+},
+{
+"i": 266,
+"ini": 1600.66,
+"fim": 1605.8,
+"en": "\"They considered that it might be caused by Arthur's closing his bedroom door.\""
+},
+{
+"i": 267,
+"ini": 1605.8,
+"fim": 1607.76,
+"en": "\"A likely story!"
+},
+{
+"i": 268,
+"ini": 1607.76,
+"fim": 1612.86,
+"en": "As if a man bent on felony would slam his door so as to wake a household."
+},
+{
+"i": 269,
+"ini": 1612.86,
+"fim": 1616.82,
+"en": "What did they say, then, of the disappearance of these gems?\""
+},
+{
+"i": 270,
+"ini": 1616.82,
+"fim": 1622.16,
+"en": "\"They are still sounding the planking and probing the furniture in the hope of finding them.\""
+},
+{
+"i": 271,
+"ini": 1622.16,
+"fim": 1625.86,
+"en": "\"Have they thought of looking outside the house?\""
+},
+{
+"i": 272,
+"ini": 1625.86,
+"fim": 1629.32,
+"en": "\"Yes, they have shown extraordinary energy."
+},
+{
+"i": 273,
+"ini": 1629.32,
+"fim": 1632.86,
+"en": "The whole garden has already been minutely examined.\""
+},
+{
+"i": 274,
+"ini": 1632.86,
+"fim": 1645.12,
+"en": "\"Now, my dear sir,\" said Holmes, \"is it not obvious to you now that this matter really strikes very much deeper than either you or the police were at first inclined to think?"
+},
+{
+"i": 275,
+"ini": 1645.12,
+"fim": 1651.7,
+"en": "It appeared to you to be a simple case; to me it seems exceedingly complex."
+},
+{
+"i": 276,
+"ini": 1651.7,
+"fim": 1654.36,
+"en": "Consider what is involved by your theory."
+},
+{
+"i": 277,
+"ini": 1654.36,
+"fim": 1682.52,
+"en": "You suppose that your son came down from his bed, went, at great risk, to your dressing-room, opened your bureau, took out your coronet, broke off by main force a small portion of it, went off to some other place, concealed three gems out of the thirty-nine, with such skill that nobody can find them, and then returned with the other thirty-six into the room in which he exposed himself to the greatest danger of being discovered."
+},
+{
+"i": 278,
+"ini": 1682.52,
+"fim": 1686.38,
+"en": "I ask you now, is such a theory tenable?\""
+},
+{
+"i": 279,
+"ini": 1686.38,
+"fim": 1691.94,
+"en": "\"But what other is there?\" cried the banker with a gesture of despair."
+},
+{
+"i": 280,
+"ini": 1691.94,
+"fim": 1696.3,
+"en": "\"If his motives were innocent, why does he not explain them?\""
+},
+{
+"i": 281,
+"ini": 1696.3,
+"fim": 1710.82,
+"en": "\"It is our task to find that out,\" replied Holmes; \"so now, if you please, Mr. Holder, we will set off for Streatham together, and devote an hour to glancing a little more closely into details.\""
+},
+{
+"i": 282,
+"ini": 1710.82,
+"fim": 1722.88,
+"en": "My friend insisted upon my accompanying them in their expedition, which I was eager enough to do, for my curiosity and sympathy were deeply stirred by the story to which we had listened."
+},
+{
+"i": 283,
+"ini": 1722.88,
+"fim": 1740.68,
+"en": "I confess that the guilt of the banker's son appeared to me to be as obvious as it did to his unhappy father, but still I had such faith in Holmes' judgment that I felt that there must be some grounds for hope as long as he was dissatisfied with the accepted explanation."
+},
+{
+"i": 284,
+"ini": 1740.68,
+"fim": 1750.86,
+"en": "He hardly spoke a word the whole way out to the southern suburb, but sat with his chin upon his breast and his hat drawn over his eyes, sunk in the deepest thought."
+},
+{
+"i": 285,
+"ini": 1750.86,
+"fim": 1761.7,
+"en": "Our client appeared to have taken fresh heart at the little glimpse of hope which had been presented to him, and he even broke into a desultory chat with me over his business affairs."
+},
+{
+"i": 286,
+"ini": 1761.7,
+"fim": 1769.7,
+"en": "A short railway journey and a shorter walk brought us to Fairbank, the modest residence of the great financier."
+},
+{
+"i": 287,
+"ini": 1769.7,
+"fim": 1776.24,
+"en": "Fairbank was a good-sized square house of white stone, standing back a little from the road."
+},
+{
+"i": 288,
+"ini": 1776.24,
+"fim": 1784.82,
+"en": "A double carriage-sweep, with a snow-clad lawn, stretched down in front to two large iron gates which closed the entrance."
+},
+{
+"i": 289,
+"ini": 1784.82,
+"fim": 1796.82,
+"en": "On the right side was a small wooden thicket, which led into a narrow path between two neat hedges stretching from the road to the kitchen door, and forming the tradesmen's entrance."
+},
+{
+"i": 290,
+"ini": 1796.82,
+"fim": 1806.66,
+"en": "On the left ran a lane which led to the stables, and was not itself within the grounds at all, being a public, though little used, thoroughfare."
+},
+{
+"i": 291,
+"ini": 1806.66,
+"fim": 1818.3,
+"en": "Holmes left us standing at the door and walked slowly all round the house, across the front, down the tradesmen's path, and so round by the garden behind into the stable lane."
+},
+{
+"i": 292,
+"ini": 1818.3,
+"fim": 1825.46,
+"en": "So long was he that Mr. Holder and I went into the dining-room and waited by the fire until he should return."
+},
+{
+"i": 293,
+"ini": 1825.46,
+"fim": 1830.58,
+"en": "We were sitting there in silence when the door opened and a young lady came in."
+},
+{
+"i": 294,
+"ini": 1830.58,
+"fim": 1840.16,
+"en": "She was rather above the middle height, slim, with dark hair and eyes, which seemed the darker against the absolute pallor of her skin."
+},
+{
+"i": 295,
+"ini": 1840.16,
+"fim": 1845.42,
+"en": "I do not think that I have ever seen such deadly paleness in a woman's face."
+},
+{
+"i": 296,
+"ini": 1845.42,
+"fim": 1849.86,
+"en": "Her lips, too, were bloodless, but her eyes were flushed with crying."
+},
+{
+"i": 297,
+"ini": 1849.86,
+"fim": 1865.92,
+"en": "As she swept silently into the room she impressed me with a greater sense of grief than the banker had done in the morning, and it was the more striking in her as she was evidently a woman of strong character, with immense capacity for self-restraint."
+},
+{
+"i": 298,
+"ini": 1865.92,
+"fim": 1874.02,
+"en": "Disregarding my presence, she went straight to her uncle and passed her hand over his head with a sweet womanly caress."
+},
+{
+"i": 299,
+"ini": 1874.02,
+"fim": 1880.14,
+"en": "\"You have given orders that Arthur should be liberated, have you not, dad?\" she asked."
+},
+{
+"i": 300,
+"ini": 1880.14,
+"fim": 1884.74,
+"en": "\"No, no, my girl, the matter must be probed to the bottom.\""
+},
+{
+"i": 301,
+"ini": 1884.74,
+"fim": 1888.08,
+"en": "\"But I am so sure that he is innocent."
+},
+{
+"i": 302,
+"ini": 1888.08,
+"fim": 1890.8,
+"en": "You know what woman's instincts are."
+},
+{
+"i": 303,
+"ini": 1890.8,
+"fim": 1896.16,
+"en": "I know that he has done no harm and that you will be sorry for having acted so harshly.\""
+},
+{
+"i": 304,
+"ini": 1896.16,
+"fim": 1899.84,
+"en": "\"Why is he silent, then, if he is innocent?\""
+},
+{
+"i": 305,
+"ini": 1899.84,
+"fim": 1901.42,
+"en": "\"Who knows?"
+},
+{
+"i": 306,
+"ini": 1901.42,
+"fim": 1905.34,
+"en": "Perhaps because he was so angry that you should suspect him.\""
+},
+{
+"i": 307,
+"ini": 1905.34,
+"fim": 1911.64,
+"en": "\"How could I help suspecting him, when I actually saw him with the coronet in his hand?\""
+},
+{
+"i": 308,
+"ini": 1911.64,
+"fim": 1915.16,
+"en": "\"Oh, but he had only picked it up to look at it."
+},
+{
+"i": 309,
+"ini": 1915.16,
+"fim": 1919.7,
+"en": "Oh, do, do take my word for it that he is innocent."
+},
+{
+"i": 310,
+"ini": 1919.7,
+"fim": 1922.46,
+"en": "Let the matter drop and say no more."
+},
+{
+"i": 311,
+"ini": 1922.46,
+"fim": 1926.46,
+"en": "It is so dreadful to think of our dear Arthur in prison!\""
+},
+{
+"i": 312,
+"ini": 1926.46,
+"fim": 1932.0,
+"en": "\"I shall never let it drop until the gems are found — never, Mary!"
+},
+{
+"i": 313,
+"ini": 1932.0,
+"fim": 1937.54,
+"en": "Your affection for Arthur blinds you as to the awful consequences to me."
+},
+{
+"i": 314,
+"ini": 1937.54,
+"fim": 1944.8,
+"en": "Far from hushing the thing up, I have brought a gentleman down from London to inquire more deeply into it.\""
+},
+{
+"i": 315,
+"ini": 1944.8,
+"fim": 1949.28,
+"en": "\"This gentleman?\" she asked, facing round to me."
+},
+{
+"i": 316,
+"ini": 1949.28,
+"fim": 1951.24,
+"en": "\"No, his friend."
+},
+{
+"i": 317,
+"ini": 1951.24,
+"fim": 1953.42,
+"en": "He wished us to leave him alone."
+},
+{
+"i": 318,
+"ini": 1953.42,
+"fim": 1956.04,
+"en": "He is round in the stable lane now.\""
+},
+{
+"i": 319,
+"ini": 1956.04,
+"fim": 1957.96,
+"en": "\"The stable lane?\""
+},
+{
+"i": 320,
+"ini": 1957.96,
+"fim": 1960.2,
+"en": "She raised her dark eyebrows."
+},
+{
+"i": 321,
+"ini": 1960.2,
+"fim": 1962.62,
+"en": "\"What can he hope to find there?"
+},
+{
+"i": 322,
+"ini": 1962.62,
+"fim": 1966.1,
+"en": "Ah! this, I suppose, is he."
+},
+{
+"i": 323,
+"ini": 1966.1,
+"fim": 1975.44,
+"en": "I trust, sir, that you will succeed in proving, what I feel sure is the truth, that my cousin Arthur is innocent of this crime.\""
+},
+{
+"i": 324,
+"ini": 1975.44,
+"fim": 1985.9,
+"en": "\"I fully share your opinion, and I trust, with you, that we may prove it,\" returned Holmes, going back to the mat to knock the snow from his shoes."
+},
+{
+"i": 325,
+"ini": 1985.9,
+"fim": 1989.74,
+"en": "\"I believe I have the honour of addressing Miss Mary Holder."
+},
+{
+"i": 326,
+"ini": 1989.74,
+"fim": 1992.74,
+"en": "Might I ask you a question or two?\""
+},
+{
+"i": 327,
+"ini": 1992.74,
+"fim": 1997.42,
+"en": "\"Pray do, sir, if it may help to clear this horrible affair up.\""
+},
+{
+"i": 328,
+"ini": 1997.42,
+"fim": 2000.58,
+"en": "\"You heard nothing yourself last night?\""
+},
+{
+"i": 329,
+"ini": 2000.58,
+"fim": 2004.48,
+"en": "\"Nothing, until my uncle here began to speak loudly."
+},
+{
+"i": 330,
+"ini": 2004.48,
+"fim": 2007.02,
+"en": "I heard that, and I came down.\""
+},
+{
+"i": 331,
+"ini": 2007.02,
+"fim": 2010.52,
+"en": "\"You shut up the windows and doors the night before."
+},
+{
+"i": 332,
+"ini": 2010.52,
+"fim": 2013.14,
+"en": "Did you fasten all the windows?\""
+},
+{
+"i": 333,
+"ini": 2013.14,
+"fim": 2014.52,
+"en": "\"Yes.\""
+},
+{
+"i": 334,
+"ini": 2014.52,
+"fim": 2017.08,
+"en": "\"Were they all fastened this morning?\""
+},
+{
+"i": 335,
+"ini": 2017.08,
+"fim": 2018.72,
+"en": "\"Yes.\""
+},
+{
+"i": 336,
+"ini": 2018.72,
+"fim": 2021.56,
+"en": "\"You have a maid who has a sweetheart?"
+},
+{
+"i": 337,
+"ini": 2021.56,
+"fim": 2026.42,
+"en": "I think that you remarked to your uncle last night that she had been out to see him?\""
+},
+{
+"i": 338,
+"ini": 2026.42,
+"fim": 2033.68,
+"en": "\"Yes, and she was the girl who waited in the drawing-room, and who may have heard uncle's remarks about the coronet.\""
+},
+{
+"i": 339,
+"ini": 2033.68,
+"fim": 2035.32,
+"en": "\"I see."
+},
+{
+"i": 340,
+"ini": 2035.32,
+"fim": 2042.2,
+"en": "You infer that she may have gone out to tell her sweetheart, and that the two may have planned the robbery.\""
+},
+{
+"i": 341,
+"ini": 2042.2,
+"fim": 2052.92,
+"en": "\"But what is the good of all these vague theories,\" cried the banker impatiently, \"when I have told you that I saw Arthur with the coronet in his hands?\""
+},
+{
+"i": 342,
+"ini": 2052.92,
+"fim": 2055.08,
+"en": "\"Wait a little, Mr. Holder."
+},
+{
+"i": 343,
+"ini": 2055.08,
+"fim": 2057.06,
+"en": "We must come back to that."
+},
+{
+"i": 344,
+"ini": 2057.06,
+"fim": 2059.18,
+"en": "About this girl, Miss Holder."
+},
+{
+"i": 345,
+"ini": 2059.18,
+"fim": 2062.64,
+"en": "You saw her return by the kitchen door, I presume?\""
+},
+{
+"i": 346,
+"ini": 2062.64,
+"fim": 2069.0,
+"en": "\"Yes; when I went to see if the door was fastened for the night I met her slipping in."
+},
+{
+"i": 347,
+"ini": 2069.0,
+"fim": 2071.76,
+"en": "I saw the man, too, in the gloom.\""
+},
+{
+"i": 348,
+"ini": 2071.76,
+"fim": 2073.54,
+"en": "\"Do you know him?\""
+},
+{
+"i": 349,
+"ini": 2073.54,
+"fim": 2078.24,
+"en": "\"Oh, yes! he is the green-grocer who brings our vegetables round."
+},
+{
+"i": 350,
+"ini": 2078.24,
+"fim": 2080.78,
+"en": "His name is Francis Prosper.\""
+},
+{
+"i": 351,
+"ini": 2080.78,
+"fim": 2090.36,
+"en": "\"He stood,\" said Holmes, \"to the left of the door — that is to say, farther up the path than is necessary to reach the door?\""
+},
+{
+"i": 352,
+"ini": 2090.36,
+"fim": 2092.26,
+"en": "\"Yes, he did.\""
+},
+{
+"i": 353,
+"ini": 2092.26,
+"fim": 2095.6,
+"en": "\"And he is a man with a wooden leg?\""
+},
+{
+"i": 354,
+"ini": 2095.6,
+"fim": 2100.74,
+"en": "Something like fear sprang up in the young lady's expressive black eyes."
+},
+{
+"i": 355,
+"ini": 2100.74,
+"fim": 2105.2,
+"en": "\"Why, you are like a magician,\" said she."
+},
+{
+"i": 356,
+"ini": 2105.2,
+"fim": 2107.26,
+"en": "\"How do you know that?\""
+},
+{
+"i": 357,
+"ini": 2107.26,
+"fim": 2113.0,
+"en": "She smiled, but there was no answering smile in Holmes' thin, eager face."
+},
+{
+"i": 358,
+"ini": 2113.0,
+"fim": 2117.76,
+"en": "\"I should be very glad now to go upstairs,\" said he."
+},
+{
+"i": 359,
+"ini": 2117.76,
+"fim": 2121.9,
+"en": "\"I shall probably wish to go over the outside of the house again."
+},
+{
+"i": 360,
+"ini": 2121.9,
+"fim": 2126.32,
+"en": "Perhaps I had better take a look at the lower windows before I go up.\""
+},
+{
+"i": 361,
+"ini": 2126.32,
+"fim": 2134.12,
+"en": "He walked swiftly round from one to the other, pausing only at the large one which looked from the hall onto the stable lane."
+},
+{
+"i": 362,
+"ini": 2134.12,
+"fim": 2140.32,
+"en": "This he opened and made a very careful examination of the sill with his powerful magnifying lens."
+},
+{
+"i": 363,
+"ini": 2140.32,
+"fim": 2144.78,
+"en": "\"Now we shall go upstairs,\" said he at last."
+},
+{
+"i": 364,
+"ini": 2144.78,
+"fim": 2152.58,
+"en": "The banker's dressing-room was a plainly furnished little chamber, with a grey carpet, a large bureau, and a long mirror."
+},
+{
+"i": 365,
+"ini": 2152.58,
+"fim": 2156.56,
+"en": "Holmes went to the bureau first and looked hard at the lock."
+},
+{
+"i": 366,
+"ini": 2156.56,
+"fim": 2160.58,
+"en": "\"Which key was used to open it?\" he asked."
+},
+{
+"i": 367,
+"ini": 2160.58,
+"fim": 2165.8,
+"en": "\"That which my son himself indicated — that of the cupboard of the lumber-room.\""
+},
+{
+"i": 368,
+"ini": 2165.8,
+"fim": 2167.62,
+"en": "\"Have you it here?\""
+},
+{
+"i": 369,
+"ini": 2167.62,
+"fim": 2170.38,
+"en": "\"That is it on the dressing-table.\""
+},
+{
+"i": 370,
+"ini": 2170.38,
+"fim": 2174.02,
+"en": "Sherlock Holmes took it up and opened the bureau."
+},
+{
+"i": 371,
+"ini": 2174.02,
+"fim": 2177.38,
+"en": "\"It is a noiseless lock,\" said he."
+},
+{
+"i": 372,
+"ini": 2177.38,
+"fim": 2180.0,
+"en": "\"It is no wonder that it did not wake you."
+},
+{
+"i": 373,
+"ini": 2180.0,
+"fim": 2183.26,
+"en": "This case, I presume, contains the coronet."
+},
+{
+"i": 374,
+"ini": 2183.26,
+"fim": 2185.22,
+"en": "We must have a look at it.\""
+},
+{
+"i": 375,
+"ini": 2185.22,
+"fim": 2190.34,
+"en": "He opened the case, and taking out the diadem he laid it upon the table."
+},
+{
+"i": 376,
+"ini": 2190.34,
+"fim": 2198.02,
+"en": "It was a magnificent specimen of the jeweller's art, and the thirty-six stones were the finest that I have ever seen."
+},
+{
+"i": 377,
+"ini": 2198.02,
+"fim": 2204.8,
+"en": "At one side of the coronet was a cracked edge, where a corner holding three gems had been torn away."
+},
+{
+"i": 378,
+"ini": 2204.8,
+"fim": 2213.24,
+"en": "\"Now, Mr. Holder,\" said Holmes, \"here is the corner which corresponds to that which has been so unfortunately lost."
+},
+{
+"i": 379,
+"ini": 2213.24,
+"fim": 2216.1,
+"en": "Might I beg that you will break it off.\""
+},
+{
+"i": 380,
+"ini": 2216.1,
+"fim": 2218.68,
+"en": "The banker recoiled in horror."
+},
+{
+"i": 381,
+"ini": 2218.68,
+"fim": 2222.58,
+"en": "\"I should not dream of trying,\" said he."
+},
+{
+"i": 382,
+"ini": 2222.58,
+"fim": 2224.16,
+"en": "\"Then I will.\""
+},
+{
+"i": 383,
+"ini": 2224.16,
+"fim": 2228.82,
+"en": "Holmes suddenly bent his strength upon it, but without result."
+},
+{
+"i": 384,
+"ini": 2228.82,
+"fim": 2238.08,
+"en": "\"I feel it give a little,\" said he; \"but, though I am exceptionally strong in the fingers, it would take me all my time to break it."
+},
+{
+"i": 385,
+"ini": 2238.08,
+"fim": 2240.62,
+"en": "An ordinary man could not do it."
+},
+{
+"i": 386,
+"ini": 2240.62,
+"fim": 2245.02,
+"en": "Now, what do you think would happen if I did break it, Mr. Holder?"
+},
+{
+"i": 387,
+"ini": 2245.02,
+"fim": 2247.86,
+"en": "There would be a noise like a pistol shot."
+},
+{
+"i": 388,
+"ini": 2247.86,
+"fim": 2254.38,
+"en": "Do you tell me that all this happened within a few yards of your bed and that you heard nothing of it?\""
+},
+{
+"i": 389,
+"ini": 2254.38,
+"fim": 2257.28,
+"en": "\"I do not know what to think."
+},
+{
+"i": 390,
+"ini": 2257.28,
+"fim": 2259.54,
+"en": "It is all dark to me.\""
+},
+{
+"i": 391,
+"ini": 2259.54,
+"fim": 2262.9,
+"en": "\"But perhaps it may grow lighter as we go."
+},
+{
+"i": 392,
+"ini": 2262.9,
+"fim": 2265.24,
+"en": "What do you think, Miss Holder?\""
+},
+{
+"i": 393,
+"ini": 2265.24,
+"fim": 2269.84,
+"en": "\"I confess that I still share my uncle's perplexity.\""
+},
+{
+"i": 394,
+"ini": 2269.84,
+"fim": 2274.44,
+"en": "\"Your son had no shoes or slippers on when you saw him?\""
+},
+{
+"i": 395,
+"ini": 2274.44,
+"fim": 2278.78,
+"en": "\"He had nothing on save only his trousers and shirt.\""
+},
+{
+"i": 396,
+"ini": 2278.78,
+"fim": 2280.04,
+"en": "\"Thank you."
+},
+{
+"i": 397,
+"ini": 2280.04,
+"fim": 2289.56,
+"en": "We have certainly been favoured with extraordinary luck during this inquiry, and it will be entirely our own fault if we do not succeed in clearing the matter up."
+},
+{
+"i": 398,
+"ini": 2289.56,
+"fim": 2295.58,
+"en": "With your permission, Mr. Holder, I shall now continue my investigations outside.\""
+},
+{
+"i": 399,
+"ini": 2295.58,
+"fim": 2304.02,
+"en": "He went alone, at his own request, for he explained that any unnecessary footmarks might make his task more difficult."
+},
+{
+"i": 400,
+"ini": 2304.02,
+"fim": 2313.28,
+"en": "For an hour or more he was at work, returning at last with his feet heavy with snow and his features as inscrutable as ever."
+},
+{
+"i": 401,
+"ini": 2313.28,
+"fim": 2322.94,
+"en": "\"I think that I have seen now all that there is to see, Mr. Holder,\" said he; \"I can serve you best by returning to my rooms.\""
+},
+{
+"i": 402,
+"ini": 2322.94,
+"fim": 2325.38,
+"en": "\"But the gems, Mr. Holmes."
+},
+{
+"i": 403,
+"ini": 2325.38,
+"fim": 2326.76,
+"en": "Where are they?\""
+},
+{
+"i": 404,
+"ini": 2326.76,
+"fim": 2328.76,
+"en": "\"I cannot tell.\""
+},
+{
+"i": 405,
+"ini": 2328.76,
+"fim": 2331.08,
+"en": "The banker wrung his hands."
+},
+{
+"i": 406,
+"ini": 2331.08,
+"fim": 2334.68,
+"en": "\"I shall never see them again!\" he cried."
+},
+{
+"i": 407,
+"ini": 2334.68,
+"fim": 2336.14,
+"en": "\"And my son?"
+},
+{
+"i": 408,
+"ini": 2336.14,
+"fim": 2338.0,
+"en": "You give me hopes?\""
+},
+{
+"i": 409,
+"ini": 2338.0,
+"fim": 2341.16,
+"en": "\"My opinion is in no way altered.\""
+},
+{
+"i": 410,
+"ini": 2341.16,
+"fim": 2347.12,
+"en": "\"Then, for God's sake, what was this dark business which was acted in my house last night?\""
+},
+{
+"i": 411,
+"ini": 2347.12,
+"fim": 2357.0,
+"en": "\"If you can call upon me at my Baker Street rooms to-morrow morning between nine and ten I shall be happy to do what I can to make it clearer."
+},
+{
+"i": 412,
+"ini": 2357.0,
+"fim": 2367.14,
+"en": "I understand that you give me carte blanche to act for you, provided only that I get back the gems, and that you place no limit on the sum I may draw.\""
+},
+{
+"i": 413,
+"ini": 2367.14,
+"fim": 2370.86,
+"en": "\"I would give my fortune to have them back.\""
+},
+{
+"i": 414,
+"ini": 2370.86,
+"fim": 2372.28,
+"en": "\"Very good."
+},
+{
+"i": 415,
+"ini": 2372.28,
+"fim": 2375.3,
+"en": "I shall look into the matter between this and then."
+},
+{
+"i": 416,
+"ini": 2375.3,
+"fim": 2381.4,
+"en": "Good-bye; it is just possible that I may have to come over here again before evening.\""
+},
+{
+"i": 417,
+"ini": 2381.4,
+"fim": 2391.9,
+"en": "It was obvious to me that my companion's mind was now made up about the case, although what his conclusions were was more than I could even dimly imagine."
+},
+{
+"i": 418,
+"ini": 2391.9,
+"fim": 2403.54,
+"en": "Several times during our homeward journey I endeavoured to sound him upon the point, but he always glided away to some other topic, until at last I gave it over in despair."
+},
+{
+"i": 419,
+"ini": 2403.54,
+"fim": 2408.04,
+"en": "It was not yet three when we found ourselves in our rooms once more."
+},
+{
+"i": 420,
+"ini": 2408.04,
+"fim": 2413.42,
+"en": "He hurried to his chamber and was down again in a few minutes dressed as a common loafer."
+},
+{
+"i": 421,
+"ini": 2413.42,
+"fim": 2423.22,
+"en": "With his collar turned up, his shiny, seedy coat, his red cravat, and his worn boots, he was a perfect sample of the class."
+},
+{
+"i": 422,
+"ini": 2423.22,
+"fim": 2429.68,
+"en": "\"I think that this should do,\" said he, glancing into the glass above the fireplace."
+},
+{
+"i": 423,
+"ini": 2429.68,
+"fim": 2434.36,
+"en": "\"I only wish that you could come with me, Watson, but I fear that it won't do."
+},
+{
+"i": 424,
+"ini": 2434.36,
+"fim": 2441.28,
+"en": "I may be on the trail in this matter, or I may be following a will-o'-the-wisp, but I shall soon know which it is."
+},
+{
+"i": 425,
+"ini": 2441.28,
+"fim": 2444.04,
+"en": "I hope that I may be back in a few hours.\""
+},
+{
+"i": 426,
+"ini": 2444.04,
+"fim": 2455.62,
+"en": "He cut a slice of beef from the joint upon the sideboard, sandwiched it between two rounds of bread, and thrusting this rude meal into his pocket he started off upon his expedition."
+},
+{
+"i": 427,
+"ini": 2455.62,
+"fim": 2464.36,
+"en": "I had just finished my tea when he returned, evidently in excellent spirits, swinging an old elastic-sided boot in his hand."
+},
+{
+"i": 428,
+"ini": 2464.36,
+"fim": 2469.4,
+"en": "He chucked it down into a corner and helped himself to a cup of tea."
+},
+{
+"i": 429,
+"ini": 2469.4,
+"fim": 2473.4,
+"en": "\"I only looked in as I passed,\" said he."
+},
+{
+"i": 430,
+"ini": 2473.4,
+"fim": 2475.26,
+"en": "\"I am going right on.\""
+},
+{
+"i": 431,
+"ini": 2475.26,
+"fim": 2476.6,
+"en": "\"Where to?\""
+},
+{
+"i": 432,
+"ini": 2476.6,
+"fim": 2479.34,
+"en": "\"Oh, to the other side of the West End."
+},
+{
+"i": 433,
+"ini": 2479.34,
+"fim": 2481.86,
+"en": "It may be some time before I get back."
+},
+{
+"i": 434,
+"ini": 2481.86,
+"fim": 2484.8,
+"en": "Don't wait up for me in case I should be late.\""
+},
+{
+"i": 435,
+"ini": 2484.8,
+"fim": 2486.78,
+"en": "\"How are you getting on?\""
+},
+{
+"i": 436,
+"ini": 2486.78,
+"fim": 2488.78,
+"en": "\"Oh, so so."
+},
+{
+"i": 437,
+"ini": 2488.78,
+"fim": 2490.42,
+"en": "Nothing to complain of."
+},
+{
+"i": 438,
+"ini": 2490.42,
+"fim": 2495.16,
+"en": "I have been out to Streatham since I saw you last, but I did not call at the house."
+},
+{
+"i": 439,
+"ini": 2495.16,
+"fim": 2499.72,
+"en": "It is a very sweet little problem, and I would not have missed it for a good deal."
+},
+{
+"i": 440,
+"ini": 2499.72,
+"fim": 2507.76,
+"en": "However, I must not sit gossiping here, but must get these disreputable clothes off and return to my highly respectable self.\""
+},
+{
+"i": 441,
+"ini": 2507.76,
+"fim": 2514.2,
+"en": "I could see by his manner that he had stronger reasons for satisfaction than his words alone would imply."
+},
+{
+"i": 442,
+"ini": 2514.2,
+"fim": 2518.92,
+"en": "His eyes twinkled, and there was even a touch of colour upon his sallow cheeks."
+},
+{
+"i": 443,
+"ini": 2518.92,
+"fim": 2528.02,
+"en": "He hastened upstairs, and a few minutes later I heard the slam of the hall door, which told me that he was off once more upon his congenial hunt."
+},
+{
+"i": 444,
+"ini": 2528.02,
+"fim": 2534.02,
+"en": "I waited until midnight, but there was no sign of his return, so I retired to my room."
+},
+{
+"i": 445,
+"ini": 2534.02,
+"fim": 2543.28,
+"en": "It was no uncommon thing for him to be away for days and nights on end when he was hot upon a scent, so that his lateness caused me no surprise."
+},
+{
+"i": 446,
+"ini": 2543.28,
+"fim": 2555.18,
+"en": "I do not know at what hour he came in, but when I came down to breakfast in the morning there he was with a cup of coffee in one hand and the paper in the other, as fresh and trim as possible."
+},
+{
+"i": 447,
+"ini": 2555.18,
+"fim": 2563.84,
+"en": "\"You will excuse my beginning without you, Watson,\" said he, \"but you remember that our client has rather an early appointment this morning.\""
+},
+{
+"i": 448,
+"ini": 2563.84,
+"fim": 2567.68,
+"en": "\"Why, it is after nine now,\" I answered."
+},
+{
+"i": 449,
+"ini": 2567.68,
+"fim": 2570.34,
+"en": "\"I should not be surprised if that were he."
+},
+{
+"i": 450,
+"ini": 2570.34,
+"fim": 2572.14,
+"en": "I thought I heard a ring.\""
+},
+{
+"i": 451,
+"ini": 2572.14,
+"fim": 2575.5,
+"en": "It was, indeed, our friend the financier."
+},
+{
+"i": 452,
+"ini": 2575.5,
+"fim": 2587.76,
+"en": "I was shocked by the change which had come over him, for his face which was naturally of a broad and massive mould, was now pinched and fallen in, while his hair seemed to me at least a shade whiter."
+},
+{
+"i": 453,
+"ini": 2587.76,
+"fim": 2598.68,
+"en": "He entered with a weariness and lethargy which was even more painful than his violence of the morning before, and he dropped heavily into the armchair which I pushed forward for him."
+},
+{
+"i": 454,
+"ini": 2598.68,
+"fim": 2604.2,
+"en": "\"I do not know what I have done to be so severely tried,\" said he."
+},
+{
+"i": 455,
+"ini": 2604.2,
+"fim": 2610.28,
+"en": "\"Only two days ago I was a happy and prosperous man, without a care in the world."
+},
+{
+"i": 456,
+"ini": 2610.28,
+"fim": 2613.82,
+"en": "Now I am left to a lonely and dishonoured age."
+},
+{
+"i": 457,
+"ini": 2613.82,
+"fim": 2617.3,
+"en": "One sorrow comes close upon the heels of another."
+},
+{
+"i": 458,
+"ini": 2617.3,
+"fim": 2620.94,
+"en": "My niece, Mary, has deserted me.\""
+},
+{
+"i": 459,
+"ini": 2620.94,
+"fim": 2622.7,
+"en": "\"Deserted you?\""
+},
+{
+"i": 460,
+"ini": 2622.7,
+"fim": 2623.98,
+"en": "\"Yes."
+},
+{
+"i": 461,
+"ini": 2623.98,
+"fim": 2630.8,
+"en": "Her bed this morning had not been slept in, her room was empty, and a note for me lay upon the hall table."
+},
+{
+"i": 462,
+"ini": 2630.8,
+"fim": 2638.62,
+"en": "I had said to her last night, in sorrow and not in anger, that if she had married my boy all might have been well with him."
+},
+{
+"i": 463,
+"ini": 2638.62,
+"fim": 2641.7,
+"en": "Perhaps it was thoughtless of me to say so."
+},
+{
+"i": 464,
+"ini": 2641.7,
+"fim": 2645.34,
+"en": "It is to that remark that she refers in this note:"
+},
+{
+"i": 465,
+"ini": 2645.34,
+"fim": 2655.48,
+"en": "\"'MY DEAREST UNCLE: — I feel that I have brought trouble upon you, and that if I had acted differently this terrible misfortune might never have occurred."
+},
+{
+"i": 466,
+"ini": 2655.48,
+"fim": 2663.7,
+"en": "I cannot, with this thought in my mind, ever again be happy under your roof, and I feel that I must leave you forever."
+},
+{
+"i": 467,
+"ini": 2663.7,
+"fim": 2674.34,
+"en": "Do not worry about my future, for that is provided for; and, above all, do not search for me, for it will be fruitless labour and an ill-service to me."
+},
+{
+"i": 468,
+"ini": 2674.34,
+"fim": 2679.44,
+"en": "In life or in death, I am ever your loving, — MARY.'"
+},
+{
+"i": 469,
+"ini": 2679.44,
+"fim": 2683.14,
+"en": "\"What could she mean by that note, Mr. Holmes?"
+},
+{
+"i": 470,
+"ini": 2683.14,
+"fim": 2685.72,
+"en": "Do you think it points to suicide?\""
+},
+{
+"i": 471,
+"ini": 2685.72,
+"fim": 2688.48,
+"en": "\"No, no, nothing of the kind."
+},
+{
+"i": 472,
+"ini": 2688.48,
+"fim": 2691.5,
+"en": "It is perhaps the best possible solution."
+},
+{
+"i": 473,
+"ini": 2691.5,
+"fim": 2695.56,
+"en": "I trust, Mr. Holder, that you are nearing the end of your troubles.\""
+},
+{
+"i": 474,
+"ini": 2695.56,
+"fim": 2696.54,
+"en": "\"Ha!"
+},
+{
+"i": 475,
+"ini": 2696.54,
+"fim": 2697.96,
+"en": "You say so!"
+},
+{
+"i": 476,
+"ini": 2697.96,
+"fim": 2701.8,
+"en": "You have heard something, Mr. Holmes; you have learned something!"
+},
+{
+"i": 477,
+"ini": 2701.8,
+"fim": 2703.6,
+"en": "Where are the gems?\""
+},
+{
+"i": 478,
+"ini": 2703.6,
+"fim": 2708.34,
+"en": "\"You would not think 1000 pounds apiece an excessive sum for them?\""
+},
+{
+"i": 479,
+"ini": 2708.34,
+"fim": 2710.7,
+"en": "\"I would pay ten.\""
+},
+{
+"i": 480,
+"ini": 2710.7,
+"fim": 2713.3,
+"en": "\"That would be unnecessary."
+},
+{
+"i": 481,
+"ini": 2713.3,
+"fim": 2715.48,
+"en": "Three thousand will cover the matter."
+},
+{
+"i": 482,
+"ini": 2715.48,
+"fim": 2718.02,
+"en": "And there is a little reward, I fancy."
+},
+{
+"i": 483,
+"ini": 2718.02,
+"fim": 2719.72,
+"en": "Have you your check-book?"
+},
+{
+"i": 484,
+"ini": 2719.72,
+"fim": 2721.04,
+"en": "Here is a pen."
+},
+{
+"i": 485,
+"ini": 2721.04,
+"fim": 2724.24,
+"en": "Better make it out for 4000 pounds.\""
+},
+{
+"i": 486,
+"ini": 2724.24,
+"fim": 2728.5,
+"en": "With a dazed face the banker made out the required check."
+},
+{
+"i": 487,
+"ini": 2728.5,
+"fim": 2736.6,
+"en": "Holmes walked over to his desk, took out a little triangular piece of gold with three gems in it, and threw it down upon the table."
+},
+{
+"i": 488,
+"ini": 2736.6,
+"fim": 2740.1,
+"en": "With a shriek of joy our client clutched it up."
+},
+{
+"i": 489,
+"ini": 2740.1,
+"fim": 2742.58,
+"en": "\"You have it!\" he gasped."
+},
+{
+"i": 490,
+"ini": 2742.58,
+"fim": 2743.96,
+"en": "\"I am saved!"
+},
+{
+"i": 491,
+"ini": 2743.96,
+"fim": 2745.98,
+"en": "I am saved!\""
+},
+{
+"i": 492,
+"ini": 2745.98,
+"fim": 2753.06,
+"en": "The reaction of joy was as passionate as his grief had been, and he hugged his recovered gems to his bosom."
+},
+{
+"i": 493,
+"ini": 2753.06,
+"fim": 2759.18,
+"en": "\"There is one other thing you owe, Mr. Holder,\" said Sherlock Holmes rather sternly."
+},
+{
+"i": 494,
+"ini": 2759.18,
+"fim": 2760.26,
+"en": "\"Owe!\""
+},
+{
+"i": 495,
+"ini": 2760.26,
+"fim": 2761.8,
+"en": "He caught up a pen."
+},
+{
+"i": 496,
+"ini": 2761.8,
+"fim": 2764.32,
+"en": "\"Name the sum, and I will pay it.\""
+},
+{
+"i": 497,
+"ini": 2764.32,
+"fim": 2767.3,
+"en": "\"No, the debt is not to me."
+},
+{
+"i": 498,
+"ini": 2767.3,
+"fim": 2779.26,
+"en": "You owe a very humble apology to that noble lad, your son, who has carried himself in this matter as I should be proud to see my own son do, should I ever chance to have one.\""
+},
+{
+"i": 499,
+"ini": 2779.26,
+"fim": 2782.66,
+"en": "\"Then it was not Arthur who took them?\""
+},
+{
+"i": 500,
+"ini": 2782.66,
+"fim": 2787.76,
+"en": "\"I told you yesterday, and I repeat to-day, that it was not.\""
+},
+{
+"i": 501,
+"ini": 2787.76,
+"fim": 2789.52,
+"en": "\"You are sure of it!"
+},
+{
+"i": 502,
+"ini": 2789.52,
+"fim": 2793.8,
+"en": "Then let us hurry to him at once to let him know that the truth is known.\""
+},
+{
+"i": 503,
+"ini": 2793.8,
+"fim": 2795.88,
+"en": "\"He knows it already."
+},
+{
+"i": 504,
+"ini": 2795.88,
+"fim": 2810.32,
+"en": "When I had cleared it all up I had an interview with him, and finding that he would not tell me the story, I told it to him, on which he had to confess that I was right and to add the very few details which were not yet quite clear to me."
+},
+{
+"i": 505,
+"ini": 2810.32,
+"fim": 2813.94,
+"en": "Your news of this morning, however, may open his lips.\""
+},
+{
+"i": 506,
+"ini": 2813.94,
+"fim": 2819.38,
+"en": "\"For heaven's sake, tell me, then, what is this extraordinary mystery!\""
+},
+{
+"i": 507,
+"ini": 2819.38,
+"fim": 2824.2,
+"en": "\"I will do so, and I will show you the steps by which I reached it."
+},
+{
+"i": 508,
+"ini": 2824.2,
+"fim": 2836.18,
+"en": "And let me say to you, first, that which it is hardest for me to say and for you to hear: there has been an understanding between Sir George Burnwell and your niece Mary."
+},
+{
+"i": 509,
+"ini": 2836.18,
+"fim": 2838.44,
+"en": "They have now fled together.\""
+},
+{
+"i": 510,
+"ini": 2838.44,
+"fim": 2840.18,
+"en": "\"My Mary?"
+},
+{
+"i": 511,
+"ini": 2840.18,
+"fim": 2841.84,
+"en": "Impossible!\""
+},
+{
+"i": 512,
+"ini": 2841.84,
+"fim": 2846.18,
+"en": "\"It is unfortunately more than possible; it is certain."
+},
+{
+"i": 513,
+"ini": 2846.18,
+"fim": 2852.68,
+"en": "Neither you nor your son knew the true character of this man when you admitted him into your family circle."
+},
+{
+"i": 514,
+"ini": 2852.68,
+"fim": 2862.38,
+"en": "He is one of the most dangerous men in England — a ruined gambler, an absolutely desperate villain, a man without heart or conscience."
+},
+{
+"i": 515,
+"ini": 2862.38,
+"fim": 2864.72,
+"en": "Your niece knew nothing of such men."
+},
+{
+"i": 516,
+"ini": 2864.72,
+"fim": 2873.1,
+"en": "When he breathed his vows to her, as he had done to a hundred before her, she flattered herself that she alone had touched his heart."
+},
+{
+"i": 517,
+"ini": 2873.1,
+"fim": 2881.0,
+"en": "The devil knows best what he said, but at least she became his tool and was in the habit of seeing him nearly every evening.\""
+},
+{
+"i": 518,
+"ini": 2881.0,
+"fim": 2887.8,
+"en": "\"I cannot, and I will not, believe it!\" cried the banker with an ashen face."
+},
+{
+"i": 519,
+"ini": 2887.8,
+"fim": 2891.7,
+"en": "\"I will tell you, then, what occurred in your house last night."
+},
+{
+"i": 520,
+"ini": 2891.7,
+"fim": 2901.28,
+"en": "Your niece, when you had, as she thought, gone to your room, slipped down and talked to her lover through the window which leads into the stable lane."
+},
+{
+"i": 521,
+"ini": 2901.28,
+"fim": 2905.8,
+"en": "His footmarks had pressed right through the snow, so long had he stood there."
+},
+{
+"i": 522,
+"ini": 2905.8,
+"fim": 2907.86,
+"en": "She told him of the coronet."
+},
+{
+"i": 523,
+"ini": 2907.86,
+"fim": 2913.0,
+"en": "His wicked lust for gold kindled at the news, and he bent her to his will."
+},
+{
+"i": 524,
+"ini": 2913.0,
+"fim": 2922.74,
+"en": "I have no doubt that she loved you, but there are women in whom the love of a lover extinguishes all other loves, and I think that she must have been one."
+},
+{
+"i": 525,
+"ini": 2922.74,
+"fim": 2936.66,
+"en": "She had hardly listened to his instructions when she saw you coming downstairs, on which she closed the window rapidly and told you about one of the servants' escapade with her wooden-legged lover, which was all perfectly true."
+},
+{
+"i": 526,
+"ini": 2936.66,
+"fim": 2945.64,
+"en": "\"Your boy, Arthur, went to bed after his interview with you but he slept badly on account of his uneasiness about his club debts."
+},
+{
+"i": 527,
+"ini": 2945.64,
+"fim": 2959.62,
+"en": "In the middle of the night he heard a soft tread pass his door, so he rose and, looking out, was surprised to see his cousin walking very stealthily along the passage until she disappeared into your dressing-room."
+},
+{
+"i": 528,
+"ini": 2959.62,
+"fim": 2967.4,
+"en": "Petrified with astonishment, the lad slipped on some clothes and waited there in the dark to see what would come of this strange affair."
+},
+{
+"i": 529,
+"ini": 2967.4,
+"fim": 2976.64,
+"en": "Presently she emerged from the room again, and in the light of the passage-lamp your son saw that she carried the precious coronet in her hands."
+},
+{
+"i": 530,
+"ini": 2976.64,
+"fim": 2987.38,
+"en": "She passed down the stairs, and he, thrilling with horror, ran along and slipped behind the curtain near your door, whence he could see what passed in the hall beneath."
+},
+{
+"i": 531,
+"ini": 2987.38,
+"fim": 2999.98,
+"en": "He saw her stealthily open the window, hand out the coronet to someone in the gloom, and then closing it once more hurry back to her room, passing quite close to where he stood hid behind the curtain."
+},
+{
+"i": 532,
+"ini": 2999.98,
+"fim": 3006.9,
+"en": "\"As long as she was on the scene he could not take any action without a horrible exposure of the woman whom he loved."
+},
+{
+"i": 533,
+"ini": 3006.9,
+"fim": 3016.3,
+"en": "But the instant that she was gone he realised how crushing a misfortune this would be for you, and how all-important it was to set it right."
+},
+{
+"i": 534,
+"ini": 3016.3,
+"fim": 3027.14,
+"en": "He rushed down, just as he was, in his bare feet, opened the window, sprang out into the snow, and ran down the lane, where he could see a dark figure in the moonlight."
+},
+{
+"i": 535,
+"ini": 3027.14,
+"fim": 3038.0,
+"en": "Sir George Burnwell tried to get away, but Arthur caught him, and there was a struggle between them, your lad tugging at one side of the coronet, and his opponent at the other."
+},
+{
+"i": 536,
+"ini": 3038.0,
+"fim": 3042.94,
+"en": "In the scuffle, your son struck Sir George and cut him over the eye."
+},
+{
+"i": 537,
+"ini": 3042.94,
+"fim": 3061.26,
+"en": "Then something suddenly snapped, and your son, finding that he had the coronet in his hands, rushed back, closed the window, ascended to your room, and had just observed that the coronet had been twisted in the struggle and was endeavouring to straighten it when you appeared upon the scene.\""
+},
+{
+"i": 538,
+"ini": 3061.26,
+"fim": 3065.48,
+"en": "\"Is it possible?\" gasped the banker."
+},
+{
+"i": 539,
+"ini": 3065.48,
+"fim": 3072.6,
+"en": "\"You then roused his anger by calling him names at a moment when he felt that he had deserved your warmest thanks."
+},
+{
+"i": 540,
+"ini": 3072.6,
+"fim": 3080.6,
+"en": "He could not explain the true state of affairs without betraying one who certainly deserved little enough consideration at his hands."
+},
+{
+"i": 541,
+"ini": 3080.6,
+"fim": 3085.08,
+"en": "He took the more chivalrous view, however, and preserved her secret.\""
+},
+{
+"i": 542,
+"ini": 3085.08,
+"fim": 3091.46,
+"en": "\"And that was why she shrieked and fainted when she saw the coronet,\" cried Mr. Holder."
+},
+{
+"i": 543,
+"ini": 3091.46,
+"fim": 3095.84,
+"en": "\"Oh, my God! what a blind fool I have been!"
+},
+{
+"i": 544,
+"ini": 3095.84,
+"fim": 3099.54,
+"en": "And his asking to be allowed to go out for five minutes!"
+},
+{
+"i": 545,
+"ini": 3099.54,
+"fim": 3104.12,
+"en": "The dear fellow wanted to see if the missing piece were at the scene of the struggle."
+},
+{
+"i": 546,
+"ini": 3104.12,
+"fim": 3107.28,
+"en": "How cruelly I have misjudged him!\""
+},
+{
+"i": 547,
+"ini": 3107.28,
+"fim": 3118.02,
+"en": "\"When I arrived at the house,\" continued Holmes, \"I at once went very carefully round it to observe if there were any traces in the snow which might help me."
+},
+{
+"i": 548,
+"ini": 3118.02,
+"fim": 3125.58,
+"en": "I knew that none had fallen since the evening before, and also that there had been a strong frost to preserve impressions."
+},
+{
+"i": 549,
+"ini": 3125.58,
+"fim": 3131.48,
+"en": "I passed along the tradesmen's path, but found it all trampled down and indistinguishable."
+},
+{
+"i": 550,
+"ini": 3131.48,
+"fim": 3143.48,
+"en": "Just beyond it, however, at the far side of the kitchen door, a woman had stood and talked with a man, whose round impressions on one side showed that he had a wooden leg."
+},
+{
+"i": 551,
+"ini": 3143.48,
+"fim": 3156.68,
+"en": "I could even tell that they had been disturbed, for the woman had run back swiftly to the door, as was shown by the deep toe and light heel marks, while Wooden-leg had waited a little, and then had gone away."
+},
+{
+"i": 552,
+"ini": 3156.68,
+"fim": 3165.3,
+"en": "I thought at the time that this might be the maid and her sweetheart, of whom you had already spoken to me, and inquiry showed it was so."
+},
+{
+"i": 553,
+"ini": 3165.3,
+"fim": 3179.34,
+"en": "I passed round the garden without seeing anything more than random tracks, which I took to be the police; but when I got into the stable lane a very long and complex story was written in the snow in front of me."
+},
+{
+"i": 554,
+"ini": 3179.34,
+"fim": 3188.46,
+"en": "\"There was a double line of tracks of a booted man, and a second double line which I saw with delight belonged to a man with naked feet."
+},
+{
+"i": 555,
+"ini": 3188.46,
+"fim": 3193.14,
+"en": "I was at once convinced from what you had told me that the latter was your son."
+},
+{
+"i": 556,
+"ini": 3193.14,
+"fim": 3204.92,
+"en": "The first had walked both ways, but the other had run swiftly, and as his tread was marked in places over the depression of the boot, it was obvious that he had passed after the other."
+},
+{
+"i": 557,
+"ini": 3204.92,
+"fim": 3213.44,
+"en": "I followed them up and found they led to the hall window, where Boots had worn all the snow away while waiting."
+},
+{
+"i": 558,
+"ini": 3213.44,
+"fim": 3218.46,
+"en": "Then I walked to the other end, which was a hundred yards or more down the lane."
+},
+{
+"i": 559,
+"ini": 3218.46,
+"fim": 3230.06,
+"en": "I saw where Boots had faced round, where the snow was cut up as though there had been a struggle, and, finally, where a few drops of blood had fallen, to show me that I was not mistaken."
+},
+{
+"i": 560,
+"ini": 3230.06,
+"fim": 3236.48,
+"en": "Boots had then run down the lane, and another little smudge of blood showed that it was he who had been hurt."
+},
+{
+"i": 561,
+"ini": 3236.48,
+"fim": 3243.88,
+"en": "When he came to the highroad at the other end, I found that the pavement had been cleared, so there was an end to that clue."
+},
+{
+"i": 562,
+"ini": 3243.88,
+"fim": 3255.26,
+"en": "\"On entering the house, however, I examined, as you remember, the sill and framework of the hall window with my lens, and I could at once see that someone had passed out."
+},
+{
+"i": 563,
+"ini": 3255.26,
+"fim": 3261.12,
+"en": "I could distinguish the outline of an instep where the wet foot had been placed in coming in."
+},
+{
+"i": 564,
+"ini": 3261.12,
+"fim": 3266.08,
+"en": "I was then beginning to be able to form an opinion as to what had occurred."
+},
+{
+"i": 565,
+"ini": 3266.08,
+"fim": 3284.18,
+"en": "A man had waited outside the window; someone had brought the gems; the deed had been overseen by your son; he had pursued the thief; had struggled with him; they had each tugged at the coronet, their united strength causing injuries which neither alone could have effected."
+},
+{
+"i": 566,
+"ini": 3284.18,
+"fim": 3289.16,
+"en": "He had returned with the prize, but had left a fragment in the grasp of his opponent."
+},
+{
+"i": 567,
+"ini": 3289.16,
+"fim": 3291.24,
+"en": "So far I was clear."
+},
+{
+"i": 568,
+"ini": 3291.24,
+"fim": 3297.42,
+"en": "The question now was, who was the man and who was it brought him the coronet?"
+},
+{
+"i": 569,
+"ini": 3297.42,
+"fim": 3306.56,
+"en": "\"It is an old maxim of mine that when you have excluded the impossible, whatever remains, however improbable, must be the truth."
+},
+{
+"i": 570,
+"ini": 3306.56,
+"fim": 3314.02,
+"en": "Now, I knew that it was not you who had brought it down, so there only remained your niece and the maids."
+},
+{
+"i": 571,
+"ini": 3314.02,
+"fim": 3319.58,
+"en": "But if it were the maids, why should your son allow himself to be accused in their place?"
+},
+{
+"i": 572,
+"ini": 3319.58,
+"fim": 3322.1,
+"en": "There could be no possible reason."
+},
+{
+"i": 573,
+"ini": 3322.1,
+"fim": 3332.84,
+"en": "As he loved his cousin, however, there was an excellent explanation why he should retain her secret — the more so as the secret was a disgraceful one."
+},
+{
+"i": 574,
+"ini": 3332.84,
+"fim": 3342.66,
+"en": "When I remembered that you had seen her at that window, and how she had fainted on seeing the coronet again, my conjecture became a certainty."
+},
+{
+"i": 575,
+"ini": 3342.66,
+"fim": 3345.68,
+"en": "\"And who could it be who was her confederate?"
+},
+{
+"i": 576,
+"ini": 3345.68,
+"fim": 3352.2,
+"en": "A lover evidently, for who else could outweigh the love and gratitude which she must feel to you?"
+},
+{
+"i": 577,
+"ini": 3352.2,
+"fim": 3357.76,
+"en": "I knew that you went out little, and that your circle of friends was a very limited one."
+},
+{
+"i": 578,
+"ini": 3357.76,
+"fim": 3360.4,
+"en": "But among them was Sir George Burnwell."
+},
+{
+"i": 579,
+"ini": 3360.4,
+"fim": 3365.72,
+"en": "I had heard of him before as being a man of evil reputation among women."
+},
+{
+"i": 580,
+"ini": 3365.72,
+"fim": 3370.66,
+"en": "It must have been he who wore those boots and retained the missing gems."
+},
+{
+"i": 581,
+"ini": 3370.66,
+"fim": 3380.82,
+"en": "Even though he knew that Arthur had discovered him, he might still flatter himself that he was safe, for the lad could not say a word without compromising his own family."
+},
+{
+"i": 582,
+"ini": 3380.82,
+"fim": 3385.94,
+"en": "\"Well, your own good sense will suggest what measures I took next."
+},
+{
+"i": 583,
+"ini": 3385.94,
+"fim": 3403.32,
+"en": "I went in the shape of a loafer to Sir George's house, managed to pick up an acquaintance with his valet, learned that his master had cut his head the night before, and, finally, at the expense of six shillings, made all sure by buying a pair of his cast-off shoes."
+},
+{
+"i": 584,
+"ini": 3403.32,
+"fim": 3409.1,
+"en": "With these I journeyed down to Streatham and saw that they exactly fitted the tracks.\""
+},
+{
+"i": 585,
+"ini": 3409.1,
+"fim": 3415.6,
+"en": "\"I saw an ill-dressed vagabond in the lane yesterday evening,\" said Mr. Holder."
+},
+{
+"i": 586,
+"ini": 3415.6,
+"fim": 3417.0,
+"en": "\"Precisely."
+},
+{
+"i": 587,
+"ini": 3417.0,
+"fim": 3418.18,
+"en": "It was I."
+},
+{
+"i": 588,
+"ini": 3418.18,
+"fim": 3423.08,
+"en": "I found that I had my man, so I came home and changed my clothes."
+},
+{
+"i": 589,
+"ini": 3423.08,
+"fim": 3435.04,
+"en": "It was a delicate part which I had to play then, for I saw that a prosecution must be avoided to avert scandal, and I knew that so astute a villain would see that our hands were tied in the matter."
+},
+{
+"i": 590,
+"ini": 3435.04,
+"fim": 3437.12,
+"en": "I went and saw him."
+},
+{
+"i": 591,
+"ini": 3437.12,
+"fim": 3440.24,
+"en": "At first, of course, he denied everything."
+},
+{
+"i": 592,
+"ini": 3440.24,
+"fim": 3447.64,
+"en": "But when I gave him every particular that had occurred, he tried to bluster and took down a life-preserver from the wall."
+},
+{
+"i": 593,
+"ini": 3447.64,
+"fim": 3453.04,
+"en": "I knew my man, however, and I clapped a pistol to his head before he could strike."
+},
+{
+"i": 594,
+"ini": 3453.04,
+"fim": 3456.16,
+"en": "Then he became a little more reasonable."
+},
+{
+"i": 595,
+"ini": 3456.16,
+"fim": 3462.28,
+"en": "I told him that we would give him a price for the stones he held — 1000 pounds apiece."
+},
+{
+"i": 596,
+"ini": 3462.28,
+"fim": 3465.98,
+"en": "That brought out the first signs of grief that he had shown."
+},
+{
+"i": 597,
+"ini": 3465.98,
+"fim": 3472.06,
+"en": "'Why, dash it all!' said he, 'I've let them go at six hundred for the three!'"
+},
+{
+"i": 598,
+"ini": 3472.06,
+"fim": 3479.18,
+"en": "I soon managed to get the address of the receiver who had them, on promising him that there would be no prosecution."
+},
+{
+"i": 599,
+"ini": 3479.18,
+"fim": 3485.92,
+"en": "Off I set to him, and after much chaffering I got our stones at 1000 pounds apiece."
+},
+{
+"i": 600,
+"ini": 3485.92,
+"fim": 3496.76,
+"en": "Then I looked in upon your son, told him that all was right, and eventually got to my bed about two o'clock, after what I may call a really hard day's work.\""
+},
+{
+"i": 601,
+"ini": 3496.76,
+"fim": 3503.64,
+"en": "\"A day which has saved England from a great public scandal,\" said the banker, rising."
+},
+{
+"i": 602,
+"ini": 3503.64,
+"fim": 3510.86,
+"en": "\"Sir, I cannot find words to thank you, but you shall not find me ungrateful for what you have done."
+},
+{
+"i": 603,
+"ini": 3510.86,
+"fim": 3514.7,
+"en": "Your skill has indeed exceeded all that I have heard of it."
+},
+{
+"i": 604,
+"ini": 3514.7,
+"fim": 3520.86,
+"en": "And now I must fly to my dear boy to apologise to him for the wrong which I have done him."
+},
+{
+"i": 605,
+"ini": 3520.86,
+"fim": 3525.9,
+"en": "As to what you tell me of poor Mary, it goes to my very heart."
+},
+{
+"i": 606,
+"ini": 3525.9,
+"fim": 3529.92,
+"en": "Not even your skill can inform me where she is now.\""
+},
+{
+"i": 607,
+"ini": 3529.92,
+"fim": 3537.8,
+"en": "\"I think that we may safely say,\" returned Holmes, \"that she is wherever Sir George Burnwell is."
+},
+{
+"i": 608,
+"ini": 3537.8,
+"fim": 3546.14,
+"en": "It is equally certain, too, that whatever her sins are, they will soon receive a more than sufficient punishment.\""
+}
+]
+}

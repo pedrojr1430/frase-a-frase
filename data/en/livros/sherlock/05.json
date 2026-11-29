@@ -1,0 +1,2839 @@
+{
+"audio": "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_05_doyle_64kb.mp3",
+"duracao": 2810.8,
+"assinatura": "af7fc57bfc03",
+"frases": [
+{
+"i": 0,
+"ini": 18.64,
+"fim": 19.58,
+"en": "ADVENTURE V."
+},
+{
+"i": 1,
+"ini": 19.58,
+"fim": 22.88,
+"en": "THE FIVE ORANGE PIPS"
+},
+{
+"i": 2,
+"ini": 22.88,
+"fim": 39.24,
+"en": "When I glance over my notes and records of the Sherlock Holmes cases between the years '82 and '90, I am faced by so many which present strange and interesting features that it is no easy matter to know which to choose and which to leave."
+},
+{
+"i": 3,
+"ini": 39.24,
+"fim": 53.72,
+"en": "Some, however, have already gained publicity through the papers, and others have not offered a field for those peculiar qualities which my friend possessed in so high a degree, and which it is the object of these papers to illustrate."
+},
+{
+"i": 4,
+"ini": 53.72,
+"fim": 73.68,
+"en": "Some, too, have baffled his analytical skill, and would be, as narratives, beginnings without an ending, while others have been but partially cleared up, and have their explanations founded rather upon conjecture and surmise than on that absolute logical proof which was so dear to him."
+},
+{
+"i": 5,
+"ini": 73.68,
+"fim": 93.12,
+"en": "There is, however, one of these last which was so remarkable in its details and so startling in its results that I am tempted to give some account of it in spite of the fact that there are points in connection with it which never have been, and probably never will be, entirely cleared up."
+},
+{
+"i": 6,
+"ini": 93.12,
+"fim": 101.74,
+"en": "The year '87 furnished us with a long series of cases of greater or less interest, of which I retain the records."
+},
+{
+"i": 7,
+"ini": 101.74,
+"fim": 129.08,
+"en": "Among my headings under this one twelve months I find an account of the adventure of the Paradol Chamber, of the Amateur Mendicant Society, who held a luxurious club in the lower vault of a furniture warehouse, of the facts connected with the loss of the British barque \"Sophy Anderson\", of the singular adventures of the Grice Patersons in the island of Uffa, and finally of the Camberwell poisoning case."
+},
+{
+"i": 8,
+"ini": 129.08,
+"fim": 148.2,
+"en": "In the latter, as may be remembered, Sherlock Holmes was able, by winding up the dead man's watch, to prove that it had been wound up two hours before, and that therefore the deceased had gone to bed within that time — a deduction which was of the greatest importance in clearing up the case."
+},
+{
+"i": 9,
+"ini": 148.2,
+"fim": 161.24,
+"en": "All these I may sketch out at some future date, but none of them present such singular features as the strange train of circumstances which I have now taken up my pen to describe."
+},
+{
+"i": 10,
+"ini": 161.24,
+"fim": 168.2,
+"en": "It was in the latter days of September, and the equinoctial gales had set in with exceptional violence."
+},
+{
+"i": 11,
+"ini": 168.2,
+"fim": 193.78,
+"en": "All day the wind had screamed and the rain had beaten against the windows, so that even here in the heart of great, hand-made London we were forced to raise our minds for the instant from the routine of life and to recognise the presence of those great elemental forces which shriek at mankind through the bars of his civilisation, like untamed beasts in a cage."
+},
+{
+"i": 12,
+"ini": 193.78,
+"fim": 202.02,
+"en": "As evening drew in, the storm grew higher and louder, and the wind cried and sobbed like a child in the chimney."
+},
+{
+"i": 13,
+"ini": 202.02,
+"fim": 223.82,
+"en": "Sherlock Holmes sat moodily at one side of the fireplace cross-indexing his records of crime, while I at the other was deep in one of Clark Russell's fine sea-stories until the howl of the gale from without seemed to blend with the text, and the splash of the rain to lengthen out into the long swash of the sea waves."
+},
+{
+"i": 14,
+"ini": 223.82,
+"fim": 232.68,
+"en": "My wife was on a visit to her mother's, and for a few days I was a dweller once more in my old quarters at Baker Street."
+},
+{
+"i": 15,
+"ini": 232.68,
+"fim": 238.12,
+"en": "\"Why,\" said I, glancing up at my companion, \"that was surely the bell."
+},
+{
+"i": 16,
+"ini": 238.12,
+"fim": 239.78,
+"en": "Who could come to-night?"
+},
+{
+"i": 17,
+"ini": 239.78,
+"fim": 242.0,
+"en": "Some friend of yours, perhaps?\""
+},
+{
+"i": 18,
+"ini": 242.0,
+"fim": 245.8,
+"en": "\"Except yourself I have none,\" he answered."
+},
+{
+"i": 19,
+"ini": 245.8,
+"fim": 248.46,
+"en": "\"I do not encourage visitors.\""
+},
+{
+"i": 20,
+"ini": 248.46,
+"fim": 250.22,
+"en": "\"A client, then?\""
+},
+{
+"i": 21,
+"ini": 250.22,
+"fim": 253.14,
+"en": "\"If so, it is a serious case."
+},
+{
+"i": 22,
+"ini": 253.14,
+"fim": 257.34,
+"en": "Nothing less would bring a man out on such a day and at such an hour."
+},
+{
+"i": 23,
+"ini": 257.34,
+"fim": 261.92,
+"en": "But I take it that it is more likely to be some crony of the landlady's.\""
+},
+{
+"i": 24,
+"ini": 261.92,
+"fim": 269.02,
+"en": "Sherlock Holmes was wrong in his conjecture, however, for there came a step in the passage and a tapping at the door."
+},
+{
+"i": 25,
+"ini": 269.02,
+"fim": 277.04,
+"en": "He stretched out his long arm to turn the lamp away from himself and towards the vacant chair upon which a newcomer must sit."
+},
+{
+"i": 26,
+"ini": 277.04,
+"fim": 279.78,
+"en": "\"Come in!\" said he."
+},
+{
+"i": 27,
+"ini": 279.78,
+"fim": 290.38,
+"en": "The man who entered was young, some two-and-twenty at the outside, well-groomed and trimly clad, with something of refinement and delicacy in his bearing."
+},
+{
+"i": 28,
+"ini": 290.38,
+"fim": 298.44,
+"en": "The streaming umbrella which he held in his hand, and his long shining waterproof told of the fierce weather through which he had come."
+},
+{
+"i": 29,
+"ini": 298.44,
+"fim": 309.76,
+"en": "He looked about him anxiously in the glare of the lamp, and I could see that his face was pale and his eyes heavy, like those of a man who is weighed down with some great anxiety."
+},
+{
+"i": 30,
+"ini": 309.76,
+"fim": 316.82,
+"en": "\"I owe you an apology,\" he said, raising his golden pince-nez to his eyes."
+},
+{
+"i": 31,
+"ini": 316.82,
+"fim": 319.42,
+"en": "\"I trust that I am not intruding."
+},
+{
+"i": 32,
+"ini": 319.42,
+"fim": 325.14,
+"en": "I fear that I have brought some traces of the storm and rain into your snug chamber.\""
+},
+{
+"i": 33,
+"ini": 325.14,
+"fim": 328.78,
+"en": "\"Give me your coat and umbrella,\" said Holmes."
+},
+{
+"i": 34,
+"ini": 328.78,
+"fim": 332.44,
+"en": "\"They may rest here on the hook and will be dry presently."
+},
+{
+"i": 35,
+"ini": 332.44,
+"fim": 335.18,
+"en": "You have come up from the south-west, I see.\""
+},
+{
+"i": 36,
+"ini": 335.18,
+"fim": 337.28,
+"en": "\"Yes, from Horsham.\""
+},
+{
+"i": 37,
+"ini": 337.28,
+"fim": 342.9,
+"en": "\"That clay and chalk mixture which I see upon your toe caps is quite distinctive.\""
+},
+{
+"i": 38,
+"ini": 342.9,
+"fim": 345.6,
+"en": "\"I have come for advice.\""
+},
+{
+"i": 39,
+"ini": 345.6,
+"fim": 347.88,
+"en": "\"That is easily got.\""
+},
+{
+"i": 40,
+"ini": 347.88,
+"fim": 349.34,
+"en": "\"And help.\""
+},
+{
+"i": 41,
+"ini": 349.34,
+"fim": 352.5,
+"en": "\"That is not always so easy.\""
+},
+{
+"i": 42,
+"ini": 352.5,
+"fim": 355.28,
+"en": "\"I have heard of you, Mr. Holmes."
+},
+{
+"i": 43,
+"ini": 355.28,
+"fim": 360.44,
+"en": "I heard from Major Prendergast how you saved him in the Tankerville Club scandal.\""
+},
+{
+"i": 44,
+"ini": 360.44,
+"fim": 362.52,
+"en": "\"Ah, of course."
+},
+{
+"i": 45,
+"ini": 362.52,
+"fim": 365.82,
+"en": "He was wrongfully accused of cheating at cards.\""
+},
+{
+"i": 46,
+"ini": 365.82,
+"fim": 368.78,
+"en": "\"He said that you could solve anything.\""
+},
+{
+"i": 47,
+"ini": 368.78,
+"fim": 370.94,
+"en": "\"He said too much.\""
+},
+{
+"i": 48,
+"ini": 370.94,
+"fim": 373.4,
+"en": "\"That you are never beaten.\""
+},
+{
+"i": 49,
+"ini": 373.4,
+"fim": 379.26,
+"en": "\"I have been beaten four times — three times by men, and once by a woman.\""
+},
+{
+"i": 50,
+"ini": 379.26,
+"fim": 383.42,
+"en": "\"But what is that compared with the number of your successes?\""
+},
+{
+"i": 51,
+"ini": 383.42,
+"fim": 387.18,
+"en": "\"It is true that I have been generally successful.\""
+},
+{
+"i": 52,
+"ini": 387.18,
+"fim": 390.18,
+"en": "\"Then you may be so with me.\""
+},
+{
+"i": 53,
+"ini": 390.18,
+"fim": 396.96,
+"en": "\"I beg that you will draw your chair up to the fire and favour me with some details as to your case.\""
+},
+{
+"i": 54,
+"ini": 396.96,
+"fim": 399.7,
+"en": "\"It is no ordinary one.\""
+},
+{
+"i": 55,
+"ini": 399.7,
+"fim": 402.54,
+"en": "\"None of those which come to me are."
+},
+{
+"i": 56,
+"ini": 402.54,
+"fim": 405.38,
+"en": "I am the last court of appeal.\""
+},
+{
+"i": 57,
+"ini": 405.38,
+"fim": 417.96,
+"en": "\"And yet I question, sir, whether, in all your experience, you have ever listened to a more mysterious and inexplicable chain of events than those which have happened in my own family.\""
+},
+{
+"i": 58,
+"ini": 417.96,
+"fim": 421.22,
+"en": "\"You fill me with interest,\" said Holmes."
+},
+{
+"i": 59,
+"ini": 421.22,
+"fim": 430.52,
+"en": "\"Pray give us the essential facts from the commencement, and I can afterwards question you as to those details which seem to me to be most important.\""
+},
+{
+"i": 60,
+"ini": 430.52,
+"fim": 436.28,
+"en": "The young man pulled his chair up and pushed his wet feet out towards the blaze."
+},
+{
+"i": 61,
+"ini": 436.28,
+"fim": 447.62,
+"en": "\"My name,\" said he, \"is John Openshaw, but my own affairs have, as far as I can understand, little to do with this awful business."
+},
+{
+"i": 62,
+"ini": 447.62,
+"fim": 455.86,
+"en": "It is a hereditary matter; so in order to give you an idea of the facts, I must go back to the commencement of the affair."
+},
+{
+"i": 63,
+"ini": 455.86,
+"fim": 463.14,
+"en": "\"You must know that my grandfather had two sons — my uncle Elias and my father Joseph."
+},
+{
+"i": 64,
+"ini": 463.14,
+"fim": 469.88,
+"en": "My father had a small factory at Coventry, which he enlarged at the time of the invention of bicycling."
+},
+{
+"i": 65,
+"ini": 469.88,
+"fim": 480.48,
+"en": "He was a patentee of the Openshaw unbreakable tire, and his business met with such success that he was able to sell it and to retire upon a handsome competence."
+},
+{
+"i": 66,
+"ini": 480.48,
+"fim": 490.24,
+"en": "\"My uncle Elias emigrated to America when he was a young man and became a planter in Florida, where he was reported to have done very well."
+},
+{
+"i": 67,
+"ini": 490.24,
+"fim": 497.2,
+"en": "At the time of the war he fought in Jackson's army, and afterwards under Hood, where he rose to be a colonel."
+},
+{
+"i": 68,
+"ini": 497.2,
+"fim": 504.36,
+"en": "When Lee laid down his arms my uncle returned to his plantation, where he remained for three or four years."
+},
+{
+"i": 69,
+"ini": 504.36,
+"fim": 512.3,
+"en": "About 1869 or 1870 he came back to Europe and took a small estate in Sussex, near Horsham."
+},
+{
+"i": 70,
+"ini": 512.3,
+"fim": 524.54,
+"en": "He had made a very considerable fortune in the States, and his reason for leaving them was his aversion to the negroes, and his dislike of the Republican policy in extending the franchise to them."
+},
+{
+"i": 71,
+"ini": 524.54,
+"fim": 533.98,
+"en": "He was a singular man, fierce and quick-tempered, very foul-mouthed when he was angry, and of a most retiring disposition."
+},
+{
+"i": 72,
+"ini": 533.98,
+"fim": 539.62,
+"en": "During all the years that he lived at Horsham, I doubt if ever he set foot in the town."
+},
+{
+"i": 73,
+"ini": 539.62,
+"fim": 549.74,
+"en": "He had a garden and two or three fields round his house, and there he would take his exercise, though very often for weeks on end he would never leave his room."
+},
+{
+"i": 74,
+"ini": 549.74,
+"fim": 559.8,
+"en": "He drank a great deal of brandy and smoked very heavily, but he would see no society and did not want any friends, not even his own brother."
+},
+{
+"i": 75,
+"ini": 559.8,
+"fim": 568.28,
+"en": "\"He didn't mind me; in fact, he took a fancy to me, for at the time when he saw me first I was a youngster of twelve or so."
+},
+{
+"i": 76,
+"ini": 568.28,
+"fim": 574.38,
+"en": "This would be in the year 1878, after he had been eight or nine years in England."
+},
+{
+"i": 77,
+"ini": 574.38,
+"fim": 579.62,
+"en": "He begged my father to let me live with him and he was very kind to me in his way."
+},
+{
+"i": 78,
+"ini": 579.62,
+"fim": 594.1,
+"en": "When he was sober he used to be fond of playing backgammon and draughts with me, and he would make me his representative both with the servants and with the tradespeople, so that by the time that I was sixteen I was quite master of the house."
+},
+{
+"i": 79,
+"ini": 594.1,
+"fim": 601.54,
+"en": "I kept all the keys and could go where I liked and do what I liked, so long as I did not disturb him in his privacy."
+},
+{
+"i": 80,
+"ini": 601.54,
+"fim": 615.42,
+"en": "There was one singular exception, however, for he had a single room, a lumber-room up among the attics, which was invariably locked, and which he would never permit either me or anyone else to enter."
+},
+{
+"i": 81,
+"ini": 615.42,
+"fim": 626.22,
+"en": "With a boy's curiosity I have peeped through the keyhole, but I was never able to see more than such a collection of old trunks and bundles as would be expected in such a room."
+},
+{
+"i": 82,
+"ini": 626.22,
+"fim": 635.22,
+"en": "\"One day — it was in March, 1883 — a letter with a foreign stamp lay upon the table in front of the colonel's plate."
+},
+{
+"i": 83,
+"ini": 635.22,
+"fim": 643.5,
+"en": "It was not a common thing for him to receive letters, for his bills were all paid in ready money, and he had no friends of any sort."
+},
+{
+"i": 84,
+"ini": 643.5,
+"fim": 648.78,
+"en": "'From India!' said he as he took it up, 'Pondicherry postmark!"
+},
+{
+"i": 85,
+"ini": 648.78,
+"fim": 650.48,
+"en": "What can this be?'"
+},
+{
+"i": 86,
+"ini": 650.48,
+"fim": 657.88,
+"en": "Opening it hurriedly, out there jumped five little dried orange pips, which pattered down upon his plate."
+},
+{
+"i": 87,
+"ini": 657.88,
+"fim": 663.3,
+"en": "I began to laugh at this, but the laugh was struck from my lips at the sight of his face."
+},
+{
+"i": 88,
+"ini": 663.3,
+"fim": 674.0,
+"en": "His lip had fallen, his eyes were protruding, his skin the colour of putty, and he glared at the envelope which he still held in his trembling hand, 'K."
+},
+{
+"i": 89,
+"ini": 674.0,
+"fim": 674.46,
+"en": "K."
+},
+{
+"i": 90,
+"ini": 674.46,
+"fim": 680.88,
+"en": "K.!' he shrieked, and then, 'My God, my God, my sins have overtaken me!'"
+},
+{
+"i": 91,
+"ini": 680.88,
+"fim": 682.68,
+"en": "\"'What is it, uncle?'"
+},
+{
+"i": 92,
+"ini": 682.68,
+"fim": 683.66,
+"en": "I cried."
+},
+{
+"i": 93,
+"ini": 683.66,
+"fim": 691.54,
+"en": "\"'Death,' said he, and rising from the table he retired to his room, leaving me palpitating with horror."
+},
+{
+"i": 94,
+"ini": 691.54,
+"fim": 700.62,
+"en": "I took up the envelope and saw scrawled in red ink upon the inner flap, just above the gum, the letter K three times repeated."
+},
+{
+"i": 95,
+"ini": 700.62,
+"fim": 704.16,
+"en": "There was nothing else save the five dried pips."
+},
+{
+"i": 96,
+"ini": 704.16,
+"fim": 707.72,
+"en": "What could be the reason of his overpowering terror?"
+},
+{
+"i": 97,
+"ini": 707.72,
+"fim": 721.8,
+"en": "I left the breakfast-table, and as I ascended the stair I met him coming down with an old rusty key, which must have belonged to the attic, in one hand, and a small brass box, like a cashbox, in the other."
+},
+{
+"i": 98,
+"ini": 721.8,
+"fim": 727.46,
+"en": "\"'They may do what they like, but I'll checkmate them still,' said he with an oath."
+},
+{
+"i": 99,
+"ini": 727.46,
+"fim": 733.84,
+"en": "'Tell Mary that I shall want a fire in my room to-day, and send down to Fordham, the Horsham lawyer.'"
+},
+{
+"i": 100,
+"ini": 733.84,
+"fim": 739.92,
+"en": "\"I did as he ordered, and when the lawyer arrived I was asked to step up to the room."
+},
+{
+"i": 101,
+"ini": 739.92,
+"fim": 750.1,
+"en": "The fire was burning brightly, and in the grate there was a mass of black, fluffy ashes, as of burned paper, while the brass box stood open and empty beside it."
+},
+{
+"i": 102,
+"ini": 750.1,
+"fim": 759.28,
+"en": "As I glanced at the box I noticed, with a start, that upon the lid was printed the treble K which I had read in the morning upon the envelope."
+},
+{
+"i": 103,
+"ini": 759.28,
+"fim": 764.36,
+"en": "\"'I wish you, John,' said my uncle, 'to witness my will."
+},
+{
+"i": 104,
+"ini": 764.36,
+"fim": 774.24,
+"en": "I leave my estate, with all its advantages and all its disadvantages, to my brother, your father, whence it will, no doubt, descend to you."
+},
+{
+"i": 105,
+"ini": 774.24,
+"fim": 777.96,
+"en": "If you can enjoy it in peace, well and good!"
+},
+{
+"i": 106,
+"ini": 777.96,
+"fim": 784.04,
+"en": "If you find you cannot, take my advice, my boy, and leave it to your deadliest enemy."
+},
+{
+"i": 107,
+"ini": 784.04,
+"fim": 790.16,
+"en": "I am sorry to give you such a two-edged thing, but I can't say what turn things are going to take."
+},
+{
+"i": 108,
+"ini": 790.16,
+"fim": 793.96,
+"en": "Kindly sign the paper where Mr. Fordham shows you.'"
+},
+{
+"i": 109,
+"ini": 793.96,
+"fim": 798.92,
+"en": "\"I signed the paper as directed, and the lawyer took it away with him."
+},
+{
+"i": 110,
+"ini": 798.92,
+"fim": 810.5,
+"en": "The singular incident made, as you may think, the deepest impression upon me, and I pondered over it and turned it every way in my mind without being able to make anything of it."
+},
+{
+"i": 111,
+"ini": 810.5,
+"fim": 822.74,
+"en": "Yet I could not shake off the vague feeling of dread which it left behind, though the sensation grew less keen as the weeks passed and nothing happened to disturb the usual routine of our lives."
+},
+{
+"i": 112,
+"ini": 822.74,
+"fim": 826.06,
+"en": "I could see a change in my uncle, however."
+},
+{
+"i": 113,
+"ini": 826.06,
+"fim": 831.8,
+"en": "He drank more than ever, and he was less inclined for any sort of society."
+},
+{
+"i": 114,
+"ini": 831.8,
+"fim": 854.16,
+"en": "Most of his time he would spend in his room, with the door locked upon the inside, but sometimes he would emerge in a sort of drunken frenzy and would burst out of the house and tear about the garden with a revolver in his hand, screaming out that he was afraid of no man, and that he was not to be cooped up, like a sheep in a pen, by man or devil."
+},
+{
+"i": 115,
+"ini": 854.16,
+"fim": 867.54,
+"en": "When these hot fits were over, however, he would rush tumultuously in at the door and lock and bar it behind him, like a man who can brazen it out no longer against the terror which lies at the roots of his soul."
+},
+{
+"i": 116,
+"ini": 867.54,
+"fim": 876.32,
+"en": "At such times I have seen his face, even on a cold day, glisten with moisture, as though it were new raised from a basin."
+},
+{
+"i": 117,
+"ini": 876.32,
+"fim": 887.34,
+"en": "\"Well, to come to an end of the matter, Mr. Holmes, and not to abuse your patience, there came a night when he made one of those drunken sallies from which he never came back."
+},
+{
+"i": 118,
+"ini": 887.34,
+"fim": 895.54,
+"en": "We found him, when we went to search for him, face downward in a little green-scummed pool, which lay at the foot of the garden."
+},
+{
+"i": 119,
+"ini": 895.54,
+"fim": 906.92,
+"en": "There was no sign of any violence, and the water was but two feet deep, so that the jury, having regard to his known eccentricity, brought in a verdict of 'suicide.'"
+},
+{
+"i": 120,
+"ini": 906.92,
+"fim": 915.52,
+"en": "But I, who knew how he winced from the very thought of death, had much ado to persuade myself that he had gone out of his way to meet it."
+},
+{
+"i": 121,
+"ini": 915.52,
+"fim": 925.28,
+"en": "The matter passed, however, and my father entered into possession of the estate, and of some 14,000 pounds, which lay to his credit at the bank.\""
+},
+{
+"i": 122,
+"ini": 925.28,
+"fim": 934.36,
+"en": "\"One moment,\" Holmes interposed, \"your statement is, I foresee, one of the most remarkable to which I have ever listened."
+},
+{
+"i": 123,
+"ini": 934.36,
+"fim": 941.28,
+"en": "Let me have the date of the reception by your uncle of the letter, and the date of his supposed suicide.\""
+},
+{
+"i": 124,
+"ini": 941.28,
+"fim": 945.42,
+"en": "\"The letter arrived on March 10, 1883."
+},
+{
+"i": 125,
+"ini": 945.42,
+"fim": 949.88,
+"en": "His death was seven weeks later, upon the night of May 2nd.\""
+},
+{
+"i": 126,
+"ini": 949.88,
+"fim": 951.16,
+"en": "\"Thank you."
+},
+{
+"i": 127,
+"ini": 951.16,
+"fim": 952.96,
+"en": "Pray proceed.\""
+},
+{
+"i": 128,
+"ini": 952.96,
+"fim": 962.72,
+"en": "\"When my father took over the Horsham property, he, at my request, made a careful examination of the attic, which had been always locked up."
+},
+{
+"i": 129,
+"ini": 962.72,
+"fim": 967.24,
+"en": "We found the brass box there, although its contents had been destroyed."
+},
+{
+"i": 130,
+"ini": 967.24,
+"fim": 971.48,
+"en": "On the inside of the cover was a paper label, with the initials of K."
+},
+{
+"i": 131,
+"ini": 971.48,
+"fim": 971.96,
+"en": "K."
+},
+{
+"i": 132,
+"ini": 971.96,
+"fim": 980.22,
+"en": "K. repeated upon it, and 'Letters, memoranda, receipts, and a register' written beneath."
+},
+{
+"i": 133,
+"ini": 980.22,
+"fim": 986.2,
+"en": "These, we presume, indicated the nature of the papers which had been destroyed by Colonel Openshaw."
+},
+{
+"i": 134,
+"ini": 986.2,
+"fim": 995.82,
+"en": "For the rest, there was nothing of much importance in the attic save a great many scattered papers and note-books bearing upon my uncle's life in America."
+},
+{
+"i": 135,
+"ini": 995.82,
+"fim": 1003.26,
+"en": "Some of them were of the war time and showed that he had done his duty well and had borne the repute of a brave soldier."
+},
+{
+"i": 136,
+"ini": 1003.26,
+"fim": 1017.74,
+"en": "Others were of a date during the reconstruction of the Southern states, and were mostly concerned with politics, for he had evidently taken a strong part in opposing the carpet-bag politicians who had been sent down from the North."
+},
+{
+"i": 137,
+"ini": 1017.74,
+"fim": 1028.1,
+"en": "\"Well, it was the beginning of '84 when my father came to live at Horsham, and all went as well as possible with us until the January of '85."
+},
+{
+"i": 138,
+"ini": 1028.1,
+"fim": 1036.38,
+"en": "On the fourth day after the new year I heard my father give a sharp cry of surprise as we sat together at the breakfast-table."
+},
+{
+"i": 139,
+"ini": 1036.38,
+"fim": 1046.12,
+"en": "There he was, sitting with a newly opened envelope in one hand and five dried orange pips in the outstretched palm of the other one."
+},
+{
+"i": 140,
+"ini": 1046.12,
+"fim": 1056.52,
+"en": "He had always laughed at what he called my cock-and-bull story about the colonel, but he looked very scared and puzzled now that the same thing had come upon himself."
+},
+{
+"i": 141,
+"ini": 1056.52,
+"fim": 1061.44,
+"en": "\"'Why, what on earth does this mean, John?' he stammered."
+},
+{
+"i": 142,
+"ini": 1061.44,
+"fim": 1063.74,
+"en": "\"My heart had turned to lead."
+},
+{
+"i": 143,
+"ini": 1063.74,
+"fim": 1064.88,
+"en": "'It is K."
+},
+{
+"i": 144,
+"ini": 1064.88,
+"fim": 1065.16,
+"en": "K."
+},
+{
+"i": 145,
+"ini": 1065.16,
+"fim": 1066.98,
+"en": "K.,' said I."
+},
+{
+"i": 146,
+"ini": 1066.98,
+"fim": 1069.1,
+"en": "\"He looked inside the envelope."
+},
+{
+"i": 147,
+"ini": 1069.1,
+"fim": 1071.24,
+"en": "'So it is,' he cried."
+},
+{
+"i": 148,
+"ini": 1071.24,
+"fim": 1073.34,
+"en": "'Here are the very letters."
+},
+{
+"i": 149,
+"ini": 1073.34,
+"fim": 1075.8,
+"en": "But what is this written above them?'"
+},
+{
+"i": 150,
+"ini": 1075.8,
+"fim": 1080.9,
+"en": "\"'Put the papers on the sundial,' I read, peeping over his shoulder."
+},
+{
+"i": 151,
+"ini": 1080.9,
+"fim": 1082.36,
+"en": "\"'What papers?"
+},
+{
+"i": 152,
+"ini": 1082.36,
+"fim": 1084.86,
+"en": "What sundial?' he asked."
+},
+{
+"i": 153,
+"ini": 1084.86,
+"fim": 1086.68,
+"en": "\"'The sundial in the garden."
+},
+{
+"i": 154,
+"ini": 1086.68,
+"fim": 1092.42,
+"en": "There is no other,' said I; 'but the papers must be those that are destroyed.'"
+},
+{
+"i": 155,
+"ini": 1092.42,
+"fim": 1096.32,
+"en": "\"'Pooh!' said he, gripping hard at his courage."
+},
+{
+"i": 156,
+"ini": 1096.32,
+"fim": 1101.84,
+"en": "'We are in a civilised land here, and we can't have tomfoolery of this kind."
+},
+{
+"i": 157,
+"ini": 1101.84,
+"fim": 1104.06,
+"en": "Where does the thing come from?'"
+},
+{
+"i": 158,
+"ini": 1104.06,
+"fim": 1108.38,
+"en": "\"'From Dundee,' I answered, glancing at the postmark."
+},
+{
+"i": 159,
+"ini": 1108.38,
+"fim": 1111.92,
+"en": "\"'Some preposterous practical joke,' said he."
+},
+{
+"i": 160,
+"ini": 1111.92,
+"fim": 1115.04,
+"en": "'What have I to do with sundials and papers?"
+},
+{
+"i": 161,
+"ini": 1115.04,
+"fim": 1118.16,
+"en": "I shall take no notice of such nonsense.'"
+},
+{
+"i": 162,
+"ini": 1118.16,
+"fim": 1122.2,
+"en": "\"'I should certainly speak to the police,' I said."
+},
+{
+"i": 163,
+"ini": 1122.2,
+"fim": 1124.68,
+"en": "\"'And be laughed at for my pains."
+},
+{
+"i": 164,
+"ini": 1124.68,
+"fim": 1126.2,
+"en": "Nothing of the sort.'"
+},
+{
+"i": 165,
+"ini": 1126.2,
+"fim": 1128.26,
+"en": "\"'Then let me do so?'"
+},
+{
+"i": 166,
+"ini": 1128.26,
+"fim": 1130.24,
+"en": "\"'No, I forbid you."
+},
+{
+"i": 167,
+"ini": 1130.24,
+"fim": 1133.84,
+"en": "I won't have a fuss made about such nonsense.'"
+},
+{
+"i": 168,
+"ini": 1133.84,
+"fim": 1138.44,
+"en": "\"It was in vain to argue with him, for he was a very obstinate man."
+},
+{
+"i": 169,
+"ini": 1138.44,
+"fim": 1142.74,
+"en": "I went about, however, with a heart which was full of forebodings."
+},
+{
+"i": 170,
+"ini": 1142.74,
+"fim": 1154.58,
+"en": "\"On the third day after the coming of the letter my father went from home to visit an old friend of his, Major Freebody, who is in command of one of the forts upon Portsdown Hill."
+},
+{
+"i": 171,
+"ini": 1154.58,
+"fim": 1161.02,
+"en": "I was glad that he should go, for it seemed to me that he was farther from danger when he was away from home."
+},
+{
+"i": 172,
+"ini": 1161.02,
+"fim": 1164.16,
+"en": "In that, however, I was in error."
+},
+{
+"i": 173,
+"ini": 1164.16,
+"fim": 1171.14,
+"en": "Upon the second day of his absence I received a telegram from the major, imploring me to come at once."
+},
+{
+"i": 174,
+"ini": 1171.14,
+"fim": 1179.32,
+"en": "My father had fallen over one of the deep chalk-pits which abound in the neighbourhood, and was lying senseless, with a shattered skull."
+},
+{
+"i": 175,
+"ini": 1179.32,
+"fim": 1185.5,
+"en": "I hurried to him, but he passed away without having ever recovered his consciousness."
+},
+{
+"i": 176,
+"ini": 1185.5,
+"fim": 1200.72,
+"en": "He had, as it appears, been returning from Fareham in the twilight, and as the country was unknown to him, and the chalk-pit unfenced, the jury had no hesitation in bringing in a verdict of 'death from accidental causes.'"
+},
+{
+"i": 177,
+"ini": 1200.72,
+"fim": 1209.48,
+"en": "Carefully as I examined every fact connected with his death, I was unable to find anything which could suggest the idea of murder."
+},
+{
+"i": 178,
+"ini": 1209.48,
+"fim": 1217.2,
+"en": "There were no signs of violence, no footmarks, no robbery, no record of strangers having been seen upon the roads."
+},
+{
+"i": 179,
+"ini": 1217.2,
+"fim": 1226.12,
+"en": "And yet I need not tell you that my mind was far from at ease, and that I was well-nigh certain that some foul plot had been woven round him."
+},
+{
+"i": 180,
+"ini": 1226.12,
+"fim": 1230.4,
+"en": "\"In this sinister way I came into my inheritance."
+},
+{
+"i": 181,
+"ini": 1230.4,
+"fim": 1233.44,
+"en": "You will ask me why I did not dispose of it?"
+},
+{
+"i": 182,
+"ini": 1233.44,
+"fim": 1245.04,
+"en": "I answer, because I was well convinced that our troubles were in some way dependent upon an incident in my uncle's life, and that the danger would be as pressing in one house as in another."
+},
+{
+"i": 183,
+"ini": 1245.04,
+"fim": 1253.82,
+"en": "\"It was in January, '85, that my poor father met his end, and two years and eight months have elapsed since then."
+},
+{
+"i": 184,
+"ini": 1253.82,
+"fim": 1263.82,
+"en": "During that time I have lived happily at Horsham, and I had begun to hope that this curse had passed away from the family, and that it had ended with the last generation."
+},
+{
+"i": 185,
+"ini": 1263.82,
+"fim": 1272.48,
+"en": "I had begun to take comfort too soon, however; yesterday morning the blow fell in the very shape in which it had come upon my father.\""
+},
+{
+"i": 186,
+"ini": 1272.48,
+"fim": 1281.86,
+"en": "The young man took from his waistcoat a crumpled envelope, and turning to the table he shook out upon it five little dried orange pips."
+},
+{
+"i": 187,
+"ini": 1281.86,
+"fim": 1285.26,
+"en": "\"This is the envelope,\" he continued."
+},
+{
+"i": 188,
+"ini": 1285.26,
+"fim": 1288.82,
+"en": "\"The postmark is London — eastern division."
+},
+{
+"i": 189,
+"ini": 1288.82,
+"fim": 1293.6,
+"en": "Within are the very words which were upon my father's last message: 'K."
+},
+{
+"i": 190,
+"ini": 1293.6,
+"fim": 1294.08,
+"en": "K."
+},
+{
+"i": 191,
+"ini": 1294.08,
+"fim": 1298.7,
+"en": "K.'; and then 'Put the papers on the sundial.'\""
+},
+{
+"i": 192,
+"ini": 1298.7,
+"fim": 1302.2,
+"en": "\"What have you done?\" asked Holmes."
+},
+{
+"i": 193,
+"ini": 1302.2,
+"fim": 1303.54,
+"en": "\"Nothing.\""
+},
+{
+"i": 194,
+"ini": 1303.54,
+"fim": 1305.08,
+"en": "\"Nothing?\""
+},
+{
+"i": 195,
+"ini": 1305.08,
+"fim": 1312.74,
+"en": "\"To tell the truth\" — he sank his face into his thin, white hands — \"I have felt helpless."
+},
+{
+"i": 196,
+"ini": 1312.74,
+"fim": 1317.54,
+"en": "I have felt like one of those poor rabbits when the snake is writhing towards it."
+},
+{
+"i": 197,
+"ini": 1317.54,
+"fim": 1325.7,
+"en": "I seem to be in the grasp of some resistless, inexorable evil, which no foresight and no precautions can guard against.\""
+},
+{
+"i": 198,
+"ini": 1325.7,
+"fim": 1328.88,
+"en": "\"Tut! tut!\" cried Sherlock Holmes."
+},
+{
+"i": 199,
+"ini": 1328.88,
+"fim": 1331.48,
+"en": "\"You must act, man, or you are lost."
+},
+{
+"i": 200,
+"ini": 1331.48,
+"fim": 1333.8,
+"en": "Nothing but energy can save you."
+},
+{
+"i": 201,
+"ini": 1333.8,
+"fim": 1336.24,
+"en": "This is no time for despair.\""
+},
+{
+"i": 202,
+"ini": 1336.24,
+"fim": 1338.66,
+"en": "\"I have seen the police.\""
+},
+{
+"i": 203,
+"ini": 1338.66,
+"fim": 1339.74,
+"en": "\"Ah!\""
+},
+{
+"i": 204,
+"ini": 1339.74,
+"fim": 1342.94,
+"en": "\"But they listened to my story with a smile."
+},
+{
+"i": 205,
+"ini": 1342.94,
+"fim": 1356.8,
+"en": "I am convinced that the inspector has formed the opinion that the letters are all practical jokes, and that the deaths of my relations were really accidents, as the jury stated, and were not to be connected with the warnings.\""
+},
+{
+"i": 206,
+"ini": 1356.8,
+"fim": 1359.66,
+"en": "Holmes shook his clenched hands in the air."
+},
+{
+"i": 207,
+"ini": 1359.66,
+"fim": 1363.44,
+"en": "\"Incredible imbecility!\" he cried."
+},
+{
+"i": 208,
+"ini": 1363.44,
+"fim": 1369.14,
+"en": "\"They have, however, allowed me a policeman, who may remain in the house with me.\""
+},
+{
+"i": 209,
+"ini": 1369.14,
+"fim": 1371.7,
+"en": "\"Has he come with you to-night?\""
+},
+{
+"i": 210,
+"ini": 1371.7,
+"fim": 1375.4,
+"en": "\"No. His orders were to stay in the house.\""
+},
+{
+"i": 211,
+"ini": 1375.4,
+"fim": 1378.62,
+"en": "Again Holmes raved in the air."
+},
+{
+"i": 212,
+"ini": 1378.62,
+"fim": 1385.62,
+"en": "\"Why did you come to me,\" he cried, \"and, above all, why did you not come at once?\""
+},
+{
+"i": 213,
+"ini": 1385.62,
+"fim": 1387.64,
+"en": "\"I did not know."
+},
+{
+"i": 214,
+"ini": 1387.64,
+"fim": 1394.58,
+"en": "It was only to-day that I spoke to Major Prendergast about my troubles and was advised by him to come to you.\""
+},
+{
+"i": 215,
+"ini": 1394.58,
+"fim": 1397.82,
+"en": "\"It is really two days since you had the letter."
+},
+{
+"i": 216,
+"ini": 1397.82,
+"fim": 1399.8,
+"en": "We should have acted before this."
+},
+{
+"i": 217,
+"ini": 1399.8,
+"fim": 1407.9,
+"en": "You have no further evidence, I suppose, than that which you have placed before us — no suggestive detail which might help us?\""
+},
+{
+"i": 218,
+"ini": 1407.9,
+"fim": 1411.52,
+"en": "\"There is one thing,\" said John Openshaw."
+},
+{
+"i": 219,
+"ini": 1411.52,
+"fim": 1419.34,
+"en": "He rummaged in his coat pocket, and, drawing out a piece of discoloured, blue-tinted paper, he laid it out upon the table."
+},
+{
+"i": 220,
+"ini": 1419.34,
+"fim": 1431.56,
+"en": "\"I have some remembrance,\" said he, \"that on the day when my uncle burned the papers I observed that the small, unburned margins which lay amid the ashes were of this particular colour."
+},
+{
+"i": 221,
+"ini": 1431.56,
+"fim": 1444.74,
+"en": "I found this single sheet upon the floor of his room, and I am inclined to think that it may be one of the papers which has, perhaps, fluttered out from among the others, and in that way has escaped destruction."
+},
+{
+"i": 222,
+"ini": 1444.74,
+"fim": 1449.4,
+"en": "Beyond the mention of pips, I do not see that it helps us much."
+},
+{
+"i": 223,
+"ini": 1449.4,
+"fim": 1453.3,
+"en": "I think myself that it is a page from some private diary."
+},
+{
+"i": 224,
+"ini": 1453.3,
+"fim": 1456.48,
+"en": "The writing is undoubtedly my uncle's.\""
+},
+{
+"i": 225,
+"ini": 1456.48,
+"fim": 1465.24,
+"en": "Holmes moved the lamp, and we both bent over the sheet of paper, which showed by its ragged edge that it had indeed been torn from a book."
+},
+{
+"i": 226,
+"ini": 1465.24,
+"fim": 1472.6,
+"en": "It was headed, \"March, 1869,\" and beneath were the following enigmatical notices:"
+},
+{
+"i": 227,
+"ini": 1472.6,
+"fim": 1473.64,
+"en": "\"4th."
+},
+{
+"i": 228,
+"ini": 1473.64,
+"fim": 1475.08,
+"en": "Hudson came."
+},
+{
+"i": 229,
+"ini": 1475.08,
+"fim": 1476.9,
+"en": "Same old platform."
+},
+{
+"i": 230,
+"ini": 1476.9,
+"fim": 1478.06,
+"en": "\"7th."
+},
+{
+"i": 231,
+"ini": 1478.06,
+"fim": 1483.74,
+"en": "Set the pips on McCauley, Paramore, and John Swain, of St. Augustine."
+},
+{
+"i": 232,
+"ini": 1483.74,
+"fim": 1484.86,
+"en": "\"9th."
+},
+{
+"i": 233,
+"ini": 1484.86,
+"fim": 1486.7,
+"en": "McCauley cleared."
+},
+{
+"i": 234,
+"ini": 1486.7,
+"fim": 1487.62,
+"en": "\"10th."
+},
+{
+"i": 235,
+"ini": 1487.62,
+"fim": 1489.78,
+"en": "John Swain cleared."
+},
+{
+"i": 236,
+"ini": 1489.78,
+"fim": 1491.0,
+"en": "\"12th."
+},
+{
+"i": 237,
+"ini": 1491.0,
+"fim": 1492.72,
+"en": "Visited Paramore."
+},
+{
+"i": 238,
+"ini": 1492.72,
+"fim": 1494.36,
+"en": "All well.\""
+},
+{
+"i": 239,
+"ini": 1494.36,
+"fim": 1499.9,
+"en": "\"Thank you!\" said Holmes, folding up the paper and returning it to our visitor."
+},
+{
+"i": 240,
+"ini": 1499.9,
+"fim": 1503.82,
+"en": "\"And now you must on no account lose another instant."
+},
+{
+"i": 241,
+"ini": 1503.82,
+"fim": 1507.42,
+"en": "We cannot spare time even to discuss what you have told me."
+},
+{
+"i": 242,
+"ini": 1507.42,
+"fim": 1510.26,
+"en": "You must get home instantly and act.\""
+},
+{
+"i": 243,
+"ini": 1510.26,
+"fim": 1511.98,
+"en": "\"What shall I do?\""
+},
+{
+"i": 244,
+"ini": 1511.98,
+"fim": 1514.28,
+"en": "\"There is but one thing to do."
+},
+{
+"i": 245,
+"ini": 1514.28,
+"fim": 1516.34,
+"en": "It must be done at once."
+},
+{
+"i": 246,
+"ini": 1516.34,
+"fim": 1521.58,
+"en": "You must put this piece of paper which you have shown us into the brass box which you have described."
+},
+{
+"i": 247,
+"ini": 1521.58,
+"fim": 1529.8,
+"en": "You must also put in a note to say that all the other papers were burned by your uncle, and that this is the only one which remains."
+},
+{
+"i": 248,
+"ini": 1529.8,
+"fim": 1534.16,
+"en": "You must assert that in such words as will carry conviction with them."
+},
+{
+"i": 249,
+"ini": 1534.16,
+"fim": 1540.08,
+"en": "Having done this, you must at once put the box out upon the sundial, as directed."
+},
+{
+"i": 250,
+"ini": 1540.08,
+"fim": 1541.72,
+"en": "Do you understand?\""
+},
+{
+"i": 251,
+"ini": 1541.72,
+"fim": 1543.34,
+"en": "\"Entirely.\""
+},
+{
+"i": 252,
+"ini": 1543.34,
+"fim": 1547.56,
+"en": "\"Do not think of revenge, or anything of the sort, at present."
+},
+{
+"i": 253,
+"ini": 1547.56,
+"fim": 1555.4,
+"en": "I think that we may gain that by means of the law; but we have our web to weave, while theirs is already woven."
+},
+{
+"i": 254,
+"ini": 1555.4,
+"fim": 1560.12,
+"en": "The first consideration is to remove the pressing danger which threatens you."
+},
+{
+"i": 255,
+"ini": 1560.12,
+"fim": 1565.08,
+"en": "The second is to clear up the mystery and to punish the guilty parties.\""
+},
+{
+"i": 256,
+"ini": 1565.08,
+"fim": 1570.74,
+"en": "\"I thank you,\" said the young man, rising and pulling on his overcoat."
+},
+{
+"i": 257,
+"ini": 1570.74,
+"fim": 1573.42,
+"en": "\"You have given me fresh life and hope."
+},
+{
+"i": 258,
+"ini": 1573.42,
+"fim": 1576.16,
+"en": "I shall certainly do as you advise.\""
+},
+{
+"i": 259,
+"ini": 1576.16,
+"fim": 1578.58,
+"en": "\"Do not lose an instant."
+},
+{
+"i": 260,
+"ini": 1578.58,
+"fim": 1588.64,
+"en": "And, above all, take care of yourself in the meanwhile, for I do not think that there can be a doubt that you are threatened by a very real and imminent danger."
+},
+{
+"i": 261,
+"ini": 1588.64,
+"fim": 1590.48,
+"en": "How do you go back?\""
+},
+{
+"i": 262,
+"ini": 1590.48,
+"fim": 1592.76,
+"en": "\"By train from Waterloo.\""
+},
+{
+"i": 263,
+"ini": 1592.76,
+"fim": 1594.66,
+"en": "\"It is not yet nine."
+},
+{
+"i": 264,
+"ini": 1594.66,
+"fim": 1598.58,
+"en": "The streets will be crowded, so I trust that you may be in safety."
+},
+{
+"i": 265,
+"ini": 1598.58,
+"fim": 1601.86,
+"en": "And yet you cannot guard yourself too closely.\""
+},
+{
+"i": 266,
+"ini": 1601.86,
+"fim": 1603.7,
+"en": "\"I am armed.\""
+},
+{
+"i": 267,
+"ini": 1603.7,
+"fim": 1605.24,
+"en": "\"That is well."
+},
+{
+"i": 268,
+"ini": 1605.24,
+"fim": 1608.62,
+"en": "To-morrow I shall set to work upon your case.\""
+},
+{
+"i": 269,
+"ini": 1608.62,
+"fim": 1611.12,
+"en": "\"I shall see you at Horsham, then?\""
+},
+{
+"i": 270,
+"ini": 1611.12,
+"fim": 1614.16,
+"en": "\"No, your secret lies in London."
+},
+{
+"i": 271,
+"ini": 1614.16,
+"fim": 1616.5,
+"en": "It is there that I shall seek it.\""
+},
+{
+"i": 272,
+"ini": 1616.5,
+"fim": 1622.88,
+"en": "\"Then I shall call upon you in a day, or in two days, with news as to the box and the papers."
+},
+{
+"i": 273,
+"ini": 1622.88,
+"fim": 1626.0,
+"en": "I shall take your advice in every particular.\""
+},
+{
+"i": 274,
+"ini": 1626.0,
+"fim": 1629.42,
+"en": "He shook hands with us and took his leave."
+},
+{
+"i": 275,
+"ini": 1629.42,
+"fim": 1635.38,
+"en": "Outside the wind still screamed and the rain splashed and pattered against the windows."
+},
+{
+"i": 276,
+"ini": 1635.38,
+"fim": 1648.86,
+"en": "This strange, wild story seemed to have come to us from amid the mad elements — blown in upon us like a sheet of sea-weed in a gale — and now to have been reabsorbed by them once more."
+},
+{
+"i": 277,
+"ini": 1648.86,
+"fim": 1657.64,
+"en": "Sherlock Holmes sat for some time in silence, with his head sunk forward and his eyes bent upon the red glow of the fire."
+},
+{
+"i": 278,
+"ini": 1657.64,
+"fim": 1665.9,
+"en": "Then he lit his pipe, and leaning back in his chair he watched the blue smoke-rings as they chased each other up to the ceiling."
+},
+{
+"i": 279,
+"ini": 1665.9,
+"fim": 1674.5,
+"en": "\"I think, Watson,\" he remarked at last, \"that of all our cases we have had none more fantastic than this.\""
+},
+{
+"i": 280,
+"ini": 1674.5,
+"fim": 1677.7,
+"en": "\"Save, perhaps, the Sign of Four.\""
+},
+{
+"i": 281,
+"ini": 1677.7,
+"fim": 1679.12,
+"en": "\"Well, yes."
+},
+{
+"i": 282,
+"ini": 1679.12,
+"fim": 1680.98,
+"en": "Save, perhaps, that."
+},
+{
+"i": 283,
+"ini": 1680.98,
+"fim": 1687.74,
+"en": "And yet this John Openshaw seems to me to be walking amid even greater perils than did the Sholtos.\""
+},
+{
+"i": 284,
+"ini": 1687.74,
+"fim": 1694.8,
+"en": "\"But have you,\" I asked, \"formed any definite conception as to what these perils are?\""
+},
+{
+"i": 285,
+"ini": 1694.8,
+"fim": 1699.36,
+"en": "\"There can be no question as to their nature,\" he answered."
+},
+{
+"i": 286,
+"ini": 1699.36,
+"fim": 1701.24,
+"en": "\"Then what are they?"
+},
+{
+"i": 287,
+"ini": 1701.24,
+"fim": 1702.44,
+"en": "Who is this K."
+},
+{
+"i": 288,
+"ini": 1702.44,
+"fim": 1702.88,
+"en": "K."
+},
+{
+"i": 289,
+"ini": 1702.88,
+"fim": 1706.68,
+"en": "K., and why does he pursue this unhappy family?\""
+},
+{
+"i": 290,
+"ini": 1706.68,
+"fim": 1714.16,
+"en": "Sherlock Holmes closed his eyes and placed his elbows upon the arms of his chair, with his finger-tips together."
+},
+{
+"i": 291,
+"ini": 1714.16,
+"fim": 1731.14,
+"en": "\"The ideal reasoner,\" he remarked, \"would, when he had once been shown a single fact in all its bearings, deduce from it not only all the chain of events which led up to it but also all the results which would follow from it."
+},
+{
+"i": 292,
+"ini": 1731.14,
+"fim": 1748.04,
+"en": "As Cuvier could correctly describe a whole animal by the contemplation of a single bone, so the observer who has thoroughly understood one link in a series of incidents should be able to accurately state all the other ones, both before and after."
+},
+{
+"i": 293,
+"ini": 1748.04,
+"fim": 1753.0,
+"en": "We have not yet grasped the results which the reason alone can attain to."
+},
+{
+"i": 294,
+"ini": 1753.0,
+"fim": 1759.88,
+"en": "Problems may be solved in the study which have baffled all those who have sought a solution by the aid of their senses."
+},
+{
+"i": 295,
+"ini": 1759.88,
+"fim": 1784.28,
+"en": "To carry the art, however, to its highest pitch, it is necessary that the reasoner should be able to utilise all the facts which have come to his knowledge; and this in itself implies, as you will readily see, a possession of all knowledge, which, even in these days of free education and encyclopaedias, is a somewhat rare accomplishment."
+},
+{
+"i": 296,
+"ini": 1784.28,
+"fim": 1795.36,
+"en": "It is not so impossible, however, that a man should possess all knowledge which is likely to be useful to him in his work, and this I have endeavoured in my case to do."
+},
+{
+"i": 297,
+"ini": 1795.36,
+"fim": 1804.74,
+"en": "If I remember rightly, you on one occasion, in the early days of our friendship, defined my limits in a very precise fashion.\""
+},
+{
+"i": 298,
+"ini": 1804.74,
+"fim": 1807.8,
+"en": "\"Yes,\" I answered, laughing."
+},
+{
+"i": 299,
+"ini": 1807.8,
+"fim": 1810.14,
+"en": "\"It was a singular document."
+},
+{
+"i": 300,
+"ini": 1810.14,
+"fim": 1815.16,
+"en": "Philosophy, astronomy, and politics were marked at zero, I remember."
+},
+{
+"i": 301,
+"ini": 1815.16,
+"fim": 1838.22,
+"en": "Botany variable, geology profound as regards the mud-stains from any region within fifty miles of town, chemistry eccentric, anatomy unsystematic, sensational literature and crime records unique, violin-player, boxer, swordsman, lawyer, and self-poisoner by cocaine and tobacco."
+},
+{
+"i": 302,
+"ini": 1838.22,
+"fim": 1842.5,
+"en": "Those, I think, were the main points of my analysis.\""
+},
+{
+"i": 303,
+"ini": 1842.5,
+"fim": 1845.12,
+"en": "Holmes grinned at the last item."
+},
+{
+"i": 304,
+"ini": 1845.12,
+"fim": 1861.02,
+"en": "\"Well,\" he said, \"I say now, as I said then, that a man should keep his little brain-attic stocked with all the furniture that he is likely to use, and the rest he can put away in the lumber-room of his library, where he can get it if he wants it."
+},
+{
+"i": 305,
+"ini": 1861.02,
+"fim": 1869.78,
+"en": "Now, for such a case as the one which has been submitted to us to-night, we need certainly to muster all our resources."
+},
+{
+"i": 306,
+"ini": 1869.78,
+"fim": 1876.98,
+"en": "Kindly hand me down the letter K of the 'American Encyclopaedia' which stands upon the shelf beside you."
+},
+{
+"i": 307,
+"ini": 1876.98,
+"fim": 1878.52,
+"en": "Thank you."
+},
+{
+"i": 308,
+"ini": 1878.52,
+"fim": 1883.64,
+"en": "Now let us consider the situation and see what may be deduced from it."
+},
+{
+"i": 309,
+"ini": 1883.64,
+"fim": 1892.92,
+"en": "In the first place, we may start with a strong presumption that Colonel Openshaw had some very strong reason for leaving America."
+},
+{
+"i": 310,
+"ini": 1892.92,
+"fim": 1903.48,
+"en": "Men at his time of life do not change all their habits and exchange willingly the charming climate of Florida for the lonely life of an English provincial town."
+},
+{
+"i": 311,
+"ini": 1903.48,
+"fim": 1918.64,
+"en": "His extreme love of solitude in England suggests the idea that he was in fear of someone or something, so we may assume as a working hypothesis that it was fear of someone or something which drove him from America."
+},
+{
+"i": 312,
+"ini": 1918.64,
+"fim": 1928.5,
+"en": "As to what it was he feared, we can only deduce that by considering the formidable letters which were received by himself and his successors."
+},
+{
+"i": 313,
+"ini": 1928.5,
+"fim": 1932.22,
+"en": "Did you remark the postmarks of those letters?\""
+},
+{
+"i": 314,
+"ini": 1932.22,
+"fim": 1938.36,
+"en": "\"The first was from Pondicherry, the second from Dundee, and the third from London.\""
+},
+{
+"i": 315,
+"ini": 1938.36,
+"fim": 1940.56,
+"en": "\"From East London."
+},
+{
+"i": 316,
+"ini": 1940.56,
+"fim": 1943.12,
+"en": "What do you deduce from that?\""
+},
+{
+"i": 317,
+"ini": 1943.12,
+"fim": 1945.68,
+"en": "\"They are all seaports."
+},
+{
+"i": 318,
+"ini": 1945.68,
+"fim": 1948.14,
+"en": "That the writer was on board of a ship.\""
+},
+{
+"i": 319,
+"ini": 1948.14,
+"fim": 1949.4,
+"en": "\"Excellent."
+},
+{
+"i": 320,
+"ini": 1949.4,
+"fim": 1951.42,
+"en": "We have already a clue."
+},
+{
+"i": 321,
+"ini": 1951.42,
+"fim": 1959.16,
+"en": "There can be no doubt that the probability — the strong probability — is that the writer was on board of a ship."
+},
+{
+"i": 322,
+"ini": 1959.16,
+"fim": 1962.2,
+"en": "And now let us consider another point."
+},
+{
+"i": 323,
+"ini": 1962.2,
+"fim": 1971.96,
+"en": "In the case of Pondicherry, seven weeks elapsed between the threat and its fulfilment, in Dundee it was only some three or four days."
+},
+{
+"i": 324,
+"ini": 1971.96,
+"fim": 1974.2,
+"en": "Does that suggest anything?\""
+},
+{
+"i": 325,
+"ini": 1974.2,
+"fim": 1977.06,
+"en": "\"A greater distance to travel.\""
+},
+{
+"i": 326,
+"ini": 1977.06,
+"fim": 1981.16,
+"en": "\"But the letter had also a greater distance to come.\""
+},
+{
+"i": 327,
+"ini": 1981.16,
+"fim": 1984.02,
+"en": "\"Then I do not see the point.\""
+},
+{
+"i": 328,
+"ini": 1984.02,
+"fim": 1989.96,
+"en": "\"There is at least a presumption that the vessel in which the man or men are is a sailing-ship."
+},
+{
+"i": 329,
+"ini": 1989.96,
+"fim": 1997.4,
+"en": "It looks as if they always send their singular warning or token before them when starting upon their mission."
+},
+{
+"i": 330,
+"ini": 1997.4,
+"fim": 2001.88,
+"en": "You see how quickly the deed followed the sign when it came from Dundee."
+},
+{
+"i": 331,
+"ini": 2001.88,
+"fim": 2008.54,
+"en": "If they had come from Pondicherry in a steamer they would have arrived almost as soon as their letter."
+},
+{
+"i": 332,
+"ini": 2008.54,
+"fim": 2012.7,
+"en": "But, as a matter of fact, seven weeks elapsed."
+},
+{
+"i": 333,
+"ini": 2012.7,
+"fim": 2021.58,
+"en": "I think that those seven weeks represented the difference between the mail-boat which brought the letter and the sailing vessel which brought the writer.\""
+},
+{
+"i": 334,
+"ini": 2021.58,
+"fim": 2023.78,
+"en": "\"It is possible.\""
+},
+{
+"i": 335,
+"ini": 2023.78,
+"fim": 2025.44,
+"en": "\"More than that."
+},
+{
+"i": 336,
+"ini": 2025.44,
+"fim": 2026.84,
+"en": "It is probable."
+},
+{
+"i": 337,
+"ini": 2026.84,
+"fim": 2033.7,
+"en": "And now you see the deadly urgency of this new case, and why I urged young Openshaw to caution."
+},
+{
+"i": 338,
+"ini": 2033.7,
+"fim": 2039.98,
+"en": "The blow has always fallen at the end of the time which it would take the senders to travel the distance."
+},
+{
+"i": 339,
+"ini": 2039.98,
+"fim": 2045.22,
+"en": "But this one comes from London, and therefore we cannot count upon delay.\""
+},
+{
+"i": 340,
+"ini": 2045.22,
+"fim": 2046.66,
+"en": "\"Good God!\""
+},
+{
+"i": 341,
+"ini": 2046.66,
+"fim": 2047.7,
+"en": "I cried."
+},
+{
+"i": 342,
+"ini": 2047.7,
+"fim": 2051.16,
+"en": "\"What can it mean, this relentless persecution?\""
+},
+{
+"i": 343,
+"ini": 2051.16,
+"fim": 2058.68,
+"en": "\"The papers which Openshaw carried are obviously of vital importance to the person or persons in the sailing-ship."
+},
+{
+"i": 344,
+"ini": 2058.68,
+"fim": 2063.02,
+"en": "I think that it is quite clear that there must be more than one of them."
+},
+{
+"i": 345,
+"ini": 2063.02,
+"fim": 2069.48,
+"en": "A single man could not have carried out two deaths in such a way as to deceive a coroner's jury."
+},
+{
+"i": 346,
+"ini": 2069.48,
+"fim": 2075.48,
+"en": "There must have been several in it, and they must have been men of resource and determination."
+},
+{
+"i": 347,
+"ini": 2075.48,
+"fim": 2080.36,
+"en": "Their papers they mean to have, be the holder of them who it may."
+},
+{
+"i": 348,
+"ini": 2080.36,
+"fim": 2082.0,
+"en": "In this way you see K."
+},
+{
+"i": 349,
+"ini": 2082.0,
+"fim": 2082.36,
+"en": "K."
+},
+{
+"i": 350,
+"ini": 2082.36,
+"fim": 2088.68,
+"en": "K. ceases to be the initials of an individual and becomes the badge of a society.\""
+},
+{
+"i": 351,
+"ini": 2088.68,
+"fim": 2091.22,
+"en": "\"But of what society?\""
+},
+{
+"i": 352,
+"ini": 2091.22,
+"fim": 2101.8,
+"en": "\"Have you never — \" said Sherlock Holmes, bending forward and sinking his voice — \"have you never heard of the Ku Klux Klan?\""
+},
+{
+"i": 353,
+"ini": 2101.8,
+"fim": 2103.96,
+"en": "\"I never have.\""
+},
+{
+"i": 354,
+"ini": 2103.96,
+"fim": 2107.78,
+"en": "Holmes turned over the leaves of the book upon his knee."
+},
+{
+"i": 355,
+"ini": 2107.78,
+"fim": 2111.04,
+"en": "\"Here it is,\" said he presently:"
+},
+{
+"i": 356,
+"ini": 2111.04,
+"fim": 2113.02,
+"en": "\"'Ku Klux Klan."
+},
+{
+"i": 357,
+"ini": 2113.02,
+"fim": 2118.8,
+"en": "A name derived from the fanciful resemblance to the sound produced by cocking a rifle."
+},
+{
+"i": 358,
+"ini": 2118.8,
+"fim": 2137.24,
+"en": "This terrible secret society was formed by some ex-Confederate soldiers in the Southern states after the Civil War, and it rapidly formed local branches in different parts of the country, notably in Tennessee, Louisiana, the Carolinas, Georgia, and Florida."
+},
+{
+"i": 359,
+"ini": 2137.24,
+"fim": 2148.98,
+"en": "Its power was used for political purposes, principally for the terrorising of the negro voters and the murdering and driving from the country of those who were opposed to its views."
+},
+{
+"i": 360,
+"ini": 2148.98,
+"fim": 2163.5,
+"en": "Its outrages were usually preceded by a warning sent to the marked man in some fantastic but generally recognised shape — a sprig of oak-leaves in some parts, melon seeds or orange pips in others."
+},
+{
+"i": 361,
+"ini": 2163.5,
+"fim": 2170.96,
+"en": "On receiving this the victim might either openly abjure his former ways, or might fly from the country."
+},
+{
+"i": 362,
+"ini": 2170.96,
+"fim": 2179.5,
+"en": "If he braved the matter out, death would unfailingly come upon him, and usually in some strange and unforeseen manner."
+},
+{
+"i": 363,
+"ini": 2179.5,
+"fim": 2196.18,
+"en": "So perfect was the organisation of the society, and so systematic its methods, that there is hardly a case upon record where any man succeeded in braving it with impunity, or in which any of its outrages were traced home to the perpetrators."
+},
+{
+"i": 364,
+"ini": 2196.18,
+"fim": 2205.42,
+"en": "For some years the organisation flourished in spite of the efforts of the United States government and of the better classes of the community in the South."
+},
+{
+"i": 365,
+"ini": 2205.42,
+"fim": 2217.04,
+"en": "Eventually, in the year 1869, the movement rather suddenly collapsed, although there have been sporadic outbreaks of the same sort since that date.'"
+},
+{
+"i": 366,
+"ini": 2217.04,
+"fim": 2229.58,
+"en": "\"You will observe,\" said Holmes, laying down the volume, \"that the sudden breaking up of the society was coincident with the disappearance of Openshaw from America with their papers."
+},
+{
+"i": 367,
+"ini": 2229.58,
+"fim": 2232.1,
+"en": "It may well have been cause and effect."
+},
+{
+"i": 368,
+"ini": 2232.1,
+"fim": 2238.84,
+"en": "It is no wonder that he and his family have some of the more implacable spirits upon their track."
+},
+{
+"i": 369,
+"ini": 2238.84,
+"fim": 2250.12,
+"en": "You can understand that this register and diary may implicate some of the first men in the South, and that there may be many who will not sleep easy at night until it is recovered.\""
+},
+{
+"i": 370,
+"ini": 2250.12,
+"fim": 2252.52,
+"en": "\"Then the page we have seen — \""
+},
+{
+"i": 371,
+"ini": 2252.52,
+"fim": 2255.1,
+"en": "\"Is such as we might expect."
+},
+{
+"i": 372,
+"ini": 2255.1,
+"fim": 2264.32,
+"en": "It ran, if I remember right, 'sent the pips to A, B, and C' — that is, sent the society's warning to them."
+},
+{
+"i": 373,
+"ini": 2264.32,
+"fim": 2275.6,
+"en": "Then there are successive entries that A and B cleared, or left the country, and finally that C was visited, with, I fear, a sinister result for C."
+},
+{
+"i": 374,
+"ini": 2275.6,
+"fim": 2288.24,
+"en": "Well, I think, Doctor, that we may let some light into this dark place, and I believe that the only chance young Openshaw has in the meantime is to do what I have told him."
+},
+{
+"i": 375,
+"ini": 2288.24,
+"fim": 2301.62,
+"en": "There is nothing more to be said or to be done to-night, so hand me over my violin and let us try to forget for half an hour the miserable weather and the still more miserable ways of our fellow-men.\""
+},
+{
+"i": 376,
+"ini": 2301.62,
+"fim": 2309.98,
+"en": "It had cleared in the morning, and the sun was shining with a subdued brightness through the dim veil which hangs over the great city."
+},
+{
+"i": 377,
+"ini": 2309.98,
+"fim": 2314.02,
+"en": "Sherlock Holmes was already at breakfast when I came down."
+},
+{
+"i": 378,
+"ini": 2314.02,
+"fim": 2325.1,
+"en": "\"You will excuse me for not waiting for you,\" said he; \"I have, I foresee, a very busy day before me in looking into this case of young Openshaw's.\""
+},
+{
+"i": 379,
+"ini": 2325.1,
+"fim": 2327.3,
+"en": "\"What steps will you take?\""
+},
+{
+"i": 380,
+"ini": 2327.3,
+"fim": 2328.6,
+"en": "I asked."
+},
+{
+"i": 381,
+"ini": 2328.6,
+"fim": 2332.9,
+"en": "\"It will very much depend upon the results of my first inquiries."
+},
+{
+"i": 382,
+"ini": 2332.9,
+"fim": 2335.74,
+"en": "I may have to go down to Horsham, after all.\""
+},
+{
+"i": 383,
+"ini": 2335.74,
+"fim": 2338.24,
+"en": "\"You will not go there first?\""
+},
+{
+"i": 384,
+"ini": 2338.24,
+"fim": 2341.16,
+"en": "\"No, I shall commence with the City."
+},
+{
+"i": 385,
+"ini": 2341.16,
+"fim": 2344.84,
+"en": "Just ring the bell and the maid will bring up your coffee.\""
+},
+{
+"i": 386,
+"ini": 2344.84,
+"fim": 2351.4,
+"en": "As I waited, I lifted the unopened newspaper from the table and glanced my eye over it."
+},
+{
+"i": 387,
+"ini": 2351.4,
+"fim": 2355.12,
+"en": "It rested upon a heading which sent a chill to my heart."
+},
+{
+"i": 388,
+"ini": 2355.12,
+"fim": 2358.76,
+"en": "\"Holmes,\" I cried, \"you are too late.\""
+},
+{
+"i": 389,
+"ini": 2358.76,
+"fim": 2364.58,
+"en": "\"Ah!\" said he, laying down his cup, \"I feared as much."
+},
+{
+"i": 390,
+"ini": 2364.58,
+"fim": 2366.26,
+"en": "How was it done?\""
+},
+{
+"i": 391,
+"ini": 2366.26,
+"fim": 2369.82,
+"en": "He spoke calmly, but I could see that he was deeply moved."
+},
+{
+"i": 392,
+"ini": 2369.82,
+"fim": 2376.48,
+"en": "\"My eye caught the name of Openshaw, and the heading 'Tragedy Near Waterloo Bridge.'"
+},
+{
+"i": 393,
+"ini": 2376.48,
+"fim": 2378.4,
+"en": "Here is the account:"
+},
+{
+"i": 394,
+"ini": 2378.4,
+"fim": 2389.6,
+"en": "\"Between nine and ten last night Police-Constable Cook, of the H Division, on duty near Waterloo Bridge, heard a cry for help and a splash in the water."
+},
+{
+"i": 395,
+"ini": 2389.6,
+"fim": 2399.66,
+"en": "The night, however, was extremely dark and stormy, so that, in spite of the help of several passers-by, it was quite impossible to effect a rescue."
+},
+{
+"i": 396,
+"ini": 2399.66,
+"fim": 2406.38,
+"en": "The alarm, however, was given, and, by the aid of the water-police, the body was eventually recovered."
+},
+{
+"i": 397,
+"ini": 2406.38,
+"fim": 2418.1,
+"en": "It proved to be that of a young gentleman whose name, as it appears from an envelope which was found in his pocket, was John Openshaw, and whose residence is near Horsham."
+},
+{
+"i": 398,
+"ini": 2418.1,
+"fim": 2433.24,
+"en": "It is conjectured that he may have been hurrying down to catch the last train from Waterloo Station, and that in his haste and the extreme darkness he missed his path and walked over the edge of one of the small landing-places for river steamboats."
+},
+{
+"i": 399,
+"ini": 2433.24,
+"fim": 2449.32,
+"en": "The body exhibited no traces of violence, and there can be no doubt that the deceased had been the victim of an unfortunate accident, which should have the effect of calling the attention of the authorities to the condition of the riverside landing-stages.\""
+},
+{
+"i": 400,
+"ini": 2449.32,
+"fim": 2457.28,
+"en": "We sat in silence for some minutes, Holmes more depressed and shaken than I had ever seen him."
+},
+{
+"i": 401,
+"ini": 2457.28,
+"fim": 2462.08,
+"en": "\"That hurts my pride, Watson,\" he said at last."
+},
+{
+"i": 402,
+"ini": 2462.08,
+"fim": 2466.5,
+"en": "\"It is a petty feeling, no doubt, but it hurts my pride."
+},
+{
+"i": 403,
+"ini": 2466.5,
+"fim": 2473.88,
+"en": "It becomes a personal matter with me now, and, if God sends me health, I shall set my hand upon this gang."
+},
+{
+"i": 404,
+"ini": 2473.88,
+"fim": 2479.08,
+"en": "That he should come to me for help, and that I should send him away to his death — !\""
+},
+{
+"i": 405,
+"ini": 2479.08,
+"fim": 2491.3,
+"en": "He sprang from his chair and paced about the room in uncontrollable agitation, with a flush upon his sallow cheeks and a nervous clasping and unclasping of his long thin hands."
+},
+{
+"i": 406,
+"ini": 2491.3,
+"fim": 2495.66,
+"en": "\"They must be cunning devils,\" he exclaimed at last."
+},
+{
+"i": 407,
+"ini": 2495.66,
+"fim": 2498.64,
+"en": "\"How could they have decoyed him down there?"
+},
+{
+"i": 408,
+"ini": 2498.64,
+"fim": 2502.14,
+"en": "The Embankment is not on the direct line to the station."
+},
+{
+"i": 409,
+"ini": 2502.14,
+"fim": 2507.66,
+"en": "The bridge, no doubt, was too crowded, even on such a night, for their purpose."
+},
+{
+"i": 410,
+"ini": 2507.66,
+"fim": 2512.06,
+"en": "Well, Watson, we shall see who will win in the long run."
+},
+{
+"i": 411,
+"ini": 2512.06,
+"fim": 2514.14,
+"en": "I am going out now!\""
+},
+{
+"i": 412,
+"ini": 2514.14,
+"fim": 2515.82,
+"en": "\"To the police?\""
+},
+{
+"i": 413,
+"ini": 2515.82,
+"fim": 2518.64,
+"en": "\"No; I shall be my own police."
+},
+{
+"i": 414,
+"ini": 2518.64,
+"fim": 2522.94,
+"en": "When I have spun the web they may take the flies, but not before.\""
+},
+{
+"i": 415,
+"ini": 2522.94,
+"fim": 2530.72,
+"en": "All day I was engaged in my professional work, and it was late in the evening before I returned to Baker Street."
+},
+{
+"i": 416,
+"ini": 2530.72,
+"fim": 2533.36,
+"en": "Sherlock Holmes had not come back yet."
+},
+{
+"i": 417,
+"ini": 2533.36,
+"fim": 2538.18,
+"en": "It was nearly ten o'clock before he entered, looking pale and worn."
+},
+{
+"i": 418,
+"ini": 2538.18,
+"fim": 2547.08,
+"en": "He walked up to the sideboard, and tearing a piece from the loaf he devoured it voraciously, washing it down with a long draught of water."
+},
+{
+"i": 419,
+"ini": 2547.08,
+"fim": 2549.82,
+"en": "\"You are hungry,\" I remarked."
+},
+{
+"i": 420,
+"ini": 2549.82,
+"fim": 2551.2,
+"en": "\"Starving."
+},
+{
+"i": 421,
+"ini": 2551.2,
+"fim": 2553.14,
+"en": "It had escaped my memory."
+},
+{
+"i": 422,
+"ini": 2553.14,
+"fim": 2555.34,
+"en": "I have had nothing since breakfast.\""
+},
+{
+"i": 423,
+"ini": 2555.34,
+"fim": 2556.7,
+"en": "\"Nothing?\""
+},
+{
+"i": 424,
+"ini": 2556.7,
+"fim": 2558.32,
+"en": "\"Not a bite."
+},
+{
+"i": 425,
+"ini": 2558.32,
+"fim": 2560.44,
+"en": "I had no time to think of it.\""
+},
+{
+"i": 426,
+"ini": 2560.44,
+"fim": 2562.6,
+"en": "\"And how have you succeeded?\""
+},
+{
+"i": 427,
+"ini": 2562.6,
+"fim": 2563.98,
+"en": "\"Well.\""
+},
+{
+"i": 428,
+"ini": 2563.98,
+"fim": 2565.88,
+"en": "\"You have a clue?\""
+},
+{
+"i": 429,
+"ini": 2565.88,
+"fim": 2568.88,
+"en": "\"I have them in the hollow of my hand."
+},
+{
+"i": 430,
+"ini": 2568.88,
+"fim": 2572.46,
+"en": "Young Openshaw shall not long remain unavenged."
+},
+{
+"i": 431,
+"ini": 2572.46,
+"fim": 2576.92,
+"en": "Why, Watson, let us put their own devilish trade-mark upon them."
+},
+{
+"i": 432,
+"ini": 2576.92,
+"fim": 2578.92,
+"en": "It is well thought of!\""
+},
+{
+"i": 433,
+"ini": 2578.92,
+"fim": 2580.88,
+"en": "\"What do you mean?\""
+},
+{
+"i": 434,
+"ini": 2580.88,
+"fim": 2587.3,
+"en": "He took an orange from the cupboard, and tearing it to pieces he squeezed out the pips upon the table."
+},
+{
+"i": 435,
+"ini": 2587.3,
+"fim": 2590.92,
+"en": "Of these he took five and thrust them into an envelope."
+},
+{
+"i": 436,
+"ini": 2590.92,
+"fim": 2593.76,
+"en": "On the inside of the flap he wrote \"S."
+},
+{
+"i": 437,
+"ini": 2593.76,
+"fim": 2594.84,
+"en": "H. for J."
+},
+{
+"i": 438,
+"ini": 2594.84,
+"fim": 2595.76,
+"en": "O.\""
+},
+{
+"i": 439,
+"ini": 2595.76,
+"fim": 2604.54,
+"en": "Then he sealed it and addressed it to \"Captain James Calhoun, Barque 'Lone Star,' Savannah, Georgia.\""
+},
+{
+"i": 440,
+"ini": 2604.54,
+"fim": 2609.28,
+"en": "\"That will await him when he enters port,\" said he, chuckling."
+},
+{
+"i": 441,
+"ini": 2609.28,
+"fim": 2611.72,
+"en": "\"It may give him a sleepless night."
+},
+{
+"i": 442,
+"ini": 2611.72,
+"fim": 2616.96,
+"en": "He will find it as sure a precursor of his fate as Openshaw did before him.\""
+},
+{
+"i": 443,
+"ini": 2616.96,
+"fim": 2620.06,
+"en": "\"And who is this Captain Calhoun?\""
+},
+{
+"i": 444,
+"ini": 2620.06,
+"fim": 2622.14,
+"en": "\"The leader of the gang."
+},
+{
+"i": 445,
+"ini": 2622.14,
+"fim": 2625.06,
+"en": "I shall have the others, but he first.\""
+},
+{
+"i": 446,
+"ini": 2625.06,
+"fim": 2627.58,
+"en": "\"How did you trace it, then?\""
+},
+{
+"i": 447,
+"ini": 2627.58,
+"fim": 2633.3,
+"en": "He took a large sheet of paper from his pocket, all covered with dates and names."
+},
+{
+"i": 448,
+"ini": 2633.3,
+"fim": 2647.8,
+"en": "\"I have spent the whole day,\" said he, \"over Lloyd's registers and files of the old papers, following the future career of every vessel which touched at Pondicherry in January and February in '83."
+},
+{
+"i": 449,
+"ini": 2647.8,
+"fim": 2653.5,
+"en": "There were thirty-six ships of fair tonnage which were reported there during those months."
+},
+{
+"i": 450,
+"ini": 2653.5,
+"fim": 2666.4,
+"en": "Of these, one, the 'Lone Star,' instantly attracted my attention, since, although it was reported as having cleared from London, the name is that which is given to one of the states of the Union.\""
+},
+{
+"i": 451,
+"ini": 2666.4,
+"fim": 2668.6,
+"en": "\"Texas, I think.\""
+},
+{
+"i": 452,
+"ini": 2668.6,
+"fim": 2675.34,
+"en": "\"I was not and am not sure which; but I knew that the ship must have an American origin.\""
+},
+{
+"i": 453,
+"ini": 2675.34,
+"fim": 2677.16,
+"en": "\"What then?\""
+},
+{
+"i": 454,
+"ini": 2677.16,
+"fim": 2687.54,
+"en": "\"I searched the Dundee records, and when I found that the barque 'Lone Star' was there in January, '85, my suspicion became a certainty."
+},
+{
+"i": 455,
+"ini": 2687.54,
+"fim": 2692.14,
+"en": "I then inquired as to the vessels which lay at present in the port of London.\""
+},
+{
+"i": 456,
+"ini": 2692.14,
+"fim": 2693.54,
+"en": "\"Yes?\""
+},
+{
+"i": 457,
+"ini": 2693.54,
+"fim": 2696.66,
+"en": "\"The 'Lone Star' had arrived here last week."
+},
+{
+"i": 458,
+"ini": 2696.66,
+"fim": 2705.12,
+"en": "I went down to the Albert Dock and found that she had been taken down the river by the early tide this morning, homeward bound to Savannah."
+},
+{
+"i": 459,
+"ini": 2705.12,
+"fim": 2717.54,
+"en": "I wired to Gravesend and learned that she had passed some time ago, and as the wind is easterly I have no doubt that she is now past the Goodwins and not very far from the Isle of Wight.\""
+},
+{
+"i": 460,
+"ini": 2717.54,
+"fim": 2719.54,
+"en": "\"What will you do, then?\""
+},
+{
+"i": 461,
+"ini": 2719.54,
+"fim": 2722.36,
+"en": "\"Oh, I have my hand upon him."
+},
+{
+"i": 462,
+"ini": 2722.36,
+"fim": 2728.12,
+"en": "He and the two mates, are as I learn, the only native-born Americans in the ship."
+},
+{
+"i": 463,
+"ini": 2728.12,
+"fim": 2730.7,
+"en": "The others are Finns and Germans."
+},
+{
+"i": 464,
+"ini": 2730.7,
+"fim": 2735.16,
+"en": "I know, also, that they were all three away from the ship last night."
+},
+{
+"i": 465,
+"ini": 2735.16,
+"fim": 2739.1,
+"en": "I had it from the stevedore who has been loading their cargo."
+},
+{
+"i": 466,
+"ini": 2739.1,
+"fim": 2752.86,
+"en": "By the time that their sailing-ship reaches Savannah the mail-boat will have carried this letter, and the cable will have informed the police of Savannah that these three gentlemen are badly wanted here upon a charge of murder.\""
+},
+{
+"i": 467,
+"ini": 2752.86,
+"fim": 2768.66,
+"en": "There is ever a flaw, however, in the best laid of human plans, and the murderers of John Openshaw were never to receive the orange pips which would show them that another, as cunning and as resolute as themselves, was upon their track."
+},
+{
+"i": 468,
+"ini": 2768.66,
+"fim": 2773.2,
+"en": "Very long and very severe were the equinoctial gales that year."
+},
+{
+"i": 469,
+"ini": 2773.2,
+"fim": 2779.22,
+"en": "We waited long for news of the \"Lone Star\" of Savannah, but none ever reached us."
+},
+{
+"i": 470,
+"ini": 2779.22,
+"fim": 2789.6,
+"en": "We did at last hear that somewhere far out in the Atlantic a shattered stern-post of a boat was seen swinging in the trough of a wave, with the letters \"L."
+},
+{
+"i": 471,
+"ini": 2789.6,
+"fim": 2797.46,
+"en": "S.\" carved upon it, and that is all which we shall ever know of the fate of the \"Lone Star.\""
+}
+]
+}

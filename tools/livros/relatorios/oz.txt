@@ -1,0 +1,123 @@
+== oz cap 1: 57 frases, áudio 451s, última frase termina em 444s
+   alertas: 0
+   amostra 19.82-21.44  The Cyclone
+   amostra 234.18-244.64  There now came a sharp whistling in the air from the south, and as they turned t
+   amostra 435.06-443.98  In spite of the swaying of the house and the wailing of the wind, Dorothy soon c
+== oz cap 2: 123 frases, áudio 728s, última frase termina em 721s
+   alertas: 0
+   amostra 8.68-10.22  The Council with the Munchkins
+   amostra 375.44-378.92  "Who is Aunt Em?" inquired the little old woman.
+   amostra 711.94-721.42  But Dorothy, knowing her to be a witch, had expected her to disappear in just th
+== oz cap 3: 115 frases, áudio 724s, última frase termina em 716s
+   alertas: 0
+   amostra 11.16-14.20  How Dorothy Saved the Scarecrow
+   amostra 406.24-411.32  She bade her friends good-bye, and again started along the road of yellow brick.
+   amostra 710.46-716.34  "No," answered the Scarecrow; "it's a lighted match."
+== oz cap 4: 80 frases, áudio 533s, última frase termina em 526s
+   alertas: 0
+   amostra 10.84-13.18  The Road Through the Forest
+   amostra 273.36-280.62  The farmer carried me under his arm to the cornfield, and set me up on a tall st
+   amostra 517.66-525.50  The Scarecrow, who was never tired, stood up in another corner and waited patien
+== oz cap 5: 103 frases, áudio 731s, última frase termina em 724s
+   alertas: 0
+   amostra 12.68-14.00  The Rescue of the Tin Woodman
+   amostra 327.70-332.62  The Tin Woodman had asked Dorothy to put the oil-can in her basket.
+   amostra 714.34-724.08  To be sure neither the Woodman nor the Scarecrow ever ate anything, but she was 
+== oz cap 6: 92 frases, áudio 566s, última frase termina em 559s
+   alertas: 0
+   amostra 13.38-15.36  The Cowardly Lion
+   amostra 262.68-265.46  "I suppose I was born that way.
+   amostra 553.60-558.60  When Oz gives me a heart of course I needn't mind so much."
+== oz cap 7: 87 frases, áudio 686s, última frase termina em 678s
+   alertas: 0
+   amostra 12.96-15.26  The Journey to the Great Oz
+   amostra 318.06-331.92  After the Lion had rested they started along the road of yellow brick, silently 
+   amostra 662.18-678.22  So they found a cozy place under the trees where they slept well until the morni
+== oz cap 8: 96 frases, áudio 728s, última frase termina em 721s
+   alertas: 0
+   amostra 14.98-17.06  The Deadly Poppy Field
+   amostra 359.94-371.14  "He isn't heavy a bit," said Dorothy eagerly, "for he is stuffed with straw; and
+   amostra 703.88-721.14  They carried the sleeping girl to a pretty spot beside the river, far enough fro
+== oz cap 9: 72 frases, áudio 534s, última frase termina em 527s
+   alertas: 0
+   amostra 13.00-15.22  The Queen of the Field Mice
+   amostra 267.56-270.16  "Really?" asked the Mouse.
+   amostra 516.30-526.90  After this they sat down beside the Lion until he should awaken; and the Scarecr
+== oz cap 10: 104 frases, áudio 743s, última frase termina em 736s
+   ! ritmo estranho (33 car/s, 0.72s): "The Guardian of the Gate"
+   alertas: 1
+   amostra 12.60-13.32  The Guardian of the Gate
+   amostra 362.10-370.36  "That will not trouble him," continued the man, "for Oz has a large collection o
+   amostra 723.38-736.06  Taking a big golden key from a peg on the wall, he opened another gate, and they
+== oz cap 11: 191 frases, áudio 1350s, última frase termina em 1343s
+   alertas: 0
+   amostra 13.72-16.26  The Wonderful City of Oz
+   amostra 677.30-683.54  "You killed the Witch of the East and you wear the silver shoes, which bear a po
+   amostra 1327.58-1342.78  They went to bed quite early and slept soundly until daylight, when they were aw
+== oz cap 12: 175 frases, áudio 1362s, última frase termina em 1353s
+   ! ritmo estranho (5 car/s, 4.74s): "Look out — here I go!""
+   alertas: 1
+   amostra 13.44-15.30  The Search for the Wicked Witch
+   amostra 627.04-630.04  "Hil-lo, hol-lo, hel-lo!"
+   amostra 1338.10-1353.42  Then, being at last free to do as she chose, she ran out to the courtyard to tel
+== oz cap 13: 49 frases, áudio 434s, última frase termina em 432s
+   alertas: 0
+   amostra 12.28-14.24  The Rescue
+   amostra 209.20-221.66  As for the Lion, he wiped his eyes so often with the tip of his tail that it bec
+   amostra 422.28-432.00  Then, being prepared for the journey, they all started for the Emerald City; and
+== oz cap 14: 95 frases, áudio 688s, última frase termina em 680s
+   alertas: 0
+   amostra 13.58-14.58  The Winged Monkeys
+   amostra 256.98-259.60  "Hello!" replied the Tin Woodman calmly.
+   amostra 675.36-680.16  "How lucky it was you brought away that wonderful Cap!"
+== oz cap 15: 170 frases, áudio 1012s, última frase termina em 1005s
+   alertas: 0
+   amostra 13.30-18.28  The Discovery of Oz, the Terrible
+   amostra 490.30-493.30  "How was it that you appeared to me as a great Head?"
+   amostra 991.98-1004.74  Even Dorothy had hope that "The Great and Terrible Humbug," as she called him, w
+== oz cap 16: 67 frases, áudio 364s, última frase termina em 356s
+   alertas: 0
+   amostra 16.46-18.64  The Magic Art of the Great Humbug
+   amostra 178.24-179.56  I hope it won't hurt you."
+   amostra 346.74-356.34  But it will take more than imagination to carry Dorothy back to Kansas, and I'm 
+== oz cap 17: 68 frases, áudio 429s, última frase termina em 421s
+   alertas: 0
+   amostra 13.48-15.84  How the Balloon Was Launched
+   amostra 196.38-198.32  "Thank you," he answered.
+   amostra 412.30-420.90  Still, for many days they grieved over the loss of the Wonderful Wizard, and wou
+== oz cap 18: 82 frases, áudio 443s, última frase termina em 435s
+   alertas: 0
+   amostra 14.08-15.36  Away to the South
+   amostra 243.62-247.58  "It is certainly too bad!" said the tender-hearted Woodman.
+   amostra 429.92-435.24  "So now let us all get ready, for it will be a long journey."
+== oz cap 19: 53 frases, áudio 388s, última frase termina em 380s
+   alertas: 0
+   amostra 14.02-17.82  Attacked by the Fighting Trees
+   amostra 193.44-201.64  The first day's journey was through the green fields and bright flowers that str
+   amostra 373.62-379.86  "I will make a ladder," said the Tin Woodman, "for we certainly must climb over 
+== oz cap 20: 85 frases, áudio 579s, última frase termina em 573s
+   alertas: 0
+   amostra 14.72-16.16  The Dainty China Country
+   amostra 323.24-326.24  Dorothy was quite grieved at this mishap.
+   amostra 568.46-572.82  There are worse things in the world than being a Scarecrow."
+== oz cap 21: 49 frases, áudio 370s, última frase termina em 362s
+   alertas: 0
+   amostra 16.16-19.26  The Lion Becomes the King of Beasts
+   amostra 170.36-177.86  You have come in good time to fight our enemy and bring peace to all the animals
+   amostra 350.12-362.46  Then the beasts bowed down to the Lion as their King, and he promised to come ba
+== oz cap 22: 47 frases, áudio 372s, última frase termina em 365s
+   alertas: 0
+   amostra 15.68-17.40  The Country of the Quadlings
+   amostra 187.32-194.32  The Monkeys were as prompt as ever, and in a few moments the entire band stood b
+   amostra 356.72-364.70  After a few moments she came back to say that Dorothy and the others were to be 
+== oz cap 23: 61 frases, áudio 508s, última frase termina em 500s
+   alertas: 0
+   amostra 18.26-20.84  Glinda The Good Witch Grants Dorothy's Wish
+   amostra 264.24-275.82  Then, having used up the powers of the Golden Cap, I shall give it to the King o
+   amostra 492.90-500.44  For the Silver Shoes had fallen off in her flight through the air, and were lost
+== oz cap 24: 8 frases, áudio 62s, última frase termina em 49s
+   ! ritmo estranho (42 car/s, 0.24s): "Home Again"
+   alertas: 1
+   amostra 20.20-20.44  Home Again
+   amostra 37.74-41.62  "From the Land of Oz," said Dorothy gravely.
+   amostra 45.32-49.20  I'm so glad to be at home again!"

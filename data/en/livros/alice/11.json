@@ -1,0 +1,703 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_11_carroll_64kb.mp3",
+"duracao": 732.9,
+"assinatura": "a19d932cd948",
+"frases": [
+{
+"i": 0,
+"ini": 8.32,
+"fim": 9.92,
+"en": "CHAPTER XI."
+},
+{
+"i": 1,
+"ini": 9.92,
+"fim": 13.68,
+"en": "Who Stole the Tarts?"
+},
+{
+"i": 2,
+"ini": 13.68,
+"fim": 36.06,
+"en": "The King and Queen of Hearts were seated on their throne when they arrived, with a great crowd assembled about them — all sorts of little birds and beasts, as well as the whole pack of cards: the Knave was standing before them, in chains, with a soldier on each side to guard him; and near the King was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the other."
+},
+{
+"i": 3,
+"ini": 36.06,
+"fim": 50.1,
+"en": "In the very middle of the court was a table, with a large dish of tarts upon it: they looked so good, that it made Alice quite hungry to look at them — 'I wish they'd get the trial done,' she thought, 'and hand round the refreshments!'"
+},
+{
+"i": 4,
+"ini": 50.1,
+"fim": 57.8,
+"en": "But there seemed to be no chance of this, so she began looking at everything about her, to pass away the time."
+},
+{
+"i": 5,
+"ini": 57.8,
+"fim": 66.7,
+"en": "Alice had never been in a court of justice before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there."
+},
+{
+"i": 6,
+"ini": 66.7,
+"fim": 71.88,
+"en": "'That's the judge,' she said to herself, 'because of his great wig.'"
+},
+{
+"i": 7,
+"ini": 71.88,
+"fim": 86.08,
+"en": "The judge, by the way, was the King; and as he wore his crown over the wig, (look at the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming."
+},
+{
+"i": 8,
+"ini": 86.08,
+"fim": 99.78,
+"en": "'And that's the jury-box,' thought Alice, 'and those twelve creatures,' (she was obliged to say 'creatures,' you see, because some of them were animals, and some were birds,) 'I suppose they are the jurors.'"
+},
+{
+"i": 9,
+"ini": 99.78,
+"fim": 111.12,
+"en": "She said this last word two or three times over to herself, being rather proud of it: for she thought, and rightly too, that very few little girls of her age knew the meaning of it at all."
+},
+{
+"i": 10,
+"ini": 111.12,
+"fim": 115.1,
+"en": "However, 'jury-men' would have done just as well."
+},
+{
+"i": 11,
+"ini": 115.1,
+"fim": 119.82,
+"en": "The twelve jurors were all writing very busily on slates."
+},
+{
+"i": 12,
+"ini": 119.82,
+"fim": 121.28,
+"en": "'What are they doing?'"
+},
+{
+"i": 13,
+"ini": 121.28,
+"fim": 122.88,
+"en": "Alice whispered to the Gryphon."
+},
+{
+"i": 14,
+"ini": 122.88,
+"fim": 127.8,
+"en": "'They can't have anything to put down yet, before the trial's begun.'"
+},
+{
+"i": 15,
+"ini": 127.8,
+"fim": 134.62,
+"en": "'They're putting down their names,' the Gryphon whispered in reply, 'for fear they should forget them before the end of the trial.'"
+},
+{
+"i": 16,
+"ini": 134.62,
+"fim": 136.4,
+"en": "'Stupid things!'"
+},
+{
+"i": 17,
+"ini": 136.4,
+"fim": 151.6,
+"en": "Alice began in a loud, indignant voice, but she stopped hastily, for the White Rabbit cried out, 'Silence in the court!' and the King put on his spectacles and looked anxiously round, to make out who was talking."
+},
+{
+"i": 18,
+"ini": 151.6,
+"fim": 166.66,
+"en": "Alice could see, as well as if she were looking over their shoulders, that all the jurors were writing down 'stupid things!' on their slates, and she could even make out that one of them didn't know how to spell 'stupid,' and that he had to ask his neighbour to tell him."
+},
+{
+"i": 19,
+"ini": 166.66,
+"fim": 173.32,
+"en": "'A nice muddle their slates'll be in before the trial's over!' thought Alice."
+},
+{
+"i": 20,
+"ini": 173.32,
+"fim": 176.16,
+"en": "One of the jurors had a pencil that squeaked."
+},
+{
+"i": 21,
+"ini": 176.16,
+"fim": 183.8,
+"en": "This of course, Alice could not stand, and she went round the court and got behind him, and very soon found an opportunity of taking it away."
+},
+{
+"i": 22,
+"ini": 183.8,
+"fim": 202.38,
+"en": "She did it so quickly that the poor little juror (it was Bill, the Lizard) could not make out at all what had become of it; so, after hunting all about for it, he was obliged to write with one finger for the rest of the day; and this was of very little use, as it left no mark on the slate."
+},
+{
+"i": 23,
+"ini": 202.38,
+"fim": 206.68,
+"en": "'Herald, read the accusation!' said the King."
+},
+{
+"i": 24,
+"ini": 206.68,
+"fim": 215.76,
+"en": "On this the White Rabbit blew three blasts on the trumpet, and then unrolled the parchment scroll, and read as follows: —"
+},
+{
+"i": 25,
+"ini": 215.76,
+"fim": 219.32,
+"en": "'The Queen of Hearts, she made some tarts,"
+},
+{
+"i": 26,
+"ini": 219.32,
+"fim": 221.16,
+"en": "All on a summer day:"
+},
+{
+"i": 27,
+"ini": 221.16,
+"fim": 223.92,
+"en": "The Knave of Hearts, he stole those tarts,"
+},
+{
+"i": 28,
+"ini": 223.92,
+"fim": 226.04,
+"en": "And took them quite away!'"
+},
+{
+"i": 29,
+"ini": 226.04,
+"fim": 230.24,
+"en": "'Consider your verdict,' the King said to the jury."
+},
+{
+"i": 30,
+"ini": 230.24,
+"fim": 234.08,
+"en": "'Not yet, not yet!' the Rabbit hastily interrupted."
+},
+{
+"i": 31,
+"ini": 234.08,
+"fim": 236.72,
+"en": "'There's a great deal to come before that!'"
+},
+{
+"i": 32,
+"ini": 236.72,
+"fim": 245.28,
+"en": "'Call the first witness,' said the King; and the White Rabbit blew three blasts on the trumpet, and called out, 'First witness!'"
+},
+{
+"i": 33,
+"ini": 245.28,
+"fim": 247.76,
+"en": "The first witness was the Hatter."
+},
+{
+"i": 34,
+"ini": 247.76,
+"fim": 252.5,
+"en": "He came in with a teacup in one hand and a piece of bread-and-butter in the other."
+},
+{
+"i": 35,
+"ini": 252.5,
+"fim": 260.42,
+"en": "'I beg pardon, your Majesty,' he began, 'for bringing these in: but I hadn't quite finished my tea when I was sent for.'"
+},
+{
+"i": 36,
+"ini": 260.42,
+"fim": 263.06,
+"en": "'You ought to have finished,' said the King."
+},
+{
+"i": 37,
+"ini": 263.06,
+"fim": 264.9,
+"en": "'When did you begin?'"
+},
+{
+"i": 38,
+"ini": 264.9,
+"fim": 271.42,
+"en": "The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse."
+},
+{
+"i": 39,
+"ini": 271.42,
+"fim": 275.14,
+"en": "'Fourteenth of March, I think it was,' he said."
+},
+{
+"i": 40,
+"ini": 275.14,
+"fim": 277.64,
+"en": "'Fifteenth,' said the March Hare."
+},
+{
+"i": 41,
+"ini": 277.64,
+"fim": 280.66,
+"en": "'Sixteenth,' added the Dormouse."
+},
+{
+"i": 42,
+"ini": 280.66,
+"fim": 292.66,
+"en": "'Write that down,' the King said to the jury, and the jury eagerly wrote down all three dates on their slates, and then added them up, and reduced the answer to shillings and pence."
+},
+{
+"i": 43,
+"ini": 292.66,
+"fim": 296.28,
+"en": "'Take off your hat,' the King said to the Hatter."
+},
+{
+"i": 44,
+"ini": 296.28,
+"fim": 298.8,
+"en": "'It isn't mine,' said the Hatter."
+},
+{
+"i": 45,
+"ini": 298.8,
+"fim": 305.36,
+"en": "'Stolen!' the King exclaimed, turning to the jury, who instantly made a memorandum of the fact."
+},
+{
+"i": 46,
+"ini": 305.36,
+"fim": 311.08,
+"en": "'I keep them to sell,' the Hatter added as an explanation; 'I've none of my own."
+},
+{
+"i": 47,
+"ini": 311.08,
+"fim": 312.8,
+"en": "I'm a hatter.'"
+},
+{
+"i": 48,
+"ini": 312.8,
+"fim": 320.5,
+"en": "Here the Queen put on her spectacles, and began staring at the Hatter, who turned pale and fidgeted."
+},
+{
+"i": 49,
+"ini": 320.5,
+"fim": 326.56,
+"en": "'Give your evidence,' said the King; 'and don't be nervous, or I'll have you executed on the spot.'"
+},
+{
+"i": 50,
+"ini": 326.56,
+"fim": 342.44,
+"en": "This did not seem to encourage the witness at all: he kept shifting from one foot to the other, looking uneasily at the Queen, and in his confusion he bit a large piece out of his teacup instead of the bread-and-butter."
+},
+{
+"i": 51,
+"ini": 342.44,
+"fim": 361.26,
+"en": "Just at this moment Alice felt a very curious sensation, which puzzled her a good deal until she made out what it was: she was beginning to grow larger again, and she thought at first she would get up and leave the court; but on second thoughts she decided to remain where she was as long as there was room for her."
+},
+{
+"i": 52,
+"ini": 361.26,
+"fim": 366.12,
+"en": "'I wish you wouldn't squeeze so.' said the Dormouse, who was sitting next to her."
+},
+{
+"i": 53,
+"ini": 366.12,
+"fim": 368.32,
+"en": "'I can hardly breathe.'"
+},
+{
+"i": 54,
+"ini": 368.32,
+"fim": 373.08,
+"en": "'I can't help it,' said Alice very meekly: 'I'm growing.'"
+},
+{
+"i": 55,
+"ini": 373.08,
+"fim": 376.66,
+"en": "'You've no right to grow here,' said the Dormouse."
+},
+{
+"i": 56,
+"ini": 376.66,
+"fim": 382.72,
+"en": "'Don't talk nonsense,' said Alice more boldly: 'you know you're growing too.'"
+},
+{
+"i": 57,
+"ini": 382.72,
+"fim": 389.96,
+"en": "'Yes, but I grow at a reasonable pace,' said the Dormouse: 'not in that ridiculous fashion.'"
+},
+{
+"i": 58,
+"ini": 389.96,
+"fim": 395.96,
+"en": "And he got up very sulkily and crossed over to the other side of the court."
+},
+{
+"i": 59,
+"ini": 395.96,
+"fim": 414.44,
+"en": "All this time the Queen had never left off staring at the Hatter, and, just as the Dormouse crossed the court, she said to one of the officers of the court, 'Bring me the list of the singers in the last concert!' on which the wretched Hatter trembled so, that he shook both his shoes off."
+},
+{
+"i": 60,
+"ini": 414.44,
+"fim": 422.58,
+"en": "'Give your evidence,' the King repeated angrily, 'or I'll have you executed, whether you're nervous or not.'"
+},
+{
+"i": 61,
+"ini": 422.58,
+"fim": 438.1,
+"en": "'I'm a poor man, your Majesty,' the Hatter began, in a trembling voice, ' — and I hadn't begun my tea — not above a week or so — and what with the bread-and-butter getting so thin — and the twinkling of the tea — '"
+},
+{
+"i": 62,
+"ini": 438.1,
+"fim": 441.7,
+"en": "'The twinkling of the what?' said the King."
+},
+{
+"i": 63,
+"ini": 441.7,
+"fim": 445.9,
+"en": "'It began with the tea,' the Hatter replied."
+},
+{
+"i": 64,
+"ini": 445.9,
+"fim": 450.08,
+"en": "'Of course twinkling begins with a T!' said the King sharply."
+},
+{
+"i": 65,
+"ini": 450.08,
+"fim": 452.08,
+"en": "'Do you take me for a dunce?"
+},
+{
+"i": 66,
+"ini": 452.08,
+"fim": 453.46,
+"en": "Go on!'"
+},
+{
+"i": 67,
+"ini": 453.46,
+"fim": 461.48,
+"en": "'I'm a poor man,' the Hatter went on, 'and most things twinkled after that — only the March Hare said — '"
+},
+{
+"i": 68,
+"ini": 461.48,
+"fim": 465.22,
+"en": "'I didn't!' the March Hare interrupted in a great hurry."
+},
+{
+"i": 69,
+"ini": 465.22,
+"fim": 467.88,
+"en": "'You did!' said the Hatter."
+},
+{
+"i": 70,
+"ini": 467.88,
+"fim": 469.86,
+"en": "'I deny it!' said the March Hare."
+},
+{
+"i": 71,
+"ini": 469.86,
+"fim": 473.62,
+"en": "'He denies it,' said the King: 'leave out that part.'"
+},
+{
+"i": 72,
+"ini": 473.62,
+"fim": 485.92,
+"en": "'Well, at any rate, the Dormouse said — ' the Hatter went on, looking anxiously round to see if he would deny it too: but the Dormouse denied nothing, being fast asleep."
+},
+{
+"i": 73,
+"ini": 485.92,
+"fim": 490.74,
+"en": "'After that,' continued the Hatter, 'I cut some more bread-and-butter — '"
+},
+{
+"i": 74,
+"ini": 490.74,
+"fim": 495.66,
+"en": "'But what did the Dormouse say?' one of the jury asked."
+},
+{
+"i": 75,
+"ini": 495.66,
+"fim": 499.08,
+"en": "'That I can't remember,' said the Hatter."
+},
+{
+"i": 76,
+"ini": 499.08,
+"fim": 504.34,
+"en": "'You MUST remember,' remarked the King, 'or I'll have you executed.'"
+},
+{
+"i": 77,
+"ini": 504.34,
+"fim": 510.38,
+"en": "The miserable Hatter dropped his teacup and bread-and-butter, and went down on one knee."
+},
+{
+"i": 78,
+"ini": 510.38,
+"fim": 514.2,
+"en": "'I'm a poor man, your Majesty,' he began."
+},
+{
+"i": 79,
+"ini": 514.2,
+"fim": 517.94,
+"en": "'You're a very poor speaker,' said the King."
+},
+{
+"i": 80,
+"ini": 517.94,
+"fim": 524.5,
+"en": "Here one of the guinea-pigs cheered, and was immediately suppressed by the officers of the court."
+},
+{
+"i": 81,
+"ini": 524.5,
+"fim": 529.28,
+"en": "(As that is rather a hard word, I will just explain to you how it was done."
+},
+{
+"i": 82,
+"ini": 529.28,
+"fim": 538.54,
+"en": "They had a large canvas bag, which tied up at the mouth with strings: into this they slipped the guinea-pig, head first, and then sat upon it.)"
+},
+{
+"i": 83,
+"ini": 538.54,
+"fim": 541.8,
+"en": "'I'm glad I've seen that done,' thought Alice."
+},
+{
+"i": 84,
+"ini": 541.8,
+"fim": 553.94,
+"en": "'I've so often read in the newspapers, at the end of trials, \"There was some attempts at applause, which was immediately suppressed by the officers of the court,\" and I never understood what it meant till now.'"
+},
+{
+"i": 85,
+"ini": 553.94,
+"fim": 558.46,
+"en": "'If that's all you know about it, you may stand down,' continued the King."
+},
+{
+"i": 86,
+"ini": 558.46,
+"fim": 563.26,
+"en": "'I can't go no lower,' said the Hatter: 'I'm on the floor, as it is.'"
+},
+{
+"i": 87,
+"ini": 563.26,
+"fim": 567.16,
+"en": "'Then you may SIT down,' the King replied."
+},
+{
+"i": 88,
+"ini": 567.16,
+"fim": 571.8,
+"en": "Here the other guinea-pig cheered, and was suppressed."
+},
+{
+"i": 89,
+"ini": 571.8,
+"fim": 575.2,
+"en": "'Come, that finished the guinea-pigs!' thought Alice."
+},
+{
+"i": 90,
+"ini": 575.2,
+"fim": 577.56,
+"en": "'Now we shall get on better.'"
+},
+{
+"i": 91,
+"ini": 577.56,
+"fim": 585.22,
+"en": "'I'd rather finish my tea,' said the Hatter, with an anxious look at the Queen, who was reading the list of singers."
+},
+{
+"i": 92,
+"ini": 585.22,
+"fim": 592.78,
+"en": "'You may go,' said the King, and the Hatter hurriedly left the court, without even waiting to put his shoes on."
+},
+{
+"i": 93,
+"ini": 592.78,
+"fim": 603.02,
+"en": "' — and just take his head off outside,' the Queen added to one of the officers: but the Hatter was out of sight before the officer could get to the door."
+},
+{
+"i": 94,
+"ini": 603.02,
+"fim": 606.38,
+"en": "'Call the next witness!' said the King."
+},
+{
+"i": 95,
+"ini": 606.38,
+"fim": 609.18,
+"en": "The next witness was the Duchess's cook."
+},
+{
+"i": 96,
+"ini": 609.18,
+"fim": 619.64,
+"en": "She carried the pepper-box in her hand, and Alice guessed who it was, even before she got into the court, by the way the people near the door began sneezing all at once."
+},
+{
+"i": 97,
+"ini": 619.64,
+"fim": 622.46,
+"en": "'Give your evidence,' said the King."
+},
+{
+"i": 98,
+"ini": 622.46,
+"fim": 624.78,
+"en": "'Shan't,' said the cook."
+},
+{
+"i": 99,
+"ini": 624.78,
+"fim": 633.88,
+"en": "The King looked anxiously at the White Rabbit, who said in a low voice, 'Your Majesty must cross-examine THIS witness.'"
+},
+{
+"i": 100,
+"ini": 633.88,
+"fim": 649.96,
+"en": "'Well, if I must, I must,' the King said, with a melancholy air, and, after folding his arms and frowning at the cook till his eyes were nearly out of sight, he said in a deep voice, 'What are tarts made of?'"
+},
+{
+"i": 101,
+"ini": 649.96,
+"fim": 653.18,
+"en": "'Pepper, mostly,' said the cook."
+},
+{
+"i": 102,
+"ini": 653.18,
+"fim": 656.84,
+"en": "'Treacle,' said a sleepy voice behind her."
+},
+{
+"i": 103,
+"ini": 656.84,
+"fim": 660.5,
+"en": "'Collar that Dormouse,' the Queen shrieked out."
+},
+{
+"i": 104,
+"ini": 660.5,
+"fim": 662.36,
+"en": "'Behead that Dormouse!"
+},
+{
+"i": 105,
+"ini": 662.36,
+"fim": 664.34,
+"en": "Turn that Dormouse out of court!"
+},
+{
+"i": 106,
+"ini": 664.34,
+"fim": 665.28,
+"en": "Suppress him!"
+},
+{
+"i": 107,
+"ini": 665.28,
+"fim": 665.92,
+"en": "Pinch him!"
+},
+{
+"i": 108,
+"ini": 665.92,
+"fim": 668.16,
+"en": "Off with his whiskers!'"
+},
+{
+"i": 109,
+"ini": 668.16,
+"fim": 677.72,
+"en": "For some minutes the whole court was in confusion, getting the Dormouse turned out, and, by the time they had settled down again, the cook had disappeared."
+},
+{
+"i": 110,
+"ini": 677.72,
+"fim": 682.84,
+"en": "'Never mind!' said the King, with an air of great relief."
+},
+{
+"i": 111,
+"ini": 682.84,
+"fim": 684.96,
+"en": "'Call the next witness.'"
+},
+{
+"i": 112,
+"ini": 684.96,
+"fim": 692.66,
+"en": "And he added in an undertone to the Queen, 'Really, my dear, YOU must cross-examine the next witness."
+},
+{
+"i": 113,
+"ini": 692.66,
+"fim": 696.18,
+"en": "It quite makes my forehead ache!'"
+},
+{
+"i": 114,
+"ini": 696.18,
+"fim": 707.88,
+"en": "Alice watched the White Rabbit as he fumbled over the list, feeling very curious to see what the next witness would be like, ' — for they haven't got much evidence YET,' she said to herself."
+},
+{
+"i": 115,
+"ini": 707.88,
+"fim": 717.68,
+"en": "Imagine her surprise, when the White Rabbit read out, at the top of his shrill little voice, the name 'Alice!'"
+}
+]
+}

@@ -1,0 +1,106 @@
+== gatsby cap 1: 356 frases, áudio 2583s, última frase termina em 2569s
+   ! ritmo estranho (167 car/s, 0.12s): "Once again to Zelda."
+   ! ritmo estranho (4 car/s, 2.42s): "“You are!”"
+   ! ritmo estranho (5 car/s, 1.62s): "“Did I?”"
+   alertas: 3
+   amostra 10.12-10.24  Once again to Zelda.
+   amostra 1518.68-1522.00  “Can’t you talk about crops or something?”
+   amostra 2555.84-2569.00  When I looked once more for Gatsby he had vanished, and I was alone again in the
+== gatsby cap 2: 303 frases, áudio 1780s, última frase termina em 1768s
+   ! ritmo estranho (4 car/s, 1.86s): "“Awful.”"
+   ! ritmo estranho (5 car/s, 1.82s): "“Really.”"
+   ! ritmo estranho (5 car/s, 1.46s): "“Daisy!"
+   ! ritmo estranho (4 car/s, 1.42s): "Dai⁠—”"
+   alertas: 4
+   amostra 9.98-23.48  About halfway between West Egg and New York the motor road hastily joins the rai
+   amostra 988.18-992.24  “I just slip it on sometimes when I don’t care what I look like.”
+   amostra 1748.48-1768.04  Then I was lying half asleep in the cold lower level of the Pennsylvania Station
+== gatsby cap 3: 374 frases, áudio 2379s, última frase termina em 2368s
+   ! ritmo estranho (4 car/s, 2.06s): "“Has it?”"
+   ! ritmo estranho (3 car/s, 2.02s): "“Look!”"
+   alertas: 2
+   amostra 10.14-15.04  There was music from my neighbour’s house through the summer nights.
+   amostra 1148.10-1148.82  I demanded.
+   amostra 2346.90-2367.92  Everyone suspects himself of at least one of the cardinal virtues, and this is m
+== gatsby cap 4: 376 frases, áudio 2238s, última frase termina em 2229s
+   ! ritmo estranho (3 car/s, 2.30s): "“I see.”"
+   ! ritmo estranho (4 car/s, 2.34s): "“Turn it.”"
+   ! ritmo estranho (3 car/s, 1.58s): "“No?”"
+   ! ritmo estranho (3 car/s, 1.78s): "“Yes.”"
+   ! ritmo estranho (3 car/s, 1.50s): "“Oh!”"
+   ! ritmo estranho (4 car/s, 1.72s): "“Well!”"
+   ! ritmo estranho (4 car/s, 1.84s): "“Yeah.”"
+   ! ritmo estranho (3 car/s, 1.68s): "“No.”"
+   ! ritmo estranho (4 car/s, 1.42s): "I was."
+   ! ritmo estranho (2 car/s, 2.16s): "“Oh!”"
+   ! ritmo estranho (5 car/s, 18.50s): "Her wan, scornful mouth smiled, and so I drew her up again c"
+   alertas: 11
+   amostra 9.80-22.52  On Sunday morning while church bells rang in the villages alongshore, the world 
+   amostra 1195.28-1200.32  “I beg your pardon,” said Mr. Wolfshiem, “I had a wrong man.”
+   amostra 2210.44-2228.94  Her wan, scornful mouth smiled, and so I drew her up again closer, this time to 
+== gatsby cap 5: 304 frases, áudio 1801s, última frase termina em 1793s
+   ! ritmo estranho (5 car/s, 1.42s): "“What?”"
+   ! ritmo estranho (3 car/s, 1.72s): "“Why?”"
+   ! ritmo estranho (4 car/s, 2.08s): "“Has it?”"
+   ! ritmo estranho (4 car/s, 1.62s): "“Yes.”"
+   ! ritmo estranho (5 car/s, 2.42s): "He rang off."
+   ! ritmo estranho (4 car/s, 1.88s): "“Play!”"
+   ! ritmo estranho (5 car/s, 20.20s): "Then I went out of the room and down the marble steps into t"
+   alertas: 7
+   amostra 13.40-16.92  When I came home to West Egg that night I was afraid for a moment that my house 
+   amostra 792.00-802.38  He raised his hand to stop my words, looked at me with unforgettable reproach, a
+   amostra 1773.24-1793.44  Then I went out of the room and down the marble steps into the rain, leaving the
+== gatsby cap 6: 276 frases, áudio 1752s, última frase termina em 1742s
+   ! ritmo estranho (3 car/s, 2.04s): "“Yeah.”"
+   ! ritmo estranho (5 car/s, 2.04s): "“That so?”"
+   ! ritmo estranho (5 car/s, 2.10s): "“That so?”"
+   ! ritmo estranho (3 car/s, 2.04s): "“Wha’?”"
+   alertas: 4
+   amostra 10.92-20.80  About this time an ambitious young reporter from New York arrived one morning at
+   amostra 914.20-916.08  Or present a green card.
+   amostra 1727.88-1741.96  But they made no sound, and what I had almost remembered was uncommunicable fore
+== gatsby cap 7: 773 frases, áudio 3776s, última frase termina em 3767s
+   ! ritmo estranho (4 car/s, 1.66s): "“Nope.”"
+   ! ritmo estranho (4 car/s, 2.20s): "“I see.”"
+   ! ritmo estranho (31 car/s, 0.32s): "Is it hot?"
+   ! ritmo estranho (4 car/s, 2.50s): "“Come on!”"
+   ! ritmo estranho (3 car/s, 1.98s): "“Oh.”"
+   ! ritmo estranho (4 car/s, 2.26s): "A pause."
+   ! ritmo estranho (4 car/s, 1.56s): "“Yes.”"
+   ! ritmo estranho (5 car/s, 0.40s): "J."
+   ! ritmo estranho (4 car/s, 2.28s): "“Biloxi?”"
+   ! ritmo estranho (3 car/s, 1.94s): "“No.”"
+   ! ritmo estranho (4 car/s, 3.70s): "Oh, my Ga-od!”"
+   ! ritmo estranho (2 car/s, 2.16s): "“g⁠—”"
+   ! ritmo estranho (4 car/s, 1.20s): "New.”"
+   ! ritmo estranho (3 car/s, 1.96s): "“Yes.”"
+   ! ritmo estranho (3 car/s, 2.14s): "“Yes.”"
+   ! ritmo estranho (5 car/s, 18.64s): "So I walked away and left him standing there in the moonligh"
+   alertas: 16
+   amostra 12.40-24.52  It was when curiosity about Gatsby was at its highest that the lights in his hou
+   amostra 1850.04-1853.06  “I heard you, but I’d like to know when.”
+   amostra 3748.22-3766.86  So I walked away and left him standing there in the moonlight⁠—watching over not
+== gatsby cap 8: 270 frases, áudio 1857s, última frase termina em 1842s
+   ! ritmo estranho (5 car/s, 1.10s): "Then:"
+   ! ritmo estranho (5 car/s, 2.08s): "“Who did?”"
+   ! ritmo estranho (5 car/s, 0.44s): "J."
+   alertas: 3
+   amostra 11.40-22.40  I couldn’t sleep all night; a foghorn was groaning incessantly on the Sound, and
+   amostra 994.34-995.44  Then:
+   amostra 1820.08-1841.98  It was after we started with Gatsby toward the house that the gardener saw Wilso
+== gatsby cap 9: 362 frases, áudio 2117s, última frase termina em 2091s
+   ! ritmo estranho (4 car/s, 1.42s): "“No.”"
+   ! ritmo estranho (3 car/s, 1.44s): "“No.”"
+   ! ritmo estranho (4 car/s, 1.62s): "“Yes?”"
+   ! ritmo estranho (3 car/s, 1.46s): "“Oh!”"
+   ! ritmo estranho (4 car/s, 1.88s): "“Oh-h!”"
+   ! ritmo estranho (3 car/s, 1.46s): "“Oh.”"
+   ! ritmo estranho (3 car/s, 32.52s): "On the last flyleaf was printed the word schedule, and the d"
+   ! ritmo estranho (3 car/s, 5.10s): "General Resolves"
+   ! ritmo estranho (5 car/s, 2.46s): "Nobody came."
+   ! ritmo estranho (4 car/s, 1.98s): "“Go on!”"
+   ! ritmo estranho (3 car/s, 1.66s): "“Yes."
+   alertas: 11
+   amostra 15.12-25.82  After two years I remember the rest of that day, and that night and the next day
+   amostra 889.72-891.02  I made him.”
+   amostra 2081.20-2091.28  So we beat on, boats against the current, borne back ceaselessly into the past.

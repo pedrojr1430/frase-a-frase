@@ -1,0 +1,76 @@
+== alice cap 1: 72 frases, áudio 796s, última frase termina em 784s
+   ! ritmo estranho (4 car/s, 5.14s): "Down the Rabbit-Hole"
+   alertas: 1
+   amostra 16.00-17.66  CHAPTER I.
+   amostra 305.28-307.20  I wish you were down here with me!
+   amostra 774.48-784.22  So she set to work, and very soon finished off the cake.
+== alice cap 2: 106 frases, áudio 775s, última frase termina em 766s
+   alertas: 0
+   amostra 9.92-10.76  CHAPTER II.
+   amostra 328.28-333.02  No, I've made up my mind about it; if I'm Mabel, I'll stay down here!
+   amostra 756.68-765.50  Alice led the way, and the whole party swam to the shore.
+== alice cap 3: 136 frases, áudio 633s, última frase termina em 620s
+   ! ritmo estranho (4 car/s, 1.96s): "Prizes!'"
+   ! ritmo estranho (3 car/s, 3.16s): "law: I will"
+   ! ritmo estranho (5 car/s, 1.92s): "prosecute"
+   ! ritmo estranho (5 car/s, 2.04s): "trial: For"
+   alertas: 4
+   amostra 9.10-9.76  CHAPTER III.
+   amostra 435.24-436.60  denial; We
+   amostra 606.82-619.64  In a little while, however, she again heard a little pattering of footsteps in t
+== alice cap 4: 125 frases, áudio 936s, última frase termina em 922s
+   ! ritmo estranho (3 car/s, 1.46s): "'Oh!"
+   alertas: 1
+   amostra 9.70-10.74  CHAPTER IV.
+   amostra 403.18-407.98  And then a voice she had never heard before, 'Sure then I'm here!
+   amostra 901.96-921.92  She stretched herself up on tiptoe, and peeped over the edge of the mushroom, an
+== alice cap 5: 135 frases, áudio 831s, última frase termina em 817s
+   ! ritmo estranho (42 car/s, 0.24s): "CHAPTER V."
+   alertas: 1
+   amostra 9.64-9.88  CHAPTER V.
+   amostra 323.80-327.04  The Caterpillar was the first to speak.
+   amostra 805.92-817.12  So she began nibbling at the righthand bit again, and did not venture to go near
+== alice cap 6: 149 frases, áudio 987s, última frase termina em 973s
+   ! ritmo estranho (4 car/s, 1.38s): "Pig!'"
+   ! ritmo estranho (5 car/s, 3.34s): "'Wow! wow! wow!'"
+   ! ritmo estranho (5 car/s, 1.52s): "CHORUS."
+   ! ritmo estranho (3 car/s, 1.80s): "'Well!"
+   alertas: 4
+   amostra 9.76-10.84  CHAPTER VI.
+   amostra 497.48-499.28  For he can thoroughly enjoy
+   amostra 967.90-972.94  I almost wish I'd gone to see the Hatter instead!'
+== alice cap 7: 158 frases, áudio 894s, última frase termina em 882s
+   ! ritmo estranho (5 car/s, 2.56s): "CHAPTER VII."
+   alertas: 1
+   amostra 7.88-10.44  CHAPTER VII.
+   amostra 432.64-435.20  "Up above the world you fly,
+   amostra 862.66-881.76  Then she went to work nibbling at the mushroom (she had kept a piece of it in he
+== alice cap 8: 116 frases, áudio 917s, última frase termina em 911s
+   alertas: 0
+   amostra 8.74-10.26  CHAPTER VIII.
+   amostra 398.68-402.08  'Very,' said Alice: ' — where's the Duchess?'
+   amostra 885.30-910.52  The Cat's head began fading away the moment he was gone, and, by the time he had
+== alice cap 9: 143 frases, áudio 911s, última frase termina em 897s
+   alertas: 0
+   amostra 8.14-9.44  CHAPTER IX.
+   amostra 497.86-502.56  'What fun!' said the Gryphon, half to itself, half to Alice.
+   amostra 887.52-897.00  'That's enough about lessons,' the Gryphon interrupted in a very decided tone: '
+== alice cap 10: 164 frases, áudio 831s, última frase termina em 821s
+   ! ritmo estranho (35 car/s, 1.36s): "When the sands are all dry, he is gay as a lark,"
+   ! ritmo estranho (41 car/s, 0.88s): "[later editions continued as follows"
+   ! ritmo estranho (5 car/s, 12.90s): "'Soo — oop of the e — e — evening, Beautiful, beautiful Soup"
+   alertas: 3
+   amostra 11.66-13.12  CHAPTER X.
+   amostra 424.86-428.98  'Wouldn't it really?' said Alice in a tone of great surprise.
+   amostra 808.00-820.90  'Soo — oop of the e — e — evening, Beautiful, beautiful Soup!'
+== alice cap 11: 116 frases, áudio 733s, última frase termina em 718s
+   alertas: 0
+   amostra 8.32-9.92  CHAPTER XI.
+   amostra 389.96-395.96  And he got up very sulkily and crossed over to the other side of the court.
+   amostra 707.88-717.68  Imagine her surprise, when the White Rabbit read out, at the top of his shrill l
+== alice cap 12: 116 frases, áudio 801s, última frase termina em 787s
+   ! ritmo estranho (1 car/s, 8.22s): "THE END"
+   alertas: 1
+   amostra 7.92-9.48  CHAPTER XII.
+   amostra 352.92-354.72  (We know it to be true):
+   amostra 778.38-786.60  THE END

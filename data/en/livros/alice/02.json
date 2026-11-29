@@ -1,0 +1,643 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_02_carroll_64kb.mp3",
+"duracao": 775.2,
+"assinatura": "2fc855c80ddf",
+"frases": [
+{
+"i": 0,
+"ini": 9.92,
+"fim": 10.76,
+"en": "CHAPTER II."
+},
+{
+"i": 1,
+"ini": 10.76,
+"fim": 12.68,
+"en": "The Pool of Tears"
+},
+{
+"i": 2,
+"ini": 12.68,
+"fim": 28.6,
+"en": "'Curiouser and curiouser!' cried Alice (she was so much surprised, that for the moment she quite forgot how to speak good English); 'now I'm opening out like the largest telescope that ever was!"
+},
+{
+"i": 3,
+"ini": 28.6,
+"fim": 36.48,
+"en": "Good-bye, feet!' (for when she looked down at her feet, they seemed to be almost out of sight, they were getting so far off)."
+},
+{
+"i": 4,
+"ini": 36.48,
+"fim": 41.76,
+"en": "'Oh, my poor little feet, I wonder who will put on your shoes and stockings for you now, dears?"
+},
+{
+"i": 5,
+"ini": 41.76,
+"fim": 43.48,
+"en": "I'm sure I shan't be able!"
+},
+{
+"i": 6,
+"ini": 43.48,
+"fim": 55.1,
+"en": "I shall be a great deal too far off to trouble myself about you: you must manage the best way you can; — but I must be kind to them,' thought Alice, 'or perhaps they won't walk the way I want to go!"
+},
+{
+"i": 7,
+"ini": 55.1,
+"fim": 60.68,
+"en": "Let me see: I'll give them a new pair of boots every Christmas.'"
+},
+{
+"i": 8,
+"ini": 60.68,
+"fim": 63.84,
+"en": "And she went on planning to herself how she would manage it."
+},
+{
+"i": 9,
+"ini": 63.84,
+"fim": 70.34,
+"en": "'They must go by the carrier,' she thought; 'and how funny it'll seem, sending presents to one's own feet!"
+},
+{
+"i": 10,
+"ini": 70.34,
+"fim": 73.4,
+"en": "And how odd the directions will look!"
+},
+{
+"i": 11,
+"ini": 73.4,
+"fim": 76.18,
+"en": "ALICE'S RIGHT FOOT, ESQ."
+},
+{
+"i": 12,
+"ini": 76.18,
+"fim": 77.2,
+"en": "HEARTHRUG,"
+},
+{
+"i": 13,
+"ini": 77.2,
+"fim": 78.44,
+"en": "NEAR THE FENDER,"
+},
+{
+"i": 14,
+"ini": 78.44,
+"fim": 80.48,
+"en": "(WITH ALICE'S LOVE)."
+},
+{
+"i": 15,
+"ini": 80.48,
+"fim": 83.6,
+"en": "Oh dear, what nonsense I'm talking!'"
+},
+{
+"i": 16,
+"ini": 83.6,
+"fim": 95.84,
+"en": "Just then her head struck against the roof of the hall: in fact she was now more than nine feet high, and she at once took up the little golden key and hurried off to the garden door."
+},
+{
+"i": 17,
+"ini": 95.84,
+"fim": 97.58,
+"en": "Poor Alice!"
+},
+{
+"i": 18,
+"ini": 97.58,
+"fim": 110.86,
+"en": "It was as much as she could do, lying down on one side, to look through into the garden with one eye; but to get through was more hopeless than ever: she sat down and began to cry again."
+},
+{
+"i": 19,
+"ini": 110.86,
+"fim": 120.96,
+"en": "'You ought to be ashamed of yourself,' said Alice, 'a great girl like you,' (she might well say this), 'to go on crying in this way!"
+},
+{
+"i": 20,
+"ini": 120.96,
+"fim": 123.24,
+"en": "Stop this moment, I tell you!'"
+},
+{
+"i": 21,
+"ini": 123.24,
+"fim": 135.4,
+"en": "But she went on all the same, shedding gallons of tears, until there was a large pool all round her, about four inches deep and reaching half down the hall."
+},
+{
+"i": 22,
+"ini": 135.4,
+"fim": 141.7,
+"en": "After a time she heard a little pattering of feet in the distance, and she hastily dried her eyes to see what was coming."
+},
+{
+"i": 23,
+"ini": 141.7,
+"fim": 156.76,
+"en": "It was the White Rabbit returning, splendidly dressed, with a pair of white kid gloves in one hand and a large fan in the other: he came trotting along in a great hurry, muttering to himself as he came, 'Oh! the Duchess, the Duchess!"
+},
+{
+"i": 24,
+"ini": 156.76,
+"fim": 161.32,
+"en": "Oh! won't she be savage if I've kept her waiting!'"
+},
+{
+"i": 25,
+"ini": 161.32,
+"fim": 182.96,
+"en": "Alice felt so desperate that she was ready to ask help of any one; so, when the Rabbit came near her, she began, in a low, timid voice, 'If you please, sir — ' The Rabbit started violently, dropped the white kid gloves and the fan, and skurried away into the darkness as hard as he could go."
+},
+{
+"i": 26,
+"ini": 182.96,
+"fim": 192.22,
+"en": "Alice took up the fan and gloves, and, as the hall was very hot, she kept fanning herself all the time she went on talking: 'Dear, dear!"
+},
+{
+"i": 27,
+"ini": 192.22,
+"fim": 194.92,
+"en": "How queer everything is to-day!"
+},
+{
+"i": 28,
+"ini": 194.92,
+"fim": 197.3,
+"en": "And yesterday things went on just as usual."
+},
+{
+"i": 29,
+"ini": 197.3,
+"fim": 199.94,
+"en": "I wonder if I've been changed in the night?"
+},
+{
+"i": 30,
+"ini": 199.94,
+"fim": 203.58,
+"en": "Let me think: was I the same when I got up this morning?"
+},
+{
+"i": 31,
+"ini": 203.58,
+"fim": 207.32,
+"en": "I almost think I can remember feeling a little different."
+},
+{
+"i": 32,
+"ini": 207.32,
+"fim": 212.24,
+"en": "But if I'm not the same, the next question is, Who in the world am I?"
+},
+{
+"i": 33,
+"ini": 212.24,
+"fim": 214.9,
+"en": "Ah, THAT'S the great puzzle!'"
+},
+{
+"i": 34,
+"ini": 214.9,
+"fim": 223.76,
+"en": "And she began thinking over all the children she knew that were of the same age as herself, to see if she could have been changed for any of them."
+},
+{
+"i": 35,
+"ini": 223.76,
+"fim": 239.08,
+"en": "'I'm sure I'm not Ada,' she said, 'for her hair goes in such long ringlets, and mine doesn't go in ringlets at all; and I'm sure I can't be Mabel, for I know all sorts of things, and she, oh! she knows such a very little!"
+},
+{
+"i": 36,
+"ini": 239.08,
+"fim": 245.72,
+"en": "Besides, SHE'S she, and I'm I, and — oh dear, how puzzling it all is!"
+},
+{
+"i": 37,
+"ini": 245.72,
+"fim": 249.2,
+"en": "I'll try if I know all the things I used to know."
+},
+{
+"i": 38,
+"ini": 249.2,
+"fim": 258.84,
+"en": "Let me see: four times five is twelve, and four times six is thirteen, and four times seven is — oh dear!"
+},
+{
+"i": 39,
+"ini": 258.84,
+"fim": 261.16,
+"en": "I shall never get to twenty at that rate!"
+},
+{
+"i": 40,
+"ini": 261.16,
+"fim": 266.2,
+"en": "However, the Multiplication Table doesn't signify: let's try Geography."
+},
+{
+"i": 41,
+"ini": 266.2,
+"fim": 274.6,
+"en": "London is the capital of Paris, and Paris is the capital of Rome, and Rome — no, THAT'S all wrong, I'm certain!"
+},
+{
+"i": 42,
+"ini": 274.6,
+"fim": 276.78,
+"en": "I must have been changed for Mabel!"
+},
+{
+"i": 43,
+"ini": 276.78,
+"fim": 291.76,
+"en": "I'll try and say \"How doth the little — \"' and she crossed her hands on her lap as if she were saying lessons, and began to repeat it, but her voice sounded hoarse and strange, and the words did not come the same as they used to do: —"
+},
+{
+"i": 44,
+"ini": 291.76,
+"fim": 294.96,
+"en": "'How doth the little crocodile"
+},
+{
+"i": 45,
+"ini": 294.96,
+"fim": 296.92,
+"en": "Improve his shining tail,"
+},
+{
+"i": 46,
+"ini": 296.92,
+"fim": 298.88,
+"en": "And pour the waters of the Nile"
+},
+{
+"i": 47,
+"ini": 298.88,
+"fim": 300.84,
+"en": "On every golden scale!"
+},
+{
+"i": 48,
+"ini": 300.84,
+"fim": 302.92,
+"en": "'How cheerfully he seems to grin,"
+},
+{
+"i": 49,
+"ini": 302.92,
+"fim": 304.96,
+"en": "How neatly spread his claws,"
+},
+{
+"i": 50,
+"ini": 304.96,
+"fim": 306.66,
+"en": "And welcome little fishes in"
+},
+{
+"i": 51,
+"ini": 306.66,
+"fim": 309.34,
+"en": "With gently smiling jaws!'"
+},
+{
+"i": 52,
+"ini": 309.34,
+"fim": 328.28,
+"en": "'I'm sure those are not the right words,' said poor Alice, and her eyes filled with tears again as she went on, 'I must be Mabel after all, and I shall have to go and live in that poky little house, and have next to no toys to play with, and oh! ever so many lessons to learn!"
+},
+{
+"i": 53,
+"ini": 328.28,
+"fim": 333.02,
+"en": "No, I've made up my mind about it; if I'm Mabel, I'll stay down here!"
+},
+{
+"i": 54,
+"ini": 333.02,
+"fim": 337.92,
+"en": "It'll be no use their putting their heads down and saying \"Come up again, dear!\""
+},
+{
+"i": 55,
+"ini": 337.92,
+"fim": 341.68,
+"en": "I shall only look up and say \"Who am I then?"
+},
+{
+"i": 56,
+"ini": 341.68,
+"fim": 356.64,
+"en": "Tell me that first, and then, if I like being that person, I'll come up: if not, I'll stay down here till I'm somebody else\" — but, oh dear!' cried Alice, with a sudden burst of tears, 'I do wish they WOULD put their heads down!"
+},
+{
+"i": 57,
+"ini": 356.64,
+"fim": 360.3,
+"en": "I am so VERY tired of being all alone here!'"
+},
+{
+"i": 58,
+"ini": 360.3,
+"fim": 370.82,
+"en": "As she said this she looked down at her hands, and was surprised to see that she had put on one of the Rabbit's little white kid gloves while she was talking."
+},
+{
+"i": 59,
+"ini": 370.82,
+"fim": 374.16,
+"en": "'How CAN I have done that?' she thought."
+},
+{
+"i": 60,
+"ini": 374.16,
+"fim": 376.96,
+"en": "'I must be growing small again.'"
+},
+{
+"i": 61,
+"ini": 376.96,
+"fim": 396.5,
+"en": "She got up and went to the table to measure herself by it, and found that, as nearly as she could guess, she was now about two feet high, and was going on shrinking rapidly: she soon found out that the cause of this was the fan she was holding, and she dropped it hastily, just in time to avoid shrinking away altogether."
+},
+{
+"i": 62,
+"ini": 396.5,
+"fim": 425.04,
+"en": "'That WAS a narrow escape!' said Alice, a good deal frightened at the sudden change, but very glad to find herself still in existence; 'and now for the garden!' and she ran with all speed back to the little door: but, alas! the little door was shut again, and the little golden key was lying on the glass table as before, 'and things are worse than ever,' thought the poor child, 'for I never was so small as this before, never!"
+},
+{
+"i": 63,
+"ini": 425.04,
+"fim": 429.28,
+"en": "And I declare it's too bad, that it is!'"
+},
+{
+"i": 64,
+"ini": 429.28,
+"fim": 438.72,
+"en": "As she said these words her foot slipped, and in another moment, splash! she was up to her chin in salt water."
+},
+{
+"i": 65,
+"ini": 438.72,
+"fim": 446.54,
+"en": "Her first idea was that she had somehow fallen into the sea, 'and in that case I can go back by railway,' she said to herself."
+},
+{
+"i": 66,
+"ini": 446.54,
+"fim": 465.36,
+"en": "(Alice had been to the seaside once in her life, and had come to the general conclusion, that wherever you go to on the English coast you find a number of bathing machines in the sea, some children digging in the sand with wooden spades, then a row of lodging houses, and behind them a railway station.)"
+},
+{
+"i": 67,
+"ini": 465.36,
+"fim": 474.0,
+"en": "However, she soon made out that she was in the pool of tears which she had wept when she was nine feet high."
+},
+{
+"i": 68,
+"ini": 474.0,
+"fim": 479.92,
+"en": "'I wish I hadn't cried so much!' said Alice, as she swam about, trying to find her way out."
+},
+{
+"i": 69,
+"ini": 479.92,
+"fim": 484.96,
+"en": "'I shall be punished for it now, I suppose, by being drowned in my own tears!"
+},
+{
+"i": 70,
+"ini": 484.96,
+"fim": 487.24,
+"en": "That WILL be a queer thing, to be sure!"
+},
+{
+"i": 71,
+"ini": 487.24,
+"fim": 491.0,
+"en": "However, everything is queer to-day.'"
+},
+{
+"i": 72,
+"ini": 491.0,
+"fim": 509.88,
+"en": "Just then she heard something splashing about in the pool a little way off, and she swam nearer to make out what it was: at first she thought it must be a walrus or hippopotamus, but then she remembered how small she was now, and she soon made out that it was only a mouse that had slipped in like herself."
+},
+{
+"i": 73,
+"ini": 509.88,
+"fim": 514.8,
+"en": "'Would it be of any use, now,' thought Alice, 'to speak to this mouse?"
+},
+{
+"i": 74,
+"ini": 514.8,
+"fim": 522.64,
+"en": "Everything is so out-of-the-way down here, that I should think very likely it can talk: at any rate, there's no harm in trying.'"
+},
+{
+"i": 75,
+"ini": 522.64,
+"fim": 527.54,
+"en": "So she began: 'O Mouse, do you know the way out of this pool?"
+},
+{
+"i": 76,
+"ini": 527.54,
+"fim": 530.82,
+"en": "I am very tired of swimming about here, O Mouse!'"
+},
+{
+"i": 77,
+"ini": 530.82,
+"fim": 555.14,
+"en": "(Alice thought this must be the right way of speaking to a mouse: she had never done such a thing before, but she remembered having seen in her brother's Latin Grammar, 'A mouse — of a mouse — to a mouse — a mouse — O mouse!') The Mouse looked at her rather inquisitively, and seemed to her to wink with one of its little eyes, but it said nothing."
+},
+{
+"i": 78,
+"ini": 555.14,
+"fim": 563.26,
+"en": "'Perhaps it doesn't understand English,' thought Alice; 'I daresay it's a French mouse, come over with William the Conqueror.'"
+},
+{
+"i": 79,
+"ini": 563.26,
+"fim": 570.44,
+"en": "(For, with all her knowledge of history, Alice had no very clear notion how long ago anything had happened.)"
+},
+{
+"i": 80,
+"ini": 570.44,
+"fim": 576.6,
+"en": "So she began again: 'Ou est ma chatte?' which was the first sentence in her French lesson-book."
+},
+{
+"i": 81,
+"ini": 576.6,
+"fim": 582.76,
+"en": "The Mouse gave a sudden leap out of the water, and seemed to quiver all over with fright."
+},
+{
+"i": 82,
+"ini": 582.76,
+"fim": 589.2,
+"en": "'Oh, I beg your pardon!' cried Alice hastily, afraid that she had hurt the poor animal's feelings."
+},
+{
+"i": 83,
+"ini": 589.2,
+"fim": 593.0,
+"en": "'I quite forgot you didn't like cats.'"
+},
+{
+"i": 84,
+"ini": 593.0,
+"fim": 597.0,
+"en": "'Not like cats!' cried the Mouse, in a shrill, passionate voice."
+},
+{
+"i": 85,
+"ini": 597.0,
+"fim": 599.7,
+"en": "'Would YOU like cats if you were me?'"
+},
+{
+"i": 86,
+"ini": 599.7,
+"fim": 605.24,
+"en": "'Well, perhaps not,' said Alice in a soothing tone: 'don't be angry about it."
+},
+{
+"i": 87,
+"ini": 605.24,
+"fim": 612.32,
+"en": "And yet I wish I could show you our cat Dinah: I think you'd take a fancy to cats if you could only see her."
+},
+{
+"i": 88,
+"ini": 612.32,
+"fim": 640.68,
+"en": "She is such a dear quiet thing,' Alice went on, half to herself, as she swam lazily about in the pool, 'and she sits purring so nicely by the fire, licking her paws and washing her face — and she is such a nice soft thing to nurse — and she's such a capital one for catching mice — oh, I beg your pardon!' cried Alice again, for this time the Mouse was bristling all over, and she felt certain it must be really offended."
+},
+{
+"i": 89,
+"ini": 640.68,
+"fim": 644.6,
+"en": "'We won't talk about her any more if you'd rather not.'"
+},
+{
+"i": 90,
+"ini": 644.6,
+"fim": 650.16,
+"en": "'We indeed!' cried the Mouse, who was trembling down to the end of his tail."
+},
+{
+"i": 91,
+"ini": 650.16,
+"fim": 652.72,
+"en": "'As if I would talk on such a subject!"
+},
+{
+"i": 92,
+"ini": 652.72,
+"fim": 656.6,
+"en": "Our family always HATED cats: nasty, low, vulgar things!"
+},
+{
+"i": 93,
+"ini": 656.6,
+"fim": 659.24,
+"en": "Don't let me hear the name again!'"
+},
+{
+"i": 94,
+"ini": 659.24,
+"fim": 664.74,
+"en": "'I won't indeed!' said Alice, in a great hurry to change the subject of conversation."
+},
+{
+"i": 95,
+"ini": 664.74,
+"fim": 669.64,
+"en": "'Are you — are you fond — of — of dogs?'"
+},
+{
+"i": 96,
+"ini": 669.64,
+"fim": 678.16,
+"en": "The Mouse did not answer, so Alice went on eagerly: 'There is such a nice little dog near our house I should like to show you!"
+},
+{
+"i": 97,
+"ini": 678.16,
+"fim": 683.04,
+"en": "A little bright-eyed terrier, you know, with oh, such long curly brown hair!"
+},
+{
+"i": 98,
+"ini": 683.04,
+"fim": 694.72,
+"en": "And it'll fetch things when you throw them, and it'll sit up and beg for its dinner, and all sorts of things — I can't remember half of them — and it belongs to a farmer, you know, and he says it's so useful, it's worth a hundred pounds!"
+},
+{
+"i": 99,
+"ini": 694.72,
+"fim": 703.52,
+"en": "He says it kills all the rats and — oh dear!' cried Alice in a sorrowful tone, 'I'm afraid I've offended it again!'"
+},
+{
+"i": 100,
+"ini": 703.52,
+"fim": 711.32,
+"en": "For the Mouse was swimming away from her as hard as it could go, and making quite a commotion in the pool as it went."
+},
+{
+"i": 101,
+"ini": 711.32,
+"fim": 716.08,
+"en": "So she called softly after it, 'Mouse dear!"
+},
+{
+"i": 102,
+"ini": 716.08,
+"fim": 722.0,
+"en": "Do come back again, and we won't talk about cats or dogs either, if you don't like them!'"
+},
+{
+"i": 103,
+"ini": 722.0,
+"fim": 743.16,
+"en": "When the Mouse heard this, it turned round and swam slowly back to her: its face was quite pale (with passion, Alice thought), and it said in a low trembling voice, 'Let us get to the shore, and then I'll tell you my history, and you'll understand why it is I hate cats and dogs.'"
+},
+{
+"i": 104,
+"ini": 743.16,
+"fim": 756.68,
+"en": "It was high time to go, for the pool was getting quite crowded with the birds and animals that had fallen into it: there were a Duck and a Dodo, a Lory and an Eaglet, and several other curious creatures."
+},
+{
+"i": 105,
+"ini": 756.68,
+"fim": 765.5,
+"en": "Alice led the way, and the whole party swam to the shore."
+}
+]
+}

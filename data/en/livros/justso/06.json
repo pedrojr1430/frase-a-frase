@@ -1,0 +1,553 @@
+{
+"audio": "https://archive.org/download/just_so_kara_librivox/justso_06_kipling_64kb.mp3",
+"duracao": 502.4,
+"assinatura": "873930598ed3",
+"frases": [
+{
+"i": 0,
+"ini": 19.58,
+"fim": 23.78,
+"en": "THE SING-SONG OF OLD MAN KANGAROO"
+},
+{
+"i": 1,
+"ini": 23.78,
+"fim": 31.94,
+"en": "NOT always was the Kangaroo as now we do behold him, but a Different Animal with four short legs."
+},
+{
+"i": 2,
+"ini": 31.94,
+"fim": 42.84,
+"en": "He was grey and he was woolly, and his pride was inordinate: he danced on an outcrop in the middle of Australia, and he went to the Little God Nqa."
+},
+{
+"i": 3,
+"ini": 42.84,
+"fim": 51.18,
+"en": "He went to Nqa at six before breakfast, saying, 'Make me different from all other animals by five this afternoon.'"
+},
+{
+"i": 4,
+"ini": 51.18,
+"fim": 57.38,
+"en": "Up jumped Nqa from his seat on the sandflat and shouted, 'Go away!'"
+},
+{
+"i": 5,
+"ini": 57.38,
+"fim": 68.06,
+"en": "He was grey and he was woolly, and his pride was inordinate: he danced on a rock-ledge in the middle of Australia, and he went to the Middle God Nquing."
+},
+{
+"i": 6,
+"ini": 68.06,
+"fim": 79.88,
+"en": "He went to Nquing at eight after breakfast, saying, 'Make me different from all other animals; make me, also, wonderfully popular by five this afternoon.'"
+},
+{
+"i": 7,
+"ini": 79.88,
+"fim": 85.26,
+"en": "Up jumped Nquing from his burrow in the spinifex and shouted, 'Go away!'"
+},
+{
+"i": 8,
+"ini": 85.26,
+"fim": 96.52,
+"en": "He was grey and he was woolly, and his pride was inordinate: he danced on a sandbank in the middle of Australia, and he went to the Big God Nqong."
+},
+{
+"i": 9,
+"ini": 96.52,
+"fim": 108.02,
+"en": "He went to Nqong at ten before dinner-time, saying, 'Make me different from all other animals; make me popular and wonderfully run after by five this afternoon.'"
+},
+{
+"i": 10,
+"ini": 108.02,
+"fim": 114.96,
+"en": "Up jumped Nqong from his bath in the salt-pan and shouted, 'Yes, I will!'"
+},
+{
+"i": 11,
+"ini": 114.96,
+"fim": 124.0,
+"en": "Nqong called Dingo — Yellow-Dog Dingo — always hungry, dusty in the sunshine, and showed him Kangaroo."
+},
+{
+"i": 12,
+"ini": 124.0,
+"fim": 126.6,
+"en": "Nqong said, 'Dingo!"
+},
+{
+"i": 13,
+"ini": 126.6,
+"fim": 127.92,
+"en": "Wake up, Dingo!"
+},
+{
+"i": 14,
+"ini": 127.92,
+"fim": 130.92,
+"en": "Do you see that gentleman dancing on an ashpit?"
+},
+{
+"i": 15,
+"ini": 130.92,
+"fim": 134.06,
+"en": "He wants to be popular and very truly run after."
+},
+{
+"i": 16,
+"ini": 134.06,
+"fim": 136.74,
+"en": "Dingo, make him SO!'"
+},
+{
+"i": 17,
+"ini": 136.74,
+"fim": 143.22,
+"en": "Up jumped Dingo — Yellow-Dog Dingo — and said, 'What, that cat-rabbit?'"
+},
+{
+"i": 18,
+"ini": 143.22,
+"fim": 151.78,
+"en": "Off ran Dingo — Yellow-Dog Dingo — always hungry, grinning like a coal-scuttle, — ran after Kangaroo."
+},
+{
+"i": 19,
+"ini": 151.78,
+"fim": 156.96,
+"en": "Off went the proud Kangaroo on his four little legs like a bunny."
+},
+{
+"i": 20,
+"ini": 156.96,
+"fim": 163.16,
+"en": "This, O Beloved of mine, ends the first part of the tale!"
+},
+{
+"i": 21,
+"ini": 163.16,
+"fim": 175.9,
+"en": "He ran through the desert; he ran through the mountains; he ran through the salt-pans; he ran through the reed-beds; he ran through the blue gums; he ran through the spinifex; he ran till his front legs ached."
+},
+{
+"i": 22,
+"ini": 175.9,
+"fim": 177.84,
+"en": "He had to!"
+},
+{
+"i": 23,
+"ini": 177.84,
+"fim": 186.98,
+"en": "Still ran Dingo — Yellow-Dog Dingo — always hungry, grinning like a rat-trap, never getting nearer, never getting farther, — ran after Kangaroo."
+},
+{
+"i": 24,
+"ini": 186.98,
+"fim": 189.2,
+"en": "He had to!"
+},
+{
+"i": 25,
+"ini": 189.2,
+"fim": 191.8,
+"en": "Still ran Kangaroo — Old Man Kangaroo."
+},
+{
+"i": 26,
+"ini": 191.8,
+"fim": 204.64,
+"en": "He ran through the ti-trees; he ran through the mulga; he ran through the long grass; he ran through the short grass; he ran through the Tropics of Capricorn and Cancer; he ran till his hind legs ached."
+},
+{
+"i": 27,
+"ini": 204.64,
+"fim": 206.22,
+"en": "He had to!"
+},
+{
+"i": 28,
+"ini": 206.22,
+"fim": 216.94,
+"en": "Still ran Dingo — Yellow-Dog Dingo — hungrier and hungrier, grinning like a horse-collar, never getting nearer, never getting farther; and they came to the Wollgong River."
+},
+{
+"i": 29,
+"ini": 216.94,
+"fim": 225.32,
+"en": "Now, there wasn't any bridge, and there wasn't any ferry-boat, and Kangaroo didn't know how to get over; so he stood on his legs and hopped."
+},
+{
+"i": 30,
+"ini": 225.32,
+"fim": 226.7,
+"en": "He had to!"
+},
+{
+"i": 31,
+"ini": 226.7,
+"fim": 233.52,
+"en": "He hopped through the Flinders; he hopped through the Cinders; he hopped through the deserts in the middle of Australia."
+},
+{
+"i": 32,
+"ini": 233.52,
+"fim": 236.28,
+"en": "He hopped like a Kangaroo."
+},
+{
+"i": 33,
+"ini": 236.28,
+"fim": 244.76,
+"en": "First he hopped one yard; then he hopped three yards; then he hopped five yards; his legs growing stronger; his legs growing longer."
+},
+{
+"i": 34,
+"ini": 244.76,
+"fim": 250.84,
+"en": "He hadn't any time for rest or refreshment, and he wanted them very much."
+},
+{
+"i": 35,
+"ini": 250.84,
+"fim": 260.7,
+"en": "Still ran Dingo — Yellow-Dog Dingo — very much bewildered, very much hungry, and wondering what in the world or out of it made Old Man Kangaroo hop."
+},
+{
+"i": 36,
+"ini": 260.7,
+"fim": 267.68,
+"en": "For he hopped like a cricket; like a pea in a saucepan; or a new rubber ball on a nursery floor."
+},
+{
+"i": 37,
+"ini": 267.68,
+"fim": 269.06,
+"en": "He had to!"
+},
+{
+"i": 38,
+"ini": 269.06,
+"fim": 279.34,
+"en": "He tucked up his front legs; he hopped on his hind legs; he stuck out his tail for a balance-weight behind him; and he hopped through the Darling Downs."
+},
+{
+"i": 39,
+"ini": 279.34,
+"fim": 281.88,
+"en": "He had to!"
+},
+{
+"i": 40,
+"ini": 281.88,
+"fim": 292.22,
+"en": "Still ran Dingo — Tired-Dog Dingo — hungrier and hungrier, very much bewildered, and wondering when in the world or out of it would Old Man Kangaroo stop."
+},
+{
+"i": 41,
+"ini": 292.22,
+"fim": 298.92,
+"en": "Then came Nqong from his bath in the salt-pans, and said, 'It's five o'clock.'"
+},
+{
+"i": 42,
+"ini": 298.92,
+"fim": 306.74,
+"en": "Down sat Dingo — Poor Dog Dingo — always hungry, dusky in the sunshine; hung out his tongue and howled."
+},
+{
+"i": 43,
+"ini": 306.74,
+"fim": 317.92,
+"en": "Down sat Kangaroo — Old Man Kangaroo — stuck out his tail like a milking-stool behind him, and said, 'Thank goodness that's finished!'"
+},
+{
+"i": 44,
+"ini": 317.92,
+"fim": 323.4,
+"en": "Then said Nqong, who is always a gentleman, 'Why aren't you grateful to Yellow-Dog Dingo?"
+},
+{
+"i": 45,
+"ini": 323.4,
+"fim": 326.56,
+"en": "Why don't you thank him for all he has done for you?'"
+},
+{
+"i": 46,
+"ini": 326.56,
+"fim": 342.1,
+"en": "Then said Kangaroo — Tired Old Kangaroo — He's chased me out of the homes of my childhood; he's chased me out of my regular meal-times; he's altered my shape so I'll never get it back; and he's played Old Scratch with my legs.'"
+},
+{
+"i": 47,
+"ini": 342.1,
+"fim": 352.62,
+"en": "Then said Nqong, 'Perhaps I'm mistaken, but didn't you ask me to make you different from all other animals, as well as to make you very truly sought after?"
+},
+{
+"i": 48,
+"ini": 352.62,
+"fim": 354.88,
+"en": "And now it is five o'clock.'"
+},
+{
+"i": 49,
+"ini": 354.88,
+"fim": 357.26,
+"en": "'Yes,' said Kangaroo."
+},
+{
+"i": 50,
+"ini": 357.26,
+"fim": 358.92,
+"en": "'I wish that I hadn't."
+},
+{
+"i": 51,
+"ini": 358.92,
+"fim": 364.02,
+"en": "I thought you would do it by charms and incantations, but this is a practical joke.'"
+},
+{
+"i": 52,
+"ini": 364.02,
+"fim": 368.16,
+"en": "'Joke!' said Nqong from his bath in the blue gums."
+},
+{
+"i": 53,
+"ini": 368.16,
+"fim": 373.04,
+"en": "'Say that again and I'll whistle up Dingo and run your hind legs off.'"
+},
+{
+"i": 54,
+"ini": 373.04,
+"fim": 374.64,
+"en": "'No,' said the Kangaroo."
+},
+{
+"i": 55,
+"ini": 374.64,
+"fim": 376.04,
+"en": "'I must apologise."
+},
+{
+"i": 56,
+"ini": 376.04,
+"fim": 380.32,
+"en": "Legs are legs, and you needn't alter 'em so far as I am concerned."
+},
+{
+"i": 57,
+"ini": 380.32,
+"fim": 389.08,
+"en": "I only meant to explain to Your Lordliness that I've had nothing to eat since morning, and I'm very empty indeed.'"
+},
+{
+"i": 58,
+"ini": 389.08,
+"fim": 394.16,
+"en": "'Yes,' said Dingo — Yellow-Dog Dingo, — 'I am just in the same situation."
+},
+{
+"i": 59,
+"ini": 394.16,
+"fim": 399.78,
+"en": "I've made him different from all other animals; but what may I have for my tea?'"
+},
+{
+"i": 60,
+"ini": 399.78,
+"fim": 408.26,
+"en": "Then said Nqong from his bath in the salt-pan, 'Come and ask me about it tomorrow, because I'm going to wash.'"
+},
+{
+"i": 61,
+"ini": 408.26,
+"fim": 419.08,
+"en": "So they were left in the middle of Australia, Old Man Kangaroo and Yellow-Dog Dingo, and each said, 'That's your fault.'"
+},
+{
+"i": 62,
+"ini": 419.08,
+"fim": 422.6,
+"en": "THIS is the mouth-filling song"
+},
+{
+"i": 63,
+"ini": 422.6,
+"fim": 424.8,
+"en": "Of the race that was run by a Boomer,"
+},
+{
+"i": 64,
+"ini": 424.8,
+"fim": 428.04,
+"en": "Run in a single burst — only event of its kind —"
+},
+{
+"i": 65,
+"ini": 428.04,
+"fim": 432.46,
+"en": "Started by big God Nqong from Warrigaborrigarooma,"
+},
+{
+"i": 66,
+"ini": 432.46,
+"fim": 436.74,
+"en": "Old Man Kangaroo first: Yellow-Dog Dingo behind."
+},
+{
+"i": 67,
+"ini": 436.74,
+"fim": 438.92,
+"en": "Kangaroo bounded away,"
+},
+{
+"i": 68,
+"ini": 438.92,
+"fim": 441.0,
+"en": "His back-legs working like pistons —"
+},
+{
+"i": 69,
+"ini": 441.0,
+"fim": 442.64,
+"en": "Bounded from morning till dark,"
+},
+{
+"i": 70,
+"ini": 442.64,
+"fim": 444.62,
+"en": "Twenty-five feet to a bound."
+},
+{
+"i": 71,
+"ini": 444.62,
+"fim": 446.6,
+"en": "Yellow-Dog Dingo lay"
+},
+{
+"i": 72,
+"ini": 446.6,
+"fim": 448.34,
+"en": "Like a yellow cloud in the distance —"
+},
+{
+"i": 73,
+"ini": 448.34,
+"fim": 449.92,
+"en": "Much too busy to bark."
+},
+{
+"i": 74,
+"ini": 449.92,
+"fim": 451.98,
+"en": "My! but they covered the ground!"
+},
+{
+"i": 75,
+"ini": 451.98,
+"fim": 453.72,
+"en": "Nobody knows where they went,"
+},
+{
+"i": 76,
+"ini": 453.72,
+"fim": 455.66,
+"en": "Or followed the track that they flew in,"
+},
+{
+"i": 77,
+"ini": 455.66,
+"fim": 456.84,
+"en": "For that Continent"
+},
+{
+"i": 78,
+"ini": 456.84,
+"fim": 458.88,
+"en": "Hadn't been given a name."
+},
+{
+"i": 79,
+"ini": 458.88,
+"fim": 460.74,
+"en": "They ran thirty degrees,"
+},
+{
+"i": 80,
+"ini": 460.74,
+"fim": 463.32,
+"en": "From Torres Straits to the Leeuwin"
+},
+{
+"i": 81,
+"ini": 463.32,
+"fim": 465.04,
+"en": "(Look at the Atlas, please),"
+},
+{
+"i": 82,
+"ini": 465.04,
+"fim": 468.84,
+"en": "And they ran back as they came."
+},
+{
+"i": 83,
+"ini": 468.84,
+"fim": 470.04,
+"en": "S'posing you could trot"
+},
+{
+"i": 84,
+"ini": 470.04,
+"fim": 471.92,
+"en": "From Adelaide to the Pacific,"
+},
+{
+"i": 85,
+"ini": 471.92,
+"fim": 473.34,
+"en": "For an afternoon's run"
+},
+{
+"i": 86,
+"ini": 473.34,
+"fim": 475.38,
+"en": "Half what these gentlemen did"
+},
+{
+"i": 87,
+"ini": 475.38,
+"fim": 476.88,
+"en": "You would feel rather hot,"
+},
+{
+"i": 88,
+"ini": 476.88,
+"fim": 479.26,
+"en": "But your legs would develop terrific —"
+},
+{
+"i": 89,
+"ini": 479.26,
+"fim": 481.14,
+"en": "Yes, my importunate son,"
+},
+{
+"i": 90,
+"ini": 481.14,
+"fim": 484.22,
+"en": "You'd be a Marvellous Kid!"
+}
+]
+}

@@ -1,0 +1,116 @@
+== potter cap 1: 58 frases, áudio 409s, última frase termina em 401s
+   alertas: 0
+   amostra 22.64-26.66  THE TALE OF PETER RABBIT
+   amostra 211.32-219.92  Peter sat down to rest; he was out of breath and trembling with fright, and he h
+   amostra 385.86-400.80  But Flopsy, Mopsy, and Cotton-tail had bread and milk and blackberries for suppe
+== potter cap 2: 108 frases, áudio 1041s, última frase termina em 1036s
+   ! ritmo estranho (58 car/s, 0.24s): "My Dear Freda:"
+   ! ritmo estranho (31 car/s, 3.44s): "He sat in the window of a little shop in Westgate Street, cr"
+   ! ritmo estranho (5 car/s, 13.54s): ""Miaw?" said the cat when the tailor opened the door, "miaw?"
+   ! ritmo estranho (5 car/s, 6.62s): "Tip tap, tip tap, tip tap tip!"
+   ! ritmo estranho (5 car/s, 11.12s): "But it was all rather provoking to poor hungry Simpkin."
+   ! ritmo estranho (5 car/s, 2.98s): "NO MORE TWIST."
+   alertas: 6
+   amostra 11.72-14.68  THE TAILOR OF GLOUCESTER
+   amostra 480.22-486.00  He wanted his supper of little fat mouse!
+   amostra 1026.58-1036.02  The stitches of those buttonholes were so small — SO small — they looked as if t
+== potter cap 3: 79 frases, áudio 531s, última frase termina em 527s
+   alertas: 0
+   amostra 24.64-27.38  THE TALE OF SQUIRREL NUTKIN
+   amostra 275.22-284.90  On the fourth day the squirrels brought a present of six fat beetles, which were
+   amostra 522.44-527.16  "Cuck-cuck-cuck-cur-r-r-cuck-k!"
+== potter cap 4: 71 frases, áudio 394s, última frase termina em 393s
+   alertas: 0
+   amostra 18.14-20.32  THE TALE OF BENJAMIN BUNNY
+   amostra 210.80-214.86  (The name of little Benjamin's papa was old Mr. Benjamin Bunny.)
+   amostra 382.94-392.68  Cotton-tail and Peter folded up the pocket-handkerchief, and old Mrs. Rabbit str
+== potter cap 5: 59 frases, áudio 449s, última frase termina em 438s
+   ! ritmo estranho (5 car/s, 4.48s): "Tom Thumb was a mouse."
+   alertas: 1
+   amostra 18.08-20.02  THE TALE OF TWO BAD MICE
+   amostra 214.86-223.20  Hunca Munca tried every tin spoon in turn; the fish was glued to the dish.
+   amostra 427.48-437.54  And very early every morning — before anybody is awake — Hunca Munca comes with 
+== potter cap 6: 86 frases, áudio 553s, última frase termina em 547s
+   ! ritmo estranho (4 car/s, 1.08s): "Why!"
+   alertas: 1
+   amostra 14.58-15.84  THE TALE OF MRS.
+   amostra 253.56-261.60  "Oh no, if you please'm; that's a damask table-cloth belonging to Jenny Wren; lo
+   amostra 535.72-547.06  And besides — I have seen that door into the back of the hill called Cat Bells —
+== potter cap 7: 141 frases, áudio 567s, última frase termina em 560s
+   ! ritmo estranho (33 car/s, 0.40s): ""I shall die!"
+   alertas: 1
+   amostra 14.00-16.30  THE PIE AND THE PATTY-PAN
+   amostra 292.16-294.32  "How good that pie smells!
+   amostra 555.68-559.60  Next time I want to give a party — I will invite Cousin Tabitha Twitchit!"
+== potter cap 8: 50 frases, áudio 371s, última frase termina em 365s
+   ! ritmo estranho (3 car/s, 4.34s): "THE TALE OF MR."
+   ! ritmo estranho (4 car/s, 0.78s): "Ow!"
+   alertas: 2
+   amostra 12.66-17.00  THE TALE OF MR.
+   amostra 178.78-185.74  Once or twice something moved about with a rustle and a splash amongst the rushe
+   amostra 353.24-365.30  And instead of a nice dish of minnows, they had a roasted grasshopper with lady-
+== potter cap 9: 19 frases, áudio 84s, última frase termina em 79s
+   alertas: 0
+   amostra 16.02-20.18  THE STORY OF A FIERCE BAD RABBIT
+   amostra 46.70-48.82  It feels sad.
+   amostra 71.24-79.08  . . . and it sees the bad Rabbit tearing past — without any tail or whiskers!
+== potter cap 10: 19 frases, áudio 126s, última frase termina em 120s
+   alertas: 0
+   amostra 28.08-31.26  THE STORY OF MISS MOPPET
+   amostra 68.96-72.16  He comes sliding down the bellpull.
+   amostra 113.70-119.82  He has wriggled out and run away; and he is dancing a jig on top of the cupboard
+== potter cap 11: 50 frases, áudio 313s, última frase termina em 310s
+   ! ritmo estranho (3 car/s, 2.36s): ""Come!"
+   alertas: 1
+   amostra 26.88-29.12  THE TALE OF TOM KITTEN
+   amostra 171.26-186.36  While they were in difficulties, there was a pit pat, paddle pat! and the three 
+   amostra 302.80-310.24  And Mr. Drake Puddle-duck, and Jemima and Rebeccah, have been looking for them e
+== potter cap 12: 96 frases, áudio 477s, última frase termina em 474s
+   ! ritmo estranho (1 car/s, 2.30s): "THE"
+   alertas: 1
+   amostra 14.12-18.34  THE TALE OF JEMIMA PUDDLE-DUCK
+   amostra 251.60-256.54  He was so polite that he seemed almost sorry to let Jemima go home for the night
+   amostra 471.26-473.56  THE
+== potter cap 13: 188 frases, áudio 1160s, última frase termina em 1154s
+   ! ritmo estranho (4 car/s, 4.14s): "ROLY-POLY PUDDING"
+   ! ritmo estranho (2 car/s, 1.70s): ""Oh!"
+   ! ritmo estranho (3 car/s, 1.52s): ""Oh!"
+   ! ritmo estranho (4 car/s, 1.92s): "A Mouse."
+   alertas: 4
+   amostra 17.42-21.56  ROLY-POLY PUDDING
+   amostra 574.24-577.18  It was most confusing in the dark.
+   amostra 1151.86-1153.78  A Mouse.
+== potter cap 14: 78 frases, áudio 493s, última frase termina em 483s
+   ! ritmo estranho (5 car/s, 0.88s): ""Eh?"
+   alertas: 1
+   amostra 30.62-33.60  THE TALE OF THE FLOPSY BUNNIES
+   amostra 275.86-282.44  While he was gone, Mrs. Flopsy Bunny (who had remained at home) came across the 
+   amostra 469.44-483.02  But next Christmas Thomasina Tittlemouse got a present of enough rabbit wool to 
+== potter cap 15: 107 frases, áudio 480s, última frase termina em 479s
+   ! ritmo estranho (4 car/s, 5.52s): "[Nellie's Little Book]"
+   alertas: 1
+   amostra 12.40-14.24  THE TALE OF MRS.
+   amostra 241.16-244.34  Mrs. Tittlemouse went round with a mop.
+   amostra 471.20-478.88  Your very good health, Mrs. Tittlemouse!"
+== potter cap 16: 95 frases, áudio 593s, última frase termina em 589s
+   alertas: 0
+   amostra 28.08-31.44  THE TALE OF TIMMY TIPTOES
+   amostra 322.82-324.04  Timmy Tip- toes!
+   amostra 585.98-588.80  But nobody ever answers!
+== potter cap 17: 333 frases, áudio 2387s, última frase termina em 2383s
+   ! ritmo estranho (2 car/s, 1.42s): "TOD"
+   ! ritmo estranho (4 car/s, 3.78s): "But no screams."
+   alertas: 2
+   amostra 25.32-27.36  THE TALE OF MR.
+   amostra 1208.98-1218.14  He made his way up the hill; his temper was not improved by noticing unmistakabl
+   amostra 2369.96-2382.68  Then Peter and Benjamin told their story — but they had not waited long enough t
+== potter cap 18: 248 frases, áudio 1727s, última frase termina em 1709s
+   alertas: 0
+   amostra 29.78-33.84  THE TALE OF PIGLING BLAND
+   amostra 970.84-973.66  He sang while he worked —
+   amostra 1697.38-1708.80  They came to the river, they came to the bridge — they crossed it hand in hand —
+== potter cap 19: 90 frases, áudio 563s, última frase termina em 555s
+   alertas: 0
+   amostra 17.02-19.96  GINGER AND PICKLES
+   amostra 283.62-287.48  They added up sums and sums, and sums.
+   amostra 550.18-554.96  There is something to please everybody.

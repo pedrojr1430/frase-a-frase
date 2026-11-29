@@ -1,0 +1,3187 @@
+{
+"audio": "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_10_doyle_64kb.mp3",
+"duracao": 3156.5,
+"assinatura": "bc168bae3125",
+"frases": [
+{
+"i": 0,
+"ini": 19.46,
+"fim": 23.44,
+"en": "THE ADVENTURE OF THE NOBLE BACHELOR"
+},
+{
+"i": 1,
+"ini": 23.44,
+"fim": 34.6,
+"en": "The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves."
+},
+{
+"i": 2,
+"ini": 34.6,
+"fim": 41.82,
+"en": "Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama."
+},
+{
+"i": 3,
+"ini": 41.82,
+"fim": 59.8,
+"en": "As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode."
+},
+{
+"i": 4,
+"ini": 59.8,
+"fim": 72.4,
+"en": "It was a few weeks before my own marriage, during the days when I was still sharing rooms with Holmes in Baker Street, that he came home from an afternoon stroll to find a letter on the table waiting for him."
+},
+{
+"i": 5,
+"ini": 72.4,
+"fim": 88.74,
+"en": "I had remained indoors all day, for the weather had taken a sudden turn to rain, with high autumnal winds, and the Jezail bullet which I had brought back in one of my limbs as a relic of my Afghan campaign throbbed with dull persistence."
+},
+{
+"i": 6,
+"ini": 88.74,
+"fim": 111.84,
+"en": "With my body in one easy-chair and my legs upon another, I had surrounded myself with a cloud of newspapers until at last, saturated with the news of the day, I tossed them all aside and lay listless, watching the huge crest and monogram upon the envelope upon the table and wondering lazily who my friend's noble correspondent could be."
+},
+{
+"i": 7,
+"ini": 111.84,
+"fim": 116.98,
+"en": "\"Here is a very fashionable epistle,\" I remarked as he entered."
+},
+{
+"i": 8,
+"ini": 116.98,
+"fim": 122.5,
+"en": "\"Your morning letters, if I remember right, were from a fish-monger and a tide-waiter.\""
+},
+{
+"i": 9,
+"ini": 122.5,
+"fim": 132.2,
+"en": "\"Yes, my correspondence has certainly the charm of variety,\" he answered, smiling, \"and the humbler are usually the more interesting."
+},
+{
+"i": 10,
+"ini": 132.2,
+"fim": 139.18,
+"en": "This looks like one of those unwelcome social summonses which call upon a man either to be bored or to lie.\""
+},
+{
+"i": 11,
+"ini": 139.18,
+"fim": 142.86,
+"en": "He broke the seal and glanced over the contents."
+},
+{
+"i": 12,
+"ini": 142.86,
+"fim": 147.74,
+"en": "\"Oh, come, it may prove to be something of interest, after all.\""
+},
+{
+"i": 13,
+"ini": 147.74,
+"fim": 149.7,
+"en": "\"Not social, then?\""
+},
+{
+"i": 14,
+"ini": 149.7,
+"fim": 152.7,
+"en": "\"No, distinctly professional.\""
+},
+{
+"i": 15,
+"ini": 152.7,
+"fim": 155.22,
+"en": "\"And from a noble client?\""
+},
+{
+"i": 16,
+"ini": 155.22,
+"fim": 157.68,
+"en": "\"One of the highest in England.\""
+},
+{
+"i": 17,
+"ini": 157.68,
+"fim": 161.04,
+"en": "\"My dear fellow, I congratulate you.\""
+},
+{
+"i": 18,
+"ini": 161.04,
+"fim": 170.32,
+"en": "\"I assure you, Watson, without affectation, that the status of my client is a matter of less moment to me than the interest of his case."
+},
+{
+"i": 19,
+"ini": 170.32,
+"fim": 176.52,
+"en": "It is just possible, however, that that also may not be wanting in this new investigation."
+},
+{
+"i": 20,
+"ini": 176.52,
+"fim": 180.46,
+"en": "You have been reading the papers diligently of late, have you not?\""
+},
+{
+"i": 21,
+"ini": 180.46,
+"fim": 185.84,
+"en": "\"It looks like it,\" said I ruefully, pointing to a huge bundle in the corner."
+},
+{
+"i": 22,
+"ini": 185.84,
+"fim": 188.66,
+"en": "\"I have had nothing else to do.\""
+},
+{
+"i": 23,
+"ini": 188.66,
+"fim": 193.02,
+"en": "\"It is fortunate, for you will perhaps be able to post me up."
+},
+{
+"i": 24,
+"ini": 193.02,
+"fim": 197.12,
+"en": "I read nothing except the criminal news and the agony column."
+},
+{
+"i": 25,
+"ini": 197.12,
+"fim": 199.84,
+"en": "The latter is always instructive."
+},
+{
+"i": 26,
+"ini": 199.84,
+"fim": 205.98,
+"en": "But if you have followed recent events so closely you must have read about Lord St. Simon and his wedding?\""
+},
+{
+"i": 27,
+"ini": 205.98,
+"fim": 209.22,
+"en": "\"Oh, yes, with the deepest interest.\""
+},
+{
+"i": 28,
+"ini": 209.22,
+"fim": 211.1,
+"en": "\"That is well."
+},
+{
+"i": 29,
+"ini": 211.1,
+"fim": 214.9,
+"en": "The letter which I hold in my hand is from Lord St. Simon."
+},
+{
+"i": 30,
+"ini": 214.9,
+"fim": 222.06,
+"en": "I will read it to you, and in return you must turn over these papers and let me have whatever bears upon the matter."
+},
+{
+"i": 31,
+"ini": 222.06,
+"fim": 224.06,
+"en": "This is what he says:"
+},
+{
+"i": 32,
+"ini": 224.06,
+"fim": 225.84,
+"en": "\"'MY DEAR MR."
+},
+{
+"i": 33,
+"ini": 225.84,
+"fim": 233.74,
+"en": "SHERLOCK HOLMES: — Lord Backwater tells me that I may place implicit reliance upon your judgment and discretion."
+},
+{
+"i": 34,
+"ini": 233.74,
+"fim": 243.46,
+"en": "I have determined, therefore, to call upon you and to consult you in reference to the very painful event which has occurred in connection with my wedding."
+},
+{
+"i": 35,
+"ini": 243.46,
+"fim": 257.68,
+"en": "Mr. Lestrade, of Scotland Yard, is acting already in the matter, but he assures me that he sees no objection to your co-operation, and that he even thinks that it might be of some assistance."
+},
+{
+"i": 36,
+"ini": 257.68,
+"fim": 268.62,
+"en": "I will call at four o'clock in the afternoon, and, should you have any other engagement at that time, I hope that you will postpone it, as this matter is of paramount importance."
+},
+{
+"i": 37,
+"ini": 268.62,
+"fim": 270.84,
+"en": "Yours faithfully, ST."
+},
+{
+"i": 38,
+"ini": 270.84,
+"fim": 271.58,
+"en": "SIMON.'"
+},
+{
+"i": 39,
+"ini": 271.58,
+"fim": 286.54,
+"en": "\"It is dated from Grosvenor Mansions, written with a quill pen, and the noble lord has had the misfortune to get a smear of ink upon the outer side of his right little finger,\" remarked Holmes as he folded up the epistle."
+},
+{
+"i": 40,
+"ini": 286.54,
+"fim": 288.92,
+"en": "\"He says four o'clock."
+},
+{
+"i": 41,
+"ini": 288.92,
+"fim": 290.4,
+"en": "It is three now."
+},
+{
+"i": 42,
+"ini": 290.4,
+"fim": 292.98,
+"en": "He will be here in an hour.\""
+},
+{
+"i": 43,
+"ini": 292.98,
+"fim": 298.12,
+"en": "\"Then I have just time, with your assistance, to get clear upon the subject."
+},
+{
+"i": 44,
+"ini": 298.12,
+"fim": 305.96,
+"en": "Turn over those papers and arrange the extracts in their order of time, while I take a glance as to who our client is.\""
+},
+{
+"i": 45,
+"ini": 305.96,
+"fim": 311.54,
+"en": "He picked a red-covered volume from a line of books of reference beside the mantelpiece."
+},
+{
+"i": 46,
+"ini": 311.54,
+"fim": 323.44,
+"en": "\"Here he is,\" said he, sitting down and flattening it out upon his knee. \"'Lord Robert Walsingham de Vere St. Simon, second son of the Duke of Balmoral.'"
+},
+{
+"i": 47,
+"ini": 323.44,
+"fim": 324.54,
+"en": "Hum!"
+},
+{
+"i": 48,
+"ini": 324.54,
+"fim": 330.78,
+"en": "'Arms: Azure, three caltrops in chief over a fess sable."
+},
+{
+"i": 49,
+"ini": 330.78,
+"fim": 333.04,
+"en": "Born in 1846.'"
+},
+{
+"i": 50,
+"ini": 333.04,
+"fim": 337.1,
+"en": "He's forty-one years of age, which is mature for marriage."
+},
+{
+"i": 51,
+"ini": 337.1,
+"fim": 341.62,
+"en": "Was Under-Secretary for the colonies in a late administration."
+},
+{
+"i": 52,
+"ini": 341.62,
+"fim": 346.9,
+"en": "The Duke, his father, was at one time Secretary for Foreign Affairs."
+},
+{
+"i": 53,
+"ini": 346.9,
+"fim": 353.18,
+"en": "They inherit Plantagenet blood by direct descent, and Tudor on the distaff side."
+},
+{
+"i": 54,
+"ini": 353.18,
+"fim": 354.04,
+"en": "Ha!"
+},
+{
+"i": 55,
+"ini": 354.04,
+"fim": 357.94,
+"en": "Well, there is nothing very instructive in all this."
+},
+{
+"i": 56,
+"ini": 357.94,
+"fim": 362.42,
+"en": "I think that I must turn to you Watson, for something more solid.\""
+},
+{
+"i": 57,
+"ini": 362.42,
+"fim": 372.08,
+"en": "\"I have very little difficulty in finding what I want,\" said I, \"for the facts are quite recent, and the matter struck me as remarkable."
+},
+{
+"i": 58,
+"ini": 372.08,
+"fim": 380.34,
+"en": "I feared to refer them to you, however, as I knew that you had an inquiry on hand and that you disliked the intrusion of other matters.\""
+},
+{
+"i": 59,
+"ini": 380.34,
+"fim": 385.1,
+"en": "\"Oh, you mean the little problem of the Grosvenor Square furniture van."
+},
+{
+"i": 60,
+"ini": 385.1,
+"fim": 390.34,
+"en": "That is quite cleared up now — though, indeed, it was obvious from the first."
+},
+{
+"i": 61,
+"ini": 390.34,
+"fim": 394.08,
+"en": "Pray give me the results of your newspaper selections.\""
+},
+{
+"i": 62,
+"ini": 394.08,
+"fim": 397.22,
+"en": "\"Here is the first notice which I can find."
+},
+{
+"i": 63,
+"ini": 397.22,
+"fim": 418.74,
+"en": "It is in the personal column of the Morning Post, and dates, as you see, some weeks back: 'A marriage has been arranged,' it says, 'and will, if rumour is correct, very shortly take place, between Lord Robert St. Simon, second son of the Duke of Balmoral, and Miss Hatty Doran, the only daughter of Aloysius Doran."
+},
+{
+"i": 64,
+"ini": 418.74,
+"fim": 423.52,
+"en": "Esq., of San Francisco, Cal., U.S.A.'"
+},
+{
+"i": 65,
+"ini": 423.52,
+"fim": 425.0,
+"en": "That is all.\""
+},
+{
+"i": 66,
+"ini": 425.0,
+"fim": 431.98,
+"en": "\"Terse and to the point,\" remarked Holmes, stretching his long, thin legs towards the fire."
+},
+{
+"i": 67,
+"ini": 431.98,
+"fim": 437.78,
+"en": "\"There was a paragraph amplifying this in one of the society papers of the same week."
+},
+{
+"i": 68,
+"ini": 437.78,
+"fim": 448.88,
+"en": "Ah, here it is: 'There will soon be a call for protection in the marriage market, for the present free-trade principle appears to tell heavily against our home product."
+},
+{
+"i": 69,
+"ini": 448.88,
+"fim": 457.32,
+"en": "One by one the management of the noble houses of Great Britain is passing into the hands of our fair cousins from across the Atlantic."
+},
+{
+"i": 70,
+"ini": 457.32,
+"fim": 466.1,
+"en": "An important addition has been made during the last week to the list of the prizes which have been borne away by these charming invaders."
+},
+{
+"i": 71,
+"ini": 466.1,
+"fim": 481.24,
+"en": "Lord St. Simon, who has shown himself for over twenty years proof against the little god's arrows, has now definitely announced his approaching marriage with Miss Hatty Doran, the fascinating daughter of a California millionaire."
+},
+{
+"i": 72,
+"ini": 481.24,
+"fim": 498.02,
+"en": "Miss Doran, whose graceful figure and striking face attracted much attention at the Westbury House festivities, is an only child, and it is currently reported that her dowry will run to considerably over the six figures, with expectancies for the future."
+},
+{
+"i": 73,
+"ini": 498.02,
+"fim": 523.92,
+"en": "As it is an open secret that the Duke of Balmoral has been compelled to sell his pictures within the last few years, and as Lord St. Simon has no property of his own save the small estate of Birchmoor, it is obvious that the Californian heiress is not the only gainer by an alliance which will enable her to make the easy and common transition from a Republican lady to a British peeress.'\""
+},
+{
+"i": 74,
+"ini": 523.92,
+"fim": 527.68,
+"en": "\"Anything else?\" asked Holmes, yawning."
+},
+{
+"i": 75,
+"ini": 527.68,
+"fim": 530.26,
+"en": "\"Oh, yes; plenty."
+},
+{
+"i": 76,
+"ini": 530.26,
+"fim": 551.1,
+"en": "Then there is another note in the Morning Post to say that the marriage would be an absolutely quiet one, that it would be at St. George's, Hanover Square, that only half a dozen intimate friends would be invited, and that the party would return to the furnished house at Lancaster Gate which has been taken by Mr. Aloysius Doran."
+},
+{
+"i": 77,
+"ini": 551.1,
+"fim": 563.4,
+"en": "Two days later — that is, on Wednesday last — there is a curt announcement that the wedding had taken place, and that the honeymoon would be passed at Lord Backwater's place, near Petersfield."
+},
+{
+"i": 78,
+"ini": 563.4,
+"fim": 568.12,
+"en": "Those are all the notices which appeared before the disappearance of the bride.\""
+},
+{
+"i": 79,
+"ini": 568.12,
+"fim": 572.3,
+"en": "\"Before the what?\" asked Holmes with a start."
+},
+{
+"i": 80,
+"ini": 572.3,
+"fim": 574.84,
+"en": "\"The vanishing of the lady.\""
+},
+{
+"i": 81,
+"ini": 574.84,
+"fim": 577.26,
+"en": "\"When did she vanish, then?\""
+},
+{
+"i": 82,
+"ini": 577.26,
+"fim": 579.5,
+"en": "\"At the wedding breakfast.\""
+},
+{
+"i": 83,
+"ini": 579.5,
+"fim": 580.9,
+"en": "\"Indeed."
+},
+{
+"i": 84,
+"ini": 580.9,
+"fim": 586.16,
+"en": "This is more interesting than it promised to be; quite dramatic, in fact.\""
+},
+{
+"i": 85,
+"ini": 586.16,
+"fim": 590.42,
+"en": "\"Yes; it struck me as being a little out of the common.\""
+},
+{
+"i": 86,
+"ini": 590.42,
+"fim": 599.84,
+"en": "\"They often vanish before the ceremony, and occasionally during the honeymoon; but I cannot call to mind anything quite so prompt as this."
+},
+{
+"i": 87,
+"ini": 599.84,
+"fim": 602.24,
+"en": "Pray let me have the details.\""
+},
+{
+"i": 88,
+"ini": 602.24,
+"fim": 605.82,
+"en": "\"I warn you that they are very incomplete.\""
+},
+{
+"i": 89,
+"ini": 605.82,
+"fim": 608.82,
+"en": "\"Perhaps we may make them less so.\""
+},
+{
+"i": 90,
+"ini": 608.82,
+"fim": 616.0,
+"en": "\"Such as they are, they are set forth in a single article of a morning paper of yesterday, which I will read to you."
+},
+{
+"i": 91,
+"ini": 616.0,
+"fim": 620.38,
+"en": "It is headed, 'Singular Occurrence at a Fashionable Wedding':"
+},
+{
+"i": 92,
+"ini": 620.38,
+"fim": 632.04,
+"en": "\"'The family of Lord Robert St. Simon has been thrown into the greatest consternation by the strange and painful episodes which have taken place in connection with his wedding."
+},
+{
+"i": 93,
+"ini": 632.04,
+"fim": 646.4,
+"en": "The ceremony, as shortly announced in the papers of yesterday, occurred on the previous morning; but it is only now that it has been possible to confirm the strange rumours which have been so persistently floating about."
+},
+{
+"i": 94,
+"ini": 646.4,
+"fim": 660.92,
+"en": "In spite of the attempts of the friends to hush the matter up, so much public attention has now been drawn to it that no good purpose can be served by affecting to disregard what is a common subject for conversation."
+},
+{
+"i": 95,
+"ini": 660.92,
+"fim": 685.26,
+"en": "\"'The ceremony, which was performed at St. George's, Hanover Square, was a very quiet one, no one being present save the father of the bride, Mr. Aloysius Doran, the Duchess of Balmoral, Lord Backwater, Lord Eustace and Lady Clara St. Simon (the younger brother and sister of the bridegroom), and Lady Alicia Whittington."
+},
+{
+"i": 96,
+"ini": 685.26,
+"fim": 693.56,
+"en": "The whole party proceeded afterwards to the house of Mr. Aloysius Doran, at Lancaster Gate, where breakfast had been prepared."
+},
+{
+"i": 97,
+"ini": 693.56,
+"fim": 708.06,
+"en": "It appears that some little trouble was caused by a woman, whose name has not been ascertained, who endeavoured to force her way into the house after the bridal party, alleging that she had some claim upon Lord St. Simon."
+},
+{
+"i": 98,
+"ini": 708.06,
+"fim": 714.78,
+"en": "It was only after a painful and prolonged scene that she was ejected by the butler and the footman."
+},
+{
+"i": 99,
+"ini": 714.78,
+"fim": 728.3,
+"en": "The bride, who had fortunately entered the house before this unpleasant interruption, had sat down to breakfast with the rest, when she complained of a sudden indisposition and retired to her room."
+},
+{
+"i": 100,
+"ini": 728.3,
+"fim": 742.1,
+"en": "Her prolonged absence having caused some comment, her father followed her, but learned from her maid that she had only come up to her chamber for an instant, caught up an ulster and bonnet, and hurried down to the passage."
+},
+{
+"i": 101,
+"ini": 742.1,
+"fim": 752.54,
+"en": "One of the footmen declared that he had seen a lady leave the house thus apparelled, but had refused to credit that it was his mistress, believing her to be with the company."
+},
+{
+"i": 102,
+"ini": 752.54,
+"fim": 771.42,
+"en": "On ascertaining that his daughter had disappeared, Mr. Aloysius Doran, in conjunction with the bridegroom, instantly put themselves in communication with the police, and very energetic inquiries are being made, which will probably result in a speedy clearing up of this very singular business."
+},
+{
+"i": 103,
+"ini": 771.42,
+"fim": 777.96,
+"en": "Up to a late hour last night, however, nothing had transpired as to the whereabouts of the missing lady."
+},
+{
+"i": 104,
+"ini": 777.96,
+"fim": 795.12,
+"en": "There are rumours of foul play in the matter, and it is said that the police have caused the arrest of the woman who had caused the original disturbance, in the belief that, from jealousy or some other motive, she may have been concerned in the strange disappearance of the bride.'\""
+},
+{
+"i": 105,
+"ini": 795.12,
+"fim": 797.44,
+"en": "\"And is that all?\""
+},
+{
+"i": 106,
+"ini": 797.44,
+"fim": 803.22,
+"en": "\"Only one little item in another of the morning papers, but it is a suggestive one.\""
+},
+{
+"i": 107,
+"ini": 803.22,
+"fim": 805.22,
+"en": "\"And it is — \""
+},
+{
+"i": 108,
+"ini": 805.22,
+"fim": 812.08,
+"en": "\"That Miss Flora Millar, the lady who had caused the disturbance, has actually been arrested."
+},
+{
+"i": 109,
+"ini": 812.08,
+"fim": 819.14,
+"en": "It appears that she was formerly a danseuse at the Allegro, and that she has known the bridegroom for some years."
+},
+{
+"i": 110,
+"ini": 819.14,
+"fim": 827.56,
+"en": "There are no further particulars, and the whole case is in your hands now — so far as it has been set forth in the public press.\""
+},
+{
+"i": 111,
+"ini": 827.56,
+"fim": 831.36,
+"en": "\"And an exceedingly interesting case it appears to be."
+},
+{
+"i": 112,
+"ini": 831.36,
+"fim": 833.88,
+"en": "I would not have missed it for worlds."
+},
+{
+"i": 113,
+"ini": 833.88,
+"fim": 843.04,
+"en": "But there is a ring at the bell, Watson, and as the clock makes it a few minutes after four, I have no doubt that this will prove to be our noble client."
+},
+{
+"i": 114,
+"ini": 843.04,
+"fim": 850.32,
+"en": "Do not dream of going, Watson, for I very much prefer having a witness, if only as a check to my own memory.\""
+},
+{
+"i": 115,
+"ini": 850.32,
+"fim": 856.6,
+"en": "\"Lord Robert St. Simon,\" announced our page-boy, throwing open the door."
+},
+{
+"i": 116,
+"ini": 856.6,
+"fim": 872.48,
+"en": "A gentleman entered, with a pleasant, cultured face, high-nosed and pale, with something perhaps of petulance about the mouth, and with the steady, well-opened eye of a man whose pleasant lot it had ever been to command and to be obeyed."
+},
+{
+"i": 117,
+"ini": 872.48,
+"fim": 883.02,
+"en": "His manner was brisk, and yet his general appearance gave an undue impression of age, for he had a slight forward stoop and a little bend of the knees as he walked."
+},
+{
+"i": 118,
+"ini": 883.02,
+"fim": 891.16,
+"en": "His hair, too, as he swept off his very curly-brimmed hat, was grizzled round the edges and thin upon the top."
+},
+{
+"i": 119,
+"ini": 891.16,
+"fim": 904.82,
+"en": "As to his dress, it was careful to the verge of foppishness, with high collar, black frock-coat, white waistcoat, yellow gloves, patent-leather shoes, and light-coloured gaiters."
+},
+{
+"i": 120,
+"ini": 904.82,
+"fim": 914.5,
+"en": "He advanced slowly into the room, turning his head from left to right, and swinging in his right hand the cord which held his golden eyeglasses."
+},
+{
+"i": 121,
+"ini": 914.5,
+"fim": 919.38,
+"en": "\"Good-day, Lord St. Simon,\" said Holmes, rising and bowing."
+},
+{
+"i": 122,
+"ini": 919.38,
+"fim": 921.36,
+"en": "\"Pray take the basket-chair."
+},
+{
+"i": 123,
+"ini": 921.36,
+"fim": 925.14,
+"en": "This is my friend and colleague, Dr. Watson."
+},
+{
+"i": 124,
+"ini": 925.14,
+"fim": 929.54,
+"en": "Draw up a little to the fire, and we will talk this matter over.\""
+},
+{
+"i": 125,
+"ini": 929.54,
+"fim": 936.18,
+"en": "\"A most painful matter to me, as you can most readily imagine, Mr. Holmes."
+},
+{
+"i": 126,
+"ini": 936.18,
+"fim": 938.92,
+"en": "I have been cut to the quick."
+},
+{
+"i": 127,
+"ini": 938.92,
+"fim": 949.46,
+"en": "I understand that you have already managed several delicate cases of this sort, sir, though I presume that they were hardly from the same class of society.\""
+},
+{
+"i": 128,
+"ini": 949.46,
+"fim": 952.04,
+"en": "\"No, I am descending.\""
+},
+{
+"i": 129,
+"ini": 952.04,
+"fim": 954.2,
+"en": "\"I beg pardon.\""
+},
+{
+"i": 130,
+"ini": 954.2,
+"fim": 957.68,
+"en": "\"My last client of the sort was a king.\""
+},
+{
+"i": 131,
+"ini": 957.68,
+"fim": 959.4,
+"en": "\"Oh, really!"
+},
+{
+"i": 132,
+"ini": 959.4,
+"fim": 961.34,
+"en": "I had no idea."
+},
+{
+"i": 133,
+"ini": 961.34,
+"fim": 962.84,
+"en": "And which king?\""
+},
+{
+"i": 134,
+"ini": 962.84,
+"fim": 965.3,
+"en": "\"The King of Scandinavia.\""
+},
+{
+"i": 135,
+"ini": 965.3,
+"fim": 966.4,
+"en": "\"What!"
+},
+{
+"i": 136,
+"ini": 966.4,
+"fim": 968.78,
+"en": "Had he lost his wife?\""
+},
+{
+"i": 137,
+"ini": 968.78,
+"fim": 979.46,
+"en": "\"You can understand,\" said Holmes suavely, \"that I extend to the affairs of my other clients the same secrecy which I promise to you in yours.\""
+},
+{
+"i": 138,
+"ini": 979.46,
+"fim": 980.76,
+"en": "\"Of course!"
+},
+{
+"i": 139,
+"ini": 980.76,
+"fim": 982.88,
+"en": "Very right! very right!"
+},
+{
+"i": 140,
+"ini": 982.88,
+"fim": 984.88,
+"en": "I'm sure I beg pardon."
+},
+{
+"i": 141,
+"ini": 984.88,
+"fim": 992.9,
+"en": "As to my own case, I am ready to give you any information which may assist you in forming an opinion.\""
+},
+{
+"i": 142,
+"ini": 992.9,
+"fim": 994.16,
+"en": "\"Thank you."
+},
+{
+"i": 143,
+"ini": 994.16,
+"fim": 998.32,
+"en": "I have already learned all that is in the public prints, nothing more."
+},
+{
+"i": 144,
+"ini": 998.32,
+"fim": 1006.16,
+"en": "I presume that I may take it as correct — this article, for example, as to the disappearance of the bride.\""
+},
+{
+"i": 145,
+"ini": 1006.16,
+"fim": 1008.78,
+"en": "Lord St. Simon glanced over it."
+},
+{
+"i": 146,
+"ini": 1008.78,
+"fim": 1012.96,
+"en": "\"Yes, it is correct, as far as it goes.\""
+},
+{
+"i": 147,
+"ini": 1012.96,
+"fim": 1018.04,
+"en": "\"But it needs a great deal of supplementing before anyone could offer an opinion."
+},
+{
+"i": 148,
+"ini": 1018.04,
+"fim": 1023.16,
+"en": "I think that I may arrive at my facts most directly by questioning you.\""
+},
+{
+"i": 149,
+"ini": 1023.16,
+"fim": 1025.3,
+"en": "\"Pray do so.\""
+},
+{
+"i": 150,
+"ini": 1025.3,
+"fim": 1029.04,
+"en": "\"When did you first meet Miss Hatty Doran?\""
+},
+{
+"i": 151,
+"ini": 1029.04,
+"fim": 1032.62,
+"en": "\"In San Francisco, a year ago.\""
+},
+{
+"i": 152,
+"ini": 1032.62,
+"fim": 1035.22,
+"en": "\"You were travelling in the States?\""
+},
+{
+"i": 153,
+"ini": 1035.22,
+"fim": 1036.74,
+"en": "\"Yes.\""
+},
+{
+"i": 154,
+"ini": 1036.74,
+"fim": 1039.2,
+"en": "\"Did you become engaged then?\""
+},
+{
+"i": 155,
+"ini": 1039.2,
+"fim": 1040.7,
+"en": "\"No.\""
+},
+{
+"i": 156,
+"ini": 1040.7,
+"fim": 1043.58,
+"en": "\"But you were on a friendly footing?\""
+},
+{
+"i": 157,
+"ini": 1043.58,
+"fim": 1049.84,
+"en": "\"I was amused by her society, and she could see that I was amused.\""
+},
+{
+"i": 158,
+"ini": 1049.84,
+"fim": 1052.96,
+"en": "\"Her father is very rich?\""
+},
+{
+"i": 159,
+"ini": 1052.96,
+"fim": 1057.12,
+"en": "\"He is said to be the richest man on the Pacific slope.\""
+},
+{
+"i": 160,
+"ini": 1057.12,
+"fim": 1059.88,
+"en": "\"And how did he make his money?\""
+},
+{
+"i": 161,
+"ini": 1059.88,
+"fim": 1061.34,
+"en": "\"In mining."
+},
+{
+"i": 162,
+"ini": 1061.34,
+"fim": 1063.8,
+"en": "He had nothing a few years ago."
+},
+{
+"i": 163,
+"ini": 1063.8,
+"fim": 1069.28,
+"en": "Then he struck gold, invested it, and came up by leaps and bounds.\""
+},
+{
+"i": 164,
+"ini": 1069.28,
+"fim": 1076.02,
+"en": "\"Now, what is your own impression as to the young lady's — your wife's character?\""
+},
+{
+"i": 165,
+"ini": 1076.02,
+"fim": 1081.94,
+"en": "The nobleman swung his glasses a little faster and stared down into the fire."
+},
+{
+"i": 166,
+"ini": 1081.94,
+"fim": 1089.6,
+"en": "\"You see, Mr. Holmes,\" said he, \"my wife was twenty before her father became a rich man."
+},
+{
+"i": 167,
+"ini": 1089.6,
+"fim": 1100.64,
+"en": "During that time she ran free in a mining camp and wandered through woods or mountains, so that her education has come from Nature rather than from the schoolmaster."
+},
+{
+"i": 168,
+"ini": 1100.64,
+"fim": 1109.86,
+"en": "She is what we call in England a tomboy, with a strong nature, wild and free, unfettered by any sort of traditions."
+},
+{
+"i": 169,
+"ini": 1109.86,
+"fim": 1115.08,
+"en": "She is impetuous — volcanic, I was about to say."
+},
+{
+"i": 170,
+"ini": 1115.08,
+"fim": 1120.28,
+"en": "She is swift in making up her mind and fearless in carrying out her resolutions."
+},
+{
+"i": 171,
+"ini": 1120.28,
+"fim": 1133.58,
+"en": "On the other hand, I would not have given her the name which I have the honour to bear\" — he gave a little stately cough — \"had not I thought her to be at bottom a noble woman."
+},
+{
+"i": 172,
+"ini": 1133.58,
+"fim": 1141.76,
+"en": "I believe that she is capable of heroic self-sacrifice and that anything dishonourable would be repugnant to her.\""
+},
+{
+"i": 173,
+"ini": 1141.76,
+"fim": 1144.42,
+"en": "\"Have you her photograph?\""
+},
+{
+"i": 174,
+"ini": 1144.42,
+"fim": 1146.84,
+"en": "\"I brought this with me.\""
+},
+{
+"i": 175,
+"ini": 1146.84,
+"fim": 1151.58,
+"en": "He opened a locket and showed us the full face of a very lovely woman."
+},
+{
+"i": 176,
+"ini": 1151.58,
+"fim": 1163.2,
+"en": "It was not a photograph but an ivory miniature, and the artist had brought out the full effect of the lustrous black hair, the large dark eyes, and the exquisite mouth."
+},
+{
+"i": 177,
+"ini": 1163.2,
+"fim": 1166.38,
+"en": "Holmes gazed long and earnestly at it."
+},
+{
+"i": 178,
+"ini": 1166.38,
+"fim": 1170.7,
+"en": "Then he closed the locket and handed it back to Lord St. Simon."
+},
+{
+"i": 179,
+"ini": 1170.7,
+"fim": 1175.96,
+"en": "\"The young lady came to London, then, and you renewed your acquaintance?\""
+},
+{
+"i": 180,
+"ini": 1175.96,
+"fim": 1180.64,
+"en": "\"Yes, her father brought her over for this last London season."
+},
+{
+"i": 181,
+"ini": 1180.64,
+"fim": 1186.46,
+"en": "I met her several times, became engaged to her, and have now married her.\""
+},
+{
+"i": 182,
+"ini": 1186.46,
+"fim": 1190.88,
+"en": "\"She brought, I understand, a considerable dowry?\""
+},
+{
+"i": 183,
+"ini": 1190.88,
+"fim": 1192.8,
+"en": "\"A fair dowry."
+},
+{
+"i": 184,
+"ini": 1192.8,
+"fim": 1195.94,
+"en": "Not more than is usual in my family.\""
+},
+{
+"i": 185,
+"ini": 1195.94,
+"fim": 1201.72,
+"en": "\"And this, of course, remains to you, since the marriage is a fait accompli?\""
+},
+{
+"i": 186,
+"ini": 1201.72,
+"fim": 1206.1,
+"en": "\"I really have made no inquiries on the subject.\""
+},
+{
+"i": 187,
+"ini": 1206.1,
+"fim": 1208.3,
+"en": "\"Very naturally not."
+},
+{
+"i": 188,
+"ini": 1208.3,
+"fim": 1212.28,
+"en": "Did you see Miss Doran on the day before the wedding?\""
+},
+{
+"i": 189,
+"ini": 1212.28,
+"fim": 1213.94,
+"en": "\"Yes.\""
+},
+{
+"i": 190,
+"ini": 1213.94,
+"fim": 1216.72,
+"en": "\"Was she in good spirits?\""
+},
+{
+"i": 191,
+"ini": 1216.72,
+"fim": 1218.16,
+"en": "\"Never better."
+},
+{
+"i": 192,
+"ini": 1218.16,
+"fim": 1222.32,
+"en": "She kept talking of what we should do in our future lives.\""
+},
+{
+"i": 193,
+"ini": 1222.32,
+"fim": 1223.68,
+"en": "\"Indeed!"
+},
+{
+"i": 194,
+"ini": 1223.68,
+"fim": 1225.7,
+"en": "That is very interesting."
+},
+{
+"i": 195,
+"ini": 1225.7,
+"fim": 1228.1,
+"en": "And on the morning of the wedding?\""
+},
+{
+"i": 196,
+"ini": 1228.1,
+"fim": 1233.78,
+"en": "\"She was as bright as possible — at least until after the ceremony.\""
+},
+{
+"i": 197,
+"ini": 1233.78,
+"fim": 1237.86,
+"en": "\"And did you observe any change in her then?\""
+},
+{
+"i": 198,
+"ini": 1237.86,
+"fim": 1247.16,
+"en": "\"Well, to tell the truth, I saw then the first signs that I had ever seen that her temper was just a little sharp."
+},
+{
+"i": 199,
+"ini": 1247.16,
+"fim": 1253.84,
+"en": "The incident however, was too trivial to relate and can have no possible bearing upon the case.\""
+},
+{
+"i": 200,
+"ini": 1253.84,
+"fim": 1256.6,
+"en": "\"Pray let us have it, for all that.\""
+},
+{
+"i": 201,
+"ini": 1256.6,
+"fim": 1259.32,
+"en": "\"Oh, it is childish."
+},
+{
+"i": 202,
+"ini": 1259.32,
+"fim": 1262.84,
+"en": "She dropped her bouquet as we went towards the vestry."
+},
+{
+"i": 203,
+"ini": 1262.84,
+"fim": 1267.6,
+"en": "She was passing the front pew at the time, and it fell over into the pew."
+},
+{
+"i": 204,
+"ini": 1267.6,
+"fim": 1275.82,
+"en": "There was a moment's delay, but the gentleman in the pew handed it up to her again, and it did not appear to be the worse for the fall."
+},
+{
+"i": 205,
+"ini": 1275.82,
+"fim": 1287.6,
+"en": "Yet when I spoke to her of the matter, she answered me abruptly; and in the carriage, on our way home, she seemed absurdly agitated over this trifling cause.\""
+},
+{
+"i": 206,
+"ini": 1287.6,
+"fim": 1289.08,
+"en": "\"Indeed!"
+},
+{
+"i": 207,
+"ini": 1289.08,
+"fim": 1291.94,
+"en": "You say that there was a gentleman in the pew."
+},
+{
+"i": 208,
+"ini": 1291.94,
+"fim": 1295.08,
+"en": "Some of the general public were present, then?\""
+},
+{
+"i": 209,
+"ini": 1295.08,
+"fim": 1296.72,
+"en": "\"Oh, yes."
+},
+{
+"i": 210,
+"ini": 1296.72,
+"fim": 1300.6,
+"en": "It is impossible to exclude them when the church is open.\""
+},
+{
+"i": 211,
+"ini": 1300.6,
+"fim": 1304.26,
+"en": "\"This gentleman was not one of your wife's friends?\""
+},
+{
+"i": 212,
+"ini": 1304.26,
+"fim": 1311.16,
+"en": "\"No, no; I call him a gentleman by courtesy, but he was quite a common-looking person."
+},
+{
+"i": 213,
+"ini": 1311.16,
+"fim": 1313.72,
+"en": "I hardly noticed his appearance."
+},
+{
+"i": 214,
+"ini": 1313.72,
+"fim": 1318.04,
+"en": "But really I think that we are wandering rather far from the point.\""
+},
+{
+"i": 215,
+"ini": 1318.04,
+"fim": 1325.26,
+"en": "\"Lady St. Simon, then, returned from the wedding in a less cheerful frame of mind than she had gone to it."
+},
+{
+"i": 216,
+"ini": 1325.26,
+"fim": 1329.1,
+"en": "What did she do on re-entering her father's house?\""
+},
+{
+"i": 217,
+"ini": 1329.1,
+"fim": 1332.6,
+"en": "\"I saw her in conversation with her maid.\""
+},
+{
+"i": 218,
+"ini": 1332.6,
+"fim": 1335.0,
+"en": "\"And who is her maid?\""
+},
+{
+"i": 219,
+"ini": 1335.0,
+"fim": 1336.8,
+"en": "\"Alice is her name."
+},
+{
+"i": 220,
+"ini": 1336.8,
+"fim": 1340.72,
+"en": "She is an American and came from California with her.\""
+},
+{
+"i": 221,
+"ini": 1340.72,
+"fim": 1343.28,
+"en": "\"A confidential servant?\""
+},
+{
+"i": 222,
+"ini": 1343.28,
+"fim": 1345.64,
+"en": "\"A little too much so."
+},
+{
+"i": 223,
+"ini": 1345.64,
+"fim": 1350.18,
+"en": "It seemed to me that her mistress allowed her to take great liberties."
+},
+{
+"i": 224,
+"ini": 1350.18,
+"fim": 1355.34,
+"en": "Still, of course, in America they look upon these things in a different way.\""
+},
+{
+"i": 225,
+"ini": 1355.34,
+"fim": 1358.7,
+"en": "\"How long did she speak to this Alice?\""
+},
+{
+"i": 226,
+"ini": 1358.7,
+"fim": 1360.72,
+"en": "\"Oh, a few minutes."
+},
+{
+"i": 227,
+"ini": 1360.72,
+"fim": 1363.06,
+"en": "I had something else to think of.\""
+},
+{
+"i": 228,
+"ini": 1363.06,
+"fim": 1366.06,
+"en": "\"You did not overhear what they said?\""
+},
+{
+"i": 229,
+"ini": 1366.06,
+"fim": 1370.86,
+"en": "\"Lady St. Simon said something about 'jumping a claim.'"
+},
+{
+"i": 230,
+"ini": 1370.86,
+"fim": 1373.68,
+"en": "She was accustomed to use slang of the kind."
+},
+{
+"i": 231,
+"ini": 1373.68,
+"fim": 1376.24,
+"en": "I have no idea what she meant.\""
+},
+{
+"i": 232,
+"ini": 1376.24,
+"fim": 1380.24,
+"en": "\"American slang is very expressive sometimes."
+},
+{
+"i": 233,
+"ini": 1380.24,
+"fim": 1384.42,
+"en": "And what did your wife do when she finished speaking to her maid?\""
+},
+{
+"i": 234,
+"ini": 1384.42,
+"fim": 1387.28,
+"en": "\"She walked into the breakfast-room.\""
+},
+{
+"i": 235,
+"ini": 1387.28,
+"fim": 1389.16,
+"en": "\"On your arm?\""
+},
+{
+"i": 236,
+"ini": 1389.16,
+"fim": 1390.96,
+"en": "\"No, alone."
+},
+{
+"i": 237,
+"ini": 1390.96,
+"fim": 1394.52,
+"en": "She was very independent in little matters like that."
+},
+{
+"i": 238,
+"ini": 1394.52,
+"fim": 1403.02,
+"en": "Then, after we had sat down for ten minutes or so, she rose hurriedly, muttered some words of apology, and left the room."
+},
+{
+"i": 239,
+"ini": 1403.02,
+"fim": 1405.0,
+"en": "She never came back.\""
+},
+{
+"i": 240,
+"ini": 1405.0,
+"fim": 1415.92,
+"en": "\"But this maid, Alice, as I understand, deposes that she went to her room, covered her bride's dress with a long ulster, put on a bonnet, and went out.\""
+},
+{
+"i": 241,
+"ini": 1415.92,
+"fim": 1417.42,
+"en": "\"Quite so."
+},
+{
+"i": 242,
+"ini": 1417.42,
+"fim": 1429.06,
+"en": "And she was afterwards seen walking into Hyde Park in company with Flora Millar, a woman who is now in custody, and who had already made a disturbance at Mr. Doran's house that morning.\""
+},
+{
+"i": 243,
+"ini": 1429.06,
+"fim": 1430.76,
+"en": "\"Ah, yes."
+},
+{
+"i": 244,
+"ini": 1430.76,
+"fim": 1436.5,
+"en": "I should like a few particulars as to this young lady, and your relations to her.\""
+},
+{
+"i": 245,
+"ini": 1436.5,
+"fim": 1441.5,
+"en": "Lord St. Simon shrugged his shoulders and raised his eyebrows."
+},
+{
+"i": 246,
+"ini": 1441.5,
+"fim": 1449.46,
+"en": "\"We have been on a friendly footing for some years — I may say on a very friendly footing."
+},
+{
+"i": 247,
+"ini": 1449.46,
+"fim": 1451.98,
+"en": "She used to be at the Allegro."
+},
+{
+"i": 248,
+"ini": 1451.98,
+"fim": 1461.3,
+"en": "I have not treated her ungenerously, and she had no just cause of complaint against me, but you know what women are, Mr. Holmes."
+},
+{
+"i": 249,
+"ini": 1461.3,
+"fim": 1468.12,
+"en": "Flora was a dear little thing, but exceedingly hot-headed and devotedly attached to me."
+},
+{
+"i": 250,
+"ini": 1468.12,
+"fim": 1481.38,
+"en": "She wrote me dreadful letters when she heard that I was about to be married, and, to tell the truth, the reason why I had the marriage celebrated so quietly was that I feared lest there might be a scandal in the church."
+},
+{
+"i": 251,
+"ini": 1481.38,
+"fim": 1502.36,
+"en": "She came to Mr. Doran's door just after we returned, and she endeavoured to push her way in, uttering very abusive expressions towards my wife, and even threatening her, but I had foreseen the possibility of something of the sort, and I had two police fellows there in private clothes, who soon pushed her out again."
+},
+{
+"i": 252,
+"ini": 1502.36,
+"fim": 1506.86,
+"en": "She was quiet when she saw that there was no good in making a row.\""
+},
+{
+"i": 253,
+"ini": 1506.86,
+"fim": 1509.7,
+"en": "\"Did your wife hear all this?\""
+},
+{
+"i": 254,
+"ini": 1509.7,
+"fim": 1512.88,
+"en": "\"No, thank goodness, she did not.\""
+},
+{
+"i": 255,
+"ini": 1512.88,
+"fim": 1517.16,
+"en": "\"And she was seen walking with this very woman afterwards?\""
+},
+{
+"i": 256,
+"ini": 1517.16,
+"fim": 1518.4,
+"en": "\"Yes."
+},
+{
+"i": 257,
+"ini": 1518.4,
+"fim": 1523.48,
+"en": "That is what Mr. Lestrade, of Scotland Yard, looks upon as so serious."
+},
+{
+"i": 258,
+"ini": 1523.48,
+"fim": 1529.16,
+"en": "It is thought that Flora decoyed my wife out and laid some terrible trap for her.\""
+},
+{
+"i": 259,
+"ini": 1529.16,
+"fim": 1532.58,
+"en": "\"Well, it is a possible supposition.\""
+},
+{
+"i": 260,
+"ini": 1532.58,
+"fim": 1535.02,
+"en": "\"You think so, too?\""
+},
+{
+"i": 261,
+"ini": 1535.02,
+"fim": 1537.94,
+"en": "\"I did not say a probable one."
+},
+{
+"i": 262,
+"ini": 1537.94,
+"fim": 1541.66,
+"en": "But you do not yourself look upon this as likely?\""
+},
+{
+"i": 263,
+"ini": 1541.66,
+"fim": 1545.74,
+"en": "\"I do not think Flora would hurt a fly.\""
+},
+{
+"i": 264,
+"ini": 1545.74,
+"fim": 1550.76,
+"en": "\"Still, jealousy is a strange transformer of characters."
+},
+{
+"i": 265,
+"ini": 1550.76,
+"fim": 1554.68,
+"en": "Pray what is your own theory as to what took place?\""
+},
+{
+"i": 266,
+"ini": 1554.68,
+"fim": 1560.04,
+"en": "\"Well, really, I came to seek a theory, not to propound one."
+},
+{
+"i": 267,
+"ini": 1560.04,
+"fim": 1562.66,
+"en": "I have given you all the facts."
+},
+{
+"i": 268,
+"ini": 1562.66,
+"fim": 1579.62,
+"en": "Since you ask me, however, I may say that it has occurred to me as possible that the excitement of this affair, the consciousness that she had made so immense a social stride, had the effect of causing some little nervous disturbance in my wife.\""
+},
+{
+"i": 269,
+"ini": 1579.62,
+"fim": 1583.9,
+"en": "\"In short, that she had become suddenly deranged?\""
+},
+{
+"i": 270,
+"ini": 1583.9,
+"fim": 1598.12,
+"en": "\"Well, really, when I consider that she has turned her back — I will not say upon me, but upon so much that many have aspired to without success — I can hardly explain it in any other fashion.\""
+},
+{
+"i": 271,
+"ini": 1598.12,
+"fim": 1604.5,
+"en": "\"Well, certainly that is also a conceivable hypothesis,\" said Holmes, smiling."
+},
+{
+"i": 272,
+"ini": 1604.5,
+"fim": 1609.48,
+"en": "\"And now, Lord St. Simon, I think that I have nearly all my data."
+},
+{
+"i": 273,
+"ini": 1609.48,
+"fim": 1615.82,
+"en": "May I ask whether you were seated at the breakfast-table so that you could see out of the window?\""
+},
+{
+"i": 274,
+"ini": 1615.82,
+"fim": 1619.76,
+"en": "\"We could see the other side of the road and the Park.\""
+},
+{
+"i": 275,
+"ini": 1619.76,
+"fim": 1621.2,
+"en": "\"Quite so."
+},
+{
+"i": 276,
+"ini": 1621.2,
+"fim": 1624.32,
+"en": "Then I do not think that I need to detain you longer."
+},
+{
+"i": 277,
+"ini": 1624.32,
+"fim": 1626.68,
+"en": "I shall communicate with you.\""
+},
+{
+"i": 278,
+"ini": 1626.68,
+"fim": 1632.58,
+"en": "\"Should you be fortunate enough to solve this problem,\" said our client, rising."
+},
+{
+"i": 279,
+"ini": 1632.58,
+"fim": 1634.42,
+"en": "\"I have solved it.\""
+},
+{
+"i": 280,
+"ini": 1634.42,
+"fim": 1635.52,
+"en": "\"Eh?"
+},
+{
+"i": 281,
+"ini": 1635.52,
+"fim": 1637.14,
+"en": "What was that?\""
+},
+{
+"i": 282,
+"ini": 1637.14,
+"fim": 1639.82,
+"en": "\"I say that I have solved it.\""
+},
+{
+"i": 283,
+"ini": 1639.82,
+"fim": 1642.44,
+"en": "\"Where, then, is my wife?\""
+},
+{
+"i": 284,
+"ini": 1642.44,
+"fim": 1646.42,
+"en": "\"That is a detail which I shall speedily supply.\""
+},
+{
+"i": 285,
+"ini": 1646.42,
+"fim": 1649.16,
+"en": "Lord St. Simon shook his head."
+},
+{
+"i": 286,
+"ini": 1649.16,
+"fim": 1659.88,
+"en": "\"I am afraid that it will take wiser heads than yours or mine,\" he remarked, and bowing in a stately, old-fashioned manner he departed."
+},
+{
+"i": 287,
+"ini": 1659.88,
+"fim": 1668.96,
+"en": "\"It is very good of Lord St. Simon to honour my head by putting it on a level with his own,\" said Sherlock Holmes, laughing."
+},
+{
+"i": 288,
+"ini": 1668.96,
+"fim": 1674.56,
+"en": "\"I think that I shall have a whisky and soda and a cigar after all this cross-questioning."
+},
+{
+"i": 289,
+"ini": 1674.56,
+"fim": 1679.92,
+"en": "I had formed my conclusions as to the case before our client came into the room.\""
+},
+{
+"i": 290,
+"ini": 1679.92,
+"fim": 1682.28,
+"en": "\"My dear Holmes!\""
+},
+{
+"i": 291,
+"ini": 1682.28,
+"fim": 1689.24,
+"en": "\"I have notes of several similar cases, though none, as I remarked before, which were quite as prompt."
+},
+{
+"i": 292,
+"ini": 1689.24,
+"fim": 1694.06,
+"en": "My whole examination served to turn my conjecture into a certainty."
+},
+{
+"i": 293,
+"ini": 1694.06,
+"fim": 1703.0,
+"en": "Circumstantial evidence is occasionally very convincing, as when you find a trout in the milk, to quote Thoreau's example.\""
+},
+{
+"i": 294,
+"ini": 1703.0,
+"fim": 1705.6,
+"en": "\"But I have heard all that you have heard.\""
+},
+{
+"i": 295,
+"ini": 1705.6,
+"fim": 1710.56,
+"en": "\"Without, however, the knowledge of pre-existing cases which serves me so well."
+},
+{
+"i": 296,
+"ini": 1710.56,
+"fim": 1719.88,
+"en": "There was a parallel instance in Aberdeen some years back, and something on very much the same lines at Munich the year after the Franco-Prussian War."
+},
+{
+"i": 297,
+"ini": 1719.88,
+"fim": 1725.14,
+"en": "It is one of these cases — but, hullo, here is Lestrade!"
+},
+{
+"i": 298,
+"ini": 1725.14,
+"fim": 1727.08,
+"en": "Good-afternoon, Lestrade!"
+},
+{
+"i": 299,
+"ini": 1727.08,
+"fim": 1732.38,
+"en": "You will find an extra tumbler upon the sideboard, and there are cigars in the box.\""
+},
+{
+"i": 300,
+"ini": 1732.38,
+"fim": 1742.8,
+"en": "The official detective was attired in a pea-jacket and cravat, which gave him a decidedly nautical appearance, and he carried a black canvas bag in his hand."
+},
+{
+"i": 301,
+"ini": 1742.8,
+"fim": 1748.38,
+"en": "With a short greeting he seated himself and lit the cigar which had been offered to him."
+},
+{
+"i": 302,
+"ini": 1748.38,
+"fim": 1752.96,
+"en": "\"What's up, then?\" asked Holmes with a twinkle in his eye."
+},
+{
+"i": 303,
+"ini": 1752.96,
+"fim": 1755.54,
+"en": "\"You look dissatisfied.\""
+},
+{
+"i": 304,
+"ini": 1755.54,
+"fim": 1758.76,
+"en": "\"And I feel dissatisfied."
+},
+{
+"i": 305,
+"ini": 1758.76,
+"fim": 1762.64,
+"en": "It is this infernal St. Simon marriage case."
+},
+{
+"i": 306,
+"ini": 1762.64,
+"fim": 1766.52,
+"en": "I can make neither head nor tail of the business.\""
+},
+{
+"i": 307,
+"ini": 1766.52,
+"fim": 1767.64,
+"en": "\"Really!"
+},
+{
+"i": 308,
+"ini": 1767.64,
+"fim": 1769.44,
+"en": "You surprise me.\""
+},
+{
+"i": 309,
+"ini": 1769.44,
+"fim": 1772.76,
+"en": "\"Who ever heard of such a mixed affair?"
+},
+{
+"i": 310,
+"ini": 1772.76,
+"fim": 1775.8,
+"en": "Every clue seems to slip through my fingers."
+},
+{
+"i": 311,
+"ini": 1775.8,
+"fim": 1778.74,
+"en": "I have been at work upon it all day.\""
+},
+{
+"i": 312,
+"ini": 1778.74,
+"fim": 1785.86,
+"en": "\"And very wet it seems to have made you,\" said Holmes laying his hand upon the arm of the pea-jacket."
+},
+{
+"i": 313,
+"ini": 1785.86,
+"fim": 1789.26,
+"en": "\"Yes, I have been dragging the Serpentine.\""
+},
+{
+"i": 314,
+"ini": 1789.26,
+"fim": 1792.08,
+"en": "\"In heaven's name, what for?\""
+},
+{
+"i": 315,
+"ini": 1792.08,
+"fim": 1795.78,
+"en": "\"In search of the body of Lady St. Simon.\""
+},
+{
+"i": 316,
+"ini": 1795.78,
+"fim": 1800.36,
+"en": "Sherlock Holmes leaned back in his chair and laughed heartily."
+},
+{
+"i": 317,
+"ini": 1800.36,
+"fim": 1805.88,
+"en": "\"Have you dragged the basin of Trafalgar Square fountain?\" he asked."
+},
+{
+"i": 318,
+"ini": 1805.88,
+"fim": 1807.04,
+"en": "\"Why?"
+},
+{
+"i": 319,
+"ini": 1807.04,
+"fim": 1808.72,
+"en": "What do you mean?\""
+},
+{
+"i": 320,
+"ini": 1808.72,
+"fim": 1814.06,
+"en": "\"Because you have just as good a chance of finding this lady in the one as in the other.\""
+},
+{
+"i": 321,
+"ini": 1814.06,
+"fim": 1817.84,
+"en": "Lestrade shot an angry glance at my companion."
+},
+{
+"i": 322,
+"ini": 1817.84,
+"fim": 1822.42,
+"en": "\"I suppose you know all about it,\" he snarled."
+},
+{
+"i": 323,
+"ini": 1822.42,
+"fim": 1827.3,
+"en": "\"Well, I have only just heard the facts, but my mind is made up.\""
+},
+{
+"i": 324,
+"ini": 1827.3,
+"fim": 1829.18,
+"en": "\"Oh, indeed!"
+},
+{
+"i": 325,
+"ini": 1829.18,
+"fim": 1833.22,
+"en": "Then you think that the Serpentine plays no part in the matter?\""
+},
+{
+"i": 326,
+"ini": 1833.22,
+"fim": 1836.14,
+"en": "\"I think it very unlikely.\""
+},
+{
+"i": 327,
+"ini": 1836.14,
+"fim": 1841.74,
+"en": "\"Then perhaps you will kindly explain how it is that we found this in it?\""
+},
+{
+"i": 328,
+"ini": 1841.74,
+"fim": 1854.74,
+"en": "He opened his bag as he spoke, and tumbled onto the floor a wedding-dress of watered silk, a pair of white satin shoes and a bride's wreath and veil, all discoloured and soaked in water."
+},
+{
+"i": 329,
+"ini": 1854.74,
+"fim": 1859.76,
+"en": "\"There,\" said he, putting a new wedding-ring upon the top of the pile."
+},
+{
+"i": 330,
+"ini": 1859.76,
+"fim": 1863.58,
+"en": "\"There is a little nut for you to crack, Master Holmes.\""
+},
+{
+"i": 331,
+"ini": 1863.58,
+"fim": 1868.76,
+"en": "\"Oh, indeed!\" said my friend, blowing blue rings into the air."
+},
+{
+"i": 332,
+"ini": 1868.76,
+"fim": 1872.2,
+"en": "\"You dragged them from the Serpentine?\""
+},
+{
+"i": 333,
+"ini": 1872.2,
+"fim": 1876.86,
+"en": "\"No. They were found floating near the margin by a park-keeper."
+},
+{
+"i": 334,
+"ini": 1876.86,
+"fim": 1884.34,
+"en": "They have been identified as her clothes, and it seemed to me that if the clothes were there the body would not be far off.\""
+},
+{
+"i": 335,
+"ini": 1884.34,
+"fim": 1891.32,
+"en": "\"By the same brilliant reasoning, every man's body is to be found in the neighbourhood of his wardrobe."
+},
+{
+"i": 336,
+"ini": 1891.32,
+"fim": 1895.44,
+"en": "And pray what did you hope to arrive at through this?\""
+},
+{
+"i": 337,
+"ini": 1895.44,
+"fim": 1900.88,
+"en": "\"At some evidence implicating Flora Millar in the disappearance.\""
+},
+{
+"i": 338,
+"ini": 1900.88,
+"fim": 1904.32,
+"en": "\"I am afraid that you will find it difficult.\""
+},
+{
+"i": 339,
+"ini": 1904.32,
+"fim": 1909.46,
+"en": "\"Are you, indeed, now?\" cried Lestrade with some bitterness."
+},
+{
+"i": 340,
+"ini": 1909.46,
+"fim": 1915.42,
+"en": "\"I am afraid, Holmes, that you are not very practical with your deductions and your inferences."
+},
+{
+"i": 341,
+"ini": 1915.42,
+"fim": 1918.42,
+"en": "You have made two blunders in as many minutes."
+},
+{
+"i": 342,
+"ini": 1918.42,
+"fim": 1922.28,
+"en": "This dress does implicate Miss Flora Millar.\""
+},
+{
+"i": 343,
+"ini": 1922.28,
+"fim": 1924.04,
+"en": "\"And how?\""
+},
+{
+"i": 344,
+"ini": 1924.04,
+"fim": 1926.46,
+"en": "\"In the dress is a pocket."
+},
+{
+"i": 345,
+"ini": 1926.46,
+"fim": 1928.74,
+"en": "In the pocket is a card-case."
+},
+{
+"i": 346,
+"ini": 1928.74,
+"fim": 1931.24,
+"en": "In the card-case is a note."
+},
+{
+"i": 347,
+"ini": 1931.24,
+"fim": 1933.48,
+"en": "And here is the very note.\""
+},
+{
+"i": 348,
+"ini": 1933.48,
+"fim": 1936.86,
+"en": "He slapped it down upon the table in front of him."
+},
+{
+"i": 349,
+"ini": 1936.86,
+"fim": 1940.96,
+"en": "\"Listen to this: 'You will see me when all is ready."
+},
+{
+"i": 350,
+"ini": 1940.96,
+"fim": 1942.36,
+"en": "Come at once."
+},
+{
+"i": 351,
+"ini": 1942.36,
+"fim": 1944.06,
+"en": "F.H.M.'"
+},
+{
+"i": 352,
+"ini": 1944.06,
+"fim": 1955.66,
+"en": "Now my theory all along has been that Lady St. Simon was decoyed away by Flora Millar, and that she, with confederates, no doubt, was responsible for her disappearance."
+},
+{
+"i": 353,
+"ini": 1955.66,
+"fim": 1965.96,
+"en": "Here, signed with her initials, is the very note which was no doubt quietly slipped into her hand at the door and which lured her within their reach.\""
+},
+{
+"i": 354,
+"ini": 1965.96,
+"fim": 1970.94,
+"en": "\"Very good, Lestrade,\" said Holmes, laughing."
+},
+{
+"i": 355,
+"ini": 1970.94,
+"fim": 1973.56,
+"en": "\"You really are very fine indeed."
+},
+{
+"i": 356,
+"ini": 1973.56,
+"fim": 1975.22,
+"en": "Let me see it.\""
+},
+{
+"i": 357,
+"ini": 1975.22,
+"fim": 1983.42,
+"en": "He took up the paper in a listless way, but his attention instantly became riveted, and he gave a little cry of satisfaction."
+},
+{
+"i": 358,
+"ini": 1983.42,
+"fim": 1987.38,
+"en": "\"This is indeed important,\" said he."
+},
+{
+"i": 359,
+"ini": 1987.38,
+"fim": 1990.04,
+"en": "\"Ha! you find it so?\""
+},
+{
+"i": 360,
+"ini": 1990.04,
+"fim": 1991.92,
+"en": "\"Extremely so."
+},
+{
+"i": 361,
+"ini": 1991.92,
+"fim": 1994.62,
+"en": "I congratulate you warmly.\""
+},
+{
+"i": 362,
+"ini": 1994.62,
+"fim": 1998.64,
+"en": "Lestrade rose in his triumph and bent his head to look."
+},
+{
+"i": 363,
+"ini": 1998.64,
+"fim": 2003.56,
+"en": "\"Why,\" he shrieked, \"you're looking at the wrong side!\""
+},
+{
+"i": 364,
+"ini": 2003.56,
+"fim": 2007.28,
+"en": "\"On the contrary, this is the right side.\""
+},
+{
+"i": 365,
+"ini": 2007.28,
+"fim": 2009.14,
+"en": "\"The right side?"
+},
+{
+"i": 366,
+"ini": 2009.14,
+"fim": 2010.48,
+"en": "You're mad!"
+},
+{
+"i": 367,
+"ini": 2010.48,
+"fim": 2013.78,
+"en": "Here is the note written in pencil over here.\""
+},
+{
+"i": 368,
+"ini": 2013.78,
+"fim": 2020.7,
+"en": "\"And over here is what appears to be the fragment of a hotel bill, which interests me deeply.\""
+},
+{
+"i": 369,
+"ini": 2020.7,
+"fim": 2022.78,
+"en": "\"There's nothing in it."
+},
+{
+"i": 370,
+"ini": 2022.78,
+"fim": 2026.96,
+"en": "I looked at it before,\" said Lestrade. \"'Oct."
+},
+{
+"i": 371,
+"ini": 2026.96,
+"fim": 2031.04,
+"en": "4th, rooms 8s., breakfast 2s."
+},
+{
+"i": 372,
+"ini": 2031.04,
+"fim": 2035.4,
+"en": "6d., cocktail 1s., lunch 2s."
+},
+{
+"i": 373,
+"ini": 2035.4,
+"fim": 2039.08,
+"en": "6d., glass sherry, 8d.'"
+},
+{
+"i": 374,
+"ini": 2039.08,
+"fim": 2041.46,
+"en": "I see nothing in that.\""
+},
+{
+"i": 375,
+"ini": 2041.46,
+"fim": 2043.62,
+"en": "\"Very likely not."
+},
+{
+"i": 376,
+"ini": 2043.62,
+"fim": 2046.2,
+"en": "It is most important, all the same."
+},
+{
+"i": 377,
+"ini": 2046.2,
+"fim": 2054.0,
+"en": "As to the note, it is important also, or at least the initials are, so I congratulate you again.\""
+},
+{
+"i": 378,
+"ini": 2054.0,
+"fim": 2058.7,
+"en": "\"I've wasted time enough,\" said Lestrade, rising."
+},
+{
+"i": 379,
+"ini": 2058.7,
+"fim": 2064.58,
+"en": "\"I believe in hard work and not in sitting by the fire spinning fine theories."
+},
+{
+"i": 380,
+"ini": 2064.58,
+"fim": 2070.3,
+"en": "Good-day, Mr. Holmes, and we shall see which gets to the bottom of the matter first.\""
+},
+{
+"i": 381,
+"ini": 2070.3,
+"fim": 2075.56,
+"en": "He gathered up the garments, thrust them into the bag, and made for the door."
+},
+{
+"i": 382,
+"ini": 2075.56,
+"fim": 2085.28,
+"en": "\"Just one hint to you, Lestrade,\" drawled Holmes before his rival vanished; \"I will tell you the true solution of the matter."
+},
+{
+"i": 383,
+"ini": 2085.28,
+"fim": 2088.36,
+"en": "Lady St. Simon is a myth."
+},
+{
+"i": 384,
+"ini": 2088.36,
+"fim": 2093.5,
+"en": "There is not, and there never has been, any such person.\""
+},
+{
+"i": 385,
+"ini": 2093.5,
+"fim": 2096.64,
+"en": "Lestrade looked sadly at my companion."
+},
+{
+"i": 386,
+"ini": 2096.64,
+"fim": 2104.22,
+"en": "Then he turned to me, tapped his forehead three times, shook his head solemnly, and hurried away."
+},
+{
+"i": 387,
+"ini": 2104.22,
+"fim": 2109.56,
+"en": "He had hardly shut the door behind him when Holmes rose to put on his overcoat."
+},
+{
+"i": 388,
+"ini": 2109.56,
+"fim": 2119.48,
+"en": "\"There is something in what the fellow says about outdoor work,\" he remarked, \"so I think, Watson, that I must leave you to your papers for a little.\""
+},
+{
+"i": 389,
+"ini": 2119.48,
+"fim": 2130.78,
+"en": "It was after five o'clock when Sherlock Holmes left me, but I had no time to be lonely, for within an hour there arrived a confectioner's man with a very large flat box."
+},
+{
+"i": 390,
+"ini": 2130.78,
+"fim": 2144.66,
+"en": "This he unpacked with the help of a youth whom he had brought with him, and presently, to my very great astonishment, a quite epicurean little cold supper began to be laid out upon our humble lodging-house mahogany."
+},
+{
+"i": 391,
+"ini": 2144.66,
+"fim": 2154.5,
+"en": "There were a couple of brace of cold woodcock, a pheasant, a pate de foie gras pie with a group of ancient and cobwebby bottles."
+},
+{
+"i": 392,
+"ini": 2154.5,
+"fim": 2168.52,
+"en": "Having laid out all these luxuries, my two visitors vanished away, like the genii of the Arabian Nights, with no explanation save that the things had been paid for and were ordered to this address."
+},
+{
+"i": 393,
+"ini": 2168.52,
+"fim": 2173.86,
+"en": "Just before nine o'clock Sherlock Holmes stepped briskly into the room."
+},
+{
+"i": 394,
+"ini": 2173.86,
+"fim": 2182.92,
+"en": "His features were gravely set, but there was a light in his eye which made me think that he had not been disappointed in his conclusions."
+},
+{
+"i": 395,
+"ini": 2182.92,
+"fim": 2187.98,
+"en": "\"They have laid the supper, then,\" he said, rubbing his hands."
+},
+{
+"i": 396,
+"ini": 2187.98,
+"fim": 2190.36,
+"en": "\"You seem to expect company."
+},
+{
+"i": 397,
+"ini": 2190.36,
+"fim": 2192.54,
+"en": "They have laid for five.\""
+},
+{
+"i": 398,
+"ini": 2192.54,
+"fim": 2197.7,
+"en": "\"Yes, I fancy we may have some company dropping in,\" said he."
+},
+{
+"i": 399,
+"ini": 2197.7,
+"fim": 2201.92,
+"en": "\"I am surprised that Lord St. Simon has not already arrived."
+},
+{
+"i": 400,
+"ini": 2201.92,
+"fim": 2202.7,
+"en": "Ha!"
+},
+{
+"i": 401,
+"ini": 2202.7,
+"fim": 2206.78,
+"en": "I fancy that I hear his step now upon the stairs.\""
+},
+{
+"i": 402,
+"ini": 2206.78,
+"fim": 2219.18,
+"en": "It was indeed our visitor of the afternoon who came bustling in, dangling his glasses more vigorously than ever, and with a very perturbed expression upon his aristocratic features."
+},
+{
+"i": 403,
+"ini": 2219.18,
+"fim": 2223.16,
+"en": "\"My messenger reached you, then?\" asked Holmes."
+},
+{
+"i": 404,
+"ini": 2223.16,
+"fim": 2227.9,
+"en": "\"Yes, and I confess that the contents startled me beyond measure."
+},
+{
+"i": 405,
+"ini": 2227.9,
+"fim": 2231.08,
+"en": "Have you good authority for what you say?\""
+},
+{
+"i": 406,
+"ini": 2231.08,
+"fim": 2233.24,
+"en": "\"The best possible.\""
+},
+{
+"i": 407,
+"ini": 2233.24,
+"fim": 2239.04,
+"en": "Lord St. Simon sank into a chair and passed his hand over his forehead."
+},
+{
+"i": 408,
+"ini": 2239.04,
+"fim": 2248.28,
+"en": "\"What will the Duke say,\" he murmured, \"when he hears that one of the family has been subjected to such humiliation?\""
+},
+{
+"i": 409,
+"ini": 2248.28,
+"fim": 2250.74,
+"en": "\"It is the purest accident."
+},
+{
+"i": 410,
+"ini": 2250.74,
+"fim": 2254.18,
+"en": "I cannot allow that there is any humiliation.\""
+},
+{
+"i": 411,
+"ini": 2254.18,
+"fim": 2258.54,
+"en": "\"Ah, you look on these things from another standpoint.\""
+},
+{
+"i": 412,
+"ini": 2258.54,
+"fim": 2261.84,
+"en": "\"I fail to see that anyone is to blame."
+},
+{
+"i": 413,
+"ini": 2261.84,
+"fim": 2269.5,
+"en": "I can hardly see how the lady could have acted otherwise, though her abrupt method of doing it was undoubtedly to be regretted."
+},
+{
+"i": 414,
+"ini": 2269.5,
+"fim": 2274.42,
+"en": "Having no mother, she had no one to advise her at such a crisis.\""
+},
+{
+"i": 415,
+"ini": 2274.42,
+"fim": 2282.86,
+"en": "\"It was a slight, sir, a public slight,\" said Lord St. Simon, tapping his fingers upon the table."
+},
+{
+"i": 416,
+"ini": 2282.86,
+"fim": 2289.02,
+"en": "\"You must make allowance for this poor girl, placed in so unprecedented a position.\""
+},
+{
+"i": 417,
+"ini": 2289.02,
+"fim": 2291.76,
+"en": "\"I will make no allowance."
+},
+{
+"i": 418,
+"ini": 2291.76,
+"fim": 2296.32,
+"en": "I am very angry indeed, and I have been shamefully used.\""
+},
+{
+"i": 419,
+"ini": 2296.32,
+"fim": 2300.54,
+"en": "\"I think that I heard a ring,\" said Holmes."
+},
+{
+"i": 420,
+"ini": 2300.54,
+"fim": 2303.3,
+"en": "\"Yes, there are steps on the landing."
+},
+{
+"i": 421,
+"ini": 2303.3,
+"fim": 2312.22,
+"en": "If I cannot persuade you to take a lenient view of the matter, Lord St. Simon, I have brought an advocate here who may be more successful.\""
+},
+{
+"i": 422,
+"ini": 2312.22,
+"fim": 2316.42,
+"en": "He opened the door and ushered in a lady and gentleman."
+},
+{
+"i": 423,
+"ini": 2316.42,
+"fim": 2324.24,
+"en": "\"Lord St. Simon,\" said he \"allow me to introduce you to Mr. and Mrs. Francis Hay Moulton."
+},
+{
+"i": 424,
+"ini": 2324.24,
+"fim": 2327.32,
+"en": "The lady, I think, you have already met.\""
+},
+{
+"i": 425,
+"ini": 2327.32,
+"fim": 2339.96,
+"en": "At the sight of these newcomers our client had sprung from his seat and stood very erect, with his eyes cast down and his hand thrust into the breast of his frock-coat, a picture of offended dignity."
+},
+{
+"i": 426,
+"ini": 2339.96,
+"fim": 2347.26,
+"en": "The lady had taken a quick step forward and had held out her hand to him, but he still refused to raise his eyes."
+},
+{
+"i": 427,
+"ini": 2347.26,
+"fim": 2354.66,
+"en": "It was as well for his resolution, perhaps, for her pleading face was one which it was hard to resist."
+},
+{
+"i": 428,
+"ini": 2354.66,
+"fim": 2358.3,
+"en": "\"You're angry, Robert,\" said she."
+},
+{
+"i": 429,
+"ini": 2358.3,
+"fim": 2361.52,
+"en": "\"Well, I guess you have every cause to be.\""
+},
+{
+"i": 430,
+"ini": 2361.52,
+"fim": 2367.24,
+"en": "\"Pray make no apology to me,\" said Lord St. Simon bitterly."
+},
+{
+"i": 431,
+"ini": 2367.24,
+"fim": 2380.78,
+"en": "\"Oh, yes, I know that I have treated you real bad and that I should have spoken to you before I went; but I was kind of rattled, and from the time when I saw Frank here again I just didn't know what I was doing or saying."
+},
+{
+"i": 432,
+"ini": 2380.78,
+"fim": 2385.86,
+"en": "I only wonder I didn't fall down and do a faint right there before the altar.\""
+},
+{
+"i": 433,
+"ini": 2385.86,
+"fim": 2392.36,
+"en": "\"Perhaps, Mrs. Moulton, you would like my friend and me to leave the room while you explain this matter?\""
+},
+{
+"i": 434,
+"ini": 2392.36,
+"fim": 2402.06,
+"en": "\"If I may give an opinion,\" remarked the strange gentleman, \"we've had just a little too much secrecy over this business already."
+},
+{
+"i": 435,
+"ini": 2402.06,
+"fim": 2407.36,
+"en": "For my part, I should like all Europe and America to hear the rights of it.\""
+},
+{
+"i": 436,
+"ini": 2407.36,
+"fim": 2414.36,
+"en": "He was a small, wiry, sunburnt man, clean-shaven, with a sharp face and alert manner."
+},
+{
+"i": 437,
+"ini": 2414.36,
+"fim": 2418.7,
+"en": "\"Then I'll tell our story right away,\" said the lady."
+},
+{
+"i": 438,
+"ini": 2418.7,
+"fim": 2425.56,
+"en": "\"Frank here and I met in '84, in McQuire's camp, near the Rockies, where pa was working a claim."
+},
+{
+"i": 439,
+"ini": 2425.56,
+"fim": 2436.44,
+"en": "We were engaged to each other, Frank and I; but then one day father struck a rich pocket and made a pile, while poor Frank here had a claim that petered out and came to nothing."
+},
+{
+"i": 440,
+"ini": 2436.44,
+"fim": 2445.52,
+"en": "The richer pa grew the poorer was Frank; so at last pa wouldn't hear of our engagement lasting any longer, and he took me away to 'Frisco."
+},
+{
+"i": 441,
+"ini": 2445.52,
+"fim": 2452.2,
+"en": "Frank wouldn't throw up his hand, though; so he followed me there, and he saw me without pa knowing anything about it."
+},
+{
+"i": 442,
+"ini": 2452.2,
+"fim": 2457.06,
+"en": "It would only have made him mad to know, so we just fixed it all up for ourselves."
+},
+{
+"i": 443,
+"ini": 2457.06,
+"fim": 2464.02,
+"en": "Frank said that he would go and make his pile, too, and never come back to claim me until he had as much as pa."
+},
+{
+"i": 444,
+"ini": 2464.02,
+"fim": 2471.58,
+"en": "So then I promised to wait for him to the end of time and pledged myself not to marry anyone else while he lived."
+},
+{
+"i": 445,
+"ini": 2471.58,
+"fim": 2480.54,
+"en": "'Why shouldn't we be married right away, then,' said he, 'and then I will feel sure of you; and I won't claim to be your husband until I come back?'"
+},
+{
+"i": 446,
+"ini": 2480.54,
+"fim": 2494.04,
+"en": "Well, we talked it over, and he had fixed it all up so nicely, with a clergyman all ready in waiting, that we just did it right there; and then Frank went off to seek his fortune, and I went back to pa."
+},
+{
+"i": 447,
+"ini": 2494.04,
+"fim": 2502.44,
+"en": "\"The next I heard of Frank was that he was in Montana, and then he went prospecting in Arizona, and then I heard of him from New Mexico."
+},
+{
+"i": 448,
+"ini": 2502.44,
+"fim": 2511.54,
+"en": "After that came a long newspaper story about how a miners' camp had been attacked by Apache Indians, and there was my Frank's name among the killed."
+},
+{
+"i": 449,
+"ini": 2511.54,
+"fim": 2516.18,
+"en": "I fainted dead away, and I was very sick for months after."
+},
+{
+"i": 450,
+"ini": 2516.18,
+"fim": 2520.58,
+"en": "Pa thought I had a decline and took me to half the doctors in 'Frisco."
+},
+{
+"i": 451,
+"ini": 2520.58,
+"fim": 2526.78,
+"en": "Not a word of news came for a year and more, so that I never doubted that Frank was really dead."
+},
+{
+"i": 452,
+"ini": 2526.78,
+"fim": 2542.06,
+"en": "Then Lord St. Simon came to 'Frisco, and we came to London, and a marriage was arranged, and pa was very pleased, but I felt all the time that no man on this earth would ever take the place in my heart that had been given to my poor Frank."
+},
+{
+"i": 453,
+"ini": 2542.06,
+"fim": 2547.8,
+"en": "\"Still, if I had married Lord St. Simon, of course I'd have done my duty by him."
+},
+{
+"i": 454,
+"ini": 2547.8,
+"fim": 2551.24,
+"en": "We can't command our love, but we can our actions."
+},
+{
+"i": 455,
+"ini": 2551.24,
+"fim": 2557.42,
+"en": "I went to the altar with him with the intention to make him just as good a wife as it was in me to be."
+},
+{
+"i": 456,
+"ini": 2557.42,
+"fim": 2567.6,
+"en": "But you may imagine what I felt when, just as I came to the altar rails, I glanced back and saw Frank standing and looking at me out of the first pew."
+},
+{
+"i": 457,
+"ini": 2567.6,
+"fim": 2579.54,
+"en": "I thought it was his ghost at first; but when I looked again there he was still, with a kind of question in his eyes, as if to ask me whether I were glad or sorry to see him."
+},
+{
+"i": 458,
+"ini": 2579.54,
+"fim": 2581.88,
+"en": "I wonder I didn't drop."
+},
+{
+"i": 459,
+"ini": 2581.88,
+"fim": 2588.48,
+"en": "I know that everything was turning round, and the words of the clergyman were just like the buzz of a bee in my ear."
+},
+{
+"i": 460,
+"ini": 2588.48,
+"fim": 2590.52,
+"en": "I didn't know what to do."
+},
+{
+"i": 461,
+"ini": 2590.52,
+"fim": 2593.94,
+"en": "Should I stop the service and make a scene in the church?"
+},
+{
+"i": 462,
+"ini": 2593.94,
+"fim": 2601.88,
+"en": "I glanced at him again, and he seemed to know what I was thinking, for he raised his finger to his lips to tell me to be still."
+},
+{
+"i": 463,
+"ini": 2601.88,
+"fim": 2607.14,
+"en": "Then I saw him scribble on a piece of paper, and I knew that he was writing me a note."
+},
+{
+"i": 464,
+"ini": 2607.14,
+"fim": 2615.18,
+"en": "As I passed his pew on the way out I dropped my bouquet over to him, and he slipped the note into my hand when he returned me the flowers."
+},
+{
+"i": 465,
+"ini": 2615.18,
+"fim": 2620.88,
+"en": "It was only a line asking me to join him when he made the sign to me to do so."
+},
+{
+"i": 466,
+"ini": 2620.88,
+"fim": 2628.64,
+"en": "Of course I never doubted for a moment that my first duty was now to him, and I determined to do just whatever he might direct."
+},
+{
+"i": 467,
+"ini": 2628.64,
+"fim": 2634.66,
+"en": "\"When I got back I told my maid, who had known him in California, and had always been his friend."
+},
+{
+"i": 468,
+"ini": 2634.66,
+"fim": 2639.2,
+"en": "I ordered her to say nothing, but to get a few things packed and my ulster ready."
+},
+{
+"i": 469,
+"ini": 2639.2,
+"fim": 2646.78,
+"en": "I know I ought to have spoken to Lord St. Simon, but it was dreadful hard before his mother and all those great people."
+},
+{
+"i": 470,
+"ini": 2646.78,
+"fim": 2650.74,
+"en": "I just made up my mind to run away and explain afterwards."
+},
+{
+"i": 471,
+"ini": 2650.74,
+"fim": 2656.6,
+"en": "I hadn't been at the table ten minutes before I saw Frank out of the window at the other side of the road."
+},
+{
+"i": 472,
+"ini": 2656.6,
+"fim": 2660.38,
+"en": "He beckoned to me and then began walking into the Park."
+},
+{
+"i": 473,
+"ini": 2660.38,
+"fim": 2663.86,
+"en": "I slipped out, put on my things, and followed him."
+},
+{
+"i": 474,
+"ini": 2663.86,
+"fim": 2678.06,
+"en": "Some woman came talking something or other about Lord St. Simon to me — seemed to me from the little I heard as if he had a little secret of his own before marriage also — but I managed to get away from her and soon overtook Frank."
+},
+{
+"i": 475,
+"ini": 2678.06,
+"fim": 2688.26,
+"en": "We got into a cab together, and away we drove to some lodgings he had taken in Gordon Square, and that was my true wedding after all those years of waiting."
+},
+{
+"i": 476,
+"ini": 2688.26,
+"fim": 2702.76,
+"en": "Frank had been a prisoner among the Apaches, had escaped, came on to 'Frisco, found that I had given him up for dead and had gone to England, followed me there, and had come upon me at last on the very morning of my second wedding.\""
+},
+{
+"i": 477,
+"ini": 2702.76,
+"fim": 2706.94,
+"en": "\"I saw it in a paper,\" explained the American."
+},
+{
+"i": 478,
+"ini": 2706.94,
+"fim": 2711.62,
+"en": "\"It gave the name and the church but not where the lady lived.\""
+},
+{
+"i": 479,
+"ini": 2711.62,
+"fim": 2727.24,
+"en": "\"Then we had a talk as to what we should do, and Frank was all for openness, but I was so ashamed of it all that I felt as if I should like to vanish away and never see any of them again — just sending a line to pa, perhaps, to show him that I was alive."
+},
+{
+"i": 480,
+"ini": 2727.24,
+"fim": 2733.78,
+"en": "It was awful to me to think of all those lords and ladies sitting round that breakfast-table and waiting for me to come back."
+},
+{
+"i": 481,
+"ini": 2733.78,
+"fim": 2742.52,
+"en": "So Frank took my wedding-clothes and things and made a bundle of them, so that I should not be traced, and dropped them away somewhere where no one could find them."
+},
+{
+"i": 482,
+"ini": 2742.52,
+"fim": 2762.46,
+"en": "It is likely that we should have gone on to Paris to-morrow, only that this good gentleman, Mr. Holmes, came round to us this evening, though how he found us is more than I can think, and he showed us very clearly and kindly that I was wrong and that Frank was right, and that we should be putting ourselves in the wrong if we were so secret."
+},
+{
+"i": 483,
+"ini": 2762.46,
+"fim": 2770.26,
+"en": "Then he offered to give us a chance of talking to Lord St. Simon alone, and so we came right away round to his rooms at once."
+},
+{
+"i": 484,
+"ini": 2770.26,
+"fim": 2779.92,
+"en": "Now, Robert, you have heard it all, and I am very sorry if I have given you pain, and I hope that you do not think very meanly of me.\""
+},
+{
+"i": 485,
+"ini": 2779.92,
+"fim": 2789.56,
+"en": "Lord St. Simon had by no means relaxed his rigid attitude, but had listened with a frowning brow and a compressed lip to this long narrative."
+},
+{
+"i": 486,
+"ini": 2789.56,
+"fim": 2799.02,
+"en": "\"Excuse me,\" he said, \"but it is not my custom to discuss my most intimate personal affairs in this public manner.\""
+},
+{
+"i": 487,
+"ini": 2799.02,
+"fim": 2801.08,
+"en": "\"Then you won't forgive me?"
+},
+{
+"i": 488,
+"ini": 2801.08,
+"fim": 2803.54,
+"en": "You won't shake hands before I go?\""
+},
+{
+"i": 489,
+"ini": 2803.54,
+"fim": 2808.48,
+"en": "\"Oh, certainly, if it would give you any pleasure.\""
+},
+{
+"i": 490,
+"ini": 2808.48,
+"fim": 2813.66,
+"en": "He put out his hand and coldly grasped that which she extended to him."
+},
+{
+"i": 491,
+"ini": 2813.66,
+"fim": 2820.08,
+"en": "\"I had hoped,\" suggested Holmes, \"that you would have joined us in a friendly supper.\""
+},
+{
+"i": 492,
+"ini": 2820.08,
+"fim": 2826.7,
+"en": "\"I think that there you ask a little too much,\" responded his Lordship."
+},
+{
+"i": 493,
+"ini": 2826.7,
+"fim": 2834.22,
+"en": "\"I may be forced to acquiesce in these recent developments, but I can hardly be expected to make merry over them."
+},
+{
+"i": 494,
+"ini": 2834.22,
+"fim": 2839.38,
+"en": "I think that with your permission I will now wish you all a very good-night.\""
+},
+{
+"i": 495,
+"ini": 2839.38,
+"fim": 2844.68,
+"en": "He included us all in a sweeping bow and stalked out of the room."
+},
+{
+"i": 496,
+"ini": 2844.68,
+"fim": 2850.36,
+"en": "\"Then I trust that you at least will honour me with your company,\" said Sherlock Holmes."
+},
+{
+"i": 497,
+"ini": 2850.36,
+"fim": 2872.2,
+"en": "\"It is always a joy to meet an American, Mr. Moulton, for I am one of those who believe that the folly of a monarch and the blundering of a minister in far-gone years will not prevent our children from being some day citizens of the same world-wide country under a flag which shall be a quartering of the Union Jack with the Stars and Stripes.\""
+},
+{
+"i": 498,
+"ini": 2872.2,
+"fim": 2888.3,
+"en": "\"The case has been an interesting one,\" remarked Holmes when our visitors had left us, \"because it serves to show very clearly how simple the explanation may be of an affair which at first sight seems to be almost inexplicable."
+},
+{
+"i": 499,
+"ini": 2888.3,
+"fim": 2899.58,
+"en": "Nothing could be more natural than the sequence of events as narrated by this lady, and nothing stranger than the result when viewed, for instance, by Mr. Lestrade of Scotland Yard.\""
+},
+{
+"i": 500,
+"ini": 2899.58,
+"fim": 2903.24,
+"en": "\"You were not yourself at fault at all, then?\""
+},
+{
+"i": 501,
+"ini": 2903.24,
+"fim": 2915.76,
+"en": "\"From the first, two facts were very obvious to me, the one that the lady had been quite willing to undergo the wedding ceremony, the other that she had repented of it within a few minutes of returning home."
+},
+{
+"i": 502,
+"ini": 2915.76,
+"fim": 2921.42,
+"en": "Obviously something had occurred during the morning, then, to cause her to change her mind."
+},
+{
+"i": 503,
+"ini": 2921.42,
+"fim": 2923.42,
+"en": "What could that something be?"
+},
+{
+"i": 504,
+"ini": 2923.42,
+"fim": 2929.5,
+"en": "She could not have spoken to anyone when she was out, for she had been in the company of the bridegroom."
+},
+{
+"i": 505,
+"ini": 2929.5,
+"fim": 2931.76,
+"en": "Had she seen someone, then?"
+},
+{
+"i": 506,
+"ini": 2931.76,
+"fim": 2947.68,
+"en": "If she had, it must be someone from America because she had spent so short a time in this country that she could hardly have allowed anyone to acquire so deep an influence over her that the mere sight of him would induce her to change her plans so completely."
+},
+{
+"i": 507,
+"ini": 2947.68,
+"fim": 2955.7,
+"en": "You see we have already arrived, by a process of exclusion, at the idea that she might have seen an American."
+},
+{
+"i": 508,
+"ini": 2955.7,
+"fim": 2961.72,
+"en": "Then who could this American be, and why should he possess so much influence over her?"
+},
+{
+"i": 509,
+"ini": 2961.72,
+"fim": 2965.28,
+"en": "It might be a lover; it might be a husband."
+},
+{
+"i": 510,
+"ini": 2965.28,
+"fim": 2971.18,
+"en": "Her young womanhood had, I knew, been spent in rough scenes and under strange conditions."
+},
+{
+"i": 511,
+"ini": 2971.18,
+"fim": 2975.92,
+"en": "So far I had got before I ever heard Lord St. Simon's narrative."
+},
+{
+"i": 512,
+"ini": 2975.92,
+"fim": 3003.26,
+"en": "When he told us of a man in a pew, of the change in the bride's manner, of so transparent a device for obtaining a note as the dropping of a bouquet, of her resort to her confidential maid, and of her very significant allusion to claim-jumping — which in miners' parlance means taking possession of that which another person has a prior claim to — the whole situation became absolutely clear."
+},
+{
+"i": 513,
+"ini": 3003.26,
+"fim": 3012.2,
+"en": "She had gone off with a man, and the man was either a lover or was a previous husband — the chances being in favour of the latter.\""
+},
+{
+"i": 514,
+"ini": 3012.2,
+"fim": 3015.6,
+"en": "\"And how in the world did you find them?\""
+},
+{
+"i": 515,
+"ini": 3015.6,
+"fim": 3023.7,
+"en": "\"It might have been difficult, but friend Lestrade held information in his hands the value of which he did not himself know."
+},
+{
+"i": 516,
+"ini": 3023.7,
+"fim": 3035.3,
+"en": "The initials were, of course, of the highest importance, but more valuable still was it to know that within a week he had settled his bill at one of the most select London hotels.\""
+},
+{
+"i": 517,
+"ini": 3035.3,
+"fim": 3038.18,
+"en": "\"How did you deduce the select?\""
+},
+{
+"i": 518,
+"ini": 3038.18,
+"fim": 3040.54,
+"en": "\"By the select prices."
+},
+{
+"i": 519,
+"ini": 3040.54,
+"fim": 3047.12,
+"en": "Eight shillings for a bed and eightpence for a glass of sherry pointed to one of the most expensive hotels."
+},
+{
+"i": 520,
+"ini": 3047.12,
+"fim": 3050.52,
+"en": "There are not many in London which charge at that rate."
+},
+{
+"i": 521,
+"ini": 3050.52,
+"fim": 3058.2,
+"en": "In the second one which I visited in Northumberland Avenue, I learned by an inspection of the book that Francis H."
+},
+{
+"i": 522,
+"ini": 3058.2,
+"fim": 3069.76,
+"en": "Moulton, an American gentleman, had left only the day before, and on looking over the entries against him, I came upon the very items which I had seen in the duplicate bill."
+},
+{
+"i": 523,
+"ini": 3069.76,
+"fim": 3094.64,
+"en": "His letters were to be forwarded to 226 Gordon Square; so thither I travelled, and being fortunate enough to find the loving couple at home, I ventured to give them some paternal advice and to point out to them that it would be better in every way that they should make their position a little clearer both to the general public and to Lord St. Simon in particular."
+},
+{
+"i": 524,
+"ini": 3094.64,
+"fim": 3100.7,
+"en": "I invited them to meet him here, and, as you see, I made him keep the appointment.\""
+},
+{
+"i": 525,
+"ini": 3100.7,
+"fim": 3104.52,
+"en": "\"But with no very good result,\" I remarked."
+},
+{
+"i": 526,
+"ini": 3104.52,
+"fim": 3107.94,
+"en": "\"His conduct was certainly not very gracious.\""
+},
+{
+"i": 527,
+"ini": 3107.94,
+"fim": 3122.24,
+"en": "\"Ah, Watson,\" said Holmes, smiling, \"perhaps you would not be very gracious either, if, after all the trouble of wooing and wedding, you found yourself deprived in an instant of wife and of fortune."
+},
+{
+"i": 528,
+"ini": 3122.24,
+"fim": 3131.92,
+"en": "I think that we may judge Lord St. Simon very mercifully and thank our stars that we are never likely to find ourselves in the same position."
+},
+{
+"i": 529,
+"ini": 3131.92,
+"fim": 3143.04,
+"en": "Draw your chair up and hand me my violin, for the only problem we have still to solve is how to while away these bleak autumnal evenings.\""
+}
+]
+}

@@ -1,0 +1,102 @@
+== justso cap 1: 53 frases, áudio 438s, última frase termina em 424s
+   ! ritmo estranho (5 car/s, 3.62s): "'Nice but nubbly.'"
+   ! ritmo estranho (5 car/s, 7.90s): "You're 'Fifty North and Forty West!'"
+   alertas: 2
+   amostra 19.08-22.70  HOW THE WHALE GOT HIS THROAT
+   amostra 250.88-256.32  Take me to my natal-shore and the white-cliffs-of-Albion, and I'll think about i
+   amostra 415.84-423.74  You're 'Fifty North and Forty West!'
+== justso cap 2: 78 frases, áudio 431s, última frase termina em 420s
+   alertas: 0
+   amostra 18.06-20.90  HOW THE CAMEL GOT HIS HUMP
+   amostra 298.48-303.00  'How can I,' said the Camel, 'with this humph on my back?'
+   amostra 416.46-419.82  Kiddies and grown-ups too!
+== justso cap 3: 45 frases, áudio 354s, última frase termina em 345s
+   ! ritmo estranho (4 car/s, 7.04s): "And call on the Cake-Parsee!"
+   alertas: 1
+   amostra 19.36-23.28  HOW THE RHINOCEROS GOT HIS SKIN
+   amostra 199.00-207.28  Presently the Parsee came by and found the skin, and he smiled one smile that ra
+   amostra 337.64-344.68  And call on the Cake-Parsee!
+== justso cap 4: 133 frases, áudio 846s, última frase termina em 835s
+   ! ritmo estranho (4 car/s, 2.16s): "He knew."
+   ! ritmo estranho (4 car/s, 0.96s): "'Hi!"
+   ! ritmo estranho (38 car/s, 0.58s): "Ho!' said the Leopard."
+   ! ritmo estranho (4 car/s, 7.44s): "Oh, come along out of it — quick."
+   alertas: 4
+   amostra 18.94-22.44  HOW THE LEOPARD GOT HIS SPOTS
+   amostra 527.88-530.52  'This is the way it's done.
+   amostra 827.20-834.64  Oh, come along out of it — quick.
+== justso cap 5: 122 frases, áudio 1024s, última frase termina em 1009s
+   alertas: 0
+   amostra 18.34-21.34  THE ELEPHANT'S CHILD
+   amostra 649.00-653.08  But it never grew any shorter, and, besides, it made him squint.
+   amostra 1005.76-1009.48  And seven million Whys!
+== justso cap 6: 91 frases, áudio 502s, última frase termina em 484s
+   ! ritmo estranho (5 car/s, 2.22s): "He had to!"
+   ! ritmo estranho (4 car/s, 2.54s): "He had to!"
+   alertas: 2
+   amostra 19.58-23.78  THE SING-SONG OF OLD MAN KANGAROO
+   amostra 323.40-326.56  Why don't you thank him for all he has done for you?'
+   amostra 481.14-484.22  You'd be a Marvellous Kid!
+== justso cap 7: 186 frases, áudio 1026s, última frase termina em 1015s
+   ! ritmo estranho (3 car/s, 8.14s): "Oh, I'd love to roll to Rio"
+   alertas: 1
+   amostra 19.22-23.04  THE BEGINNING OF THE ARMADILLOS
+   amostra 582.76-584.90  'Hold up my chin, Slow-and-Solid.
+   amostra 1013.14-1014.68  Some day before I'm old!
+== justso cap 8: 203 frases, áudio 1305s, última frase termina em 1291s
+   ! ritmo estranho (3 car/s, 1.56s): "You?'"
+   ! ritmo estranho (5 car/s, 2.06s): "Wash him!'"
+   ! ritmo estranho (5 car/s, 7.34s): "THERE runs a road by Merrow Down —"
+   ! ritmo estranho (4 car/s, 7.04s): "And all the Tribe of Tegumai"
+   alertas: 4
+   amostra 18.08-20.92  HOW THE FIRST LETTER WAS WRITTEN
+   amostra 617.44-619.32  Promise you'll be surprised.'
+   amostra 1285.98-1291.20  They cut a noble figure then!
+== justso cap 9: 317 frases, áudio 1501s, última frase termina em 1491s
+   ! ritmo estranho (2 car/s, 2.52s): "(1.)"
+   ! ritmo estranho (4 car/s, 0.94s): "(2.)"
+   ! ritmo estranho (3 car/s, 1.44s): "(3.)"
+   ! ritmo estranho (3 car/s, 1.22s): "Ya!'"
+   ! ritmo estranho (3 car/s, 1.20s): "(4.)"
+   ! ritmo estranho (3 car/s, 1.52s): "(5.)"
+   ! ritmo estranho (4 car/s, 1.12s): "(6.)"
+   ! ritmo estranho (3 car/s, 1.40s): "(7.)"
+   ! ritmo estranho (5 car/s, 3.24s): "'Yo, of course.'"
+   ! ritmo estranho (5 car/s, 0.86s): "(8.)"
+   ! ritmo estranho (3 car/s, 1.40s): "(9.)"
+   ! ritmo estranho (2 car/s, 1.54s): "No!"
+   ! ritmo estranho (4 car/s, 1.16s): "(10.)"
+   ! ritmo estranho (5 car/s, 2.38s): "Like this.'"
+   ! ritmo estranho (5 car/s, 1.02s): "(13.)"
+   ! ritmo estranho (5 car/s, 3.68s): "Sky-water (rain).'"
+   ! ritmo estranho (4 car/s, 6.18s): "'So it does,' said Tegumai."
+   ! ritmo estranho (5 car/s, 0.64s): "La!"
+   ! ritmo estranho (5 car/s, 1.08s): "(14.)"
+   ! ritmo estranho (5 car/s, 1.08s): "(16.)"
+   ! ritmo estranho (4 car/s, 1.20s): "(17.)"
+   ! ritmo estranho (4 car/s, 1.20s): "(18.)"
+   ! ritmo estranho (3 car/s, 1.80s): "(19.)"
+   ! ritmo estranho (2 car/s, 6.44s): "(20, 21, 22.)"
+   ! ritmo estranho (4 car/s, 8.16s): "The daughter that was all to him."
+   alertas: 25
+   amostra 19.46-22.68  HOW THE ALPHABET WAS MADE
+   amostra 665.36-667.46  And he laughed.
+   amostra 1482.44-1490.60  The daughter that was all to him.
+== justso cap 10: 181 frases, áudio 1277s, última frase termina em 1265s
+   alertas: 0
+   amostra 18.90-22.20  THE CRAB THAT PLAYED WITH THE SEA
+   amostra 745.08-757.84  And the Eldest Magician said, 'No, Pau Amma, I will not give you back your shell
+   amostra 1253.96-1265.48  Any steamer-kiddy ought to be able to do that; but if you can't read, ask some o
+== justso cap 11: 190 frases, áudio 1486s, última frase termina em 1467s
+   ! ritmo estranho (4 car/s, 7.12s): "THE CAT THAT WALKED BY HIMSELF"
+   alertas: 1
+   amostra 15.66-22.78  THE CAT THAT WALKED BY HIMSELF
+   amostra 756.32-761.80  He is new and pink and fat and small, and the Woman is very fond of him.'
+   amostra 1462.66-1467.20  And he is my Firstest Friend!
+== justso cap 12: 173 frases, áudio 1352s, última frase termina em 1338s
+   ! ritmo estranho (5 car/s, 0.64s): "No!"
+   ! ritmo estranho (4 car/s, 9.70s): "But they both of 'em talked to butterflies"
+   alertas: 2
+   amostra 19.20-22.68  THE BUTTERFLY THAT STAMPED
+   amostra 686.04-694.16  Away flew the Butterfly's Wife to her husband, and in five minutes they were qua
+   amostra 1333.76-1337.96  When they took their walks abroad!

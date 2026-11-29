@@ -1,0 +1,55 @@
+{
+"audio": "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_24_baum_64kb.mp3",
+"duracao": 62.1,
+"assinatura": "7dd98318c9c3",
+"frases": [
+{
+"i": 0,
+"ini": 20.2,
+"fim": 20.44,
+"en": "Home Again"
+},
+{
+"i": 1,
+"ini": 20.44,
+"fim": 26.74,
+"en": "Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her."
+},
+{
+"i": 2,
+"ini": 26.74,
+"fim": 35.2,
+"en": "\"My darling child!\" she cried, folding the little girl in her arms and covering her face with kisses."
+},
+{
+"i": 3,
+"ini": 35.2,
+"fim": 37.74,
+"en": "\"Where in the world did you come from?\""
+},
+{
+"i": 4,
+"ini": 37.74,
+"fim": 41.62,
+"en": "\"From the Land of Oz,\" said Dorothy gravely."
+},
+{
+"i": 5,
+"ini": 41.62,
+"fim": 43.68,
+"en": "\"And here is Toto, too."
+},
+{
+"i": 6,
+"ini": 43.68,
+"fim": 45.32,
+"en": "And oh, Aunt Em!"
+},
+{
+"i": 7,
+"ini": 45.32,
+"fim": 49.2,
+"en": "I'm so glad to be at home again!\""
+}
+]
+}

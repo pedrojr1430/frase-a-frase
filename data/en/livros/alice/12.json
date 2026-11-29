@@ -1,0 +1,703 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_12_carroll_64kb.mp3",
+"duracao": 801.2,
+"assinatura": "60655c58cef7",
+"frases": [
+{
+"i": 0,
+"ini": 7.92,
+"fim": 9.48,
+"en": "CHAPTER XII."
+},
+{
+"i": 1,
+"ini": 9.48,
+"fim": 12.64,
+"en": "Alice's Evidence"
+},
+{
+"i": 2,
+"ini": 12.64,
+"fim": 37.1,
+"en": "'Here!' cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before."
+},
+{
+"i": 3,
+"ini": 37.1,
+"fim": 54.9,
+"en": "'Oh, I BEG your pardon!' she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die."
+},
+{
+"i": 4,
+"ini": 54.9,
+"fim": 71.24,
+"en": "'The trial cannot proceed,' said the King in a very grave voice, 'until all the jurymen are back in their proper places — ALL,' he repeated with great emphasis, looking hard at Alice as he said do."
+},
+{
+"i": 5,
+"ini": 71.24,
+"fim": 83.16,
+"en": "Alice looked at the jury-box, and saw that, in her haste, she had put the Lizard in head downwards, and the poor little thing was waving its tail about in a melancholy way, being quite unable to move."
+},
+{
+"i": 6,
+"ini": 83.16,
+"fim": 94.38,
+"en": "She soon got it out again, and put it right; 'not that it signifies much,' she said to herself; 'I should think it would be QUITE as much use in the trial one way up as the other.'"
+},
+{
+"i": 7,
+"ini": 94.38,
+"fim": 116.54,
+"en": "As soon as the jury had a little recovered from the shock of being upset, and their slates and pencils had been found and handed back to them, they set to work very diligently to write out a history of the accident, all except the Lizard, who seemed too much overcome to do anything but sit with its mouth open, gazing up into the roof of the court."
+},
+{
+"i": 8,
+"ini": 116.54,
+"fim": 121.06,
+"en": "'What do you know about this business?' the King said to Alice."
+},
+{
+"i": 9,
+"ini": 121.06,
+"fim": 123.5,
+"en": "'Nothing,' said Alice."
+},
+{
+"i": 10,
+"ini": 123.5,
+"fim": 126.56,
+"en": "'Nothing WHATEVER?' persisted the King."
+},
+{
+"i": 11,
+"ini": 126.56,
+"fim": 128.96,
+"en": "'Nothing whatever,' said Alice."
+},
+{
+"i": 12,
+"ini": 128.96,
+"fim": 132.9,
+"en": "'That's very important,' the King said, turning to the jury."
+},
+{
+"i": 13,
+"ini": 132.9,
+"fim": 146.02,
+"en": "They were just beginning to write this down on their slates, when the White Rabbit interrupted: 'UNimportant, your Majesty means, of course,' he said in a very respectful tone, but frowning and making faces at him as he spoke."
+},
+{
+"i": 14,
+"ini": 146.02,
+"fim": 152.74,
+"en": "'UNimportant, of course, I meant,' the King hastily said, and went on to himself in an undertone,"
+},
+{
+"i": 15,
+"ini": 152.74,
+"fim": 160.16,
+"en": "'important — unimportant — unimportant — important — ' as if he were trying which word sounded best."
+},
+{
+"i": 16,
+"ini": 160.16,
+"fim": 163.98,
+"en": "Some of the jury wrote it down 'important,' and some 'unimportant.'"
+},
+{
+"i": 17,
+"ini": 163.98,
+"fim": 172.4,
+"en": "Alice could see this, as she was near enough to look over their slates; 'but it doesn't matter a bit,' she thought to herself."
+},
+{
+"i": 18,
+"ini": 172.4,
+"fim": 182.72,
+"en": "At this moment the King, who had been for some time busily writing in his note-book, cackled out 'Silence!' and read out from his book, 'Rule Forty-two."
+},
+{
+"i": 19,
+"ini": 182.72,
+"fim": 186.88,
+"en": "ALL PERSONS MORE THAN A MILE HIGH TO LEAVE THE COURT.'"
+},
+{
+"i": 20,
+"ini": 186.88,
+"fim": 189.48,
+"en": "Everybody looked at Alice."
+},
+{
+"i": 21,
+"ini": 189.48,
+"fim": 192.66,
+"en": "'I'M not a mile high,' said Alice."
+},
+{
+"i": 22,
+"ini": 192.66,
+"fim": 195.12,
+"en": "'You are,' said the King."
+},
+{
+"i": 23,
+"ini": 195.12,
+"fim": 199.52,
+"en": "'Nearly two miles high,' added the Queen."
+},
+{
+"i": 24,
+"ini": 199.52,
+"fim": 206.24,
+"en": "'Well, I shan't go, at any rate,' said Alice: 'besides, that's not a regular rule: you invented it just now.'"
+},
+{
+"i": 25,
+"ini": 206.24,
+"fim": 209.94,
+"en": "'It's the oldest rule in the book,' said the King."
+},
+{
+"i": 26,
+"ini": 209.94,
+"fim": 214.2,
+"en": "'Then it ought to be Number One,' said Alice."
+},
+{
+"i": 27,
+"ini": 214.2,
+"fim": 217.54,
+"en": "The King turned pale, and shut his note-book hastily."
+},
+{
+"i": 28,
+"ini": 217.54,
+"fim": 222.8,
+"en": "'Consider your verdict,' he said to the jury, in a low, trembling voice."
+},
+{
+"i": 29,
+"ini": 222.8,
+"fim": 232.68,
+"en": "'There's more evidence to come yet, please your Majesty,' said the White Rabbit, jumping up in a great hurry; 'this paper has just been picked up.'"
+},
+{
+"i": 30,
+"ini": 232.68,
+"fim": 234.84,
+"en": "'What's in it?' said the Queen."
+},
+{
+"i": 31,
+"ini": 234.84,
+"fim": 243.3,
+"en": "'I haven't opened it yet,' said the White Rabbit, 'but it seems to be a letter, written by the prisoner to — to somebody.'"
+},
+{
+"i": 32,
+"ini": 243.3,
+"fim": 249.7,
+"en": "'It must have been that,' said the King, 'unless it was written to nobody, which isn't usual, you know.'"
+},
+{
+"i": 33,
+"ini": 249.7,
+"fim": 253.32,
+"en": "'Who is it directed to?' said one of the jurymen."
+},
+{
+"i": 34,
+"ini": 253.32,
+"fim": 259.34,
+"en": "'It isn't directed at all,' said the White Rabbit; 'in fact, there's nothing written on the OUTSIDE.'"
+},
+{
+"i": 35,
+"ini": 259.34,
+"fim": 267.96,
+"en": "He unfolded the paper as he spoke, and added 'It isn't a letter, after all: it's a set of verses.'"
+},
+{
+"i": 36,
+"ini": 267.96,
+"fim": 271.8,
+"en": "'Are they in the prisoner's handwriting?' asked another of the jurymen."
+},
+{
+"i": 37,
+"ini": 271.8,
+"fim": 277.24,
+"en": "'No, they're not,' said the White Rabbit, 'and that's the queerest thing about it.'"
+},
+{
+"i": 38,
+"ini": 277.24,
+"fim": 279.74,
+"en": "(The jury all looked puzzled.)"
+},
+{
+"i": 39,
+"ini": 279.74,
+"fim": 283.88,
+"en": "'He must have imitated somebody else's hand,' said the King."
+},
+{
+"i": 40,
+"ini": 283.88,
+"fim": 286.42,
+"en": "(The jury all brightened up again.)"
+},
+{
+"i": 41,
+"ini": 286.42,
+"fim": 294.14,
+"en": "'Please your Majesty,' said the Knave, 'I didn't write it, and they can't prove I did: there's no name signed at the end.'"
+},
+{
+"i": 42,
+"ini": 294.14,
+"fim": 298.64,
+"en": "'If you didn't sign it,' said the King, 'that only makes the matter worse."
+},
+{
+"i": 43,
+"ini": 298.64,
+"fim": 304.1,
+"en": "You MUST have meant some mischief, or else you'd have signed your name like an honest man.'"
+},
+{
+"i": 44,
+"ini": 304.1,
+"fim": 311.86,
+"en": "There was a general clapping of hands at this: it was the first really clever thing the King had said that day."
+},
+{
+"i": 45,
+"ini": 311.86,
+"fim": 315.5,
+"en": "'That PROVES his guilt,' said the Queen."
+},
+{
+"i": 46,
+"ini": 315.5,
+"fim": 318.56,
+"en": "'It proves nothing of the sort!' said Alice."
+},
+{
+"i": 47,
+"ini": 318.56,
+"fim": 321.22,
+"en": "'Why, you don't even know what they're about!'"
+},
+{
+"i": 48,
+"ini": 321.22,
+"fim": 324.52,
+"en": "'Read them,' said the King."
+},
+{
+"i": 49,
+"ini": 324.52,
+"fim": 326.94,
+"en": "The White Rabbit put on his spectacles."
+},
+{
+"i": 50,
+"ini": 326.94,
+"fim": 331.02,
+"en": "'Where shall I begin, please your Majesty?' he asked."
+},
+{
+"i": 51,
+"ini": 331.02,
+"fim": 338.18,
+"en": "'Begin at the beginning,' the King said gravely, 'and go on till you come to the end: then stop.'"
+},
+{
+"i": 52,
+"ini": 338.18,
+"fim": 342.8,
+"en": "These were the verses the White Rabbit read: —"
+},
+{
+"i": 53,
+"ini": 342.8,
+"fim": 345.04,
+"en": "'They told me you had been to her,"
+},
+{
+"i": 54,
+"ini": 345.04,
+"fim": 346.58,
+"en": "And mentioned me to him:"
+},
+{
+"i": 55,
+"ini": 346.58,
+"fim": 348.6,
+"en": "She gave me a good character,"
+},
+{
+"i": 56,
+"ini": 348.6,
+"fim": 350.12,
+"en": "But said I could not swim."
+},
+{
+"i": 57,
+"ini": 350.12,
+"fim": 352.92,
+"en": "He sent them word I had not gone"
+},
+{
+"i": 58,
+"ini": 352.92,
+"fim": 354.72,
+"en": "(We know it to be true):"
+},
+{
+"i": 59,
+"ini": 354.72,
+"fim": 356.74,
+"en": "If she should push the matter on,"
+},
+{
+"i": 60,
+"ini": 356.74,
+"fim": 359.08,
+"en": "What would become of you?"
+},
+{
+"i": 61,
+"ini": 359.08,
+"fim": 361.28,
+"en": "I gave her one, they gave him two,"
+},
+{
+"i": 62,
+"ini": 361.28,
+"fim": 363.02,
+"en": "You gave us three or more;"
+},
+{
+"i": 63,
+"ini": 363.02,
+"fim": 365.04,
+"en": "They all returned from him to you,"
+},
+{
+"i": 64,
+"ini": 365.04,
+"fim": 367.48,
+"en": "Though they were mine before."
+},
+{
+"i": 65,
+"ini": 367.48,
+"fim": 369.68,
+"en": "If I or she should chance to be"
+},
+{
+"i": 66,
+"ini": 369.68,
+"fim": 370.76,
+"en": "Involved in this affair,"
+},
+{
+"i": 67,
+"ini": 370.76,
+"fim": 373.16,
+"en": "He trusts to you to set them free,"
+},
+{
+"i": 68,
+"ini": 373.16,
+"fim": 375.92,
+"en": "Exactly as we were."
+},
+{
+"i": 69,
+"ini": 375.92,
+"fim": 377.96,
+"en": "My notion was that you had been"
+},
+{
+"i": 70,
+"ini": 377.96,
+"fim": 379.12,
+"en": "(Before she had this fit)"
+},
+{
+"i": 71,
+"ini": 379.12,
+"fim": 381.16,
+"en": "An obstacle that came between"
+},
+{
+"i": 72,
+"ini": 381.16,
+"fim": 384.0,
+"en": "Him, and ourselves, and it."
+},
+{
+"i": 73,
+"ini": 384.0,
+"fim": 385.88,
+"en": "Don't let him know she liked them best,"
+},
+{
+"i": 74,
+"ini": 385.88,
+"fim": 387.32,
+"en": "For this must ever be"
+},
+{
+"i": 75,
+"ini": 387.32,
+"fim": 389.5,
+"en": "A secret, kept from all the rest,"
+},
+{
+"i": 76,
+"ini": 389.5,
+"fim": 392.68,
+"en": "Between yourself and me.'"
+},
+{
+"i": 77,
+"ini": 392.68,
+"fim": 399.44,
+"en": "'That's the most important piece of evidence we've heard yet,' said the King, rubbing his hands; 'so now let the jury — '"
+},
+{
+"i": 78,
+"ini": 399.44,
+"fim": 411.18,
+"en": "'If any one of them can explain it,' said Alice, (she had grown so large in the last few minutes that she wasn't a bit afraid of interrupting him,) 'I'll give him sixpence."
+},
+{
+"i": 79,
+"ini": 411.18,
+"fim": 414.62,
+"en": "I don't believe there's an atom of meaning in it.'"
+},
+{
+"i": 80,
+"ini": 414.62,
+"fim": 424.18,
+"en": "The jury all wrote down on their slates, 'SHE doesn't believe there's an atom of meaning in it,' but none of them attempted to explain the paper."
+},
+{
+"i": 81,
+"ini": 424.18,
+"fim": 430.52,
+"en": "'If there's no meaning in it,' said the King, 'that saves a world of trouble, you know, as we needn't try to find any."
+},
+{
+"i": 82,
+"ini": 430.52,
+"fim": 448.88,
+"en": "And yet I don't know,' he went on, spreading out the verses on his knee, and looking at them with one eye; 'I seem to see some meaning in them, after all. \" — SAID I COULD NOT SWIM — \" you can't swim, can you?' he added, turning to the Knave."
+},
+{
+"i": 83,
+"ini": 448.88,
+"fim": 450.7,
+"en": "The Knave shook his head sadly."
+},
+{
+"i": 84,
+"ini": 450.7,
+"fim": 452.96,
+"en": "'Do I look like it?' he said."
+},
+{
+"i": 85,
+"ini": 452.96,
+"fim": 457.58,
+"en": "(Which he certainly did NOT, being made entirely of cardboard.)"
+},
+{
+"i": 86,
+"ini": 457.58,
+"fim": 475.04,
+"en": "'All right, so far,' said the King, and he went on muttering over the verses to himself: '\"WE KNOW IT TO BE TRUE — \" that's the jury, of course — \"I GAVE HER ONE, THEY GAVE HIM TWO — \" why, that must be what he did with the tarts, you know — '"
+},
+{
+"i": 87,
+"ini": 475.04,
+"fim": 480.78,
+"en": "'But, it goes on \"THEY ALL RETURNED FROM HIM TO YOU,\"' said Alice."
+},
+{
+"i": 88,
+"ini": 480.78,
+"fim": 485.76,
+"en": "'Why, there they are!' said the King triumphantly, pointing to the tarts on the table."
+},
+{
+"i": 89,
+"ini": 485.76,
+"fim": 487.54,
+"en": "'Nothing can be clearer than THAT."
+},
+{
+"i": 90,
+"ini": 487.54,
+"fim": 494.96,
+"en": "Then again — \"BEFORE SHE HAD THIS FIT — \" you never had fits, my dear, I think?' he said to the Queen."
+},
+{
+"i": 91,
+"ini": 494.96,
+"fim": 500.76,
+"en": "'Never!' said the Queen furiously, throwing an inkstand at the Lizard as she spoke."
+},
+{
+"i": 92,
+"ini": 500.76,
+"fim": 513.46,
+"en": "(The unfortunate little Bill had left off writing on his slate with one finger, as he found it made no mark; but he now hastily began again, using the ink, that was trickling down his face, as long as it lasted.)"
+},
+{
+"i": 93,
+"ini": 513.46,
+"fim": 519.82,
+"en": "'Then the words don't FIT you,' said the King, looking round the court with a smile."
+},
+{
+"i": 94,
+"ini": 519.82,
+"fim": 523.44,
+"en": "There was a dead silence."
+},
+{
+"i": 95,
+"ini": 523.44,
+"fim": 535.18,
+"en": "'It's a pun!' the King added in an offended tone, and everybody laughed, 'Let the jury consider their verdict,' the King said, for about the twentieth time that day."
+},
+{
+"i": 96,
+"ini": 535.18,
+"fim": 537.0,
+"en": "'No, no!' said the Queen."
+},
+{
+"i": 97,
+"ini": 537.0,
+"fim": 539.96,
+"en": "'Sentence first — verdict afterwards.'"
+},
+{
+"i": 98,
+"ini": 539.96,
+"fim": 543.88,
+"en": "'Stuff and nonsense!' said Alice loudly."
+},
+{
+"i": 99,
+"ini": 543.88,
+"fim": 546.98,
+"en": "'The idea of having the sentence first!'"
+},
+{
+"i": 100,
+"ini": 546.98,
+"fim": 550.4,
+"en": "'Hold your tongue!' said the Queen, turning purple."
+},
+{
+"i": 101,
+"ini": 550.4,
+"fim": 552.46,
+"en": "'I won't!' said Alice."
+},
+{
+"i": 102,
+"ini": 552.46,
+"fim": 557.0,
+"en": "'Off with her head!' the Queen shouted at the top of her voice."
+},
+{
+"i": 103,
+"ini": 557.0,
+"fim": 558.98,
+"en": "Nobody moved."
+},
+{
+"i": 104,
+"ini": 558.98,
+"fim": 565.28,
+"en": "'Who cares for you?' said Alice, (she had grown to her full size by this time.)"
+},
+{
+"i": 105,
+"ini": 565.28,
+"fim": 568.48,
+"en": "'You're nothing but a pack of cards!'"
+},
+{
+"i": 106,
+"ini": 568.48,
+"fim": 589.56,
+"en": "At this the whole pack rose up into the air, and came flying down upon her: she gave a little scream, half of fright and half of anger, and tried to beat them off, and found herself lying on the bank, with her head in the lap of her sister, who was gently brushing away some dead leaves that had fluttered down from the trees upon her face."
+},
+{
+"i": 107,
+"ini": 589.56,
+"fim": 595.56,
+"en": "'Wake up, Alice dear!' said her sister; 'Why, what a long sleep you've had!'"
+},
+{
+"i": 108,
+"ini": 595.56,
+"fim": 616.4,
+"en": "'Oh, I've had such a curious dream!' said Alice, and she told her sister, as well as she could remember them, all these strange Adventures of hers that you have just been reading about; and when she had finished, her sister kissed her, and said, 'It WAS a curious dream, dear, certainly: but now run in to your tea; it's getting late.'"
+},
+{
+"i": 109,
+"ini": 616.4,
+"fim": 623.98,
+"en": "So Alice got up and ran off, thinking while she ran, as well she might, what a wonderful dream it had been."
+},
+{
+"i": 110,
+"ini": 623.98,
+"fim": 638.88,
+"en": "But her sister sat still just as she left her, leaning her head on her hand, watching the setting sun, and thinking of little Alice and all her wonderful Adventures, till she too began dreaming after a fashion, and this was her dream: —"
+},
+{
+"i": 111,
+"ini": 638.88,
+"fim": 665.66,
+"en": "First, she dreamed of little Alice herself, and once again the tiny hands were clasped upon her knee, and the bright eager eyes were looking up into hers — she could hear the very tones of her voice, and see that queer little toss of her head to keep back the wandering hair that WOULD always get into her eyes — and still as she listened, or seemed to listen, the whole place around her became alive with the strange creatures of her little sister's dream."
+},
+{
+"i": 112,
+"ini": 665.66,
+"fim": 703.72,
+"en": "The long grass rustled at her feet as the White Rabbit hurried by — the frightened Mouse splashed his way through the neighbouring pool — she could hear the rattle of the teacups as the March Hare and his friends shared their never-ending meal, and the shrill voice of the Queen ordering off her unfortunate guests to execution — once more the pig-baby was sneezing on the Duchess's knee, while plates and dishes crashed around it — once more the shriek of the Gryphon, the squeaking of the Lizard's slate-pencil, and the choking of the suppressed guinea-pigs, filled the air, mixed up with the distant sobs of the miserable Mock Turtle."
+},
+{
+"i": 113,
+"ini": 703.72,
+"fim": 742.9,
+"en": "So she sat on, with closed eyes, and half believed herself in Wonderland, though she knew she had but to open them again, and all would change to dull reality — the grass would be only rustling in the wind, and the pool rippling to the waving of the reeds — the rattling teacups would change to tinkling sheep-bells, and the Queen's shrill cries to the voice of the shepherd boy — and the sneeze of the baby, the shriek of the Gryphon, and all the other queer noises, would change (she knew) to the confused clamour of the busy farm-yard — while the lowing of the cattle in the distance would take the place of the Mock Turtle's heavy sobs."
+},
+{
+"i": 114,
+"ini": 742.9,
+"fim": 778.38,
+"en": "Lastly, she pictured to herself how this same little sister of hers would, in the after-time, be herself a grown woman; and how she would keep, through all her riper years, the simple and loving heart of her childhood: and how she would gather about her other little children, and make THEIR eyes bright and eager with many a strange tale, perhaps even with the dream of Wonderland of long ago: and how she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days."
+},
+{
+"i": 115,
+"ini": 778.38,
+"fim": 786.6,
+"en": "THE END"
+}
+]
+}

@@ -1,0 +1,217 @@
+== aesop cap 1: 60 frases, áudio 376s, última frase termina em 367s
+   ! ritmo estranho (3 car/s, 5.80s): "THE WOLF AND THE KID"
+   alertas: 1
+   amostra 21.04-26.84  THE WOLF AND THE KID
+   amostra 205.92-213.62  "Take hold of this stick with your teeth and we will carry you far up in the air
+   amostra 361.74-366.58  Do not attempt the impossible.
+== aesop cap 2: 56 frases, áudio 360s, última frase termina em 284s
+   alertas: 0
+   amostra 12.32-16.76  THE DOG, THE COCK, AND THE FOX
+   amostra 152.70-156.28  All we have to do is to hang a bell about the Cat's neck.
+   amostra 281.56-284.36  Do not attempt too much at once.
+== aesop cap 3: 46 frases, áudio 324s, última frase termina em 314s
+   alertas: 0
+   amostra 22.10-24.52  HERCULES AND THE WAGONER
+   amostra 166.06-171.78  They then went to bed in a cozy nest in the hedgerow and slept in quiet and comf
+   amostra 306.72-314.44  There are many who pretend to despise and belittle that which is beyond their re
+== aesop cap 4: 44 frases, áudio 276s, última frase termina em 261s
+   ! ritmo estranho (4 car/s, 8.80s): "They complain most who suffer least."
+   alertas: 1
+   amostra 15.58-18.62  THE BUNDLE OF STICKS
+   amostra 138.90-141.42  "What!" snarled the Wolf, whirling around.
+   amostra 252.38-261.18  They complain most who suffer least.
+== aesop cap 5: 53 frases, áudio 382s, última frase termina em 369s
+   ! ritmo estranho (3 car/s, 1.94s): "Wolf!""
+   ! ritmo estranho (3 car/s, 1.86s): "Wolf!""
+   ! ritmo estranho (3 car/s, 1.76s): "Wolf!""
+   ! ritmo estranho (4 car/s, 5.04s): "THE GNAT AND THE BULL"
+   ! ritmo estranho (5 car/s, 3.06s): "THE PLANE TREE"
+   alertas: 5
+   amostra 26.28-29.74  THE LION AND THE MOUSE
+   amostra 200.38-202.24  Wolf!"
+   amostra 363.88-369.24  Our best blessings are often the least appreciated.
+== aesop cap 6: 45 frases, áudio 240s, última frase termina em 233s
+   alertas: 0
+   amostra 21.08-23.96  THE FARMER AND THE STORK
+   amostra 133.80-136.98  THE TRAVELERS AND THE PURSE
+   amostra 231.28-232.68  Ignore them.
+== aesop cap 7: 62 frases, áudio 371s, última frase termina em 362s
+   alertas: 0
+   amostra 15.36-20.18  THE FROGS WHO WISHED FOR A KING
+   amostra 208.40-214.32  "Well sir," she said, "if I must stay awake, I am going to settle right down to 
+   amostra 355.46-361.88  Better to yield when it is folly to resist, than to resist stubbornly and be des
+== aesop cap 8: 43 frases, áudio 252s, última frase termina em 245s
+   alertas: 0
+   amostra 21.96-24.86  THE RAT AND THE ELEPHANT
+   amostra 118.12-127.78  The stones were flying thick and fast and the Boys were enjoying themselves very
+   amostra 240.76-244.66  There's a time for work and a time for play.
+== aesop cap 9: 37 frases, áudio 275s, última frase termina em 261s
+   alertas: 0
+   amostra 18.12-20.34  THE ASS CARRYING THE IMAGE
+   amostra 138.28-147.60  The trunk of a fallen tree formed the only means of crossing the chasm, and on t
+   amostra 255.24-260.82  The same measures will not suit all circumstances.
+== aesop cap 10: 37 frases, áudio 233s, última frase termina em 224s
+   ! ritmo estranho (3 car/s, 6.30s): "THE LION AND THE GNAT"
+   alertas: 1
+   amostra 11.94-18.24  THE LION AND THE GNAT
+   amostra 114.78-117.28  "Suppose this city is Rhodes.
+   amostra 220.98-224.22  Do not try to ape your betters.
+== aesop cap 11: 48 frases, áudio 284s, última frase termina em 276s
+   ! ritmo estranho (3 car/s, 7.40s): "THE WILD BOAR AND THE FOX"
+   alertas: 1
+   amostra 17.50-24.90  THE WILD BOAR AND THE FOX
+   amostra 149.84-153.02  Traitors may expect treachery.
+   amostra 271.64-276.32  Those who have all the toil do not always get the profit.
+== aesop cap 12: 55 frases, áudio 301s, última frase termina em 294s
+   ! ritmo estranho (3 car/s, 7.74s): "THE WOLF AND THE LAMB"
+   alertas: 1
+   amostra 18.10-25.84  THE WOLF AND THE LAMB
+   amostra 142.82-144.82  "That means me, I suppose.
+   amostra 288.10-294.10  Do not play tricks on your neighbors unless you can stand the same treatment you
+== aesop cap 13: 41 frases, áudio 218s, última frase termina em 211s
+   alertas: 0
+   amostra 16.74-19.40  THE TRAVELERS AND THE SEA
+   amostra 93.70-96.32  Pray tell me, how did you get it?"
+   amostra 206.34-210.82  Do not sacrifice your freedom for the sake of pomp and show.
+== aesop cap 14: 51 frases, áudio 281s, última frase termina em 274s
+   alertas: 0
+   amostra 15.60-19.70  THE MICE AND THE WEASELS
+   amostra 147.04-151.52  So he went away pulling in his belt and promising to return.
+   amostra 268.54-273.62  The loud-mouthed boaster does not impress nor frighten those who know him.
+== aesop cap 15: 61 frases, áudio 302s, última frase termina em 294s
+   alertas: 0
+   amostra 12.84-18.78  THE DOG AND HIS MASTER'S DINNER
+   amostra 157.58-162.74  But the Dolphins took the shipwrecked people on their backs and swam with them t
+   amostra 291.56-294.34  Stick to your trade.
+== aesop cap 16: 42 frases, áudio 226s, última frase termina em 218s
+   alertas: 0
+   amostra 14.60-18.16  THE MONKEY AND THE CAT
+   amostra 115.48-120.40  It is easy and also contemptible to kick a man that is down.
+   amostra 214.26-218.50  The strong are apt to settle questions to their own advantage.
+== aesop cap 17: 56 frases, áudio 297s, última frase termina em 288s
+   alertas: 0
+   amostra 16.22-18.82  THE BEAR AND THE BEES
+   amostra 171.86-178.48  Do not be too hard to suit or you may have to be content with the worst or with 
+   amostra 285.16-288.34  The trickster is easily tricked.
+== aesop cap 18: 40 frases, áudio 314s, última frase termina em 294s
+   ! ritmo estranho (5 car/s, 4.52s): "THE DOG IN THE MANGER"
+   ! ritmo estranho (4 car/s, 5.60s): "THE WOLF AND THE GOAT"
+   ! ritmo estranho (5 car/s, 6.10s): "THE ASS AND THE GRASSHOPPERS"
+   ! ritmo estranho (2 car/s, 4.26s): "THE MULE"
+   ! ritmo estranho (5 car/s, 5.52s): ""I was mistaken," he said."
+   alertas: 5
+   amostra 23.68-28.20  THE DOG IN THE MANGER
+   amostra 160.52-166.62  THE ASS AND THE GRASSHOPPERS
+   amostra 286.68-294.14  Be sure of your pedigree before you boast of it.
+== aesop cap 19: 50 frases, áudio 436s, última frase termina em 422s
+   alertas: 0
+   amostra 26.18-30.18  THE FOX AND THE GOAT
+   amostra 237.92-243.74  As he looked at me he waved his fine long tail and smiled.
+   amostra 414.20-422.06  The useful is of much more importance and value, than the ornamental.
+== aesop cap 20: 52 frases, áudio 418s, última frase termina em 401s
+   ! ritmo estranho (2 car/s, 10.38s): "THE FARMER AND THE CRANES"
+   ! ritmo estranho (5 car/s, 5.02s): "THE FARMER AND HIS SONS"
+   ! ritmo estranho (5 car/s, 6.48s): "Industry is itself a treasure."
+   ! ritmo estranho (3 car/s, 4.70s): "THE TWO POTS"
+   ! ritmo estranho (4 car/s, 14.24s): "Those who have plenty want more and so lose all they have."
+   alertas: 5
+   amostra 23.50-33.88  THE FARMER AND THE CRANES
+   amostra 177.84-183.88  Spare no energy and leave no spot unturned in your search."
+   amostra 386.52-400.76  Those who have plenty want more and so lose all they have.
+== aesop cap 21: 49 frases, áudio 272s, última frase termina em 265s
+   ! ritmo estranho (30 car/s, 2.74s): ""We know how you would treat us later on, if some strangers "
+   alertas: 1
+   amostra 22.46-27.46  THE FIGHTING BULLS AND THE FROG
+   amostra 146.68-153.04  And that was all the sympathy the poor Mouse got.
+   amostra 262.26-264.76  It is unwise to treat old friends badly for the sake of new ones.
+== aesop cap 22: 40 frases, áudio 270s, última frase termina em 260s
+   ! ritmo estranho (5 car/s, 2.96s): "THE ASTROLOGER"
+   alertas: 1
+   amostra 17.58-22.72  THE SPENDTHRIFT AND THE SWALLOW
+   amostra 145.36-153.54  He visited the hen house very often and at last got so greedy that he would swal
+   amostra 254.16-260.10  Take care of the little things and the big things will take care of themselves.
+== aesop cap 23: 61 frases, áudio 443s, última frase termina em 429s
+   ! ritmo estranho (4 car/s, 1.62s): "Oh no!"
+   alertas: 1
+   amostra 27.22-32.08  THREE BULLOCKS AND A LION
+   amostra 252.66-257.10  Then they wept and wailed and called on Mercury to help them.
+   amostra 424.34-428.70  Be content with your lot.
+== aesop cap 24: 45 frases, áudio 371s, última frase termina em 357s
+   alertas: 0
+   amostra 25.40-29.02  THE SERPENT AND THE EAGLE
+   amostra 180.88-187.32  There the first he laid hands on and killed was the Wolf.
+   amostra 351.26-356.84  Even the weakest may find means to avenge a wrong.
+== aesop cap 25: 49 frases, áudio 320s, última frase termina em 313s
+   alertas: 0
+   amostra 19.12-21.44  THE OLD LION AND THE FOX
+   amostra 148.94-156.36  Every day the Dog would run to meet the Master, frisking playfully about and lea
+   amostra 308.80-312.82  Do not count your chickens before they are hatched.
+== aesop cap 26: 65 frases, áudio 307s, última frase termina em 298s
+   ! ritmo estranho (3 car/s, 2.98s): "THE MISER"
+   ! ritmo estranho (5 car/s, 1.28s): ""What!"
+   alertas: 2
+   amostra 16.38-20.80  THE WOLF AND THE SHEPHERD
+   amostra 157.12-161.32  It is worth just as much to you as the treasure you lost!"
+   amostra 293.54-297.52  There is nothing worth so much as liberty.
+== aesop cap 27: 54 frases, áudio 326s, última frase termina em 309s
+   ! ritmo estranho (5 car/s, 2.82s): "THE QUACK TOAD"
+   alertas: 1
+   amostra 19.74-22.28  THE FOX AND THE HEDGEHOG
+   amostra 143.20-147.76  And so the Bat escaped with his life a second time.
+   amostra 302.60-308.62  Do not listen to the advice of him who seeks to lower you to his own level.
+== aesop cap 28: 44 frases, áudio 269s, última frase termina em 253s
+   alertas: 0
+   amostra 18.12-19.22  THE MISCHIEVOUS DOG
+   amostra 133.52-138.86  Do not expect constancy in others if you have none yourself.
+   amostra 248.54-252.80  Whatever you do, do with all your might.
+== aesop cap 29: 41 frases, áudio 311s, última frase termina em 301s
+   ! ritmo estranho (4 car/s, 3.14s): "THE OLD LION"
+   alertas: 1
+   amostra 25.44-28.58  THE OLD LION
+   amostra 181.40-190.78  Two Men were traveling in company through a forest, when, all at once, a huge Be
+   amostra 297.42-301.10  Give a finger and lose a hand.
+== aesop cap 30: 53 frases, áudio 252s, última frase termina em 244s
+   alertas: 0
+   amostra 15.84-19.32  THE FOX AND THE MONKEY
+   amostra 142.42-145.10  THE FLIES AND THE HONEY
+   amostra 240.98-243.86  Everything is fair in love.
+== aesop cap 31: 64 frases, áudio 340s, última frase termina em 331s
+   alertas: 0
+   amostra 14.54-19.96  THE STAG, THE SHEEP, AND THE WOLF
+   amostra 146.20-153.24  "And so far as shepherds are concerned, we all know they belong to that puny rac
+   amostra 328.06-331.14  It is very foolish to be greedy.
+== aesop cap 32: 68 frases, áudio 424s, última frase termina em 417s
+   alertas: 0
+   amostra 15.52-19.96  THE HARE AND THE TORTOISE
+   amostra 211.34-218.10  Then one day, when the ripe golden grain waved in the breeze, the Farmer and his
+   amostra 413.06-416.78  The wise do not let themselves be tricked a second time.
+== aesop cap 33: 63 frases, áudio 380s, última frase termina em 370s
+   ! ritmo estranho (3 car/s, 6.92s): "THE FOX AND THE CROW"
+   alertas: 1
+   amostra 18.00-24.92  THE FOX AND THE CROW
+   amostra 189.96-198.32  One day, a long time ago, an old Miller and his Son were on their way to market 
+   amostra 366.28-369.74  A kindness is never wasted.
+== aesop cap 34: 45 frases, áudio 220s, última frase termina em 210s
+   alertas: 0
+   amostra 15.40-19.18  THE MAN AND THE SATYR
+   amostra 111.76-120.70  It was the right password, but when the Kid peeped through a crack in the door a
+   amostra 207.50-210.06  Mother love is blind.
+== aesop cap 35: 50 frases, áudio 283s, última frase termina em 271s
+   alertas: 0
+   amostra 20.62-24.78  THE LION, THE ASS, AND THE FOX
+   amostra 149.36-152.90  Might makes right.
+   amostra 264.34-271.04  Gentleness and kind persuasion win where force and bluster fail.
+== aesop cap 36: 45 frases, áudio 439s, última frase termina em 425s
+   ! ritmo estranho (5 car/s, 4.30s): "THE HARE AND HIS EARS"
+   ! ritmo estranho (4 car/s, 5.60s): "THE WOLVES AND THE SHEEP"
+   ! ritmo estranho (5 car/s, 6.42s): "Do not give up friends for foes."
+   ! ritmo estranho (5 car/s, 4.40s): "THE COCK AND THE FOX"
+   alertas: 4
+   amostra 34.02-38.32  THE HARE AND HIS EARS
+   amostra 222.82-229.24  Do not give up friends for foes.
+   amostra 407.36-425.04  A fool may deceive by his dress and appearance, but his words will soon show wha
+== aesop cap 37: 18 frases, áudio 118s, última frase termina em 107s
+   alertas: 0
+   amostra 18.14-23.16  THE FISHERMAN AND THE LITTLE FISH
+   amostra 55.92-60.84  A small gain is worth more than a large promise.
+   amostra 103.80-106.72  Pride goes before a fall.

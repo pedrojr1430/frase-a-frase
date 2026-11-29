@@ -1,0 +1,955 @@
+{
+"audio": "https://archive.org/download/alices_adventures_1003/alices_adventures_07_carroll_64kb.mp3",
+"duracao": 894.3,
+"assinatura": "56f0c18ae364",
+"frases": [
+{
+"i": 0,
+"ini": 7.88,
+"fim": 10.44,
+"en": "CHAPTER VII."
+},
+{
+"i": 1,
+"ini": 10.44,
+"fim": 12.88,
+"en": "A Mad Tea-Party"
+},
+{
+"i": 2,
+"ini": 12.88,
+"fim": 29.1,
+"en": "There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it: a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head."
+},
+{
+"i": 3,
+"ini": 29.1,
+"fim": 36.2,
+"en": "'Very uncomfortable for the Dormouse,' thought Alice; 'only, as it's asleep, I suppose it doesn't mind.'"
+},
+{
+"i": 4,
+"ini": 36.2,
+"fim": 42.88,
+"en": "The table was a large one, but the three were all crowded together at one corner of it: 'No room!"
+},
+{
+"i": 5,
+"ini": 42.88,
+"fim": 45.92,
+"en": "No room!' they cried out when they saw Alice coming."
+},
+{
+"i": 6,
+"ini": 45.92,
+"fim": 53.06,
+"en": "'There's PLENTY of room!' said Alice indignantly, and she sat down in a large arm-chair at one end of the table."
+},
+{
+"i": 7,
+"ini": 53.06,
+"fim": 58.92,
+"en": "'Have some wine,' the March Hare said in an encouraging tone."
+},
+{
+"i": 8,
+"ini": 58.92,
+"fim": 62.34,
+"en": "Alice looked all round the table, but there was nothing on it but tea."
+},
+{
+"i": 9,
+"ini": 62.34,
+"fim": 65.58,
+"en": "'I don't see any wine,' she remarked."
+},
+{
+"i": 10,
+"ini": 65.58,
+"fim": 68.52,
+"en": "'There isn't any,' said the March Hare."
+},
+{
+"i": 11,
+"ini": 68.52,
+"fim": 72.84,
+"en": "'Then it wasn't very civil of you to offer it,' said Alice angrily."
+},
+{
+"i": 12,
+"ini": 72.84,
+"fim": 78.38,
+"en": "'It wasn't very civil of you to sit down without being invited,' said the March Hare."
+},
+{
+"i": 13,
+"ini": 78.38,
+"fim": 84.66,
+"en": "'I didn't know it was YOUR table,' said Alice; 'it's laid for a great many more than three.'"
+},
+{
+"i": 14,
+"ini": 84.66,
+"fim": 87.82,
+"en": "'Your hair wants cutting,' said the Hatter."
+},
+{
+"i": 15,
+"ini": 87.82,
+"fim": 93.86,
+"en": "He had been looking at Alice for some time with great curiosity, and this was his first speech."
+},
+{
+"i": 16,
+"ini": 93.86,
+"fim": 101.58,
+"en": "'You should learn not to make personal remarks,' Alice said with some severity; 'it's very rude.'"
+},
+{
+"i": 17,
+"ini": 101.58,
+"fim": 111.92,
+"en": "The Hatter opened his eyes very wide on hearing this; but all he SAID was, 'Why is a raven like a writing-desk?'"
+},
+{
+"i": 18,
+"ini": 111.92,
+"fim": 115.24,
+"en": "'Come, we shall have some fun now!' thought Alice."
+},
+{
+"i": 19,
+"ini": 115.24,
+"fim": 121.04,
+"en": "'I'm glad they've begun asking riddles. — I believe I can guess that,' she added aloud."
+},
+{
+"i": 20,
+"ini": 121.04,
+"fim": 125.96,
+"en": "'Do you mean that you think you can find out the answer to it?' said the March Hare."
+},
+{
+"i": 21,
+"ini": 125.96,
+"fim": 128.8,
+"en": "'Exactly so,' said Alice."
+},
+{
+"i": 22,
+"ini": 128.8,
+"fim": 132.6,
+"en": "'Then you should say what you mean,' the March Hare went on."
+},
+{
+"i": 23,
+"ini": 132.6,
+"fim": 140.94,
+"en": "'I do,' Alice hastily replied; 'at least — at least I mean what I say — that's the same thing, you know.'"
+},
+{
+"i": 24,
+"ini": 140.94,
+"fim": 143.72,
+"en": "'Not the same thing a bit!' said the Hatter."
+},
+{
+"i": 25,
+"ini": 143.72,
+"fim": 150.68,
+"en": "'You might just as well say that \"I see what I eat\" is the same thing as \"I eat what I see\"!'"
+},
+{
+"i": 26,
+"ini": 150.68,
+"fim": 159.98,
+"en": "'You might just as well say,' added the March Hare, 'that \"I like what I get\" is the same thing as \"I get what I like\"!'"
+},
+{
+"i": 27,
+"ini": 159.98,
+"fim": 172.34,
+"en": "'You might just as well say,' added the Dormouse, who seemed to be talking in his sleep, 'that \"I breathe when I sleep\" is the same thing as \"I sleep when I breathe\"!'"
+},
+{
+"i": 28,
+"ini": 172.34,
+"fim": 187.26,
+"en": "'It IS the same thing with you,' said the Hatter, and here the conversation dropped, and the party sat silent for a minute, while Alice thought over all she could remember about ravens and writing-desks, which wasn't much."
+},
+{
+"i": 29,
+"ini": 187.26,
+"fim": 190.62,
+"en": "The Hatter was the first to break the silence."
+},
+{
+"i": 30,
+"ini": 190.62,
+"fim": 202.22,
+"en": "'What day of the month is it?' he said, turning to Alice: he had taken his watch out of his pocket, and was looking at it uneasily, shaking it every now and then, and holding it to his ear."
+},
+{
+"i": 31,
+"ini": 202.22,
+"fim": 207.38,
+"en": "Alice considered a little, and then said 'The fourth.'"
+},
+{
+"i": 32,
+"ini": 207.38,
+"fim": 210.72,
+"en": "'Two days wrong!' sighed the Hatter."
+},
+{
+"i": 33,
+"ini": 210.72,
+"fim": 216.36,
+"en": "'I told you butter wouldn't suit the works!' he added looking angrily at the March Hare."
+},
+{
+"i": 34,
+"ini": 216.36,
+"fim": 222.28,
+"en": "'It was the BEST butter,' the March Hare meekly replied."
+},
+{
+"i": 35,
+"ini": 222.28,
+"fim": 229.48,
+"en": "'Yes, but some crumbs must have got in as well,' the Hatter grumbled: 'you shouldn't have put it in with the bread-knife.'"
+},
+{
+"i": 36,
+"ini": 229.48,
+"fim": 243.24,
+"en": "The March Hare took the watch and looked at it gloomily: then he dipped it into his cup of tea, and looked at it again: but he could think of nothing better to say than his first remark, 'It was the BEST butter, you know.'"
+},
+{
+"i": 37,
+"ini": 243.24,
+"fim": 247.4,
+"en": "Alice had been looking over his shoulder with some curiosity."
+},
+{
+"i": 38,
+"ini": 247.4,
+"fim": 249.88,
+"en": "'What a funny watch!' she remarked."
+},
+{
+"i": 39,
+"ini": 249.88,
+"fim": 254.82,
+"en": "'It tells the day of the month, and doesn't tell what o'clock it is!'"
+},
+{
+"i": 40,
+"ini": 254.82,
+"fim": 257.62,
+"en": "'Why should it?' muttered the Hatter."
+},
+{
+"i": 41,
+"ini": 257.62,
+"fim": 260.84,
+"en": "'Does YOUR watch tell you what year it is?'"
+},
+{
+"i": 42,
+"ini": 260.84,
+"fim": 269.28,
+"en": "'Of course not,' Alice replied very readily: 'but that's because it stays the same year for such a long time together.'"
+},
+{
+"i": 43,
+"ini": 269.28,
+"fim": 272.58,
+"en": "'Which is just the case with MINE,' said the Hatter."
+},
+{
+"i": 44,
+"ini": 272.58,
+"fim": 275.2,
+"en": "Alice felt dreadfully puzzled."
+},
+{
+"i": 45,
+"ini": 275.2,
+"fim": 281.08,
+"en": "The Hatter's remark seemed to have no sort of meaning in it, and yet it was certainly English."
+},
+{
+"i": 46,
+"ini": 281.08,
+"fim": 286.78,
+"en": "'I don't quite understand you,' she said, as politely as she could."
+},
+{
+"i": 47,
+"ini": 286.78,
+"fim": 293.54,
+"en": "'The Dormouse is asleep again,' said the Hatter, and he poured a little hot tea upon its nose."
+},
+{
+"i": 48,
+"ini": 293.54,
+"fim": 303.48,
+"en": "The Dormouse shook its head impatiently, and said, without opening its eyes, 'Of course, of course; just what I was going to remark myself.'"
+},
+{
+"i": 49,
+"ini": 303.48,
+"fim": 308.84,
+"en": "'Have you guessed the riddle yet?' the Hatter said, turning to Alice again."
+},
+{
+"i": 50,
+"ini": 308.84,
+"fim": 313.04,
+"en": "'No, I give it up,' Alice replied: 'what's the answer?'"
+},
+{
+"i": 51,
+"ini": 313.04,
+"fim": 316.4,
+"en": "'I haven't the slightest idea,' said the Hatter."
+},
+{
+"i": 52,
+"ini": 316.4,
+"fim": 319.18,
+"en": "'Nor I,' said the March Hare."
+},
+{
+"i": 53,
+"ini": 319.18,
+"fim": 322.08,
+"en": "Alice sighed wearily."
+},
+{
+"i": 54,
+"ini": 322.08,
+"fim": 330.84,
+"en": "'I think you might do something better with the time,' she said, 'than waste it in asking riddles that have no answers.'"
+},
+{
+"i": 55,
+"ini": 330.84,
+"fim": 336.44,
+"en": "'If you knew Time as well as I do,' said the Hatter, 'you wouldn't talk about wasting IT."
+},
+{
+"i": 56,
+"ini": 336.44,
+"fim": 338.4,
+"en": "It's HIM.'"
+},
+{
+"i": 57,
+"ini": 338.4,
+"fim": 341.46,
+"en": "'I don't know what you mean,' said Alice."
+},
+{
+"i": 58,
+"ini": 341.46,
+"fim": 345.8,
+"en": "'Of course you don't!' the Hatter said, tossing his head contemptuously."
+},
+{
+"i": 59,
+"ini": 345.8,
+"fim": 348.88,
+"en": "'I dare say you never even spoke to Time!'"
+},
+{
+"i": 60,
+"ini": 348.88,
+"fim": 355.48,
+"en": "'Perhaps not,' Alice cautiously replied: 'but I know I have to beat time when I learn music.'"
+},
+{
+"i": 61,
+"ini": 355.48,
+"fim": 358.46,
+"en": "'Ah! that accounts for it,' said the Hatter."
+},
+{
+"i": 62,
+"ini": 358.46,
+"fim": 360.02,
+"en": "'He won't stand beating."
+},
+{
+"i": 63,
+"ini": 360.02,
+"fim": 365.38,
+"en": "Now, if you only kept on good terms with him, he'd do almost anything you liked with the clock."
+},
+{
+"i": 64,
+"ini": 365.38,
+"fim": 375.84,
+"en": "For instance, suppose it were nine o'clock in the morning, just time to begin lessons: you'd only have to whisper a hint to Time, and round goes the clock in a twinkling!"
+},
+{
+"i": 65,
+"ini": 375.84,
+"fim": 378.62,
+"en": "Half-past one, time for dinner!'"
+},
+{
+"i": 66,
+"ini": 378.62,
+"fim": 383.62,
+"en": "('I only wish it was,' the March Hare said to itself in a whisper.)"
+},
+{
+"i": 67,
+"ini": 383.62,
+"fim": 391.42,
+"en": "'That would be grand, certainly,' said Alice thoughtfully: 'but then — I shouldn't be hungry for it, you know.'"
+},
+{
+"i": 68,
+"ini": 391.42,
+"fim": 398.5,
+"en": "'Not at first, perhaps,' said the Hatter: 'but you could keep it to half-past one as long as you liked.'"
+},
+{
+"i": 69,
+"ini": 398.5,
+"fim": 400.68,
+"en": "'Is that the way YOU manage?'"
+},
+{
+"i": 70,
+"ini": 400.68,
+"fim": 402.06,
+"en": "Alice asked."
+},
+{
+"i": 71,
+"ini": 402.06,
+"fim": 404.74,
+"en": "The Hatter shook his head mournfully."
+},
+{
+"i": 72,
+"ini": 404.74,
+"fim": 406.76,
+"en": "'Not I!' he replied."
+},
+{
+"i": 73,
+"ini": 406.76,
+"fim": 418.14,
+"en": "'We quarrelled last March — just before HE went mad, you know — ' (pointing with his tea spoon at the March Hare,) ' — it was at the great concert given by the Queen of Hearts, and I had to sing"
+},
+{
+"i": 74,
+"ini": 418.14,
+"fim": 420.34,
+"en": "\"Twinkle, twinkle, little bat!"
+},
+{
+"i": 75,
+"ini": 420.34,
+"fim": 422.86,
+"en": "How I wonder what you're at!\""
+},
+{
+"i": 76,
+"ini": 422.86,
+"fim": 425.32,
+"en": "You know the song, perhaps?'"
+},
+{
+"i": 77,
+"ini": 425.32,
+"fim": 428.5,
+"en": "'I've heard something like it,' said Alice."
+},
+{
+"i": 78,
+"ini": 428.5,
+"fim": 432.64,
+"en": "'It goes on, you know,' the Hatter continued, 'in this way: —"
+},
+{
+"i": 79,
+"ini": 432.64,
+"fim": 435.2,
+"en": "\"Up above the world you fly,"
+},
+{
+"i": 80,
+"ini": 435.2,
+"fim": 437.18,
+"en": "Like a tea-tray in the sky."
+},
+{
+"i": 81,
+"ini": 437.18,
+"fim": 439.0,
+"en": "Twinkle, twinkle — \"'"
+},
+{
+"i": 82,
+"ini": 439.0,
+"fim": 451.32,
+"en": "Here the Dormouse shook itself, and began singing in its sleep 'Twinkle, twinkle, twinkle, twinkle — ' and went on so long that they had to pinch it to make it stop."
+},
+{
+"i": 83,
+"ini": 451.32,
+"fim": 459.86,
+"en": "'Well, I'd hardly finished the first verse,' said the Hatter, 'when the Queen jumped up and bawled out, \"He's murdering the time!"
+},
+{
+"i": 84,
+"ini": 459.86,
+"fim": 461.46,
+"en": "Off with his head!\"'"
+},
+{
+"i": 85,
+"ini": 461.46,
+"fim": 465.28,
+"en": "'How dreadfully savage!' exclaimed Alice."
+},
+{
+"i": 86,
+"ini": 465.28,
+"fim": 471.86,
+"en": "'And ever since that,' the Hatter went on in a mournful tone, 'he won't do a thing I ask!"
+},
+{
+"i": 87,
+"ini": 471.86,
+"fim": 475.56,
+"en": "It's always six o'clock now.'"
+},
+{
+"i": 88,
+"ini": 475.56,
+"fim": 477.96,
+"en": "A bright idea came into Alice's head."
+},
+{
+"i": 89,
+"ini": 477.96,
+"fim": 482.38,
+"en": "'Is that the reason so many tea-things are put out here?' she asked."
+},
+{
+"i": 90,
+"ini": 482.38,
+"fim": 490.54,
+"en": "'Yes, that's it,' said the Hatter with a sigh: 'it's always tea-time, and we've no time to wash the things between whiles.'"
+},
+{
+"i": 91,
+"ini": 490.54,
+"fim": 494.74,
+"en": "'Then you keep moving round, I suppose?' said Alice."
+},
+{
+"i": 92,
+"ini": 494.74,
+"fim": 499.3,
+"en": "'Exactly so,' said the Hatter: 'as the things get used up.'"
+},
+{
+"i": 93,
+"ini": 499.3,
+"fim": 502.68,
+"en": "'But what happens when you come to the beginning again?'"
+},
+{
+"i": 94,
+"ini": 502.68,
+"fim": 504.86,
+"en": "Alice ventured to ask."
+},
+{
+"i": 95,
+"ini": 504.86,
+"fim": 508.64,
+"en": "'Suppose we change the subject,' the March Hare interrupted, yawning."
+},
+{
+"i": 96,
+"ini": 508.64,
+"fim": 510.44,
+"en": "'I'm getting tired of this."
+},
+{
+"i": 97,
+"ini": 510.44,
+"fim": 513.28,
+"en": "I vote the young lady tells us a story.'"
+},
+{
+"i": 98,
+"ini": 513.28,
+"fim": 518.26,
+"en": "'I'm afraid I don't know one,' said Alice, rather alarmed at the proposal."
+},
+{
+"i": 99,
+"ini": 518.26,
+"fim": 521.12,
+"en": "'Then the Dormouse shall!' they both cried."
+},
+{
+"i": 100,
+"ini": 521.12,
+"fim": 522.54,
+"en": "'Wake up, Dormouse!'"
+},
+{
+"i": 101,
+"ini": 522.54,
+"fim": 525.96,
+"en": "And they pinched it on both sides at once."
+},
+{
+"i": 102,
+"ini": 525.96,
+"fim": 529.08,
+"en": "The Dormouse slowly opened his eyes."
+},
+{
+"i": 103,
+"ini": 529.08,
+"fim": 536.44,
+"en": "'I wasn't asleep,' he said in a hoarse, feeble voice: 'I heard every word you fellows were saying.'"
+},
+{
+"i": 104,
+"ini": 536.44,
+"fim": 539.32,
+"en": "'Tell us a story!' said the March Hare."
+},
+{
+"i": 105,
+"ini": 539.32,
+"fim": 542.24,
+"en": "'Yes, please do!' pleaded Alice."
+},
+{
+"i": 106,
+"ini": 542.24,
+"fim": 547.98,
+"en": "'And be quick about it,' added the Hatter, 'or you'll be asleep again before it's done.'"
+},
+{
+"i": 107,
+"ini": 547.98,
+"fim": 559.74,
+"en": "'Once upon a time there were three little sisters,' the Dormouse began in a great hurry; 'and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well — '"
+},
+{
+"i": 108,
+"ini": 559.74,
+"fim": 566.62,
+"en": "'What did they live on?' said Alice, who always took a great interest in questions of eating and drinking."
+},
+{
+"i": 109,
+"ini": 566.62,
+"fim": 571.9,
+"en": "'They lived on treacle,' said the Dormouse, after thinking a minute or two."
+},
+{
+"i": 110,
+"ini": 571.9,
+"fim": 577.78,
+"en": "'They couldn't have done that, you know,' Alice gently remarked; 'they'd have been ill.'"
+},
+{
+"i": 111,
+"ini": 577.78,
+"fim": 582.04,
+"en": "'So they were,' said the Dormouse; 'VERY ill.'"
+},
+{
+"i": 112,
+"ini": 582.04,
+"fim": 593.6,
+"en": "Alice tried to fancy to herself what such an extraordinary ways of living would be like, but it puzzled her too much, so she went on: 'But why did they live at the bottom of a well?'"
+},
+{
+"i": 113,
+"ini": 593.6,
+"fim": 598.1,
+"en": "'Take some more tea,' the March Hare said to Alice, very earnestly."
+},
+{
+"i": 114,
+"ini": 598.1,
+"fim": 604.0,
+"en": "'I've had nothing yet,' Alice replied in an offended tone, 'so I can't take more.'"
+},
+{
+"i": 115,
+"ini": 604.0,
+"fim": 610.6,
+"en": "'You mean you can't take LESS,' said the Hatter: 'it's very easy to take MORE than nothing.'"
+},
+{
+"i": 116,
+"ini": 610.6,
+"fim": 614.08,
+"en": "'Nobody asked YOUR opinion,' said Alice."
+},
+{
+"i": 117,
+"ini": 614.08,
+"fim": 618.86,
+"en": "'Who's making personal remarks now?' the Hatter asked triumphantly."
+},
+{
+"i": 118,
+"ini": 618.86,
+"fim": 627.68,
+"en": "Alice did not quite know what to say to this: so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question."
+},
+{
+"i": 119,
+"ini": 627.68,
+"fim": 631.22,
+"en": "'Why did they live at the bottom of a well?'"
+},
+{
+"i": 120,
+"ini": 631.22,
+"fim": 638.92,
+"en": "The Dormouse again took a minute or two to think about it, and then said, 'It was a treacle-well.'"
+},
+{
+"i": 121,
+"ini": 638.92,
+"fim": 641.2,
+"en": "'There's no such thing!'"
+},
+{
+"i": 122,
+"ini": 641.2,
+"fim": 653.86,
+"en": "Alice was beginning very angrily, but the Hatter and the March Hare went 'Sh! sh!' and the Dormouse sulkily remarked, 'If you can't be civil, you'd better finish the story for yourself.'"
+},
+{
+"i": 123,
+"ini": 653.86,
+"fim": 655.84,
+"en": "'No, please go on!'"
+},
+{
+"i": 124,
+"ini": 655.84,
+"fim": 658.36,
+"en": "Alice said very humbly; 'I won't interrupt again."
+},
+{
+"i": 125,
+"ini": 658.36,
+"fim": 660.5,
+"en": "I dare say there may be ONE.'"
+},
+{
+"i": 126,
+"ini": 660.5,
+"fim": 664.16,
+"en": "'One, indeed!' said the Dormouse indignantly."
+},
+{
+"i": 127,
+"ini": 664.16,
+"fim": 666.18,
+"en": "However, he consented to go on."
+},
+{
+"i": 128,
+"ini": 666.18,
+"fim": 672.08,
+"en": "'And so these three little sisters — they were learning to draw, you know — '"
+},
+{
+"i": 129,
+"ini": 672.08,
+"fim": 676.56,
+"en": "'What did they draw?' said Alice, quite forgetting her promise."
+},
+{
+"i": 130,
+"ini": 676.56,
+"fim": 681.74,
+"en": "'Treacle,' said the Dormouse, without considering at all this time."
+},
+{
+"i": 131,
+"ini": 681.74,
+"fim": 687.0,
+"en": "'I want a clean cup,' interrupted the Hatter: 'let's all move one place on.'"
+},
+{
+"i": 132,
+"ini": 687.0,
+"fim": 697.76,
+"en": "He moved on as he spoke, and the Dormouse followed him: the March Hare moved into the Dormouse's place, and Alice rather unwillingly took the place of the March Hare."
+},
+{
+"i": 133,
+"ini": 697.76,
+"fim": 708.68,
+"en": "The Hatter was the only one who got any advantage from the change: and Alice was a good deal worse off than before, as the March Hare had just upset the milk-jug into his plate."
+},
+{
+"i": 134,
+"ini": 708.68,
+"fim": 716.62,
+"en": "Alice did not wish to offend the Dormouse again, so she began very cautiously: 'But I don't understand."
+},
+{
+"i": 135,
+"ini": 716.62,
+"fim": 719.52,
+"en": "Where did they draw the treacle from?'"
+},
+{
+"i": 136,
+"ini": 719.52,
+"fim": 728.48,
+"en": "'You can draw water out of a water-well,' said the Hatter; 'so I should think you could draw treacle out of a treacle-well — eh, stupid?'"
+},
+{
+"i": 137,
+"ini": 728.48,
+"fim": 735.94,
+"en": "'But they were IN the well,' Alice said to the Dormouse, not choosing to notice this last remark."
+},
+{
+"i": 138,
+"ini": 735.94,
+"fim": 740.22,
+"en": "'Of course they were', said the Dormouse; ' — well in.'"
+},
+{
+"i": 139,
+"ini": 740.22,
+"fim": 747.88,
+"en": "This answer so confused poor Alice, that she let the Dormouse go on for some time without interrupting it."
+},
+{
+"i": 140,
+"ini": 747.88,
+"fim": 759.76,
+"en": "'They were learning to draw,' the Dormouse went on, yawning and rubbing its eyes, for it was getting very sleepy; 'and they drew all manner of things — everything that begins with an M — '"
+},
+{
+"i": 141,
+"ini": 759.76,
+"fim": 762.8,
+"en": "'Why with an M?' said Alice."
+},
+{
+"i": 142,
+"ini": 762.8,
+"fim": 765.5,
+"en": "'Why not?' said the March Hare."
+},
+{
+"i": 143,
+"ini": 765.5,
+"fim": 767.92,
+"en": "Alice was silent."
+},
+{
+"i": 144,
+"ini": 767.92,
+"fim": 791.86,
+"en": "The Dormouse had closed its eyes by this time, and was going off into a doze; but, on being pinched by the Hatter, it woke up again with a little shriek, and went on: ' — that begins with an M, such as mouse-traps, and the moon, and memory, and muchness — you know you say things are \"much of a muchness\" — did you ever see such a thing as a drawing of a muchness?'"
+},
+{
+"i": 145,
+"ini": 791.86,
+"fim": 797.74,
+"en": "'Really, now you ask me,' said Alice, very much confused, 'I don't think — '"
+},
+{
+"i": 146,
+"ini": 797.74,
+"fim": 800.9,
+"en": "'Then you shouldn't talk,' said the Hatter."
+},
+{
+"i": 147,
+"ini": 800.9,
+"fim": 822.08,
+"en": "This piece of rudeness was more than Alice could bear: she got up in great disgust, and walked off; the Dormouse fell asleep instantly, and neither of the others took the least notice of her going, though she looked back once or twice, half hoping that they would call after her: the last time she saw them, they were trying to put the Dormouse into the teapot."
+},
+{
+"i": 148,
+"ini": 822.08,
+"fim": 827.86,
+"en": "'At any rate I'll never go THERE again!' said Alice as she picked her way through the wood."
+},
+{
+"i": 149,
+"ini": 827.86,
+"fim": 832.58,
+"en": "'It's the stupidest tea-party I ever was at in all my life!'"
+},
+{
+"i": 150,
+"ini": 832.58,
+"fim": 838.42,
+"en": "Just as she said this, she noticed that one of the trees had a door leading right into it."
+},
+{
+"i": 151,
+"ini": 838.42,
+"fim": 841.16,
+"en": "'That's very curious!' she thought."
+},
+{
+"i": 152,
+"ini": 841.16,
+"fim": 843.04,
+"en": "'But everything's curious today."
+},
+{
+"i": 153,
+"ini": 843.04,
+"fim": 845.46,
+"en": "I think I may as well go in at once.'"
+},
+{
+"i": 154,
+"ini": 845.46,
+"fim": 847.48,
+"en": "And in she went."
+},
+{
+"i": 155,
+"ini": 847.48,
+"fim": 853.5,
+"en": "Once more she found herself in the long hall, and close to the little glass table."
+},
+{
+"i": 156,
+"ini": 853.5,
+"fim": 862.66,
+"en": "'Now, I'll manage better this time,' she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden."
+},
+{
+"i": 157,
+"ini": 862.66,
+"fim": 881.76,
+"en": "Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and THEN — she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains."
+}
+]
+}

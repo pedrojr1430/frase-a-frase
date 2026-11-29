@@ -1,0 +1,133 @@
+== ohenry cap 1: 176 frases, áudio 1004s, última frase termina em 997s
+   alertas: 0
+   amostra 20.34-22.44  TOBIN'S PALM
+   amostra 521.44-523.02  Friedenhausman."
+   amostra 993.06-997.38  Step in," says the man, "and I'll send her down to ye."
+== ohenry cap 2: 155 frases, áudio 770s, última frase termina em 765s
+   alertas: 0
+   amostra 20.40-21.46  THE GIFT OF THE MAGI
+   amostra 395.00-402.84  Within forty minutes her head was covered with tiny, close-lying curls that made
+   amostra 762.56-764.92  They are the magi.
+== ohenry cap 3: 110 frases, áudio 794s, última frase termina em 787s
+   ! ritmo estranho (4 car/s, 0.96s): "Zip!"
+   alertas: 1
+   amostra 25.88-29.62  A COSMOPOLITE IN A CAFE
+   amostra 451.42-455.80  "Pardon me," I said, "but my curiosity was not altogether an idle one.
+   amostra 777.14-786.58  "Originally from Mattawamkeag, Maine, he said," continued McCarthy, "and he woul
+== ohenry cap 4: 147 frases, áudio 770s, última frase termina em 762s
+   alertas: 0
+   amostra 21.34-23.94  BETWEEN ROUNDS
+   amostra 411.84-415.88  But I've looked the house over from top to cellar, and it's gone he is.
+   amostra 752.48-761.60  Old man Denny folded his paper and hurried up the steps just as Mrs. Murphy was 
+== ohenry cap 5: 152 frases, áudio 868s, última frase termina em 861s
+   alertas: 0
+   amostra 21.48-23.82  THE SKYLIGHT ROOM
+   amostra 483.96-485.94  I named it Billy Jackson."
+   amostra 853.60-861.20  "Dr. William Jackson, the ambulance physician who attended the case, says the pa
+== ohenry cap 6: 167 frases, áudio 763s, última frase termina em 757s
+   alertas: 0
+   amostra 22.72-25.28  A SERVICE OF LOVE
+   amostra 448.72-453.32  And then she always dresses entirely in white, and that does get monotonous.
+   amostra 751.78-757.28  "No," she said — "just 'When one loves.'"
+== ohenry cap 7: 184 frases, áudio 954s, última frase termina em 947s
+   ! ritmo estranho (4 car/s, 0.56s): "M."
+   alertas: 1
+   amostra 21.16-23.88  THE COMING-OUT OF MAGGIE
+   amostra 557.52-568.66  Some fine instinct that Rome must have bequeathed to us caused nearly every one 
+   amostra 944.18-947.42  "Say — will a duck swim?"
+== ohenry cap 8: 116 frases, áudio 660s, última frase termina em 658s
+   alertas: 0
+   amostra 18.64-21.42  MAN ABOUT TOWN
+   amostra 373.98-379.62  In front of a glittering hotel a friend of mine, a critic, was climbing from a c
+   amostra 650.46-657.52  He appeared to be a typical Man About Town."
+== ohenry cap 9: 153 frases, áudio 885s, última frase termina em 877s
+   alertas: 0
+   amostra 20.68-24.20  THE COP AND THE ANTHEM
+   amostra 502.12-512.00  He made eyes at her, was taken with sudden coughs and "hems," smiled, smirked an
+   amostra 870.82-876.54  "Three months on the Island," said the Magistrate in the Police Court the next m
+== ohenry cap 10: 121 frases, áudio 725s, última frase termina em 722s
+   ! ritmo estranho (4 car/s, 0.78s): "No!"
+   alertas: 1
+   amostra 20.78-24.06  AN ADJUSTMENT OF NATURE
+   amostra 372.12-376.20  "Winsome Waitress Wins Wealthy Wisconsin Woodsman."
+   amostra 714.42-722.00  "Well, not altogether," said Kraft, with a grin.
+== ohenry cap 11: 102 frases, áudio 632s, última frase termina em 627s
+   ! ritmo estranho (5 car/s, 1.04s): "Cats!"
+   alertas: 1
+   amostra 21.10-24.60  MEMOIRS OF A YELLOW DOG
+   amostra 362.54-368.66  One day I touched noses with the black-and-tan in the hall, and I struck him for
+   amostra 617.16-626.90  "I'm going to call you 'Pete,'" says my master; and if I'd had five tails I coul
+== ohenry cap 12: 109 frases, áudio 684s, última frase termina em 678s
+   ! ritmo estranho (4 car/s, 0.90s): "Say!"
+   alertas: 1
+   amostra 23.72-27.86  THE LOVE-PHILTRE OF IKEY SCHOENSTEIN
+   amostra 362.38-366.16  If it wasn't for losin' a boarder they'd have bounced me long ago.
+   amostra 662.64-678.22  And then my lamps fall on another party present, who, I says to myself, is faili
+== ohenry cap 13: 189 frases, áudio 844s, última frase termina em 839s
+   alertas: 0
+   amostra 22.74-24.56  MAMMON AND THE ARCHER
+   amostra 452.52-455.62  Wealth is nothing where a true affection is concerned.
+   amostra 837.16-839.24  "Good-by, Kelly."
+== ohenry cap 14: 134 frases, áudio 869s, última frase termina em 864s
+   alertas: 0
+   amostra 21.68-24.76  SPRINGTIME A LA CARTE
+   amostra 440.72-442.66  She was a nimble worker.
+   amostra 858.96-863.64  "DEAREST WALTER, WITH HARD-BOILED EGG."
+== ohenry cap 15: 161 frases, áudio 1033s, última frase termina em 1028s
+   ! ritmo estranho (5 car/s, 3.00s): "THE GREEN DOOR"
+   alertas: 1
+   amostra 22.20-25.20  THE GREEN DOOR
+   amostra 622.42-626.48  A girl not yet twenty stood there, white-faced and tottering.
+   amostra 1017.26-1028.20  Which conclusion, under the circumstances, certainly admits Rudolf Steiner to th
+== ohenry cap 16: 109 frases, áudio 666s, última frase termina em 659s
+   alertas: 0
+   amostra 21.96-24.36  FROM THE CABBY'S SEAT
+   amostra 392.74-395.18  Gezzer r'freshm's, 'n lish'n the music.
+   amostra 654.58-658.72  "I've had such a nice time, Jerry," said she.
+== ohenry cap 17: 151 frases, áudio 927s, última frase termina em 923s
+   alertas: 0
+   amostra 20.70-23.58  AN UNFINISHED STORY
+   amostra 491.94-493.24  I give it up.
+   amostra 914.38-922.66  "I'm only the fellow that set fire to an orphan asylum, and murdered a blind man
+== ohenry cap 18: 148 frases, áudio 901s, última frase termina em 893s
+   alertas: 0
+   amostra 23.46-26.94  THE CALIPH, CUPID AND THE CLOCK
+   amostra 539.82-546.16  Well, at 6 o'clock I stood in that house with the young lady I am — that is, I w
+   amostra 882.30-892.58  And then "Rap, rap, rap!" went the club of realism against the shoe soles of Pri
+== ohenry cap 19: 129 frases, áudio 881s, última frase termina em 876s
+   alertas: 0
+   amostra 22.76-25.94  SISTERS OF THE GOLDEN CIRCLE
+   amostra 520.08-524.08  That young man exhibited proof of ability to act promptly.
+   amostra 865.26-875.80  And between them swiftly passes comfort and meaning in a language that man and w
+== ohenry cap 20: 98 frases, áudio 575s, última frase termina em 563s
+   alertas: 0
+   amostra 23.00-26.06  THE ROMANCE OF A BUSY BROKER
+   amostra 328.14-332.80  Miss Leslie has given perfect satisfaction during the year she has been here.
+   amostra 557.64-563.46  We were married last evening at 8 o'clock in the Little Church Around the Corner
+== ohenry cap 21: 100 frases, áudio 461s, última frase termina em 456s
+   ! ritmo estranho (4 car/s, 1.76s): "JIMMY.""
+   alertas: 1
+   amostra 20.80-23.48  AFTER TWENTY YEARS
+   amostra 253.58-256.02  Going to call time on him sharp?"
+   amostra 454.34-456.10  JIMMY."
+== ohenry cap 22: 138 frases, áudio 910s, última frase termina em 903s
+   alertas: 0
+   amostra 20.80-23.44  LOST ON DRESS PARADE
+   amostra 500.40-503.80  "I think I will accept your invitation, Mr. Chandler.
+   amostra 886.12-903.48  But, sister dear, the kind of man we always meet — the man who lives an idle lif
+== ohenry cap 23: 90 frases, áudio 505s, última frase termina em 499s
+   alertas: 0
+   amostra 19.84-21.52  BY COURIER
+   amostra 281.56-285.02  He knows what they have been and what they still are.
+   amostra 492.22-499.08  "Tell that guy on the other bench," she said, with a happy, tremulous laugh, "th
+== ohenry cap 24: 157 frases, áudio 964s, última frase termina em 958s
+   alertas: 0
+   amostra 21.06-23.10  THE FURNISHED ROOM
+   amostra 528.54-536.98  Doors banged somewhere; the elevated trains roared intermittently; a cat yowled 
+   amostra 954.76-958.04  Do fill up your glass again, Mrs. McCool."
+== ohenry cap 25: 138 frases, áudio 837s, última frase termina em 832s
+   ! ritmo estranho (45 car/s, 1.28s): "Man had found her waist achievable and her lips desirable."
+   alertas: 1
+   amostra 22.26-25.78  THE BRIEF DEBUT OF TILDY
+   amostra 455.24-456.88  Then he give me that eye.
+   amostra 827.10-832.18  He ain't anything of a gentleman or he wouldn't ever of apologised."
