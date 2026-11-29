@@ -69,6 +69,8 @@ def main():
         total += len(cs)
         campos = ', '.join('%s: %s' % (k, js(b[k])) for k in ('title', 'source', 'nivel', 'credito', 'desc', 'tip', 'url'))
         extra = ', fonte: %s' % js(b['fonte']) if b.get('fonte') else ''
+        rot = {'aesop': 'Parte', 'oz': 'Capítulo', 'alice': 'Capítulo', 'gatsby': 'Capítulo'}.get(b['livro'], 'História')
+        extra += ', rotulo: %s' % js(rot)
         partes.append("  { id: 'livro-%s', kind: 'livro', livro: '%s', %s%s,\n    caps: [\n      %s\n    ] }" % (
             b['livro'], b['livro'], campos, extra, ',\n      '.join(cs)))
     bloco = ('// <livros-en> gerado por tools/livros/catalogo.py — não editar à mão\nvar LIVROS_EN = [\n' +
