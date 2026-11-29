@@ -239,6 +239,13 @@ a.faf-btn-light{color:var(--text)}
 .ouv-busca input,.ouv-busca input[type=search]{flex:1;min-width:0;height:48px;padding:0;border:none!important;outline:none;box-shadow:none!important;background:transparent!important;color:var(--text);font-family:inherit;font-size:16px;-webkit-appearance:none;appearance:none}
 .ouv-vazio{margin:0;padding:18px 16px;border:2px dashed var(--line2);border-radius:16px;text-align:center;font-size:14px;color:var(--muted)}
 .ht-livro .ht-num{font-size:11px;letter-spacing:.02em}
+/* Livros: cards centralizados (29/11/2026) — conteúdo no centro e grade compensando a sombra de 4px */
+.ht-grid.is-livros{padding-right:4px}
+.ht-livro{align-items:center;text-align:center;padding:8px 8px 14px}
+.ht-livro .ht-art{width:100%}
+.ht-livro .ht-ico{width:62%;height:72%}
+.ht-livro .ht-name,.ht-livro .ht-first,.ht-livro .ht-col{padding:0 2px;width:100%}
+.ht-livro .ht-prog{width:72%;margin:4px auto 0}
 .ht-credit{margin:0;font-size:12px;line-height:1.5;color:var(--muted);text-align:center}
 @keyframes htPop{from{opacity:0;transform:translateY(16px) scale(.92) rotate(calc(var(--tilt,0deg) * -3))}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--tilt,0deg))}}
 @keyframes htTwinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
@@ -2088,7 +2095,7 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
     </sc-if>
     <span style="font-size: 13px; color: var(--muted)">{{hist.count}}</span>
     <sc-if value="{{hist.empty}}" hint-placeholder-val="{{ false }}"><p class="ouv-vazio">{{hist.emptyMsg}}</p></sc-if>
-    <div class="ht-grid">
+    <div class="{{hist.gridCls}}">
       <sc-for list="{{hist.cards}}" as="k" hint-placeholder-count="6">
         <button class="{{k.cls}}" style="{{k.style}}" onClick="{{k.open}}" aria-label="{{k.aria}}">
           <sc-if value="{{k.done}}" hint-placeholder-val="{{ false }}"><span class="ht-done">Lido ✓</span></sc-if>
@@ -6187,6 +6194,7 @@ class Component extends DCLogic {
       }
       r.bookStyle = '--ico:' + htIcon(r.heroIco);
       r.showHero = !q;
+      r.gridCls = verLivros ? 'ht-grid is-livros' : 'ht-grid';
       r.chips = chips; r.cards = cards; r.feat = feat || {}; r.hasFeat = !!feat && !q && (verHist ? (s.hcol || 'all') === 'all' : (s.lcol || 'all') === 'all');
       r.count = total + ' ' + (total === 1 ? r.unidade[0] : r.unidade[1]) + (q ? ' para “' + oq.trim() + '”' : '');
       r.empty = q && total === 0; r.emptyMsg = 'Nada encontrado para “' + oq.trim() + '”. Tente outra palavra.';
