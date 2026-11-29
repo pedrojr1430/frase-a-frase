@@ -14,7 +14,7 @@ def baixar(url):
         return r.read()
 
 
-def candidatos(busca, n=6):
+def candidatos(busca, n=8):
     q = 'collection:librivoxaudio AND title:(%s)' % busca
     params = [('q', q), ('rows', str(n)), ('output', 'json'), ('sort[]', 'downloads desc')]
     for f in ('identifier', 'title', 'avg_rating', 'num_reviews', 'downloads', 'runtime'):
@@ -46,8 +46,12 @@ def main():
     for livro in cfg['livros']:
         pasta = os.path.join(AQUI, 'fontes', livro['id'])
         os.makedirs(pasta, exist_ok=True)
+        if os.path.exists(os.path.join(pasta, 'candidatos.json')):
+            continue
         try:
             g = livro['gutenberg']
+            if not g:
+                raise ValueError('sem número do Gutenberg')
             txt = baixar('https://www.gutenberg.org/cache/epub/%d/pg%d.txt' % (g, g))
             open(os.path.join(pasta, 'gutenberg.txt'), 'wb').write(txt)
             print(livro['id'], 'texto ok', len(txt))

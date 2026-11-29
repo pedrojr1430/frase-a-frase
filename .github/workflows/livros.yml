@@ -28,7 +28,6 @@ jobs:
           python -m aeneas.diagnostics || true
 
       - name: Etapa 1 — textos e gravações
-        if: hashFiles('tools/livros/fontes/*/candidatos.json') == ''
         run: python tools/livros/descobrir.py
 
       - name: Etapa 2 — alinhamento

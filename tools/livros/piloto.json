@@ -17,6 +17,42 @@
       "nivel": "Avançado",
       "gutenberg": 1661,
       "busca": "adventures of sherlock holmes"
+    },
+    {
+      "id": "potter",
+      "nivel": "Básico",
+      "gutenberg": 14838,
+      "busca": "tale of peter rabbit"
+    },
+    {
+      "id": "potter2",
+      "nivel": "Básico",
+      "gutenberg": 0,
+      "busca": "beatrix potter"
+    },
+    {
+      "id": "justso",
+      "nivel": "Básico",
+      "gutenberg": 2781,
+      "busca": "just so stories"
+    },
+    {
+      "id": "alice",
+      "nivel": "Avançado",
+      "gutenberg": 11,
+      "busca": "alice's adventures in wonderland"
+    },
+    {
+      "id": "ohenry",
+      "nivel": "Avançado",
+      "gutenberg": 2776,
+      "busca": "four million"
+    },
+    {
+      "id": "gatsby",
+      "nivel": "Avançado",
+      "gutenberg": 64317,
+      "busca": "great gatsby"
     }
   ],
   "capitulos": [

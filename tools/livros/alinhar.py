@@ -12,7 +12,7 @@ Entrada (por capítulo em piloto.json -> "capitulos"):
 Saída: data/en/livros/<livro>/<nn>.json  { "frases": [ {i, ini, fim, en} ] }
 Relatório: tools/livros/relatorio.txt
 """
-import json, os, subprocess, sys, tempfile, urllib.parse, urllib.request
+import hashlib, json, os, subprocess, sys, tempfile, urllib.parse, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
@@ -43,7 +43,16 @@ def alinhar(cap):
     nome = '%02d' % n
     txt = os.path.join(RAIZ, 'content', 'en', 'livros', livro, nome + '.txt')
     linhas = [l.strip() for l in open(txt, encoding='utf-8') if l.strip()]
-    url = 'https://archive.org/download/%s/%s' % (cap['archive'], urllib.parse.quote(cap['mp3']))
+    url0 = 'https://archive.org/download/%s/%s' % (cap['archive'], urllib.parse.quote(cap['mp3'])) if cap.get('archive') else cap['audio']
+    assinatura = hashlib.sha1(('\n'.join(linhas) + '|' + url0).encode('utf-8')).hexdigest()[:12]
+    saida = os.path.join(RAIZ, 'data', 'en', 'livros', livro, nome + '.json')
+    if os.path.exists(saida):
+        try:
+            if json.load(open(saida, encoding='utf-8')).get('assinatura') == assinatura:
+                return  # já alinhado com este texto e este áudio
+        except Exception:
+            pass
+    url = url0
     tmp = tempfile.mkdtemp()
     mp3 = os.path.join(tmp, 'a.mp3')
     baixar(url, mp3)
@@ -73,8 +82,8 @@ def alinhar(cap):
 
     saida_dir = os.path.join(RAIZ, 'data', 'en', 'livros', livro)
     os.makedirs(saida_dir, exist_ok=True)
-    json.dump({'audio': url, 'duracao': round(dur, 1), 'frases': frases},
-              open(os.path.join(saida_dir, nome + '.json'), 'w', encoding='utf-8'),
+    json.dump({'audio': url, 'duracao': round(dur, 1), 'assinatura': assinatura, 'frases': frases},
+              open(saida, 'w', encoding='utf-8'),
               ensure_ascii=False, indent=0)
     log('== %s cap %d: %d frases, áudio %.0fs, última frase termina em %.0fs'
         % (livro, n, len(frases), dur, frases[-1]['fim'] if frases else 0))
@@ -96,7 +105,7 @@ def main():
         except Exception as e:
             log('== ERRO %s cap %s: %s' % (cap.get('livro'), cap.get('n'), e))
     if REL:
-        open(os.path.join(AQUI, 'relatorio.txt'), 'w', encoding='utf-8').write('\n'.join(REL) + '\n')
+        open(os.path.join(AQUI, 'relatorio.txt'), 'a', encoding='utf-8').write('\n'.join(REL) + '\n')
 
 
 if __name__ == '__main__':
