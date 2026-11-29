@@ -48,6 +48,65 @@ LIVROS = [  # ordem no app: por nível
 ]
 
 
+CONTOS = [  # seção Histórias (contos de fadas)
+    dict(livro='jacobs', title='English Fairy Tales', curto='Contos ingleses', source='Joseph Jacobs · LibriVox, leitura de Joy Chan',
+         credito=LV % 'leitura de Joy Chan', url='https://archive.org/details/english_fairy_tales_joy_librivox',
+         desc='João e o Pé de Feijão, Os Três Porquinhos, Cachinhos Dourados e outros contos ingleses tradicionais.'),
+    dict(livro='grimm', title="Grimms' Fairy Tales", curto='Grimm', source='Irmãos Grimm · LibriVox, leitura de Cliff Stone',
+         credito=LV % 'leitura de Cliff Stone', url='https://archive.org/details/grimmsfairytales_2104_librivox',
+         desc='João e Maria, Rapunzel, Chapeuzinho Vermelho, Rumpelstiltskin e mais 58 contos dos irmãos Grimm.'),
+    dict(livro='perrault', title='The Fairy Tales of Charles Perrault', curto='Perrault', source='Charles Perrault · LibriVox',
+         credito=LV % 'voluntários', url='https://archive.org/details/fairy_tales_perrault_1105_librivox',
+         desc='Cinderela, A Bela Adormecida, O Gato de Botas e Barba Azul na coletânea que deu início aos contos de fadas.'),
+    dict(livro='andersen', title="Andersen's Fairy Tales", curto='Andersen', source='Hans Christian Andersen · LibriVox',
+         credito=LV % 'voluntários', url='https://archive.org/details/andersens_fairytales_librivox',
+         desc='A Roupa Nova do Imperador, A Rainha da Neve, A Pequena Vendedora de Fósforos e outros contos de Andersen.'),
+]
+ICONES = [  # (palavras no título, ícone) — a primeira que bater vale
+    ('beanstalk', 'feijao'), ('fox|dog|sultan|robber', 'lobo'), ('thumb|tit tot|rumpel|elves|holle|ettin', 'estrela'),
+    ('sillies|lazy|vinegar|peasant|frederick|old woman', 'casa'), ('pig', 'porco'), ('bear', 'urso'), ('snow', 'neve'), ('wolf|red-cap|riding', 'lobo'),
+    ('giant|ettin|heads of', 'gigante'), ('mouse|tatty', 'rato'), ('cat|puss', 'gato'), ('frog|leap', 'sapo'),
+    ('swan|duck|goose|hen|henny|bird|wren|sparrow|raven|magpie|cock|fundevogel', 'passaro'),
+    ('shoe|slipper|cinder|ashputtel', 'sapato'), ('fish|well|water|sea', 'peixe'),
+    ('tree|fir|briar|rose|juniper|elder|turnip|salad|pink|lily', 'arvore'), ('apple', 'maca'), ('house|hansel', 'casa'),
+    ('king|queen|prince|princess|emperor|grisly|tsar|earl|childe|tailor', 'coroa'),
+    ('castle|beauty|beard|riquet|bridegroom|mr. fox', 'castelo'),
+    ('moon|dream|shadow|match|night|visitor|golden arm|teeny', 'lua'), ('star|fairy|wish|ointment|light|golden|bell', 'estrela'),
+]
+
+
+def icone(t):
+    tl = t.lower()
+    for pal, ic in ICONES:
+        if re.search(r'\b(%s)' % pal, tl):
+            return ic
+    return ['livro', 'estrela', 'lua', 'castelo', 'arvore', 'coroa', 'passaro', 'gigante'][sum(map(ord, t)) % 8]  # sem palavra-chave: varia
+
+
+def contos_bloco(caps):
+    partes, total = [], 0
+    for b in CONTOS:
+        cs = []
+        for c in [c for c in caps if c['livro'] == b['livro']]:
+            arq = os.path.join(RAIZ, 'data', 'en', 'livros', b['livro'], '%02d.json' % c['n'])
+            if not os.path.exists(arq):
+                continue
+            d = json.load(open(arq, encoding='utf-8'))
+            ini = next((f['en'] for f in d['frases'] if re.search(r'[a-z]', f['en']) and len(f['en']) > 25), d['frases'][0]['en'] if d['frases'] else '')
+            if len(ini) > 120:
+                ini = ini[:117].rsplit(' ', 1)[0] + '…'
+            cs.append('{ titulo: %s, arq: %s, dur: %d, audio: %s, ini: %s, ico: %s }' % (
+                js(c['titulo']), js('%02d' % c['n']), round(d['duracao']), js(d['audio']), js(ini), js(icone(c['titulo']))))
+        if not cs:
+            continue
+        total += len(cs)
+        campos = ', '.join('%s: %s' % (k, js(b[k])) for k in ('title', 'curto', 'source', 'credito', 'desc', 'url'))
+        partes.append("  { id: 'conto-%s', kind: 'conto', conto: true, livro: '%s', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', %s,\n    caps: [\n      %s\n    ] }" % (
+            b['livro'], b['livro'], campos, ',\n      '.join(cs)))
+    bloco = ('// <contos-en> gerado por tools/livros/catalogo.py — não editar à mão\nvar CONTOS_EN = [\n' + ',\n'.join(partes) + '\n];\n// </contos-en>')
+    return bloco, len(partes), total
+
+
 def js(v):
     return json.dumps(v, ensure_ascii=False)
 
@@ -83,8 +142,13 @@ def main():
         a = s.index('var LIVROS_EN = [')
         b2 = s.index('\n];\n', a) + 4
         s = s[:a] + bloco + '\n' + s[b2:]
+    cb, nc, tc = contos_bloco(caps)
+    if '// <contos-en>' in s:
+        s = re.sub(r'// <contos-en>.*?// </contos-en>', lambda m: cb, s, flags=re.S)
+    else:
+        s = s.replace('// </livros-en>', '// </livros-en>\n' + cb, 1)
     open(p, 'w', encoding='utf-8').write(s)
-    print('%d livros, %d capítulos' % (len(partes), total))
+    print('%d livros, %d capítulos; %d coleções de contos, %d contos' % (len(partes), total, nc, tc))
 
 
 if __name__ == '__main__':

@@ -68,7 +68,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&display=swap" rel="stylesheet">
 <style>
 html[data-idioma="en"] .faf-chip.en{display:none!important}
 html[data-theme="light"]{color-scheme:light}html[data-theme="dark"]{color-scheme:dark}
@@ -198,6 +198,56 @@ a.faf-btn-light{color:var(--text)}
 .lv-more{min-height:46px;border-radius:12px;border:1px dashed var(--line2);background:transparent;color:var(--text2);font-size:14px;font-weight:600}
 .lv-nextcard{margin:18px 0 6px;display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px;border-radius:16px;border:1px solid var(--gold);background:var(--deck);color:var(--text)}
 .lv-nextcard .lv-num{background:var(--gold);color:#14244A}
+/* Histórias (contos de fadas, 29/11/2026): visual de livro de histórias / quadrinho */
+.ht{--ink:var(--text);display:flex;flex-direction:column;gap:16px}
+.ht-c-jacobs{--ht:#2E9C6A}.ht-c-grimm{--ht:#C2412D}.ht-c-perrault{--ht:#7C5CE0}.ht-c-andersen{--ht:#2A8BC9}
+.ht-hero{position:relative;overflow:hidden;border:2.5px solid var(--ink);border-radius:22px;padding:20px 18px 18px;background:var(--brand-grad);color:#FFFFFF;box-shadow:5px 5px 0 var(--ink)}
+.ht-hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1.3px,transparent 1.7px);background-size:11px 11px;pointer-events:none}
+.ht-hero-k{position:relative;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:15px;color:var(--gold)}
+.ht-hero-t{position:relative;margin:2px 0 6px;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:30px;line-height:1.05;letter-spacing:-.01em}
+.ht-hero-p{position:relative;margin:0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.85);max-width:66%}
+.ht-star{position:absolute;color:var(--gold);font-size:18px;animation:htTwinkle 2.8s ease-in-out infinite}
+.ht-book{position:absolute;right:-6px;bottom:-10px;width:96px;height:96px;background:var(--gold);opacity:.95;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat;transform:rotate(-8deg);animation:htFloat 5s ease-in-out infinite}
+.ht-chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;margin:0 -2px;scrollbar-width:none}
+.ht-chips::-webkit-scrollbar{display:none}
+.ht-chip{flex:0 0 auto;min-height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--ink);background:var(--deck);color:var(--text);font-size:13.5px;font-weight:700;transition:transform .15s,box-shadow .15s}
+.ht-chip[aria-pressed=true]{background:var(--ink);color:var(--deck);box-shadow:3px 3px 0 var(--gold)}
+.ht-feat{position:relative;display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;width:100%;text-align:left;padding:14px;border:2.5px solid var(--ink);border-radius:20px;background:color-mix(in srgb,var(--ht) 16%,var(--deck));color:var(--text);box-shadow:5px 5px 0 var(--ink);animation:htPop .5s var(--ease-out,ease) backwards}
+.ht-feat-tag{position:absolute;top:-12px;left:14px;padding:3px 10px;border:2px solid var(--ink);border-radius:8px;background:var(--gold);color:#14244A;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-3deg)}
+.ht-feat .ht-art{height:112px}
+.ht-bubble{position:relative;display:block;padding:10px 12px;border:2px solid var(--ink);border-radius:16px;background:var(--deck);font-family:Fraunces,Georgia,serif;font-style:italic;font-size:14px;line-height:1.4;color:var(--text2)}
+.ht-bubble::after{content:'';position:absolute;left:-9px;bottom:14px;width:14px;height:14px;background:var(--deck);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+.ht-feat-t{display:block;margin:0 0 8px;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:20px;line-height:1.15}
+.ht-go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:7px 12px;border-radius:999px;background:var(--ink);color:var(--deck);font-size:13px;font-weight:700}
+.ht-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
+.ht-card{position:relative;display:flex;flex-direction:column;gap:6px;width:100%;min-width:0;text-align:left;padding:8px 8px 12px;border:2.5px solid var(--ink);border-radius:18px;background:var(--deck);color:var(--text);box-shadow:4px 4px 0 var(--ink);transform:rotate(var(--tilt,0deg));animation:htPop .5s var(--ease-out,ease) backwards;animation-delay:calc(var(--i,0) * 45ms);transition:transform .15s var(--ease-out,ease),box-shadow .15s}
+.ht-card:active,.ht-feat:active{transform:translate(3px,3px) rotate(0deg);box-shadow:1px 1px 0 var(--ink)}
+.ht-art{position:relative;display:flex;align-items:center;justify-content:center;height:92px;border:2px solid var(--ink);border-radius:12px;background-color:color-mix(in srgb,var(--ht) 22%,var(--deck));background-image:radial-gradient(color-mix(in srgb,var(--ht) 45%,transparent) 1.3px,transparent 1.7px);background-size:9px 9px;overflow:hidden}
+.ht-ico{width:58%;height:70%;background:color-mix(in srgb,var(--ht) 70%,var(--ink));-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat;transition:transform .3s var(--ease-out,ease)}
+.ht-card:hover .ht-ico{transform:scale(1.08) rotate(-4deg)}
+.ht-num{position:absolute;top:6px;left:6px;min-width:24px;height:24px;padding:0 6px;border:2px solid var(--ink);border-radius:8px;background:var(--deck);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ht-dur{position:absolute;right:6px;bottom:6px;padding:2px 7px;border:2px solid var(--ink);border-radius:999px;background:var(--gold);color:#14244A;font-size:11px;font-weight:800;transform:rotate(4deg)}
+.ht-done{position:absolute;top:-10px;right:-8px;z-index:2;padding:3px 8px;border:2px solid var(--ink);border-radius:8px;background:var(--green-bg,#14915D);color:#FFFFFF;font-size:11px;font-weight:800;transform:rotate(6deg)}
+.ht-name{padding:2px 4px 0;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:16px;line-height:1.18;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ht-first{padding:0 4px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:12.5px;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ht-col{padding:0 4px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--ht) 75%,var(--ink))}
+.ht-prog{height:5px;margin:2px 4px 0;border-radius:999px;background:var(--deck2);overflow:hidden}
+.ht-prog i{display:block;height:100%;border-radius:999px;background:var(--gold)}
+.ht-more{min-height:48px;border:2.5px dashed var(--ink);border-radius:16px;background:transparent;color:var(--text);font-size:14px;font-weight:700}
+.ht-credit{margin:0;font-size:12px;line-height:1.5;color:var(--muted);text-align:center}
+@keyframes htPop{from{opacity:0;transform:translateY(16px) scale(.92) rotate(calc(var(--tilt,0deg) * -3))}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--tilt,0deg))}}
+@keyframes htTwinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes htFloat{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-6px)}}
+/* leitor no modo história: papel, letra serifada, capitular e "The End" */
+#faf-sheet.is-story .faf-tr{background:color-mix(in srgb,var(--gold) 7%,var(--deck))}
+#faf-sheet.is-story .faf-line-text{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:.005em}
+#faf-sheet.is-story .faf-line:first-of-type .faf-line-text::first-letter{float:left;font-weight:800;font-size:3.1em;line-height:.85;padding:4px 8px 0 0;color:var(--gold-deep)}
+#faf-sheet.is-story #faf-sheet-title{font-family:Fraunces,Georgia,serif;font-weight:800}
+#faf-sheet.is-story .faf-sheet-anim{animation:htPage .55s var(--ease-out,ease) both;transform-origin:left center}
+.ht-end{margin:22px 0 4px;text-align:center;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;font-size:22px;color:var(--gold-deep)}
+.ht-end::before,.ht-end::after{content:'❦';display:inline-block;margin:0 12px;font-style:normal;font-size:16px;opacity:.8}
+@keyframes htPage{from{opacity:0;transform:perspective(900px) rotateY(-14deg) translateX(-10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ht-card,.ht-feat,.ht-star,.ht-book,#faf-sheet.is-story .faf-sheet-anim{animation:none!important}.ht-card{transform:none}}
 
 .faf-ep{display:flex;align-items:center;gap:14px;text-align:left;background:transparent;border:none;border-bottom:1px solid var(--line);padding:14px 2px;color:var(--text);min-height:60px}
 .faf-ep:first-child{border-top:1px solid var(--line)}
@@ -1990,13 +2040,63 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
     <p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted)">{{ouvirSub}}</p>
   </div>
   <sc-if value="{{ouvirEn}}" hint-placeholder-val="{{ false }}">
-  <div role="tablist" aria-label="O que ouvir" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 4px; background: var(--deck2); border-radius: 14px">
+  <div role="tablist" aria-label="O que ouvir" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 4px; background: var(--deck2); border-radius: 14px">
     <button role="tab" aria-selected="{{osel.podcasts}}" onClick="{{goOuvirPodcasts}}" style="{{osegSt.podcasts}}">Podcasts</button>
     <button role="tab" aria-selected="{{osel.livros}}" onClick="{{goOuvirLivros}}" style="{{osegSt.livros}}">Livros</button>
+    <button role="tab" aria-selected="{{osel.historias}}" onClick="{{goOuvirHistorias}}" style="{{osegSt.historias}}">Histórias</button>
   </div>
   </sc-if>
 
+  <sc-if value="{{verHist}}" hint-placeholder-val="{{ false }}">
+  <div class="ht">
+    <div class="ht-hero">
+      <span class="ht-star" style="top: 14px; right: 26px">✦</span>
+      <span class="ht-star" style="top: 46px; right: 74px; font-size: 12px; animation-delay: .9s">✦</span>
+      <span class="ht-star" style="top: 22px; right: 120px; font-size: 10px; animation-delay: 1.7s">✦</span>
+      <span class="ht-book" style="{{hist.bookStyle}}"></span>
+      <div class="ht-hero-k">Once upon a time…</div>
+      <div class="ht-hero-t">Era uma vez</div>
+      <p class="ht-hero-p">{{hist.heroSub}}</p>
+    </div>
+    <div class="ht-chips" role="group" aria-label="Filtrar contos">
+      <sc-for list="{{hist.chips}}" as="c">
+        <button class="ht-chip" aria-pressed="{{c.pressed}}" onClick="{{c.go}}">{{c.label}}</button>
+      </sc-for>
+    </div>
+    <sc-if value="{{hist.hasFeat}}" hint-placeholder-val="{{ false }}">
+    <button class="{{hist.feat.cls}}" style="{{hist.feat.style}}" onClick="{{hist.feat.open}}" aria-label="{{hist.feat.aria}}">
+      <span class="ht-feat-tag">{{hist.feat.tag}}</span>
+      <span class="ht-art"><span class="ht-ico"></span></span>
+      <span>
+        <span class="ht-feat-t">{{hist.feat.title}}</span>
+        <span class="ht-bubble">{{hist.feat.first}}</span>
+        <span class="ht-go"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"></path></svg>{{hist.feat.go}}</span>
+      </span>
+    </button>
+    </sc-if>
+    <span style="font-size: 13px; color: var(--muted)">{{hist.count}}</span>
+    <div class="ht-grid">
+      <sc-for list="{{hist.cards}}" as="k" hint-placeholder-count="6">
+        <button class="{{k.cls}}" style="{{k.style}}" onClick="{{k.open}}" aria-label="{{k.aria}}">
+          <sc-if value="{{k.done}}" hint-placeholder-val="{{ false }}"><span class="ht-done">Lido ✓</span></sc-if>
+          <span class="ht-art"><span class="ht-num">{{k.n}}</span><span class="ht-ico"></span><span class="ht-dur">{{k.dur}}</span></span>
+          <span class="ht-col">{{k.col}}</span>
+          <span class="ht-name">{{k.title}}</span>
+          <span class="ht-first">{{k.first}}</span>
+          <sc-if value="{{k.hasProg}}" hint-placeholder-val="{{ false }}"><span class="ht-prog"><i style="{{k.progStyle}}"></i></span></sc-if>
+        </button>
+      </sc-for>
+    </div>
+    <sc-if value="{{hist.hasMore}}" hint-placeholder-val="{{ false }}">
+      <button class="ht-more" onClick="{{hist.goMore}}">{{hist.more}}</button>
+    </sc-if>
+    <p class="ht-credit">{{hist.credit}}</p>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{notHist}}" hint-placeholder-val="{{ true }}">
   <span style="font-size: 13px; color: var(--muted)">{{mCount}} · {{heardCount}} marcados como ouvidos</span>
+  </sc-if>
 
   <sc-for list="{{media}}" as="m" hint-placeholder-count="4">
     <div style="background: var(--deck); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
@@ -2978,6 +3078,7 @@ function fafLang() {
           entries.forEach(function (en) { if (en.isIntersecting && myView.langs.length) fillTranslations(myView, +en.target.getAttribute('data-i')); });
         }, { root: body, rootMargin: '200px 0px' });
       }
+      if (m.conto) box.appendChild(h('p', { class: 'ht-end', text: 'The End' }));
       if (m.livro && ep.n && ep.n < m.caps.length) {
         var nx = m.caps[ep.n], nt = livroTitulo(nx.titulo);
         box.appendChild(h('button', { type: 'button', class: 'lv-nextcard', onclick: function () {
@@ -3255,6 +3356,8 @@ function fafLang() {
     var body = old.cloneNode(false);
     old.replaceWith(body);
     trView = null;
+    sh.classList.toggle('is-story', !!m.conto); // contos de fadas: leitor com cara de livro de histórias
+    if (m.conto) body.classList.add('faf-sheet-anim');
     sh.hidden = false;
     document.body.style.overflow = 'hidden';
     if (m.yt) renderVideo(m, body);
@@ -3526,7 +3629,9 @@ function fafLang() {
   });
   document.addEventListener('faf:render', placeDock);
 
-  window.FAF = { open: openSheet, translate: translate, stopAudio: function () { if (!audio.paused) audio.pause(); if (rd && rd.playing) rdPause(); stopVoice(); }, read: readText, say: say, stopVoice: stopVoice, preload: preloadVoice, naturalOn: naturalOn };
+  // Abre e toca direto um capítulo/conto (cards da seção Histórias)
+  function playCap(m, i) { fetchEpisodes(m).then(function (d) { var ep = d.eps[i]; if (!ep) return; if (!(cur && cur.ep.url === ep.url)) play(m, ep); showEpisodes = false; openSheet(m); }); }
+  window.FAF = { open: openSheet, playCap: playCap, translate: translate, stopAudio: function () { if (!audio.paused) audio.pause(); if (rd && rd.playing) rdPause(); stopVoice(); }, read: readText, say: say, stopVoice: stopVoice, preload: preloadVoice, naturalOn: naturalOn };
 })();
 </script>
 <script>/* Curso Premium: trilha sequencial A1–B2 com gamificação. Progresso em localStorage
@@ -5598,7 +5703,164 @@ var LIVROS_EN = [
     ] }
 ];
 // </livros-en>
+// <contos-en> gerado por tools/livros/catalogo.py — não editar à mão
+var CONTOS_EN = [
+  { id: 'conto-jacobs', kind: 'conto', conto: true, livro: 'jacobs', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "English Fairy Tales", curto: "Contos ingleses", source: "Joseph Jacobs · LibriVox, leitura de Joy Chan", credito: "Áudio: LibriVox, leitura de Joy Chan (domínio público). Texto: Project Gutenberg.", desc: "João e o Pé de Feijão, Os Três Porquinhos, Cachinhos Dourados e outros contos ingleses tradicionais.", url: "https://archive.org/details/english_fairy_tales_joy_librivox",
+    caps: [
+      { titulo: "Tom Tit Tot", arq: "01", dur: 680, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_01_64kb.mp3", ini: "Once upon a time there was a woman, and she baked five pies.", ico: "estrela" },
+      { titulo: "The Three Sillies", arq: "02", dur: 531, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_02_64kb.mp3", ini: "Once upon a time there was a farmer and his wife who had one daughter, and she was courted by a gentleman.", ico: "casa" },
+      { titulo: "The Rose-Tree", arq: "03", dur: 418, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_03_64kb.mp3", ini: "There was once upon a time a good man who had two children: a girl by a first wife, and a boy by the second.", ico: "arvore" },
+      { titulo: "The Old Woman and her Pig", arq: "04", dur: 322, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_04_64kb.mp3", ini: "An old woman was sweeping her house, and she found a little crooked sixpence.", ico: "casa" },
+      { titulo: "How Jack Went to Seek his Fortune", arq: "05", dur: 297, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_05_64kb.mp3", ini: "Once on a time there was a boy named Jack, and one morning he started to go and seek his fortune.", ico: "gigante" },
+      { titulo: "Mr. Vinegar", arq: "06", dur: 484, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_06_64kb.mp3", ini: "Mr. and Mrs. Vinegar lived in a vinegar bottle.", ico: "casa" },
+      { titulo: "Nix Nought Nothing", arq: "07", dur: 702, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_07_64kb.mp3", ini: "There once lived a king and a queen as many a one has been.", ico: "castelo" },
+      { titulo: "Jack Hannaford", arq: "08", dur: 284, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_08_64kb.mp3", ini: "There was an old soldier who had been long in the wars — so long, that he was quite out-at-elbows, and he did not…", ico: "lua" },
+      { titulo: "Binnorie", arq: "09", dur: 348, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_09_64kb.mp3", ini: "Once upon a time there were two king's daughters lived in a bower near the bonny mill-dams of Binnorie.", ico: "passaro" },
+      { titulo: "Mouse and Mouser", arq: "10", dur: 174, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_10_64kb.mp3", ini: "The Mouse went to visit the Cat, and found her sitting behind the hall door, spinning.", ico: "rato" },
+      { titulo: "Cap O' Rushes", arq: "11", dur: 529, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_11_64kb.mp3", ini: "Well, there was once a very rich gentleman, and he'd three daughters, and he thought he'd see how fond they were of him.", ico: "arvore" },
+      { titulo: "Teeny-Tiny", arq: "12", dur: 182, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_12_64kb.mp3", ini: "Once upon a time there was a teeny-tiny woman lived in a teeny-tiny house in a teeny-tiny village.", ico: "lua" },
+      { titulo: "Jack and the Beanstalk", arq: "13", dur: 909, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_13_64kb.mp3", ini: "There was once upon a time a poor widow who had an only son named Jack, and a cow named Milky-white.", ico: "feijao" },
+      { titulo: "The Story of the Three Little Pigs", arq: "14", dur: 367, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_14_64kb.mp3", ini: "Once upon a time when pigs spoke rhyme", ico: "porco" },
+      { titulo: "The Master and his Pupil", arq: "15", dur: 312, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_15_64kb.mp3", ini: "There was once a very learned man in the north-country who knew all the languages under the sun, and who was…", ico: "passaro" },
+      { titulo: "Titty Mouse and Tatty Mouse", arq: "16", dur: 333, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_16_64kb.mp3", ini: "Titty Mouse and Tatty Mouse both lived in a house,", ico: "rato" },
+      { titulo: "Jack and his Golden Snuff-Box", arq: "17", dur: 1162, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_17_64kb.mp3", ini: "Once upon a time, and a very good time it was, though it was neither in my time nor in your time nor in any one…", ico: "estrela" },
+      { titulo: "The Story of the Three Bears", arq: "18", dur: 483, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_18_64kb.mp3", ini: "Once upon a time there were Three Bears, who lived together in a house of their own, in a wood.", ico: "urso" },
+      { titulo: "Jack the Giant-Killer", arq: "19", dur: 1375, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_19_64kb.mp3", ini: "When good King Arthur reigned, there lived near the Land's End of England, in the county of Cornwall, a farmer who…", ico: "gigante" },
+      { titulo: "Henny-Penny", arq: "20", dur: 325, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_20_64kb.mp3", ini: "One day Henny-penny was picking up corn in the cornyard when — whack! — something hit her upon the head.", ico: "passaro" },
+      { titulo: "Childe Rowland", arq: "21", dur: 672, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_21_64kb.mp3", ini: "Childe Rowland and his brothers twain Were playing at the ball, And there was their sister Burd Ellen In the midst,…", ico: "coroa" },
+      { titulo: "Molly Whuppie", arq: "22", dur: 558, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_22_64kb.mp3", ini: "Once upon a time there was a man and a wife had too many children, and they could not get meat for them, so they…", ico: "gigante" },
+      { titulo: "The Red Ettin", arq: "23", dur: 576, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_23_64kb.mp3", ini: "There was once a widow that lived on a small bit of ground, which she rented from a farmer.", ico: "estrela" },
+      { titulo: "The Golden Arm", arq: "24", dur: 126, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_24_64kb.mp3", ini: "Here was once a man who travelled the land all over in search of a wife.", ico: "lua" },
+      { titulo: "The History of Tom Thumb", arq: "25", dur: 681, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_25_64kb.mp3", ini: "In the days of the great Prince Arthur, there lived a mighty magician, called Merlin, the most learned and skilful…", ico: "estrela" },
+      { titulo: "Mr. Fox", arq: "26", dur: 406, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_26_64kb.mp3", ini: "Lady Mary was young, and Lady Mary was fair.", ico: "lobo" },
+      { titulo: "Lazy Jack", arq: "27", dur: 271, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_27_64kb.mp3", ini: "Once upon a time there was a boy whose name was Jack, and he lived with his mother on a common.", ico: "casa" },
+      { titulo: "Johnny-Cake", arq: "28", dur: 339, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_28_64kb.mp3", ini: "Once upon a time there was an old man, and an old woman, and a little boy.", ico: "gigante" },
+      { titulo: "Earl Mar's Daughter", arq: "29", dur: 416, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_29_64kb.mp3", ini: "One fine summer's day Earl Mar's daughter went into the castle garden, dancing and tripping along.", ico: "coroa" },
+      { titulo: "Mr. Miacca", arq: "30", dur: 257, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_30_64kb.mp3", ini: "Tommy Grimes was sometimes a good boy, and sometimes a bad boy; and when he was a bad boy, he was a very bad boy.", ico: "castelo" },
+      { titulo: "Whittington and his Cat", arq: "31", dur: 1093, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_31_64kb.mp3", ini: "In the reign of the famous King Edward III. there was a little boy called Dick Whittington, whose father and mother…", ico: "gato" },
+      { titulo: "The Strange Visitor", arq: "32", dur: 286, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_32_64kb.mp3", ini: "A woman was sitting at her reel one night; And still she sat, and still she reeled, and still she wished for company.", ico: "lua" },
+      { titulo: "The Laidly Worm of Spindleston Heugh", arq: "33", dur: 473, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_33_64kb.mp3", ini: "In Bamborough Castle once lived a king who had a fair wife and two children, a son named Childe Wynd and a daughter…", ico: "passaro" },
+      { titulo: "The Cat and the Mouse", arq: "34", dur: 165, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_34_64kb.mp3", ini: "The cat and the mouse Play'd in the malt-house:", ico: "rato" },
+      { titulo: "The Fish and the Ring", arq: "35", dur: 423, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_35_64kb.mp3", ini: "Once upon a time, there was a mighty baron in the North Countrie who was a great magician that knew everything that…", ico: "peixe" },
+      { titulo: "The Magpie's Nest", arq: "36", dur: 193, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_36_64kb.mp3", ini: "Once upon a time when pigs spoke rhyme", ico: "passaro" },
+      { titulo: "Kate Crackernuts", arq: "37", dur: 449, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_37_64kb.mp3", ini: "Once upon a time there was a king and a queen, as in many lands have been.", ico: "lua" },
+      { titulo: "The Cauld Lad of Hilton", arq: "38", dur: 179, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_38_64kb.mp3", ini: "At Hilton Hall, long years ago, there lived a Brownie that was the contrariest Brownie you ever knew.", ico: "passaro" },
+      { titulo: "The Ass, the Table, and the Stick", arq: "39", dur: 428, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_39_64kb.mp3", ini: "A lad named Jack was once so unhappy at home through his father's ill-treatment, that he made up his mind to run…", ico: "castelo" },
+      { titulo: "Fairy Ointment", arq: "40", dur: 296, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_40_64kb.mp3", ini: "Dame Goody was a nurse that looked after sick people, and minded babies.", ico: "estrela" },
+      { titulo: "The Well of the World's End", arq: "41", dur: 395, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_41_64kb.mp3", ini: "Once upon a time, and a very good time it was, though it wasn't in my time, nor in your time, nor any one else's…", ico: "peixe" },
+      { titulo: "Master of All Masters", arq: "42", dur: 150, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_42_64kb.mp3", ini: "A girl once went to the fair to hire herself for servant.", ico: "estrela" },
+      { titulo: "The Three Heads of the Well", arq: "43", dur: 537, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_43_64kb.mp3", ini: "Long before Arthur and the Knights of the Round Table, there reigned in the eastern part of England a king who kept…", ico: "gigante" }
+    ] },
+  { id: 'conto-grimm', kind: 'conto', conto: true, livro: 'grimm', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Grimms' Fairy Tales", curto: "Grimm", source: "Irmãos Grimm · LibriVox, leitura de Cliff Stone", credito: "Áudio: LibriVox, leitura de Cliff Stone (domínio público). Texto: Project Gutenberg.", desc: "João e Maria, Rapunzel, Chapeuzinho Vermelho, Rumpelstiltskin e mais 58 contos dos irmãos Grimm.", url: "https://archive.org/details/grimmsfairytales_2104_librivox",
+    caps: [
+      { titulo: "The Golden Bird", arq: "01", dur: 886, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_01_grimm_64kb.mp3", ini: "A certain king had a beautiful garden, and in the garden stood a tree which bore golden apples.", ico: "passaro" },
+      { titulo: "Hans in Luck", arq: "02", dur: 853, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_02_grimm_64kb.mp3", ini: "Some men are born to good luck: all they do or try to do comes right — all that falls to them is so much gain — all…", ico: "livro" },
+      { titulo: "Jorinda and Jorindel", arq: "03", dur: 451, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_03_grimm_64kb.mp3", ini: "There was once an old castle, that stood in the middle of a deep gloomy wood, and in the castle lived an old fairy.", ico: "estrela" },
+      { titulo: "The Travelling Musicians", arq: "04", dur: 490, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_04_grimm_64kb.mp3", ini: "An honest farmer had once an ass that had been a faithful servant to him a great many years, but was now growing old…", ico: "coroa" },
+      { titulo: "Old Sultan", arq: "05", dur: 318, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_05_grimm_64kb.mp3", ini: "A shepherd had a faithful dog, called Sultan, who was grown very old, and had lost all his teeth.", ico: "lobo" },
+      { titulo: "The Straw, the Coal, and the Bean", arq: "06", dur: 212, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_06_grimm_64kb.mp3", ini: "In a village dwelt a poor old woman, who had gathered together a dish of beans and wanted to cook them.", ico: "arvore" },
+      { titulo: "Briar Rose", arq: "07", dur: 548, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_07_grimm_64kb.mp3", ini: "A king and queen once upon a time reigned in a country a great way off, where there were in those days fairies.", ico: "arvore" },
+      { titulo: "The Dog and the Sparrow", arq: "08", dur: 505, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_08_grimm_64kb.mp3", ini: "A shepherd's dog had a master who took no care of him, but often let him suffer the greatest hunger.", ico: "lobo" },
+      { titulo: "The Twelve Dancing Princesses", arq: "09", dur: 570, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_09_grimm_64kb.mp3", ini: "There was a king who had twelve beautiful daughters.", ico: "coroa" },
+      { titulo: "The Fisherman and his Wife", arq: "10", dur: 793, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_10_grimm_64kb.mp3", ini: "There was once a fisherman who lived with his wife in a pigsty, close by the seaside.", ico: "peixe" },
+      { titulo: "The Willow-Wren and the Bear", arq: "11", dur: 357, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_11_grimm_64kb.mp3", ini: "Once in summer-time the bear and the wolf were walking in the forest, and the bear heard a bird singing so…", ico: "urso" },
+      { titulo: "The Frog-Prince", arq: "12", dur: 420, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_12_grimm_64kb.mp3", ini: "One fine evening a young princess put on her bonnet and clogs, and went out to take a walk by herself in a wood; and…", ico: "sapo" },
+      { titulo: "Cat and Mouse in Partnership", arq: "13", dur: 371, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_13_grimm_64kb.mp3", ini: "A certain cat had made the acquaintance of a mouse, and had said so much to her about the great love and friendship…", ico: "rato" },
+      { titulo: "The Goose-Girl", arq: "14", dur: 783, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_14_grimm_64kb.mp3", ini: "The king of a great land died, and left his queen to take care of their only child.", ico: "passaro" },
+      { titulo: "The Adventures of Chanticleer and Partlet", arq: "15", dur: 664, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_15_grimm_64kb.mp3", ini: "'The nuts are quite ripe now,' said Chanticleer to his wife Partlet, 'suppose we go together to the mountains, and…", ico: "livro" },
+      { titulo: "Rapunzel", arq: "16", dur: 519, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_16_grimm_64kb.mp3", ini: "There were once a man and a woman who had long in vain wished for a child.", ico: "estrela" },
+      { titulo: "Fundevogel", arq: "17", dur: 350, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_17_grimm_64kb.mp3", ini: "There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming as if…", ico: "passaro" },
+      { titulo: "The Valiant Little Tailor", arq: "18", dur: 1146, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_18_grimm_64kb.mp3", ini: "One summer's morning a little tailor was sitting on his table by the window; he was in good spirits, and sewed with…", ico: "coroa" },
+      { titulo: "Hansel and Gretel", arq: "19", dur: 1026, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_19_grimm_64kb.mp3", ini: "Hard by a great forest dwelt a poor wood-cutter with his wife and his two children.", ico: "casa" },
+      { titulo: "The Mouse, the Bird, and the Sausage", arq: "20", dur: 265, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_20_grimm_64kb.mp3", ini: "Once upon a time, a mouse, a bird, and a sausage, entered into partnership and set up house together.", ico: "rato" },
+      { titulo: "Mother Holle", arq: "21", dur: 460, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_21_grimm_64kb.mp3", ini: "Once upon a time there was a widow who had two daughters; one of them was beautiful and industrious, the other ugly…", ico: "estrela" },
+      { titulo: "Little Red-Cap", arq: "22", dur: 506, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_22_grimm_64kb.mp3", ini: "Once upon a time there was a dear little girl who was loved by everyone who looked at her, but most of all by her…", ico: "lobo" },
+      { titulo: "The Robber Bridegroom", arq: "23", dur: 541, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_23_grimm_64kb.mp3", ini: "There was once a miller who had one beautiful daughter, and as she was grown up, he was anxious that she should be…", ico: "lobo" },
+      { titulo: "Tom Thumb", arq: "24", dur: 890, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_24_grimm_64kb.mp3", ini: "A poor woodman sat in his cottage one night, smoking his pipe by the fireside, while his wife sat by his side spinning.", ico: "estrela" },
+      { titulo: "Rumpelstiltskin", arq: "25", dur: 441, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_25_grimm_64kb.mp3", ini: "By the side of a wood, in a country a long way off, ran a fine stream of water; and upon the stream there stood a mill.", ico: "estrela" },
+      { titulo: "Clever Gretel", arq: "26", dur: 346, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_26_grimm_64kb.mp3", ini: "There was once a cook named Gretel, who wore shoes with red heels, and when she walked out with them on, she turned…", ico: "arvore" },
+      { titulo: "The Old Man and his Grandson", arq: "27", dur: 114, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_27_grimm_64kb.mp3", ini: "There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he…", ico: "gigante" },
+      { titulo: "The Little Peasant", arq: "28", dur: 722, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_28_grimm_64kb.mp3", ini: "There was a certain village wherein no one lived but really rich peasants, and just one poor one, whom they called…", ico: "casa" },
+      { titulo: "Frederick and Catherine", arq: "29", dur: 662, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_29_grimm_64kb.mp3", ini: "There was once a man called Frederick: he had a wife whose name was Catherine, and they had not long been married.", ico: "casa" },
+      { titulo: "Sweetheart Roland", arq: "30", dur: 534, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_30_grimm_64kb.mp3", ini: "There was once upon a time a woman who was a real witch and had two daughters, one ugly and wicked, and this one she…", ico: "arvore" },
+      { titulo: "Snowdrop", arq: "31", dur: 848, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_31_grimm_64kb.mp3", ini: "It was the middle of winter, when the broad flakes of snow were falling around, that the queen of a country many…", ico: "neve" },
+      { titulo: "The Pink", arq: "32", dur: 602, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_32_grimm_64kb.mp3", ini: "There was once upon a time a queen to whom God had given no children.", ico: "arvore" },
+      { titulo: "Clever Elsie", arq: "33", dur: 482, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_33_grimm_64kb.mp3", ini: "There was once a man who had a daughter who was called Clever Elsie.", ico: "castelo" },
+      { titulo: "The Miser in the Bush", arq: "34", dur: 419, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_34_grimm_64kb.mp3", ini: "A farmer had a faithful and diligent servant, who had worked hard for him three years, without having been paid any…", ico: "castelo" },
+      { titulo: "Ashputtel", arq: "35", dur: 880, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_35_grimm_64kb.mp3", ini: "The wife of a rich man fell sick; and when she felt that her end drew nigh, she called her only daughter to her…", ico: "sapato" },
+      { titulo: "The White Snake", arq: "36", dur: 561, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_36_grimm_64kb.mp3", ini: "A long time ago there lived a king who was famed for his wisdom through all the land.", ico: "arvore" },
+      { titulo: "The Wolf and the Seven Little Kids", arq: "37", dur: 402, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_37_grimm_64kb.mp3", ini: "There was once upon a time an old goat who had seven little kids, and loved them with all the love of a mother for…", ico: "lobo" },
+      { titulo: "The Queen Bee", arq: "38", dur: 307, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_38_grimm_64kb.mp3", ini: "Two kings' sons once upon a time went into the world to seek their fortunes; but they soon fell into a wasteful…", ico: "coroa" },
+      { titulo: "The Elves and the Shoemaker", arq: "39", dur: 275, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_39_grimm_64kb.mp3", ini: "There was once a shoemaker, who worked very hard and was very honest: but still he could not earn enough to live…", ico: "estrela" },
+      { titulo: "The Juniper-Tree", arq: "40", dur: 1071, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_40_grimm_64kb.mp3", ini: "Long, long ago, some two thousand years or so, there lived a rich man with a good and beautiful wife.", ico: "arvore" },
+      { titulo: "The Turnip", arq: "41", dur: 414, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_41_grimm_64kb.mp3", ini: "There were two brothers who were both soldiers; the one was rich and the other poor.", ico: "arvore" },
+      { titulo: "Clever Hans", arq: "42", dur: 388, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_42_grimm_64kb.mp3", ini: "The mother of Hans said: 'Whither away, Hans?'", ico: "castelo" },
+      { titulo: "The Three Languages", arq: "43", dur: 340, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_43_grimm_64kb.mp3", ini: "An aged count once lived in Switzerland, who had an only son, but he was stupid, and could learn nothing.", ico: "livro" },
+      { titulo: "The Fox and the Cat", arq: "44", dur: 132, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_44_grimm_64kb.mp3", ini: "It happened that the cat met the fox in a forest, and as she thought to herself: 'He is clever and full of…", ico: "lobo" },
+      { titulo: "The Four Clever Brothers", arq: "45", dur: 573, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_45_grimm_64kb.mp3", ini: "'Dear children,' said a poor man to his four sons, 'I have nothing to give you; you must go out into the wide world…", ico: "gigante" },
+      { titulo: "Lily and the Lion", arq: "46", dur: 816, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_46_grimm_64kb.mp3", ini: "A merchant, who had three daughters, was once setting out upon a journey; but before he went he asked each daughter…", ico: "arvore" },
+      { titulo: "The Fox and the Horse", arq: "47", dur: 191, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_47_grimm_64kb.mp3", ini: "A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; so…", ico: "lobo" },
+      { titulo: "The Blue Light", arq: "48", dur: 608, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_48_grimm_64kb.mp3", ini: "There was once upon a time a soldier who for many years had served the king faithfully, but when the war came to an…", ico: "estrela" },
+      { titulo: "The Raven", arq: "49", dur: 828, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_49_grimm_64kb.mp3", ini: "There was once a queen who had a little daughter, still too young to run alone.", ico: "passaro" },
+      { titulo: "The Golden Goose", arq: "50", dur: 564, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_50_grimm_64kb.mp3", ini: "There was a man who had three sons, the youngest of whom was called Dummling,[*] and was despised, mocked, and…", ico: "passaro" },
+      { titulo: "The Water of Life", arq: "51", dur: 939, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_51_grimm_64kb.mp3", ini: "Long before you or I were born, there reigned, in a country a great way off, a king who had three sons.", ico: "peixe" },
+      { titulo: "The Twelve Huntsmen", arq: "52", dur: 392, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_52_grimm_64kb.mp3", ini: "There was once a king's son who had a bride whom he loved very much.", ico: "lua" },
+      { titulo: "The King of the Golden Mountain", arq: "53", dur: 829, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_53_grimm_64kb.mp3", ini: "There was once a merchant who had only one child, a son, that was very young, and barely able to run alone.", ico: "coroa" },
+      { titulo: "Doctor Knowall", arq: "54", dur: 284, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_54_grimm_64kb.mp3", ini: "There was once upon a time a poor peasant called Crabb, who drove with two oxen a load of wood to the town, and sold…", ico: "castelo" },
+      { titulo: "The Seven Ravens", arq: "55", dur: 348, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_55_grimm_64kb.mp3", ini: "There was once a man who had seven sons, and last of all one daughter.", ico: "passaro" },
+      { titulo: "The Wedding of Mrs Fox", arq: "56", dur: 316, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_56_grimm_64kb.mp3", ini: "There was once upon a time an old fox with nine tails, who believed that his wife was not faithful to him, and…", ico: "lobo" },
+      { titulo: "The Salad", arq: "57", dur: 725, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_57_grimm_64kb.mp3", ini: "As a merry young huntsman was once going briskly along through a wood, there came up a little old woman, and said to…", ico: "arvore" },
+      { titulo: "The Story of the Youth Who Went Forth to Learn What Fear Was", arq: "58", dur: 1318, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_58_grimm_64kb.mp3", ini: "A certain father had two sons, the elder of who was smart and sensible, and could do everything, but the younger was…", ico: "lua" },
+      { titulo: "King Grisly-Beard", arq: "59", dur: 525, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_59_grimm_64kb.mp3", ini: "A great king of a land far away in the East had a daughter who was very beautiful, but so proud, and haughty, and…", ico: "urso" },
+      { titulo: "Iron Hans", arq: "60", dur: 1099, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_60_grimm_64kb.mp3", ini: "There was once upon a time a king who had a great forest near his palace, full of all kinds of wild animals.", ico: "lua" },
+      { titulo: "Cat-Skin", arq: "61", dur: 710, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_61_grimm_64kb.mp3", ini: "There was once a king, whose queen had hair of the purest gold, and was so beautiful that her match was not to be…", ico: "gato" },
+      { titulo: "Snow-White and Rose-Red", arq: "62", dur: 845, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_62_grimm_64kb.mp3", ini: "There was once a poor widow who lived in a lonely cottage.", ico: "neve" }
+    ] },
+  { id: 'conto-perrault', kind: 'conto', conto: true, livro: 'perrault', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "The Fairy Tales of Charles Perrault", curto: "Perrault", source: "Charles Perrault · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "Cinderela, A Bela Adormecida, O Gato de Botas e Barba Azul na coletânea que deu início aos contos de fadas.", url: "https://archive.org/details/fairy_tales_perrault_1105_librivox",
+    caps: [
+      { titulo: "Little Red Riding-Hood", arq: "01", dur: 329, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_01_perrault_64kb.mp3", ini: "Once upon a time, there lived in a certain village, a little country girl, the prettiest creature was ever seen.", ico: "lobo" },
+      { titulo: "The Fairy", arq: "02", dur: 371, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_02_perrault_64kb.mp3", ini: "There was, once upon a time, a widow, who had two daughters.", ico: "estrela" },
+      { titulo: "Blue Beard", arq: "03", dur: 728, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_03_perrault_64kb.mp3", ini: "There was a man who had fine houses, both in town and country, a deal of silver and gold plate, embroidered…", ico: "urso" },
+      { titulo: "The Sleeping Beauty in the Wood", arq: "04", dur: 1450, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_04_perrault_64kb.mp3", ini: "The Sleeping Beauty in the Wood", ico: "castelo" },
+      { titulo: "The Master Cat, or Puss in Boots", arq: "05", dur: 728, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_05_perrault_64kb.mp3", ini: "The Master Cat; or, Puss in Boots", ico: "gato" },
+      { titulo: "Cinderilla, or the Little Glass Slipper", arq: "06", dur: 953, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_06_perrault_64kb.mp3", ini: "Cinderilla; or, The Little Glass Slipper", ico: "sapato" },
+      { titulo: "Riquet with the Tuft", arq: "07", dur: 1042, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_07_perrault_64kb.mp3", ini: "There was, once upon a time, a Queen, who was brought to bed of a son, so hideously ugly, that it was long disputed,…", ico: "castelo" },
+      { titulo: "Little Thumb", arq: "08", dur: 1412, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_08_perrault_64kb.mp3", ini: "There was, once upon a time, a man and his wife, faggot-makers by trade, who had seven children, all boys.", ico: "estrela" },
+      { titulo: "The Ridiculous Wishes", arq: "09", dur: 383, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_09_perrault_64kb.mp3", ini: "In days long past there lived a poor woodcutter who found life very hard.", ico: "estrela" },
+      { titulo: "Donkey-Skin", arq: "10", dur: 1805, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_10_perrault_64kb.mp3", ini: "Once upon a time there was a King, so great, so beloved by his people, and so respected by all his neighbours and…", ico: "arvore" }
+    ] },
+  { id: 'conto-andersen', kind: 'conto', conto: true, livro: 'andersen', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Andersen's Fairy Tales", curto: "Andersen", source: "Hans Christian Andersen · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "A Roupa Nova do Imperador, A Rainha da Neve, A Pequena Vendedora de Fósforos e outros contos de Andersen.", url: "https://archive.org/details/andersens_fairytales_librivox",
+    caps: [
+      { titulo: "The Emperor's New Clothes", arq: "01", dur: 811, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_01_andersen_64kb.mp3", ini: "Many years ago, there was an Emperor, who was so excessively fond of new clothes, that he spent all his money in dress.", ico: "coroa" },
+      { titulo: "The Swineherd", arq: "02", dur: 686, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_02_andersen_64kb.mp3", ini: "There was once a poor Prince, who had a kingdom.", ico: "lua" },
+      { titulo: "The Real Princess", arq: "03", dur: 199, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_03_andersen_64kb.mp3", ini: "There was once a Prince who wished to marry a Princess; but then she must be a real Princess.", ico: "coroa" },
+      { titulo: "The Shoes of Fortune", arq: "04", dur: 4005, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_04_andersen_64kb.mp3", ini: "Every author has some peculiarity in his descriptions or in his style of writing.", ico: "sapato" },
+      { titulo: "The Fir Tree", arq: "05", dur: 1539, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_05_andersen_64kb.mp3", ini: "Out in the woods stood a nice little Fir Tree.", ico: "arvore" },
+      { titulo: "The Snow Queen", arq: "06", dur: 4419, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_06_andersen_64kb.mp3", ini: "Which Treats of a Mirror and of the Splinters", ico: "neve" },
+      { titulo: "The Leap-Frog", arq: "07", dur: 306, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_07_andersen_64kb.mp3", ini: "A Flea, a Grasshopper, and a Leap-frog once wanted to see which could jump highest; and they invited the whole…", ico: "sapo" },
+      { titulo: "The Elderbush", arq: "08", dur: 971, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_08_andersen_64kb.mp3", ini: "Once upon a time there was a little boy who had taken cold.", ico: "arvore" },
+      { titulo: "The Bell", arq: "09", dur: 708, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_09_andersen_64kb.mp3", ini: "People said \"The Evening Bell is sounding, the sun is setting.\"", ico: "estrela" },
+      { titulo: "The Old House", arq: "10", dur: 1172, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_10_andersen_64kb.mp3", ini: "In the street, up there, was an old, a very old house — it was almost three hundred years old, for that might be…", ico: "casa" },
+      { titulo: "The Happy Family", arq: "11", dur: 507, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_11_andersen_64kb.mp3", ini: "Really, the largest green leaf in this country is a dock-leaf; if one holds it before one, it is like a whole apron,…", ico: "coroa" },
+      { titulo: "The Story of a Mother", arq: "12", dur: 806, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_12_andersen_64kb.mp3", ini: "A mother sat there with her little child.", ico: "gigante" },
+      { titulo: "The False Collar", arq: "13", dur: 488, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_13_andersen_64kb.mp3", ini: "There was once a fine gentleman, all of whose moveables were a boot-jack and a hair-comb: but he had the finest…", ico: "estrela" },
+      { titulo: "The Shadow", arq: "14", dur: 1945, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_14_andersen_64kb.mp3", ini: "It is in the hot lands that the sun burns, sure enough! there the people become quite a mahogany brown, ay, and in…", ico: "lua" },
+      { titulo: "The Little Match Girl", arq: "15", dur: 419, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_15_andersen_64kb.mp3", ini: "Most terribly cold it was; it snowed, and was nearly quite dark, and evening — the last evening of the year.", ico: "lua" },
+      { titulo: "The Dream of Little Tuk", arq: "16", dur: 766, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_16_andersen_64kb.mp3", ini: "Ah! yes, that was little Tuk: in reality his name was not Tuk, but that was what he called himself before he could…", ico: "lua" },
+      { titulo: "The Naughty Boy", arq: "17", dur: 388, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_17_andersen_64kb.mp3", ini: "Along time ago, there lived an old poet, a thoroughly kind old poet.", ico: "castelo" },
+      { titulo: "The Red Shoes", arq: "18", dur: 941, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_18_andersen_64kb.mp3", ini: "There was once a little girl who was very pretty and delicate, but in summer she was forced to run about with bare…", ico: "sapato" }
+    ] }
+];
+// </contos-en>
 if (window.FAF_IDIOMA === 'en') LIVROS_EN.forEach(function (m) { MEDIA.push(m); });
+// Ícones (silhuetas próprias) dos cards da seção Histórias, usados como máscara CSS
+var HT_ICONS = {livro:'<path d="M6 14c9-3 18-2 26 4 8-6 17-7 26-4v36c-9-3-18-2-26 4-8-6-17-7-26-4z"/><path fill="#fff" d="M31 20h2v32h-2z"/>',feijao:'<path d="M30 60c-4-14 6-20 2-32-2-7-8-11-6-20h4c-1 8 5 12 7 19 4 13-5 19-3 33z"/><path d="M33 40c6-8 16-8 22-4-6 7-16 8-22 4zM31 26c-6-7-16-7-22-3 6 6 16 7 22 3zM34 14c4-6 12-7 17-4-4 6-12 7-17 4z"/>',porco:'<circle cx="32" cy="35" r="20"/><path d="M14 22l-4-12 13 6zM50 22l4-12-13 6z"/><ellipse fill="#fff" cx="32" cy="40" rx="9" ry="6"/><circle cx="29" cy="40" r="2"/><circle cx="35" cy="40" r="2"/><circle fill="#fff" cx="24" cy="29" r="2.5"/><circle fill="#fff" cx="40" cy="29" r="2.5"/>',urso:'<circle cx="15" cy="16" r="9"/><circle cx="49" cy="16" r="9"/><circle cx="32" cy="35" r="22"/><ellipse fill="#fff" cx="32" cy="43" rx="10" ry="8"/><ellipse cx="32" cy="40" rx="4" ry="3"/><circle fill="#fff" cx="24" cy="30" r="3"/><circle fill="#fff" cx="40" cy="30" r="3"/>',lobo:'<path d="M10 8l12 14h20L54 8l-2 22c0 14-9 26-20 30C21 56 12 44 12 30z"/><path fill="#fff" d="M22 32l8 3-8 3zM42 32l-8 3 8 3z"/><path fill="#fff" d="M28 46h8l-4 5z"/>',coroa:'<path d="M6 48l4-30 12 12 10-18 10 18 12-12 4 30z"/><rect x="6" y="51" width="52" height="7" rx="2"/><circle fill="#fff" cx="32" cy="40" r="4"/>',castelo:'<path d="M8 58V22h6v6h6v-6h6v10h12V22h6v6h6v-6h6v36H38V46a6 6 0 0 0-12 0v12z"/><path d="M28 22V8l8 4-8 4z"/>',gato:'<path d="M12 6l12 14h16L52 6v30c0 13-9 22-20 22S12 49 12 36z"/><ellipse fill="#fff" cx="24" cy="32" rx="3" ry="5"/><ellipse fill="#fff" cx="40" cy="32" rx="3" ry="5"/><path fill="#fff" d="M29 42h6l-3 4z"/>',passaro:'<path d="M8 40c0-12 10-20 22-20 2-8 8-12 15-11 4 0 8 3 9 7l8 3-8 3c0 6-2 10-6 14 6 4 10 10 10 16H20C13 52 8 47 8 40z"/><circle fill="#fff" cx="46" cy="16" r="2.5"/>',sapo:'<circle cx="18" cy="18" r="10"/><circle cx="46" cy="18" r="10"/><ellipse cx="32" cy="38" rx="27" ry="20"/><circle fill="#fff" cx="18" cy="18" r="4"/><circle fill="#fff" cx="46" cy="18" r="4"/><path fill="#fff" d="M18 42c8 6 20 6 28 0-8 3-20 3-28 0z"/>',sapato:'<path d="M6 44c0-6 4-8 10-8 8 0 12-6 14-14l6-2c2 10 8 16 18 18 4 1 6 4 6 8v6H6z"/><rect x="6" y="52" width="54" height="5" rx="2"/>',arvore:'<path d="M32 4l18 22h-8l12 14h-9l11 12H8l11-12h-9l12-14h-8z"/><rect x="28" y="52" width="8" height="10"/>',estrela:'<path d="M38 4l5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1z"/><path d="M26 34l4 4L10 60l-4-4z"/>',casa:'<path d="M4 30L32 6l28 24h-8v28H12V30z"/><rect fill="#fff" x="26" y="40" width="12" height="18"/><rect fill="#fff" x="18" y="30" width="7" height="7"/><rect fill="#fff" x="39" y="30" width="7" height="7"/>',peixe:'<path d="M4 32c8-12 20-18 32-18 10 0 18 8 22 18-4 10-12 18-22 18-12 0-24-6-32-18z"/><path d="M4 32L-2 20v24z" transform="translate(4 0)"/><circle fill="#fff" cx="46" cy="28" r="3"/>',rato:'<ellipse cx="34" cy="38" rx="20" ry="14"/><circle cx="20" cy="22" r="8"/><circle cx="36" cy="18" r="8"/><path d="M54 40c6 0 8 6 4 10" stroke="#000" stroke-width="3" fill="none"/><circle fill="#fff" cx="24" cy="34" r="2.5"/>',neve:'<path d="M30 4h4v56h-4zM4 30h56v4H4z"/><path d="M11 13l3-3 39 41-3 3zM50 10l3 3-39 41-3-3z"/><circle cx="32" cy="32" r="7"/>',maca:'<path d="M32 18c8-6 22-4 24 10 2 16-10 30-18 30-3 0-4-2-6-2s-3 2-6 2c-8 0-20-14-18-30 2-14 16-16 24-10z"/><path d="M31 18c0-6 2-10 6-13l3 2c-3 3-5 6-5 11z"/><path d="M36 10c4-5 10-6 14-4-3 5-9 6-14 4z"/>',gigante:'<path d="M14 58l4-20c-5-3-8-9-8-16C10 11 20 4 32 4s22 7 22 18c0 7-3 13-8 16l4 20z"/><circle fill="#fff" cx="23" cy="22" r="4"/><circle fill="#fff" cx="41" cy="22" r="4"/><path fill="#fff" d="M22 34c6 4 14 4 20 0l-2 6c-5 2-11 2-16 0z"/>',lua:'<path d="M40 6A26 26 0 1 0 58 44 22 22 0 0 1 40 6z"/><path d="M14 12l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>',cisne:'<path d="M44 8c-8 0-12 6-10 13 2 6 6 10 4 16-8-2-20-2-28 6 0 10 10 15 26 15s24-6 24-15c0-8-6-12-6-18 0-4 4-7 8-6l-2-6c-4-4-10-5-16-5z"/><circle fill="#fff" cx="42" cy="15" r="2"/>'};
+function htIcon(nome) { // detalhes em branco viram furos (máscara interna), o resto é a silhueta
+  var p = HT_ICONS[nome] || HT_ICONS.livro, furos = '', corpo = p.replace(/<(\w+)[^>]*fill="#fff"[^>]*\/>/g, function (m) { furos += m.replace('fill="#fff"', 'fill="#000"'); return ''; });
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#000"><defs><mask id="f"><rect width="64" height="64" fill="#fff"/>' + furos + '</mask></defs><g mask="url(#f)">' + corpo + '</g></svg>';
+  return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")';
+}
+
 
 
 var KIND_LABEL = { podcast: 'Podcast', video: 'Vídeo', frases: 'Frases', livro: 'Livro' };
@@ -5830,7 +6092,45 @@ class Component extends DCLogic {
     var deckKnown = deck.filter(function (p) { return s.known[p.key]; }).length;
     var pct = deck.length ? Math.round(((cardIdx + 1) / deck.length) * 100) : 0;
     var verLivros = window.FAF_IDIOMA === 'en' && s.oseg === 'livros'; // livros só no inglês (29/11/2026)
-    var mediaList = MEDIA.filter(function (m) { return m.kind === (verLivros ? 'livro' : 'podcast'); }); // aba Ouvir: podcasts (22/11/2026) ou livros
+    var verHist = window.FAF_IDIOMA === 'en' && s.oseg === 'historias'; // contos de fadas só no inglês (29/11/2026)
+    var mediaList = verHist ? [] : MEDIA.filter(function (m) { return m.kind === (verLivros ? 'livro' : 'podcast'); }); // aba Ouvir: podcasts (22/11/2026) ou livros
+    var hist = verHist ? (function () { // seção Histórias: cards em estilo quadrinho
+      var ok = {}, pos = {};
+      try { ok = JSON.parse(localStorage.getItem('fraseafrase.livrosok')) || {}; } catch (e) {}
+      try { pos = JSON.parse(localStorage.getItem('fraseafrase.pos')) || {}; } catch (e) {}
+      var col = s.hcol || 'all', max = s.hmax || 20, todos = [];
+      CONTOS_EN.forEach(function (m) { m.caps.forEach(function (c, i) { todos.push({ m: m, c: c, i: i }); }); });
+      var lista = todos.filter(function (x) { return col === 'all' ? true : col === 'curtos' ? x.c.dur <= 360 : x.m.livro === col; });
+      function mins(d) { return Math.max(1, Math.round(d / 60)) + ' min'; }
+      function abrir(x) { return function () { if (window.FAF && window.FAF.playCap) window.FAF.playCap(x.m, x.i); }; }
+      function aspas(t) { return '“' + t + '”'; }
+      var tilts = [-1.2, .8, -.5, 1.1, -.9, .6];
+      var cards = lista.slice(0, max).map(function (x, k) {
+        var p = pos[x.c.audio], t = p ? p.t : 0, done = !!ok[x.c.audio];
+        return {
+          cls: 'ht-card ht-c-' + x.m.livro, n: x.i + 1, title: x.c.titulo, col: x.m.curto, dur: mins(x.c.dur), first: aspas(x.c.ini),
+          style: '--i:' + (k % 20) + ';--tilt:' + tilts[k % tilts.length] + 'deg;--ico:' + htIcon(x.c.ico),
+          done: done, hasProg: !done && t > 0, progStyle: 'width:' + Math.round(Math.min(1, t / (x.c.dur || 1)) * 100) + '%',
+          aria: x.c.titulo + ', ' + x.m.curto + ', ' + mins(x.c.dur) + (done ? ', lido' : ''), open: abrir(x)
+        };
+      });
+      // destaque: o conto em andamento mais recente; senão o "conto do dia"
+      var anda = todos.filter(function (x) { var p = pos[x.c.audio]; return p && p.t > 0 && !ok[x.c.audio]; }).sort(function (a, b) { return pos[b.c.audio].at - pos[a.c.audio].at; })[0];
+      var dia = Math.floor(Date.now() / 864e5), fx = anda || todos[(dia * 7) % (todos.length || 1)];
+      var feat = fx ? { cls: 'ht-feat ht-c-' + fx.m.livro, style: '--ico:' + htIcon(fx.c.ico), title: fx.c.titulo, first: aspas(fx.c.ini),
+        tag: anda ? 'Continue a história' : 'Conto do dia', go: anda ? 'Continuar' : 'Ouvir agora', open: abrir(fx), aria: (anda ? 'Continuar: ' : 'Conto do dia: ') + fx.c.titulo } : null;
+      var chips = [['all', 'Todos']].concat(CONTOS_EN.map(function (m) { return [m.livro, m.curto]; })).concat([['curtos', 'Curtos (até 6 min)']]).map(function (c) {
+        return { label: c[1], pressed: String(col === c[0]), go: function () { self.setState({ hcol: c[0], hmax: 20 }); } };
+      });
+      var lidos = todos.filter(function (x) { return ok[x.c.audio]; }).length;
+      return {
+        heroSub: todos.length + ' contos de fadas clássicos, com o texto acompanhando a narração. ' + (lidos ? lidos + ' já lidos.' : 'Escolha um e comece.'),
+        bookStyle: '--ico:' + htIcon('livro'), chips: chips, hasFeat: !!feat && col === 'all', feat: feat || {},
+        count: lista.length + (lista.length === 1 ? ' conto' : ' contos'), cards: cards,
+        hasMore: lista.length > max, more: 'Ver mais contos (' + (lista.length - max) + ')', goMore: function () { self.setState({ hmax: max + 20 }); },
+        credit: 'Áudio: LibriVox (domínio público). Textos: Project Gutenberg. Ilustrações do app.'
+      };
+    })() : null;
     var q = norm(s.query.trim());
     var listAll = q ? ALL.filter(function (p) { return norm(p.es).indexOf(q) >= 0 || norm(p.pt).indexOf(q) >= 0; }) : deck;
     var listItems = listAll.slice(0, s.listLimit);
@@ -5926,10 +6226,13 @@ class Component extends DCLogic {
       }),
       mCount: verLivros ? (mediaList.length === 1 ? '1 livro' : mediaList.length + ' livros') : (mediaList.length === 1 ? '1 podcast' : mediaList.length + ' podcasts'),
       ouvirEn: window.FAF_IDIOMA === 'en',
-      ouvirTitle: verLivros ? 'Livros' : 'Podcasts',
-      ouvirSub: verLivros ? 'Livros clássicos lidos em voz alta, com o texto original acompanhando o áudio frase a frase.' : 'Espanhol real de falantes nativos, com a transcrição acompanhando o áudio frase a frase.',
-      osel: { podcasts: String(!verLivros), livros: String(verLivros) },
-      osegSt: { podcasts: lsegStyle(!verLivros), livros: lsegStyle(verLivros) },
+      ouvirTitle: verHist ? 'Histórias' : verLivros ? 'Livros' : 'Podcasts',
+      ouvirSub: verHist ? 'Contos de fadas clássicos em inglês: ouça e leia junto, frase a frase.' : verLivros ? 'Livros clássicos lidos em voz alta, com o texto original acompanhando o áudio frase a frase.' : 'Espanhol real de falantes nativos, com a transcrição acompanhando o áudio frase a frase.',
+      verHist: verHist, notHist: !verHist,
+      hist: hist || { chips: [], cards: [], feat: {}, hasFeat: false, hasMore: false },
+      osel: { podcasts: String(!verLivros && !verHist), livros: String(verLivros), historias: String(verHist) },
+      osegSt: { podcasts: lsegStyle(!verLivros && !verHist), livros: lsegStyle(verLivros), historias: lsegStyle(verHist) },
+      goOuvirHistorias: function () { if (s.oseg !== 'historias') self.setState({ oseg: 'historias' }); },
       goOuvirPodcasts: function () { if (s.oseg !== 'podcasts') self.setState({ oseg: 'podcasts' }); },
       goOuvirLivros: function () { if (s.oseg !== 'livros') self.setState({ oseg: 'livros' }); },
       heardCount: mediaList.filter(function (m) { return s.heard[m.id]; }).length,
