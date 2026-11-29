@@ -45,7 +45,7 @@
     '.dic-exp b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-t2,#5B3DF5);margin-bottom:4px}',
     '.dic-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}',
     '.dic-b{min-height:48px;border-radius:14px;border:1px solid var(--line2,#D3D9E6);background:var(--deck,#fff);color:var(--text,#0F1B3D);font-size:14px;font-weight:700}',
-    '.dic-b.is-main{background:var(--brand-deep,#0F1D3D);border-color:var(--brand-deep,#0F1D3D);color:#fff}',
+    '.dic-b.is-main{background:var(--brand,#14244A);border-color:var(--brand,#14244A);color:#fff}',
     '.dic-b.is-on{background:var(--tint-green,#E6F6EE);border-color:var(--line-green,#BFE8D3);color:var(--green-t,#0E7A4D)}',
     '.dic-link{display:block;width:100%;margin-top:10px;min-height:42px;border:none;background:transparent;color:var(--muted,#5B6684);font-size:13.5px;font-weight:600;text-decoration:underline}',
     '.dic-vazio{margin-top:14px;font-size:14.5px;line-height:1.5;color:var(--text2,#3A4566)}',
@@ -82,7 +82,7 @@
     return Promise.all(cand.map(function (c) { return carregar(c[0] || '_').then(function (d) { return d[c] ? { w: c, d: d[c] } : null; }); })).then(function (rs) {
       var hit = rs.filter(Boolean)[0];
       if (!hit) return null;
-      if (hit.d.b && (!hit.d.s || !hit.d.s.some(function (s) { return s[1] && s[1].length || s[3]; }))) { // forma flexionada: traz o verbete do lema
+      if (hit.d.b && hit.d.b.length < hit.w.length) { // forma flexionada (went → go): traz também o verbete da forma base
         return carregar(hit.d.b[0]).then(function (d2) { return { w: hit.w, d: hit.d, lema: d2[hit.d.b] ? { w: hit.d.b, d: d2[hit.d.b] } : null }; });
       }
       return hit;
@@ -154,6 +154,7 @@
   function falar(w) { try { if (window.FAF && window.FAF.say) window.FAF.say(w, { lang: (window.fafLang ? fafLang() : 'en-US'), rate: 0.85 }); } catch (e) {} }
 
   function abrir(palavra, frase) {
+    if (palavra.length > 1 && palavra === palavra.toUpperCase()) palavra = palavra.toLowerCase(); // títulos em maiúsculas
     var card = moldura();
     var top = el('div', 'dic-top');
     var tit = el('div', '', '<div class="dic-w">' + esc(palavra) + '</div><div class="dic-ipa">Procurando…</div>');
@@ -168,13 +169,17 @@
     var d = r && r.d, base = r && r.lema;
     var ipa = (d && d.i) || (base && base.d.i) || '';
     tit.querySelector('.dic-ipa').textContent = ipa || (r ? '' : 'Não está no dicionário');
-    if (r && r.w !== palavra.toLowerCase() || d && d.b) {
-      var lemaW = (d && d.b) || r.w;
+    var temProprio = (d && d.s || []).some(function (s) { return (s[1] && s[1].length) || s[3]; });
+    var lemaW = r ? ((d && d.b) || r.w) : '';
+    if (r && lemaW !== palavra.toLowerCase() && (lemaW.length < palavra.length || !temProprio)) { // "went → go"; evita formas raras ("run" → "rin")
       var lm = el('div', 'dic-lema'); lm.innerHTML = 'Forma de <button type="button">' + esc(lemaW) + '</button>';
       lm.querySelector('button').onclick = function () { abrir(lemaW, frase); };
       corpo.appendChild(lm);
     }
-    var senses = [].concat(d && d.s || [], base && base.d.s || []).filter(function (s) { return (s[1] && s[1].length) || s[2] || s[3]; }).slice(0, 4);
+    var proprios = (d && d.s || []).filter(function (s) { return (s[1] && s[1].length) || s[3]; });
+    var senses = (proprios.length ? proprios.concat((d.s || []).filter(function (s) { return proprios.indexOf(s) < 0; })) : [].concat(d && d.s || [], base && base.d.s || []))
+      .filter(function (s) { return (s[1] && s[1].length) || s[2] || s[3]; }).slice(0, 4);
+    var temPt = senses.some(function (s) { return (s[1] && s[1].length) || s[3]; });
     if (senses.length) {
       var box = el('div', 'dic-s');
       senses.forEach(function (s) {
@@ -187,7 +192,15 @@
       });
       corpo.appendChild(box);
     } else {
-      corpo.appendChild(el('p', 'dic-vazio', 'Não encontrei <b>' + esc(palavra) + '</b> no dicionário do app. Pode ser um nome próprio, uma palavra rara ou antiga. Peça a explicação da Lía no contexto.'));
+      corpo.appendChild(el('p', 'dic-vazio', '<b>' + esc(palavra) + '</b> não está no dicionário do app (pode ser nome próprio, palavra rara ou antiga). Veja a tradução automática ou peça a explicação da Lía no contexto.'));
+    }
+    if (!temPt) { // sem português no Wiktionary: tradução automática da palavra (MyMemory, serviço gratuito)
+      var auto = el('div', 'dic-sense'); auto.innerHTML = '<span class="dic-cls">tradução automática</span><div class="dic-pt">…</div>';
+      corpo.insertBefore(auto, corpo.querySelector('.dic-s') || corpo.firstChild.nextSibling);
+      fetch('https://api.mymemory.translated.net/get?langpair=en|pt-BR&q=' + encodeURIComponent((base && base.w) || palavra))
+        .then(function (r) { return r.json(); })
+        .then(function (j) { var t = j && j.responseData && j.responseData.translatedText; auto.querySelector('.dic-pt').textContent = t && !/MYMEMORY|QUERY LENGTH/i.test(t) ? t : 'Sem tradução agora'; })
+        .catch(function () { auto.querySelector('.dic-pt').textContent = 'Sem conexão para traduzir'; });
     }
     if (frase && frase.toLowerCase().indexOf(palavra.toLowerCase()) >= 0) {
       var i = frase.toLowerCase().indexOf(palavra.toLowerCase());
@@ -202,18 +215,19 @@
       var l = salvas(), k = l.findIndex(function (p) { return p.w === chave; });
       if (k >= 0) { l.splice(k, 1); bS.className = 'dic-b'; bS.textContent = 'Salvar palavra'; }
       else {
-        var tr = senses.map(function (s) { return (s[1] || [])[0] || s[3] || ''; }).filter(Boolean)[0] || '';
+        var at = corpo.querySelector('.dic-sense .dic-pt'), tr = senses.map(function (s) { return (s[1] || [])[0] || s[3] || ''; }).filter(Boolean)[0] || (at ? at.textContent : '');
         l.unshift({ w: chave, b: (d && d.b) || '', t: tr, f: frase || '', at: Date.now() });
         bS.className = 'dic-b is-on'; bS.textContent = 'Salva ✓';
       }
       gravar(l);
+      var lk = corpo.querySelector('.dic-link'); if (lk) lk.textContent = 'Minhas palavras (' + l.length + ')';
     };
     var bE = el('button', 'dic-b is-main', 'Explicar no contexto'); bE.type = 'button';
     bE.onclick = function () { explicar(palavra, frase, exp, bE); };
     btns.appendChild(bS); btns.appendChild(bE); corpo.appendChild(btns);
     var bL = el('button', 'dic-link', 'Minhas palavras (' + salvas().length + ')'); bL.type = 'button'; bL.onclick = minhas;
     corpo.appendChild(bL);
-    corpo.appendChild(el('div', 'dic-cred', 'Protótipo · Dicionário: Wiktionary (CC BY-SA 4.0)'));
+    corpo.appendChild(el('div', 'dic-cred', 'Protótipo · Dicionário: Wiktionary (CC BY-SA 4.0) · tradução automática: MyMemory'));
   }
 
   function explicar(palavra, frase, box, btn) {
