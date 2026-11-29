@@ -77,5 +77,47 @@
       "archive": "adventures_sherlockholmes_1007_librivox",
       "mp3": "adventuresherlockholmes_01_doyle_64kb.mp3"
     }
+  ],
+  "voa": [
+    {
+      "slug": "tell-tale-heart",
+      "url": "https://learningenglish.voanews.com/a/tell-tale-heart-edgar-allen-poe-american-stories/2634706.html"
+    },
+    {
+      "slug": "jumping-frog",
+      "url": "https://learningenglish.voanews.com/a/celebrated-jumping-frog-calaveras-county-mark-twain/3160704.html"
+    },
+    {
+      "slug": "luck",
+      "url": "https://learningenglish.voanews.com/a/2474442.html"
+    },
+    {
+      "slug": "red-chief",
+      "url": "https://learningenglish.voanews.com/a/the-ransom-of-red-chief-by-o-henry/4656557.html"
+    },
+    {
+      "slug": "thousand-dollars",
+      "url": "https://learningenglish.voanews.com/a/o-henry-one-thousan-dollars/4190849.html"
+    },
+    {
+      "slug": "thanksgiving",
+      "url": "https://learningenglish.voanews.com/a/two-thanksgiving-day-gentlemen-o-henry/4076015.html"
+    },
+    {
+      "slug": "rappaccini-1",
+      "url": "https://learningenglish.voanews.com/a/rappaccini-daughter-nathaniel-hawthorne-american-stories/2600030.html"
+    },
+    {
+      "slug": "rappaccini-2",
+      "url": "https://learningenglish.voanews.com/a/rappaccinis-daughter-by-nathaniel-hawthorne-part-2/1517155.html"
+    },
+    {
+      "slug": "mammon",
+      "url": "https://learningenglish.voanews.com/a/3329063.html"
+    },
+    {
+      "slug": "voa-lista",
+      "url": "https://learningenglish.voanews.com/z/1581"
+    }
   ]
 }

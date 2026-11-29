@@ -66,5 +66,22 @@ def main():
             print(livro['id'], 'ERRO candidatos', e, file=sys.stderr)
 
 
+def voa():
+    """Guarda o HTML das páginas da VOA (American Stories) para extrair texto e MP3 depois."""
+    cfg = json.load(open(os.path.join(AQUI, 'piloto.json'), encoding='utf-8'))
+    pasta = os.path.join(AQUI, 'fontes', 'voa')
+    os.makedirs(pasta, exist_ok=True)
+    for v in cfg.get('voa', []):
+        dest = os.path.join(pasta, v['slug'] + '.html')
+        if os.path.exists(dest):
+            continue
+        try:
+            open(dest, 'wb').write(baixar(v['url']))
+            print('voa', v['slug'], 'ok')
+        except Exception as e:
+            print('voa', v['slug'], 'ERRO', e, file=sys.stderr)
+
+
 if __name__ == '__main__':
     main()
+    voa()
