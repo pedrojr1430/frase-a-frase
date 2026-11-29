@@ -165,6 +165,8 @@
     buscar(palavra).then(function (r) { if (ov && card.isConnected) pintar(card, corpo, tit, palavra, frase, r); });
   }
 
+  var CHULO = /(fuck|shit|cunt|wank|twat|blowjob|asshole|arsehole|\b(cock|dick|pussy|bitch|tits?|vulgar|obscene)\b)/i; // tira sentidos chulos do Wiktionary
+
   function pintar(card, corpo, tit, palavra, frase, r) {
     var d = r && r.d, base = r && r.lema;
     var ipa = (d && d.i) || (base && base.d.i) || '';
@@ -178,7 +180,7 @@
     }
     var proprios = (d && d.s || []).filter(function (s) { return (s[1] && s[1].length) || s[3]; });
     var senses = (proprios.length ? proprios.concat((d.s || []).filter(function (s) { return proprios.indexOf(s) < 0; })) : [].concat(d && d.s || [], base && base.d.s || []))
-      .filter(function (s) { return (s[1] && s[1].length) || s[2] || s[3]; }).slice(0, 4);
+      .filter(function (s) { return ((s[1] && s[1].length) || s[2] || s[3]) && !CHULO.test(s[2] || ''); }).slice(0, 4);
     var temPt = senses.some(function (s) { return (s[1] && s[1].length) || s[3]; });
     if (senses.length) {
       var box = el('div', 'dic-s');
