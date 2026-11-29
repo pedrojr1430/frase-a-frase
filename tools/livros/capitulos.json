@@ -1348,5 +1348,45 @@
   "mp3": "greatgatsby_09_fitzgerald_64kb.mp3",
   "dur": 2116,
   "frases": 362
+ },
+ {
+  "livro": "voa",
+  "n": 1,
+  "titulo": "The Tell-Tale Heart — Edgar Allan Poe",
+  "audio": "https://voa-audio.voanews.eu/vle/2015/01/24/efddbc3a-094b-40f7-9d43-499f837ee43e.mp3",
+  "dur": 0,
+  "frases": 154
+ },
+ {
+  "livro": "voa",
+  "n": 2,
+  "titulo": "The Celebrated Jumping Frog of Calaveras County — Mark Twain",
+  "audio": "https://voa-audio.voanews.eu/vle/2015/03/16/8a728485-a26d-4efd-b74e-507e6091f9a3.mp3",
+  "dur": 0,
+  "frases": 107
+ },
+ {
+  "livro": "voa",
+  "n": 3,
+  "titulo": "The Ransom of Red Chief — O. Henry",
+  "audio": "https://voa-audio.voanews.eu/vle/2015/12/15/3ef8f162-92ad-4de9-9f5e-c5da2e32e132.mp3",
+  "dur": 0,
+  "frases": 139
+ },
+ {
+  "livro": "voa",
+  "n": 4,
+  "titulo": "One Thousand Dollars — O. Henry",
+  "audio": "https://voa-audio.voanews.eu/vle/2014/11/13/da072bc4-057e-4530-bd12-1b4f647dcc28.mp3",
+  "dur": 0,
+  "frases": 147
+ },
+ {
+  "livro": "voa",
+  "n": 5,
+  "titulo": "Two Thanksgiving Day Gentlemen — O. Henry",
+  "audio": "https://voa-audio.voanews.eu/vle/2016/11/18/f636fd09-be66-4538-a68b-46000e542332.mp3",
+  "dur": 0,
+  "frases": 157
  }
 ]

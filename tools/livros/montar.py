@@ -224,16 +224,45 @@ def montar(livro):
     return lista
 
 
+VOA = [  # (arquivo em fontes/voa, título, autor) — American Stories, VOA Learning English (domínio público)
+    ('tell-tale-heart', 'The Tell-Tale Heart', 'Edgar Allan Poe'),
+    ('jumping-frog', 'The Celebrated Jumping Frog of Calaveras County', 'Mark Twain'),
+    ('red-chief', 'The Ransom of Red Chief', 'O. Henry'),
+    ('thousand-dollars', 'One Thousand Dollars', 'O. Henry'),
+    ('thanksgiving', 'Two Thanksgiving Day Gentlemen', 'O. Henry'),
+]
+
+
+def montar_voa():
+    import html as H
+    pasta = os.path.join(RAIZ, 'content', 'en', 'livros', 'voa')
+    os.makedirs(pasta, exist_ok=True)
+    lista = []
+    for n, (slug, titulo, autor) in enumerate(VOA, 1):
+        x = open(os.path.join(AQUI, 'fontes', 'voa', slug + '.html'), encoding='utf-8').read()
+        corpo = x[x.find('class="wsw"'):]
+        audio = re.search(r'<source src="(https://voa-audio[^"]+?\.mp3)"', corpo).group(1)
+        ps = [re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', '', p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>', corpo, flags=re.S)]
+        ps = [p for p in ps if p and p != 'No media source currently available' and not p.startswith("Editor's note")]
+        fim = next(i for i, p in enumerate(ps) if re.match(r'_{5,}|Download activities|Now it.s your turn|How well do you understand', p))
+        linhas = []
+        for p in ps[:fim]:
+            linhas.extend(frases(limpar(p)))
+        open(os.path.join(pasta, '%02d.txt' % n), 'w', encoding='utf-8').write('\n'.join(linhas) + '\n')
+        lista.append({'livro': 'voa', 'n': n, 'titulo': '%s — %s' % (titulo, autor), 'audio': audio, 'dur': 0, 'frases': len(linhas)})
+    return lista
+
+
 def main():
-    livros = sys.argv[1:] or list(GRAVACAO)
+    livros = sys.argv[1:] or list(GRAVACAO) + ['voa']
     arq = os.path.join(AQUI, 'capitulos.json')
     todos = json.load(open(arq, encoding='utf-8')) if os.path.exists(arq) else []
     todos = [c for c in todos if c['livro'] not in livros]
     for lv in livros:
-        caps = montar(lv)
+        caps = montar_voa() if lv == 'voa' else montar(lv)
         todos += caps
         print('%-9s %3d capítulos, %5d frases' % (lv, len(caps), sum(c['frases'] for c in caps)))
-    ordem = list(GRAVACAO)
+    ordem = list(GRAVACAO) + ['voa']
     todos.sort(key=lambda c: (ordem.index(c['livro']), c['n']))
     json.dump(todos, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
