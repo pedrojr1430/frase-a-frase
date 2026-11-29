@@ -1948,9 +1948,15 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
 <sc-if value="{{showOuvir}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 16px">
   <div style="display: flex; flex-direction: column; gap: 6px; padding-top: 8px">
-    <h1 style="margin: 0; font-family: Unbounded, 'Manrope', system-ui, sans-serif; font-weight: 600; letter-spacing: -0.01em; font-size: 30px;">Podcasts</h1>
-    <p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted)">Espanhol real de falantes nativos, com a transcrição acompanhando o áudio frase a frase.</p>
+    <h1 style="margin: 0; font-family: Unbounded, 'Manrope', system-ui, sans-serif; font-weight: 600; letter-spacing: -0.01em; font-size: 30px;">{{ouvirTitle}}</h1>
+    <p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted)">{{ouvirSub}}</p>
   </div>
+  <sc-if value="{{ouvirEn}}" hint-placeholder-val="{{ false }}">
+  <div role="tablist" aria-label="O que ouvir" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 4px; background: var(--deck2); border-radius: 14px">
+    <button role="tab" aria-selected="{{osel.podcasts}}" onClick="{{goOuvirPodcasts}}" style="{{osegSt.podcasts}}">Podcasts</button>
+    <button role="tab" aria-selected="{{osel.livros}}" onClick="{{goOuvirLivros}}" style="{{osegSt.livros}}">Livros</button>
+  </div>
+  </sc-if>
 
   <span style="font-size: 13px; color: var(--muted)">{{mCount}} · {{heardCount}} marcados como ouvidos</span>
 
@@ -2644,6 +2650,12 @@ function fafLang() {
     return s || null;
   }
   function fetchEpisodes(m) {
+    if (m.livro) {
+      // Livros (inglês, 29/11/2026): capítulos do LibriVox com texto alinhado em data/en/livros/<livro>/<nn>.json
+      return Promise.resolve({ link: m.url, eps: m.caps.map(function (c) {
+        return { title: c.titulo, url: c.audio, dur: c.dur, date: '', art: '', tr: { url: 'data/en/livros/' + m.livro + '/' + c.arq + '.json', type: 'livro' } };
+      }) });
+    }
     if (cache[m.id]) return Promise.resolve(cache[m.id]);
     return fetch(m.feed).then(function (r) { if (!r.ok) throw new Error('feed'); return r.text(); }).then(function (xml) {
       var doc = new DOMParser().parseFromString(xml, 'text/xml');
@@ -2705,6 +2717,7 @@ function fafLang() {
     return cues;
   }
   function parseCues(text, type, dur) {
+    if (type === 'livro') return (JSON.parse(text).frases || []).map(function (f) { return { s: +f.ini, e: +f.fim, t: String(f.en || ''), sp: '' }; });
     if (/html/.test(type)) return htmlCues(text, dur);
     if (/json/.test(type)) {
       var j = JSON.parse(text);
@@ -2737,7 +2750,7 @@ function fafLang() {
   function loadTranscript(ep) {
     if (trCache[ep.tr.url]) return Promise.resolve(trCache[ep.tr.url]);
     return fetch(ep.tr.url).then(function (r) { if (!r.ok) throw new Error('tr'); return r.text(); }).then(function (t) {
-      var raw = parseCues(t, ep.tr.type, ep.dur), cues = raw.approx ? raw : mergeCues(raw);
+      var raw = parseCues(t, ep.tr.type, ep.dur), cues = (raw.approx || ep.tr.type === 'livro') ? raw : mergeCues(raw);
       if (!cues.length) throw new Error('empty');
       trCache[ep.tr.url] = cues;
       return cues;
@@ -2870,7 +2883,9 @@ function fafLang() {
     ]));
     box = h('div', { class: 'faf-tr', 'aria-live': 'off' }, [h('p', { class: 'faf-note', text: 'Carregando transcrição…' })]);
     body.appendChild(box);
-    body.appendChild(h('p', { class: 'faf-note faf-tr-foot', text: 'Toque numa frase para ouvir a partir dela. A transcrição é do próprio podcast; a tradução é automática e pode ter erros.' }));
+    body.appendChild(h('p', { class: 'faf-note faf-tr-foot', text: m.livro
+      ? 'Toque numa frase para ouvir a partir dela. ' + m.credito + ' A tradução é automática e pode ter erros.'
+      : 'Toque numa frase para ouvir a partir dela. A transcrição é do próprio podcast; a tradução é automática e pode ter erros.' }));
     document.body.classList.add('tr-open');
     trView = { box: box, nodes: [], cues: null, idx: -1, userScrollAt: 0, body: body, langs: langs };
     body.addEventListener('scroll', function () { if (trView && !trView.auto) { trView.userScrollAt = Date.now(); updateFollow(); } }, { passive: true });
@@ -3198,8 +3213,10 @@ function fafLang() {
     body.appendChild(linkRow);
     fetchEpisodes(m).then(function (data) {
       if (!data.eps.length) throw new Error('empty');
-      linkRow.appendChild(h('a', { class: 'faf-btn faf-btn-light', href: m.url || data.link, target: '_blank', rel: 'noopener noreferrer', text: 'Site do podcast' }));
-      status.textContent = data.eps.length + ' episódios com transcrição · toque para ouvir e ler junto';
+      linkRow.appendChild(h('a', { class: 'faf-btn faf-btn-light', href: m.url || data.link, target: '_blank', rel: 'noopener noreferrer', text: m.livro ? 'Ver no LibriVox' : 'Site do podcast' }));
+      status.textContent = m.livro
+        ? (data.eps.length === 1 ? '1 capítulo' : data.eps.length + ' capítulos') + ' com o texto acompanhando o áudio · toque para ouvir e ler junto'
+        : data.eps.length + ' episódios com transcrição · toque para ouvir e ler junto';
       var pos = loadPos();
       data.eps.forEach(function (ep) {
         var playing = cur && cur.ep.url === ep.url;
@@ -5238,8 +5255,30 @@ var MEDIA_EN = [
 ];
 if (window.FAF_IDIOMA === 'en') { MEDIA.length = 0; MEDIA_EN.forEach(function (m) { MEDIA.push(m); }); }
 
+// Livros em inglês (29/11/2026): áudio do LibriVox (domínio público) e texto do Project Gutenberg, alinhados frase a frase
+// por alinhamento forçado (aeneas) em tools/livros/ — o texto é o original do livro, não é transcrição por voz.
+// Capítulos novos sempre no fim de "caps" (o progresso usa o endereço do áudio).
+var LIVROS_EN = [
+  { id: 'livro-aesop', kind: 'livro', livro: 'aesop', title: 'The Aesop for Children', source: 'Esopo · LibriVox', nivel: 'Básico',
+    credito: 'Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.',
+    desc: 'Fábulas curtas e clássicas, como O Rato da Cidade e o Rato do Campo e A Raposa e as Uvas, com frases simples e uma moral no fim de cada história.',
+    tip: 'Cada fábula dura um ou dois minutos. Ouça uma por vez e tente contar a história com suas palavras.', url: 'https://librivox.org/the-aesop-for-children-by-aesop/',
+    caps: [{ titulo: 'Fábulas 9–12: Hercules and the Wagoner, The Kid and the Wolf, The Town Mouse and the Country Mouse, The Fox and the Grapes', arq: '03', dur: 324, audio: 'https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_03_aesop_64kb.mp3' }] },
+  { id: 'livro-oz', kind: 'livro', livro: 'oz', title: 'The Wonderful Wizard of Oz', source: 'L. Frank Baum · LibriVox, leitura de Phil Chenevert', nivel: 'Intermediário',
+    credito: 'Áudio: LibriVox, leitura de Phil Chenevert (domínio público). Texto: Project Gutenberg.',
+    desc: 'O Mágico de Oz no texto original: Dorothy, o Kansas e o ciclone que leva a casa para uma terra mágica. Linguagem clara e narração tranquila.',
+    tip: 'Na primeira vez, ouça lendo junto. Na segunda, toque em "Ocultar" e tente entender só pelo áudio.', url: 'https://librivox.org/the-wonderful-wizard-of-oz-version-2-by-l-frank-baum/',
+    caps: [{ titulo: 'Chapter 1 — The Cyclone', arq: '01', dur: 451, audio: 'https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3' }] },
+  { id: 'livro-sherlock', kind: 'livro', livro: 'sherlock', title: 'The Adventures of Sherlock Holmes', source: 'Arthur Conan Doyle · LibriVox, leitura de Mark F. Smith', nivel: 'Avançado',
+    credito: 'Áudio: LibriVox, leitura de Mark F. Smith (domínio público). Texto: Project Gutenberg.',
+    desc: 'Sherlock Holmes no texto original de 1892. Em "A Scandal in Bohemia", o rei da Boêmia pede ajuda a Holmes contra Irene Adler.',
+    tip: 'O capítulo tem quase uma hora: o app guarda onde você parou. Use 0,9x se estiver rápido.', url: 'https://librivox.org/the-adventures-of-sherlock-holmes-by-sir-arthur-conan-doyle/',
+    caps: [{ titulo: 'A Scandal in Bohemia', arq: '01', dur: 3474, audio: 'https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3' }] }
+];
+if (window.FAF_IDIOMA === 'en') LIVROS_EN.forEach(function (m) { MEDIA.push(m); });
 
-var KIND_LABEL = { podcast: 'Podcast', video: 'Vídeo', frases: 'Frases' };
+
+var KIND_LABEL = { podcast: 'Podcast', video: 'Vídeo', frases: 'Frases', livro: 'Livro' };
 
 function norm(str) {
   return String(str).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿¡?!.,"]/g, '');
@@ -5361,7 +5400,7 @@ class Component extends DCLogic {
       tab: 'inicio',
       theme: window.fafTheme ? window.fafTheme() : 'auto',
       fview: 'lista', query: '', reading: false, level: 'all', tema: 'all', tquery: '', listLimit: 60, textLimit: 20, flang: savedFlang(), voz: (function () { try { return localStorage.getItem('fraseafrase.voz') || 'natural'; } catch (e) { return 'natural'; } })(),
-      mfilter: 'all', heard: saved.heard || {},
+      mfilter: 'all', oseg: 'podcasts', heard: saved.heard || {},
       cat: -10, card: 0, flipped: false, catHintSeen: false,
       known: saved.known || {}, review: saved.review || {},
       textIdx: 0, open: {}, answers: saved.answers || {}, read: saved.read || {},
@@ -5467,7 +5506,8 @@ class Component extends DCLogic {
     var c = deck[cardIdx] || ALL[0];
     var deckKnown = deck.filter(function (p) { return s.known[p.key]; }).length;
     var pct = deck.length ? Math.round(((cardIdx + 1) / deck.length) * 100) : 0;
-    var mediaList = MEDIA.filter(function (m) { return m.kind === 'podcast'; }); // aba Ouvir: só podcasts (22/11/2026)
+    var verLivros = window.FAF_IDIOMA === 'en' && s.oseg === 'livros'; // livros só no inglês (29/11/2026)
+    var mediaList = MEDIA.filter(function (m) { return m.kind === (verLivros ? 'livro' : 'podcast'); }); // aba Ouvir: podcasts (22/11/2026) ou livros
     var q = norm(s.query.trim());
     var listAll = q ? ALL.filter(function (p) { return norm(p.es).indexOf(q) >= 0 || norm(p.pt).indexOf(q) >= 0; }) : deck;
     var listItems = listAll.slice(0, s.listLimit);
@@ -5561,15 +5601,22 @@ class Component extends DCLogic {
       mFilters: [{ id: 'all', label: 'Todos' }, { id: 'podcast', label: 'Podcasts' }, { id: 'video', label: 'Vídeos' }, { id: 'frases', label: 'Frases' }].map(function (f) {
         return { label: f.label, style: pill(s.mfilter === f.id), pick: function () { self.setState({ mfilter: f.id }); } };
       }),
-      mCount: mediaList.length === 1 ? '1 podcast' : mediaList.length + ' podcasts',
+      mCount: verLivros ? (mediaList.length === 1 ? '1 livro' : mediaList.length + ' livros') : (mediaList.length === 1 ? '1 podcast' : mediaList.length + ' podcasts'),
+      ouvirEn: window.FAF_IDIOMA === 'en',
+      ouvirTitle: verLivros ? 'Livros' : 'Podcasts',
+      ouvirSub: verLivros ? 'Livros clássicos lidos em voz alta, com o texto original acompanhando o áudio frase a frase.' : 'Espanhol real de falantes nativos, com a transcrição acompanhando o áudio frase a frase.',
+      osel: { podcasts: String(!verLivros), livros: String(verLivros) },
+      osegSt: { podcasts: lsegStyle(!verLivros), livros: lsegStyle(verLivros) },
+      goOuvirPodcasts: function () { if (s.oseg !== 'podcasts') self.setState({ oseg: 'podcasts' }); },
+      goOuvirLivros: function () { if (s.oseg !== 'livros') self.setState({ oseg: 'livros' }); },
       heardCount: mediaList.filter(function (m) { return s.heard[m.id]; }).length,
       media: mediaList.map(function (m) {
         var heard = !!s.heard[m.id];
-        var typeColors = m.kind === 'video' ? 'background: var(--tint-blue); color: var(--blue-t)' : m.kind === 'frases' ? 'background: var(--deck2); color: var(--text2)' : 'background: var(--tint-purple); color: var(--accent-t2)';
+        var typeColors = m.kind === 'livro' ? 'background: var(--cream, #FDF3E3); color: var(--gold-deep, #B07A1C)' : m.kind === 'video' ? 'background: var(--tint-blue); color: var(--blue-t)' : m.kind === 'frases' ? 'background: var(--deck2); color: var(--text2)' : 'background: var(--tint-purple); color: var(--accent-t2)';
         return {
           title: m.title, source: m.source, nivel: m.nivel, desc: m.desc, tip: m.tip, url: m.url, tema: m.tema || '', hasTema: !!m.tema,
-          hasPlayer: !!(m.feed || m.yt),
-          noPlayer: !(m.feed || m.yt),
+          hasPlayer: !!(m.feed || m.yt || m.livro),
+          noPlayer: !(m.feed || m.yt || m.livro),
           playLabel: m.yt ? 'Assistir aqui' : 'Ouvir e ler',
           play: function () { if (window.FAF) window.FAF.open(m); },
           type: KIND_LABEL[m.kind],
