@@ -15,6 +15,10 @@ BUSCAS = {
     'ohenry': ['The Four Million O. Henry 1906', 'Four Million O Henry cover'],
     'aesop': ['Aesop for Children 1919 cover', 'Aesop for Children Milo Winter'],
     'gatsby': ['Great Gatsby 1925 first edition', 'Great Gatsby cover Cugat'],
+    'jacobs': ['English Fairy Tales Jacobs 1890 cover', 'English Fairy Tales Joseph Jacobs Batten', 'English fairy tales book cover 1890'],
+    'grimm': ["Grimm's Fairy Tales book cover Rackham", 'Grimm fairy tales cover 1909', 'Household Stories Grimm cover Crane'],
+    'perrault': ['Fairy Tales of Charles Perrault Harry Clarke 1922 cover', 'Perrault fairy tales Harry Clarke', 'Perrault fairy tales book cover'],
+    'andersen': ["Andersen's Fairy Tales book cover", 'Hans Andersen fairy tales cover Dulac', 'Andersen fairy tales cover 1900'],
 }
 
 
