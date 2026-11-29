@@ -2843,17 +2843,30 @@ function fafLang() {
   var ICON_BACK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>';
   var ICON_X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   function chip(cls, label, on, onToggle) {
-    var names = { pt: 'Tradução em português', en: 'Tradução em inglês', es: 'Ocultar texto em espanhol' };
+    var names = { pt: 'Tradução em português', en: 'Tradução em inglês', es: 'Ocultar texto em espanhol', rep: 'Repetir a frase atual' };
     var b = h('button', { type: 'button', class: 'faf-chip ' + cls, 'aria-pressed': String(!!on), 'aria-label': names[cls], title: names[cls] }, [h('span', { class: 'dot', 'aria-hidden': 'true' }), label]);
     b.addEventListener('click', function () { var now = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(now)); onToggle(now); });
     return b;
   }
+  // Repetir frase (livros, 29/11/2026): a frase atual toca de novo até desligar; tocar noutra frase passa a repetir essa.
+  var repOn = false, repIdx = -1, repWait = false;
+  setInterval(function () {
+    var v = trView;
+    if (!repOn || repWait || !v || !v.cues || repIdx < 0 || audio.paused) return;
+    var c = v.cues[repIdx]; if (!c) return;
+    var t = audio.currentTime;
+    if (t >= c.e - 0.04 || t < c.s - 0.6) {
+      repWait = true; audio.pause(); audio.currentTime = c.s;
+      setTimeout(function () { repWait = false; if (repOn) audio.play().catch(function () {}); }, 650);
+    }
+  }, 60);
   function renderTranscript(m, body) {
     var ep = cur.ep;
     var langs = getTrLangs();
     setSize(getSize());
     var box;
-    var tools = h('div', { class: 'faf-tools', role: 'toolbar', 'aria-label': 'Opções de leitura' }, [
+    repOn = false; repIdx = -1; repWait = false;
+    var toolItems = [
       chip('es', 'Ocultar espanhol', false, function (on) { box.classList.toggle('is-blur', on); }),
       h('span', { class: 'faf-sep', 'aria-hidden': 'true' }),
       chip('pt', 'PT', langs.indexOf('pt') >= 0, function (on) { toggleLang('pt', on); }),
@@ -2861,7 +2874,13 @@ function fafLang() {
       h('span', { class: 'faf-sep', 'aria-hidden': 'true' }),
       h('button', { type: 'button', class: 'faf-size', 'aria-label': 'Diminuir texto', text: 'A−', onclick: function () { var i = SIZES.indexOf(getSize()); setSize(SIZES[Math.max(0, i - 1)]); } }),
       h('button', { type: 'button', class: 'faf-size', 'aria-label': 'Aumentar texto', text: 'A+', onclick: function () { var i = SIZES.indexOf(getSize()); setSize(SIZES[Math.min(SIZES.length - 1, i + 1)]); } })
-    ]);
+    ];
+    if (m.livro) toolItems.unshift(chip('rep', 'Repetir frase', false, function (on) {
+      repOn = on;
+      repIdx = trView && trView.idx >= 0 ? trView.idx : 0;
+      if (on && audio.paused && trView && trView.cues && trView.cues[repIdx]) { audio.currentTime = trView.cues[repIdx].s; audio.play().catch(function () {}); }
+    }), h('span', { class: 'faf-sep', 'aria-hidden': 'true' }));
+    var tools = h('div', { class: 'faf-tools', role: 'toolbar', 'aria-label': 'Opções de leitura' }, toolItems);
     function toggleLang(lang, on) {
       var v = trView; if (!v) return;
       var i = v.langs.indexOf(lang);
@@ -2896,7 +2915,7 @@ function fafLang() {
       myView.cues = cues;
       if (cues.approx) box.appendChild(h('p', { class: 'faf-note', text: 'Este podcast publica o texto sem marcação de tempo: o destaque acompanha o áudio de forma aproximada. Toque numa frase para pular para perto dela.' }));
       myView.nodes = cues.map(function (c, i) {
-        var b = h('button', { type: 'button', class: 'faf-line', 'data-i': String(i), onclick: function () { audio.currentTime = c.s; if (audio.paused) audio.play(); myView.userScrollAt = 0; } }, [
+        var b = h('button', { type: 'button', class: 'faf-line', 'data-i': String(i), onclick: function () { repIdx = i; repWait = false; audio.currentTime = c.s; if (audio.paused) audio.play(); myView.userScrollAt = 0; } }, [
           h('span', { class: 'faf-line-time', text: fmt(c.s) }),
           h('span', { class: 'faf-line-body' }, [
             h('span', { class: 'faf-line-text', text: c.t }),
@@ -3213,7 +3232,7 @@ function fafLang() {
     body.appendChild(linkRow);
     fetchEpisodes(m).then(function (data) {
       if (!data.eps.length) throw new Error('empty');
-      linkRow.appendChild(h('a', { class: 'faf-btn faf-btn-light', href: m.url || data.link, target: '_blank', rel: 'noopener noreferrer', text: m.livro ? 'Ver no LibriVox' : 'Site do podcast' }));
+      linkRow.appendChild(h('a', { class: 'faf-btn faf-btn-light', href: m.url || data.link, target: '_blank', rel: 'noopener noreferrer', text: m.livro ? (m.fonte === 'VOA' ? 'Ver na VOA' : 'Ver no LibriVox') : 'Site do podcast' }));
       status.textContent = m.livro
         ? (data.eps.length === 1 ? '1 capítulo' : data.eps.length + ' capítulos') + ' com o texto acompanhando o áudio · toque para ouvir e ler junto'
         : data.eps.length + ' episódios com transcrição · toque para ouvir e ler junto';
@@ -5258,23 +5277,192 @@ if (window.FAF_IDIOMA === 'en') { MEDIA.length = 0; MEDIA_EN.forEach(function (m
 // Livros em inglês (29/11/2026): áudio do LibriVox (domínio público) e texto do Project Gutenberg, alinhados frase a frase
 // por alinhamento forçado (aeneas) em tools/livros/ — o texto é o original do livro, não é transcrição por voz.
 // Capítulos novos sempre no fim de "caps" (o progresso usa o endereço do áudio).
+// <livros-en> gerado por tools/livros/catalogo.py — não editar à mão
 var LIVROS_EN = [
-  { id: 'livro-aesop', kind: 'livro', livro: 'aesop', title: 'The Aesop for Children', source: 'Esopo · LibriVox', nivel: 'Básico',
-    credito: 'Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.',
-    desc: 'Fábulas curtas e clássicas, como O Rato da Cidade e o Rato do Campo e A Raposa e as Uvas, com frases simples e uma moral no fim de cada história.',
-    tip: 'Cada fábula dura um ou dois minutos. Ouça uma por vez e tente contar a história com suas palavras.', url: 'https://librivox.org/the-aesop-for-children-by-aesop/',
-    caps: [{ titulo: 'Fábulas 9–12: Hercules and the Wagoner, The Kid and the Wolf, The Town Mouse and the Country Mouse, The Fox and the Grapes', arq: '03', dur: 324, audio: 'https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_03_aesop_64kb.mp3' }] },
-  { id: 'livro-oz', kind: 'livro', livro: 'oz', title: 'The Wonderful Wizard of Oz', source: 'L. Frank Baum · LibriVox, leitura de Phil Chenevert', nivel: 'Intermediário',
-    credito: 'Áudio: LibriVox, leitura de Phil Chenevert (domínio público). Texto: Project Gutenberg.',
-    desc: 'O Mágico de Oz no texto original: Dorothy, o Kansas e o ciclone que leva a casa para uma terra mágica. Linguagem clara e narração tranquila.',
-    tip: 'Na primeira vez, ouça lendo junto. Na segunda, toque em "Ocultar" e tente entender só pelo áudio.', url: 'https://librivox.org/the-wonderful-wizard-of-oz-version-2-by-l-frank-baum/',
-    caps: [{ titulo: 'Chapter 1 — The Cyclone', arq: '01', dur: 451, audio: 'https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3' }] },
-  { id: 'livro-sherlock', kind: 'livro', livro: 'sherlock', title: 'The Adventures of Sherlock Holmes', source: 'Arthur Conan Doyle · LibriVox, leitura de Mark F. Smith', nivel: 'Avançado',
-    credito: 'Áudio: LibriVox, leitura de Mark F. Smith (domínio público). Texto: Project Gutenberg.',
-    desc: 'Sherlock Holmes no texto original de 1892. Em "A Scandal in Bohemia", o rei da Boêmia pede ajuda a Holmes contra Irene Adler.',
-    tip: 'O capítulo tem quase uma hora: o app guarda onde você parou. Use 0,9x se estiver rápido.', url: 'https://librivox.org/the-adventures-of-sherlock-holmes-by-sir-arthur-conan-doyle/',
-    caps: [{ titulo: 'A Scandal in Bohemia', arq: '01', dur: 3474, audio: 'https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3' }] }
+  { id: 'livro-aesop', kind: 'livro', livro: 'aesop', title: "The Aesop for Children", source: "Esopo · LibriVox", nivel: "Básico", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "146 fábulas curtas e clássicas, como A Lebre e a Tartaruga, O Leão e o Rato e A Raposa e as Uvas, com frases simples e uma moral no fim de cada história.", tip: "Cada fábula dura um ou dois minutos. Ouça uma por vez e tente contar a história com suas palavras.", url: "https://archive.org/details/aesopforchildren_1308_librivox",
+    caps: [
+      { titulo: "Fábulas 1–4: The Wolf and the Kid, The Tortoise and the Ducks, The Young Crab and His Mother, The Frogs and the Ox", arq: "01", dur: 376, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_01_aesop_64kb.mp3" },
+      { titulo: "Fábulas 5–8: The Dog, the Cock, and the Fox, Belling the Cat, The Eagle and the Jackdaw, The Boy and the Filberts", arq: "02", dur: 360, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_02_aesop_64kb.mp3" },
+      { titulo: "Fábulas 9–12: Hercules and the Wagoner, The Kid and the Wolf, The Town Mouse and the Country Mouse, The Fox and the Grapes", arq: "03", dur: 324, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_03_aesop_64kb.mp3" },
+      { titulo: "Fábulas 13–16: The Bundle of Sticks, The Wolf and the Crane, The Ass and His Driver, The Oxen and the Wheels", arq: "04", dur: 276, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_04_aesop_64kb.mp3" },
+      { titulo: "Fábulas 17–20: The Lion and the Mouse, The Shepherd Boy and the Wolf, The Gnat and the Bull, The Plane Tree", arq: "05", dur: 382, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_05_aesop_64kb.mp3" },
+      { titulo: "Fábulas 21–24: The Farmer and the Stork, The Sheep and the Pig, The Travelers and the Purse, The Lion and the Ass", arq: "06", dur: 240, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_06_aesop_64kb.mp3" },
+      { titulo: "Fábulas 25–28: The Frogs Who Wished for a King, The Owl and the Grasshopper, The Wolf and His Shadow, The Oak and the Reeds", arq: "07", dur: 371, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_07_aesop_64kb.mp3" },
+      { titulo: "Fábulas 29–32: The Rat and the Elephant, The Boys and the Frogs, The Crow and the Pitcher, The Ants and the Grasshopper", arq: "08", dur: 252, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_08_aesop_64kb.mp3" },
+      { titulo: "Fábulas 33–36: The Ass Carrying the Image, A Raven and a Swan, The Two Goats, The Ass and the Load of Salt", arq: "09", dur: 275, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_64kb.mp3" },
+      { titulo: "Fábulas 37–40: The Lion and the Gnat, The Leap at Rhodes, The Cock and the Jewel, The Monkey and the Camel", arq: "10", dur: 233, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_10_aesop_64kb.mp3" },
+      { titulo: "Fábulas 41–44: The Wild Boar and the Fox, The Ass, the Fox, and the Lion, The Birds, the Beasts, and the Bat, The Lion, the Bear, and the Fox", arq: "11", dur: 284, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_11_aesop_64kb.mp3" },
+      { titulo: "Fábulas 45–48: The Wolf and the Lamb, The Wolf and the Sheep, The Hares and the Frogs, The Fox and the Stork", arq: "12", dur: 302, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_12_aesop_64kb.mp3" },
+      { titulo: "Fábulas 49–52: The Travelers and the Sea, The Wolf and the Lion, The Stag and His Reflection, The Peacock", arq: "13", dur: 218, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_64kb.mp3" },
+      { titulo: "Fábulas 53–56: The Mice and the Weasels, The Wolf and the Lean Dog, The Fox and the Lion, The Lion and the Ass", arq: "14", dur: 281, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_14_aesop_64kb.mp3" },
+      { titulo: "Fábulas 57–60: The Dog and His Master's Dinner, The Vain Jackdaw and his Borrowed Feathers, The Monkey and the Dolphin, The Wolf and the Ass", arq: "15", dur: 302, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_15_aesop_64kb.mp3" },
+      { titulo: "Fábulas 61–64: The Monkey and the Cat, The Dogs and the Fox, The Dogs and the Hides, The Rabbit, the Weasel, and the Cat", arq: "16", dur: 226, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_64kb.mp3" },
+      { titulo: "Fábulas 65–68: The Bear and the Bees, The Fox and the Leopard, The Heron, The Cock and the Fox", arq: "17", dur: 297, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_17_aesop_64kb.mp3" },
+      { titulo: "Fábulas 69–72: The Dog in the Manger, The Wolf and the Goat, The Ass and the Grasshoppers, The Mule", arq: "18", dur: 314, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_64kb.mp3" },
+      { titulo: "Fábulas 73–76: The Fox and the Goat, The Cat the Cock, and the Young Mouse, The Wolf and the Shepherd, The Peacock and the Crane", arq: "19", dur: 436, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_19_aesop_64kb.mp3" },
+      { titulo: "Fábulas 77–80: The Farmer and the Cranes, The Farmer and His Sons, The Two Pots, The Goose and the Golden Egg", arq: "20", dur: 418, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_20_aesop_64kb.mp3" },
+      { titulo: "Fábulas 81–84: The Fighting Bulls and the Frog, The Mouse and the Weasel, The Farmer and the Snake, The Goatherd and the Wild Goats", arq: "21", dur: 272, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_21_aesop_64kb.mp3" },
+      { titulo: "Fábulas 85–88: The Spendthrift and the Swallow, The Cat and the Birds, The Dog and the Oyster, The Astrologer", arq: "22", dur: 270, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_22_aesop_64kb.mp3" },
+      { titulo: "Fábulas 89–92: Three Bullocks and a Lion, Mercury and the Woodman, The Frog and the Mouse, The Fox and the Crab", arq: "23", dur: 443, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_23_aesop_64kb.mp3" },
+      { titulo: "Fábulas 93–96: The Serpent and the Eagle, The Wolf in Sheep's Clothing, The Bull and the Goat, The Eagle and the Beetle", arq: "24", dur: 371, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_64kb.mp3" },
+      { titulo: "Fábulas 97–100: The Old Lion and the Fox, The Man and the Lion, The Ass and the Lap Dog, The Milkmaid and Her Pail", arq: "25", dur: 320, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_25_aesop_64kb.mp3" },
+      { titulo: "Fábulas 101–104: The Wolf and the Shepherd, The Goatherd and the Goat, The Miser, The Wolf and the House Dog", arq: "26", dur: 307, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_26_aesop_64kb.mp3" },
+      { titulo: "Fábulas 105–108: The Fox and the Hedgehog, The Bat and the Weasels, The Quack Toad, The Fox Without a Tail", arq: "27", dur: 326, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_27_aesop_64kb.mp3" },
+      { titulo: "Fábulas 109–112: The Mischievous Dog, The Rose and the Butterfly, The Cat and the Fox, The Boy and the Nettles", arq: "28", dur: 269, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_28_aesop_64kb.mp3" },
+      { titulo: "Fábulas 113–116: The Old Lion, The Fox and the Pheasants, Two Travelers and a Bear, The Porcupine and the Snakes", arq: "29", dur: 311, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_29_aesop_64kb.mp3" },
+      { titulo: "Fábulas 117–120: The Fox and the Monkey, The Mother and the Wolf, The Flies and the Honey, The Eagle and the Kite", arq: "30", dur: 252, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_30_aesop_64kb.mp3" },
+      { titulo: "Fábulas 121–124: The Stag, the Sheep, and the Wolf, The Animals and the Plague, The Shepherd and the Lion, The Dog and His Reflection", arq: "31", dur: 340, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_31_aesop_64kb.mp3" },
+      { titulo: "Fábulas 125–128: The Hare and the Tortoise, The Bees and Wasps, and the Hornet, The Lark and Her Young Ones, The Cat and the Old Rat", arq: "32", dur: 424, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_32_aesop_64kb.mp3" },
+      { titulo: "Fábulas 129–132: The Fox and the Crow, The Ass and His Shadow, The Miller, His Son, and the Ass, The Ant and the Dove", arq: "33", dur: 380, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_33_aesop_64kb.mp3" },
+      { titulo: "Fábulas 133–136: The Man and the Satyr, The Wolf, the Kid, and the Goat, The Swallow and the Crow, Jupiter and the Monkey", arq: "34", dur: 220, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_34_aesop_64kb.mp3" },
+      { titulo: "Fábulas 137–140: The Lion, the Ass, and the Fox, The Lion's Share, The Mole and his Mother, The North Wind and the Sun", arq: "35", dur: 283, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_35_aesop_64kb.mp3" },
+      { titulo: "Fábulas 141–144: The Hare and His Ears, The Wolves and the Sheep, The Fox and the Cock, The Ass in the Lion's Skin", arq: "36", dur: 439, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_64kb.mp3" },
+      { titulo: "Fábulas 145–146: The Fisherman and the Little Fish, The Fighting Cocks and the Eagle", arq: "37", dur: 118, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_37_aesop_64kb.mp3" }
+    ] },
+  { id: 'livro-potter', kind: 'livro', livro: 'potter', title: "The Tales of Beatrix Potter", source: "Beatrix Potter · LibriVox", nivel: "Básico", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "As histórias de Peter Rabbit, Benjamin Bunny, Jemima Puddle-Duck e outros bichinhos do campo inglês. Frases curtas e vocabulário do dia a dia.", tip: "Comece por Peter Rabbit, a mais curta e conhecida.", url: "https://archive.org/details/potter_treasury_librivox",
+    caps: [
+      { titulo: "The Tale of Peter Rabbit", arq: "01", dur: 409, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_01_peterrabbit_64kb.mp3" },
+      { titulo: "The Tailor of Gloucester", arq: "02", dur: 1041, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_02_tailorgloucester_64kb.mp3" },
+      { titulo: "The Tale of Squirrel Nutkin", arq: "03", dur: 531, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_03_squirrelnutkin_64kb.mp3" },
+      { titulo: "The Tale of Benjamin Bunny", arq: "04", dur: 394, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_04_benjaminbunny_64kb.mp3" },
+      { titulo: "The Tale of Two Bad Mice", arq: "05", dur: 449, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_05_badmice_64kb.mp3" },
+      { titulo: "The Tale of Mrs Tiggy-Winkle", arq: "06", dur: 553, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_06_mrs_tiggy-winkle_64kb.mp3" },
+      { titulo: "The Pie and the Patty-Pan", arq: "07", dur: 567, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_07_pieandpattypan_64kb.mp3" },
+      { titulo: "The Tale of Mr Jeremy Fisher", arq: "08", dur: 371, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_08_mrjeremyfisher_64kb.mp3" },
+      { titulo: "The Story of a Fierce Bad Rabbit", arq: "09", dur: 84, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_09_fiercebadrabbit_64kb.mp3" },
+      { titulo: "The Story of Miss Moppet", arq: "10", dur: 126, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_10_missmoppet_64kb.mp3" },
+      { titulo: "The Tale of Tom Kitten", arq: "11", dur: 313, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_11_tom_kitten_64kb.mp3" },
+      { titulo: "The Tale of Jemima Puddle-Duck", arq: "12", dur: 477, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_12_jemimapuddleduck_64kb.mp3" },
+      { titulo: "The Roly-Poly Pudding", arq: "13", dur: 1160, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_13_rolypoly_64kb.mp3" },
+      { titulo: "The Tale of the Flopsy Bunnies", arq: "14", dur: 493, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_14_flopsy_bunnies_64kb.mp3" },
+      { titulo: "The Tale of Mrs Tittlemouse", arq: "15", dur: 480, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_15_mrs_tittlemouse_64kb.mp3" },
+      { titulo: "The Tale of Timmy Tiptoes", arq: "16", dur: 593, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_16_timmytiptoes_64kb.mp3" },
+      { titulo: "The Tale of Mr Tod", arq: "17", dur: 2387, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_17_mrtod_64kb.mp3" },
+      { titulo: "The Tale of Pigling Bland", arq: "18", dur: 1727, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_18_piglingbland_64kb.mp3" },
+      { titulo: "Ginger and Pickles", arq: "19", dur: 563, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_19_gingerandpickles_64kb.mp3" }
+    ] },
+  { id: 'livro-justso', kind: 'livro', livro: 'justso', title: "Just So Stories", source: "Rudyard Kipling · LibriVox, leitura de Kara Shallenberg", nivel: "Básico", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Histórias divertidas que explicam como o camelo ganhou a corcova, o leopardo as manchas e o elefante a tromba. Muita repetição, ótimo para fixar palavras.", tip: "Kipling repete frases de propósito. Repita junto em voz alta.", url: "https://archive.org/details/just_so_kara_librivox",
+    caps: [
+      { titulo: "How The Whale Got His Throat", arq: "01", dur: 438, audio: "https://archive.org/download/just_so_kara_librivox/justso_01_kipling_64kb.mp3" },
+      { titulo: "How The Camel Got His Hump", arq: "02", dur: 431, audio: "https://archive.org/download/just_so_kara_librivox/justso_02_kipling_64kb.mp3" },
+      { titulo: "How The Rhinoceros Got His Skin", arq: "03", dur: 354, audio: "https://archive.org/download/just_so_kara_librivox/justso_03_kipling_64kb.mp3" },
+      { titulo: "How The Leopard Got His Spots", arq: "04", dur: 846, audio: "https://archive.org/download/just_so_kara_librivox/justso_04_kipling_64kb.mp3" },
+      { titulo: "The Elephant's Child", arq: "05", dur: 1024, audio: "https://archive.org/download/just_so_kara_librivox/justso_05_kipling_64kb.mp3" },
+      { titulo: "The Sing-Song Of Old Man Kangaroo", arq: "06", dur: 502, audio: "https://archive.org/download/just_so_kara_librivox/justso_06_kipling_64kb.mp3" },
+      { titulo: "The Beginning Of The Armadillos", arq: "07", dur: 1026, audio: "https://archive.org/download/just_so_kara_librivox/justso_07_kipling_64kb.mp3" },
+      { titulo: "How The First Letter Was Written", arq: "08", dur: 1305, audio: "https://archive.org/download/just_so_kara_librivox/justso_08_kipling_64kb.mp3" },
+      { titulo: "How The Alphabet Was Made", arq: "09", dur: 1501, audio: "https://archive.org/download/just_so_kara_librivox/justso_09_kipling_64kb.mp3" },
+      { titulo: "The Crab That Played With The Sea", arq: "10", dur: 1277, audio: "https://archive.org/download/just_so_kara_librivox/justso_10_kipling_64kb.mp3" },
+      { titulo: "The Cat That Walked By Himself", arq: "11", dur: 1486, audio: "https://archive.org/download/just_so_kara_librivox/justso_11_kipling_64kb.mp3" },
+      { titulo: "The Butterfly That Stamped", arq: "12", dur: 1352, audio: "https://archive.org/download/just_so_kara_librivox/justso_12_kipling_64kb.mp3" }
+    ] },
+  { id: 'livro-voa', kind: 'livro', livro: 'voa', title: "American Stories", source: "Voice of America · Learning English", nivel: "Intermediário", credito: "Áudio e texto: VOA Learning English (domínio público).", desc: "Contos de Poe, Mark Twain e O. Henry adaptados para quem aprende inglês: vocabulário controlado e leitura mais lenta que a normal.", tip: "O melhor ponto de partida para livros: a leitura é devagar e bem clara.", url: "https://learningenglish.voanews.com/z/1581", fonte: "VOA",
+    caps: [
+      { titulo: "The Tell-Tale Heart — Edgar Allan Poe", arq: "01", dur: 759, audio: "https://voa-audio.voanews.eu/vle/2015/01/24/efddbc3a-094b-40f7-9d43-499f837ee43e.mp3" },
+      { titulo: "The Celebrated Jumping Frog of Calaveras County — Mark Twain", arq: "02", dur: 811, audio: "https://voa-audio.voanews.eu/vle/2015/03/16/8a728485-a26d-4efd-b74e-507e6091f9a3.mp3" },
+      { titulo: "The Ransom of Red Chief — O. Henry", arq: "03", dur: 843, audio: "https://voa-audio.voanews.eu/vle/2015/12/15/3ef8f162-92ad-4de9-9f5e-c5da2e32e132.mp3" },
+      { titulo: "One Thousand Dollars — O. Henry", arq: "04", dur: 832, audio: "https://voa-audio.voanews.eu/vle/2014/11/13/da072bc4-057e-4530-bd12-1b4f647dcc28.mp3" },
+      { titulo: "Two Thanksgiving Day Gentlemen — O. Henry", arq: "05", dur: 760, audio: "https://voa-audio.voanews.eu/vle/2016/11/18/f636fd09-be66-4538-a68b-46000e542332.mp3" }
+    ] },
+  { id: 'livro-oz', kind: 'livro', livro: 'oz', title: "The Wonderful Wizard of Oz", source: "L. Frank Baum · LibriVox, leitura de Phil Chenevert", nivel: "Intermediário", credito: "Áudio: LibriVox, leitura de Phil Chenevert (domínio público). Texto: Project Gutenberg.", desc: "O Mágico de Oz no texto original: Dorothy, o Espantalho, o Homem de Lata e o Leão a caminho da Cidade das Esmeraldas. Linguagem clara e narração tranquila.", tip: "Na primeira vez, ouça lendo junto. Na segunda, toque em \"Ocultar\" e tente entender só pelo áudio.", url: "https://archive.org/details/wizardofoz_pc_librivox",
+    caps: [
+      { titulo: "Chapter 1 — The Cyclone", arq: "01", dur: 451, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3" },
+      { titulo: "Chapter 2 — The Council with the Munchkins", arq: "02", dur: 728, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_02_baum_64kb.mp3" },
+      { titulo: "Chapter 3 — How Dorothy Saved the Scarecrow", arq: "03", dur: 724, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_03_baum_64kb.mp3" },
+      { titulo: "Chapter 4 — The Road Through the Forest", arq: "04", dur: 533, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_04_baum_64kb.mp3" },
+      { titulo: "Chapter 5 — The Rescue of the Tin Woodman", arq: "05", dur: 731, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_05_baum_64kb.mp3" },
+      { titulo: "Chapter 6 — The Cowardly Lion", arq: "06", dur: 566, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_06_baum_64kb.mp3" },
+      { titulo: "Chapter 7 — The Journey to the Great Oz", arq: "07", dur: 686, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_07_baum_64kb.mp3" },
+      { titulo: "Chapter 8 — The Deadly Poppy Field", arq: "08", dur: 728, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_08_baum_64kb.mp3" },
+      { titulo: "Chapter 9 — The Queen of the Field Mice", arq: "09", dur: 534, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_09_baum_64kb.mp3" },
+      { titulo: "Chapter 10 — The Guardian of the Gate", arq: "10", dur: 743, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_10_baum_64kb.mp3" },
+      { titulo: "Chapter 11 — The Wonderful City of Oz", arq: "11", dur: 1350, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_11_baum_64kb.mp3" },
+      { titulo: "Chapter 12 — The Search for the Wicked Witch", arq: "12", dur: 1362, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_12_baum_64kb.mp3" },
+      { titulo: "Chapter 13 — The Rescue", arq: "13", dur: 434, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_13_baum_64kb.mp3" },
+      { titulo: "Chapter 14 — The Winged Monkeys", arq: "14", dur: 688, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_14_baum_64kb.mp3" },
+      { titulo: "Chapter 15 — The Discovery of Oz, the Terrible", arq: "15", dur: 1012, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_15_baum_64kb.mp3" },
+      { titulo: "Chapter 16 — The Magic Art of the Great Humbug", arq: "16", dur: 364, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_16_baum_64kb.mp3" },
+      { titulo: "Chapter 17 — How the Balloon Was Launched", arq: "17", dur: 429, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_17_baum_64kb.mp3" },
+      { titulo: "Chapter 18 — Away to the South", arq: "18", dur: 443, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_18_baum_64kb.mp3" },
+      { titulo: "Chapter 19 — Attacked by the Fighting Trees", arq: "19", dur: 388, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_19_baum_64kb.mp3" },
+      { titulo: "Chapter 20 — The Dainty China Country", arq: "20", dur: 579, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_20_baum_64kb.mp3" },
+      { titulo: "Chapter 21 — The Lion Becomes the King of Beasts", arq: "21", dur: 370, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_21_baum_64kb.mp3" },
+      { titulo: "Chapter 22 — The Country of the Quadlings", arq: "22", dur: 372, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_22_baum_64kb.mp3" },
+      { titulo: "Chapter 23 — Glinda The Good Witch Grants Dorothy's Wish", arq: "23", dur: 508, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_23_baum_64kb.mp3" },
+      { titulo: "Chapter 24 — Home Again", arq: "24", dur: 62, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_24_baum_64kb.mp3" }
+    ] },
+  { id: 'livro-alice', kind: 'livro', livro: 'alice', title: "Alice's Adventures in Wonderland", source: "Lewis Carroll · LibriVox, leitura de Kara Shallenberg", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Alice no País das Maravilhas no texto original, com os jogos de palavras e poemas de Lewis Carroll.", tip: "Muitas piadas são trocadilhos. Se não entender uma frase, use a tradução e ouça de novo.", url: "https://archive.org/details/alices_adventures_1003",
+    caps: [
+      { titulo: "Chapter 1 — Down the Rabbit-Hole", arq: "01", dur: 796, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_01_carroll_64kb.mp3" },
+      { titulo: "Chapter 2 — The Pool of Tears", arq: "02", dur: 775, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_02_carroll_64kb.mp3" },
+      { titulo: "Chapter 3 — A Caucus-Race and a Long Tale", arq: "03", dur: 633, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_03_carroll_64kb.mp3" },
+      { titulo: "Chapter 4 — The Rabbit Sends in a Little Bill", arq: "04", dur: 936, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_04_carroll_64kb.mp3" },
+      { titulo: "Chapter 5 — Advice from a Caterpillar", arq: "05", dur: 831, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_05_carroll_64kb.mp3" },
+      { titulo: "Chapter 6 — Pig and Pepper", arq: "06", dur: 987, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_06_carroll_64kb.mp3" },
+      { titulo: "Chapter 7 — A Mad Tea-Party", arq: "07", dur: 894, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_07_carroll_64kb.mp3" },
+      { titulo: "Chapter 8 — The Queen's Croquet-Ground", arq: "08", dur: 917, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_08_carroll_64kb.mp3" },
+      { titulo: "Chapter 9 — The Mock Turtle's Story", arq: "09", dur: 911, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_09_carroll_64kb.mp3" },
+      { titulo: "Chapter 10 — The Lobster Quadrille", arq: "10", dur: 831, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_10_carroll_64kb.mp3" },
+      { titulo: "Chapter 11 — Who Stole the Tarts?", arq: "11", dur: 733, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_11_carroll_64kb.mp3" },
+      { titulo: "Chapter 12 — Alice's Evidence", arq: "12", dur: 801, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_12_carroll_64kb.mp3" }
+    ] },
+  { id: 'livro-sherlock', kind: 'livro', livro: 'sherlock', title: "The Adventures of Sherlock Holmes", source: "Arthur Conan Doyle · LibriVox, leitura de Mark F. Smith", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Mark F. Smith (domínio público). Texto: Project Gutenberg.", desc: "Os 12 contos clássicos de Sherlock Holmes no texto original de 1892, de \"A Scandal in Bohemia\" a \"The Copper Beeches\".", tip: "Cada conto tem cerca de uma hora: o app guarda onde você parou. Use 0,9x se estiver rápido.", url: "https://archive.org/details/adventures_sherlockholmes_1007_librivox",
+    caps: [
+      { titulo: "A Scandal In Bohemia", arq: "01", dur: 3474, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3" },
+      { titulo: "The Red-Headed League", arq: "02", dur: 3600, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_02_doyle_64kb.mp3" },
+      { titulo: "A Case Of Identity", arq: "03", dur: 2718, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_03_doyle_64kb.mp3" },
+      { titulo: "The Boscombe Valley Mystery", arq: "04", dur: 3778, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_04_doyle_64kb.mp3" },
+      { titulo: "The Five Orange Pips", arq: "05", dur: 2811, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_05_doyle_64kb.mp3" },
+      { titulo: "The Man With The Twisted Lip", arq: "06", dur: 3585, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_06_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Blue Carbuncle", arq: "07", dur: 3101, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_07_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Speckled Band", arq: "08", dur: 3768, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_08_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Engineer's Thumb", arq: "09", dur: 3169, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_09_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Noble Bachelor", arq: "10", dur: 3156, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_10_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Beryl Coronet", arq: "11", dur: 3560, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_11_doyle_64kb.mp3" },
+      { titulo: "The Adventure Of The Copper Beeches", arq: "12", dur: 3766, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_12_doyle_64kb.mp3" }
+    ] },
+  { id: 'livro-ohenry', kind: 'livro', livro: 'ohenry', title: "The Four Million", source: "O. Henry · LibriVox", nivel: "Avançado", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "25 contos de O. Henry sobre a vida em Nova York, com finais surpreendentes. Inclui \"The Gift of the Magi\".", tip: "Contos de 10 a 15 minutos, bons para ouvir num trajeto.", url: "https://archive.org/details/four_million_librivox",
+    caps: [
+      { titulo: "Tobin's Palm", arq: "01", dur: 1004, audio: "https://archive.org/download/four_million_librivox/fourmillion_01_ohenry_64kb.mp3" },
+      { titulo: "The Gift Of The Magi", arq: "02", dur: 770, audio: "https://archive.org/download/four_million_librivox/fourmillion_02_ohenry_64kb.mp3" },
+      { titulo: "A Cosmopolite In A Cafe", arq: "03", dur: 794, audio: "https://archive.org/download/four_million_librivox/fourmillion_03_ohenry_64kb.mp3" },
+      { titulo: "Between Rounds", arq: "04", dur: 770, audio: "https://archive.org/download/four_million_librivox/fourmillion_04_ohenry_64kb.mp3" },
+      { titulo: "The Skylight Room", arq: "05", dur: 868, audio: "https://archive.org/download/four_million_librivox/fourmillion_05_ohenry_64kb.mp3" },
+      { titulo: "A Service Of Love", arq: "06", dur: 763, audio: "https://archive.org/download/four_million_librivox/fourmillion_06_ohenry_64kb.mp3" },
+      { titulo: "The Coming-Out Of Maggie", arq: "07", dur: 954, audio: "https://archive.org/download/four_million_librivox/fourmillion_07_ohenry_64kb.mp3" },
+      { titulo: "Man About Town", arq: "08", dur: 660, audio: "https://archive.org/download/four_million_librivox/fourmillion_08_ohenry_64kb.mp3" },
+      { titulo: "The Cop And The Anthem", arq: "09", dur: 885, audio: "https://archive.org/download/four_million_librivox/fourmillion_09_ohenry_64kb.mp3" },
+      { titulo: "An Adjustment Of Nature", arq: "10", dur: 725, audio: "https://archive.org/download/four_million_librivox/fourmillion_10_ohenry_64kb.mp3" },
+      { titulo: "Memoirs Of A Yellow Dog", arq: "11", dur: 632, audio: "https://archive.org/download/four_million_librivox/fourmillion_11_ohenry_64kb.mp3" },
+      { titulo: "The Love-Philtre Of Ikey Schoenstein", arq: "12", dur: 684, audio: "https://archive.org/download/four_million_librivox/fourmillion_12_ohenry_64kb.mp3" },
+      { titulo: "Mammon And The Archer", arq: "13", dur: 844, audio: "https://archive.org/download/four_million_librivox/fourmillion_13_ohenry_64kb.mp3" },
+      { titulo: "Springtime à la Carte", arq: "14", dur: 869, audio: "https://archive.org/download/four_million_librivox/fourmillion_14_ohenry_64kb.mp3" },
+      { titulo: "The Green Door", arq: "15", dur: 1032, audio: "https://archive.org/download/four_million_librivox/fourmillion_15_ohenry_64kb.mp3" },
+      { titulo: "From The Cabby's Seat", arq: "16", dur: 666, audio: "https://archive.org/download/four_million_librivox/fourmillion_16_ohenry_64kb.mp3" },
+      { titulo: "An Unfinished Story", arq: "17", dur: 927, audio: "https://archive.org/download/four_million_librivox/fourmillion_17_ohenry_64kb.mp3" },
+      { titulo: "The Caliph, Cupid And The Clock", arq: "18", dur: 901, audio: "https://archive.org/download/four_million_librivox/fourmillion_18_ohenry_64kb.mp3" },
+      { titulo: "Sisters Of The Golden Circle", arq: "19", dur: 881, audio: "https://archive.org/download/four_million_librivox/fourmillion_19_ohenry_64kb.mp3" },
+      { titulo: "The Romance Of A Busy Broker", arq: "20", dur: 575, audio: "https://archive.org/download/four_million_librivox/fourmillion_20_ohenry_64kb.mp3" },
+      { titulo: "After Twenty Years", arq: "21", dur: 461, audio: "https://archive.org/download/four_million_librivox/fourmillion_21_ohenry_64kb.mp3" },
+      { titulo: "Lost On Dress Parade", arq: "22", dur: 910, audio: "https://archive.org/download/four_million_librivox/fourmillion_22_ohenry_64kb.mp3" },
+      { titulo: "By Courier", arq: "23", dur: 505, audio: "https://archive.org/download/four_million_librivox/fourmillion_23_ohenry_64kb.mp3" },
+      { titulo: "The Furnished Room", arq: "24", dur: 964, audio: "https://archive.org/download/four_million_librivox/fourmillion_24_ohenry_64kb.mp3" },
+      { titulo: "The Brief Début Of Tildy", arq: "25", dur: 838, audio: "https://archive.org/download/four_million_librivox/fourmillion_25_ohenry_64kb.mp3" }
+    ] },
+  { id: 'livro-gatsby', kind: 'livro', livro: 'gatsby', title: "The Great Gatsby", source: "F. Scott Fitzgerald · LibriVox, leitura de Kara Shallenberg", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "O Grande Gatsby no texto original: Nova York nos anos 1920, festas, dinheiro e um amor do passado. Texto literário e mais difícil.", tip: "Capítulos de 30 a 60 minutos. Ouça um pedaço por dia.", url: "https://archive.org/details/greatgatsby_2101_librivox",
+    caps: [
+      { titulo: "Chapter 1", arq: "01", dur: 2583, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_01_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 2", arq: "02", dur: 1780, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_02_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 3", arq: "03", dur: 2379, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_03_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 4", arq: "04", dur: 2238, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_04_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 5", arq: "05", dur: 1801, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_05_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 6", arq: "06", dur: 1752, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_06_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 7", arq: "07", dur: 3776, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_07_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 8", arq: "08", dur: 1857, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_08_fitzgerald_64kb.mp3" },
+      { titulo: "Chapter 9", arq: "09", dur: 2117, audio: "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_09_fitzgerald_64kb.mp3" }
+    ] }
 ];
+// </livros-en>
 if (window.FAF_IDIOMA === 'en') LIVROS_EN.forEach(function (m) { MEDIA.push(m); });
 
 
