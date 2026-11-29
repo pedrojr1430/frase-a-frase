@@ -246,6 +246,28 @@ a.faf-btn-light{color:var(--text)}
 .ht-livro .ht-ico{width:62%;height:72%}
 .ht-livro .ht-name,.ht-livro .ht-first,.ht-livro .ht-col{padding:0 2px;width:100%}
 .ht-livro .ht-prog{width:72%;margin:4px auto 0}
+.ht-shelf{padding:14px 12px 16px;border-radius:22px;background:var(--brand-deep);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.ht-covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}
+.ht-book-item{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;padding:0;border:none;background:transparent;color:#FFFFFF;text-align:center;animation:htCover .55s var(--ease-out,ease) backwards;animation-delay:calc(var(--i,0) * 60ms)}
+.ht-cover{position:relative;display:block;width:100%;aspect-ratio:2/3;border-radius:4px 8px 8px 4px;overflow:hidden;background:color-mix(in srgb,var(--ht) 42%,#0F1D3D);box-shadow:0 10px 18px -8px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.25);transition:transform .25s var(--ease-out,ease),box-shadow .25s}
+.ht-cap-t{width:100%;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:12px;line-height:1.2;color:rgba(255,255,255,.92);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ht-cap-lv{padding:2px 8px;border-radius:999px;background:rgba(242,179,61,.16);color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.ht-cover::before{content:'';position:absolute;inset:0 auto 0 0;width:9%;z-index:2;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.12) 55%,rgba(0,0,0,0));pointer-events:none}
+.ht-cover::after{content:'';position:absolute;inset:0;z-index:2;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%);pointer-events:none}
+.ht-book-item:hover .ht-cover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 16px 24px -10px rgba(0,0,0,.6),0 3px 6px rgba(0,0,0,.25)}
+.ht-book-item:active .ht-cover{transform:scale(.96)}
+.ht-cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ht-gen{position:absolute;inset:6px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12px 8px 10px;border:1.5px solid color-mix(in srgb,var(--gold) 85%,transparent);border-radius:3px;text-align:center;color:var(--gold)}
+.ht-gen::before{content:'';position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:2px;pointer-events:none}
+.ht-gen-t{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:13px;line-height:1.12;text-transform:uppercase;letter-spacing:.03em;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ht-gen-ico{width:46%;aspect-ratio:1;background:var(--gold);-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}
+.ht-gen-a{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:10.5px;line-height:1.2;color:color-mix(in srgb,var(--gold) 85%,#fff)}
+.ht-cover-lv{position:absolute;left:6px;bottom:6px;z-index:3;padding:2px 7px;border-radius:999px;background:rgba(15,29,61,.82);color:#FFFFFF;font-size:10px;font-weight:700;letter-spacing:.02em}
+.ht-cover-ok{position:absolute;top:6px;right:6px;z-index:3;width:22px;height:22px;border-radius:999px;background:var(--green-bg,#14915D);color:#FFFFFF;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.ht-cover-prog{position:absolute;left:0;right:0;bottom:0;z-index:3;height:4px;background:rgba(0,0,0,.35)}
+.ht-cover-prog i{display:block;height:100%;background:var(--gold)}
+@keyframes htCover{from{opacity:0;transform:translateY(18px) rotate(-3deg) scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ht-book-item{animation:none!important}}
 .ht-credit{margin:0;font-size:12px;line-height:1.5;color:var(--muted);text-align:center}
 @keyframes htPop{from{opacity:0;transform:translateY(16px) scale(.92) rotate(calc(var(--tilt,0deg) * -3))}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--tilt,0deg))}}
 @keyframes htTwinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
@@ -2095,6 +2117,24 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
     </sc-if>
     <span style="font-size: 13px; color: var(--muted)">{{hist.count}}</span>
     <sc-if value="{{hist.empty}}" hint-placeholder-val="{{ false }}"><p class="ouv-vazio">{{hist.emptyMsg}}</p></sc-if>
+    <sc-if value="{{hist.hasCovers}}" hint-placeholder-val="{{ false }}">
+    <div class="ht-shelf">
+      <div class="ht-covers">
+        <sc-for list="{{hist.covers}}" as="b" hint-placeholder-count="6">
+          <button class="ht-book-item" style="{{b.style}}" onClick="{{b.open}}" aria-label="{{b.aria}}">
+           <span class="ht-cover">
+            <sc-if value="{{b.hasImg}}" hint-placeholder-val="{{ false }}"><img class="ht-cover-img" src="{{b.img}}" alt="" loading="lazy" decoding="async"></sc-if>
+            <sc-if value="{{b.noImg}}" hint-placeholder-val="{{ false }}"><span class="ht-gen"><span class="ht-gen-t">{{b.title}}</span><span class="ht-gen-ico"></span><span class="ht-gen-a">{{b.author}}</span></span></sc-if>
+            <sc-if value="{{b.done}}" hint-placeholder-val="{{ false }}"><span class="ht-cover-ok" aria-hidden="true">✓</span></sc-if>
+            <sc-if value="{{b.hasProg}}" hint-placeholder-val="{{ false }}"><span class="ht-cover-prog"><i style="{{b.progStyle}}"></i></span></sc-if>
+           </span>
+           <span class="ht-cap-t">{{b.title}}</span>
+           <span class="ht-cap-lv">{{b.level}}</span>
+          </button>
+        </sc-for>
+      </div>
+    </div>
+    </sc-if>
     <div class="{{hist.gridCls}}">
       <sc-for list="{{hist.cards}}" as="k" hint-placeholder-count="6">
         <button class="{{k.cls}}" style="{{k.style}}" onClick="{{k.open}}" aria-label="{{k.aria}}">
@@ -5580,7 +5620,7 @@ var LIVROS_EN = [
       { titulo: "Fábulas 141–144: The Hare and His Ears, The Wolves and the Sheep, The Fox and the Cock, The Ass in the Lion's Skin", arq: "36", dur: 439, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_64kb.mp3" },
       { titulo: "Fábulas 145–146: The Fisherman and the Little Fish, The Fighting Cocks and the Eagle", arq: "37", dur: 118, audio: "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_37_aesop_64kb.mp3" }
     ] },
-  { id: 'livro-potter', kind: 'livro', livro: 'potter', title: "The Tales of Beatrix Potter", source: "Beatrix Potter · LibriVox", nivel: "Básico", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "As histórias de Peter Rabbit, Benjamin Bunny, Jemima Puddle-Duck e outros bichinhos do campo inglês. Frases curtas e vocabulário do dia a dia.", tip: "Comece por Peter Rabbit, a mais curta e conhecida.", url: "https://archive.org/details/potter_treasury_librivox", ico: "coelho", cor: "#4E9F57", rotulo: "História",
+  { id: 'livro-potter', kind: 'livro', livro: 'potter', title: "The Tales of Beatrix Potter", source: "Beatrix Potter · LibriVox", nivel: "Básico", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "As histórias de Peter Rabbit, Benjamin Bunny, Jemima Puddle-Duck e outros bichinhos do campo inglês. Frases curtas e vocabulário do dia a dia.", tip: "Comece por Peter Rabbit, a mais curta e conhecida.", url: "https://archive.org/details/potter_treasury_librivox", ico: "coelho", cor: "#4E9F57", capa: "assets/capas/potter.jpg", rotulo: "História",
     caps: [
       { titulo: "The Tale of Peter Rabbit", arq: "01", dur: 409, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_01_peterrabbit_64kb.mp3" },
       { titulo: "The Tailor of Gloucester", arq: "02", dur: 1041, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_02_tailorgloucester_64kb.mp3" },
@@ -5602,7 +5642,7 @@ var LIVROS_EN = [
       { titulo: "The Tale of Pigling Bland", arq: "18", dur: 1727, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_18_piglingbland_64kb.mp3" },
       { titulo: "Ginger and Pickles", arq: "19", dur: 563, audio: "https://archive.org/download/potter_treasury_librivox/pottertreasury_19_gingerandpickles_64kb.mp3" }
     ] },
-  { id: 'livro-justso', kind: 'livro', livro: 'justso', title: "Just So Stories", source: "Rudyard Kipling · LibriVox, leitura de Kara Shallenberg", nivel: "Básico", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Histórias divertidas que explicam como o camelo ganhou a corcova, o leopardo as manchas e o elefante a tromba. Muita repetição, ótimo para fixar palavras.", tip: "Kipling repete frases de propósito. Repita junto em voz alta.", url: "https://archive.org/details/just_so_kara_librivox", ico: "elefante", cor: "#B98A2E", rotulo: "História",
+  { id: 'livro-justso', kind: 'livro', livro: 'justso', title: "Just So Stories", source: "Rudyard Kipling · LibriVox, leitura de Kara Shallenberg", nivel: "Básico", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Histórias divertidas que explicam como o camelo ganhou a corcova, o leopardo as manchas e o elefante a tromba. Muita repetição, ótimo para fixar palavras.", tip: "Kipling repete frases de propósito. Repita junto em voz alta.", url: "https://archive.org/details/just_so_kara_librivox", ico: "elefante", cor: "#B98A2E", capa: "assets/capas/justso.jpg", rotulo: "História",
     caps: [
       { titulo: "How The Whale Got His Throat", arq: "01", dur: 438, audio: "https://archive.org/download/just_so_kara_librivox/justso_01_kipling_64kb.mp3" },
       { titulo: "How The Camel Got His Hump", arq: "02", dur: 431, audio: "https://archive.org/download/just_so_kara_librivox/justso_02_kipling_64kb.mp3" },
@@ -5625,7 +5665,7 @@ var LIVROS_EN = [
       { titulo: "One Thousand Dollars — O. Henry", arq: "04", dur: 832, audio: "https://voa-audio.voanews.eu/vle/2014/11/13/da072bc4-057e-4530-bd12-1b4f647dcc28.mp3" },
       { titulo: "Two Thanksgiving Day Gentlemen — O. Henry", arq: "05", dur: 760, audio: "https://voa-audio.voanews.eu/vle/2016/11/18/f636fd09-be66-4538-a68b-46000e542332.mp3" }
     ] },
-  { id: 'livro-oz', kind: 'livro', livro: 'oz', title: "The Wonderful Wizard of Oz", source: "L. Frank Baum · LibriVox, leitura de Phil Chenevert", nivel: "Intermediário", credito: "Áudio: LibriVox, leitura de Phil Chenevert (domínio público). Texto: Project Gutenberg.", desc: "O Mágico de Oz no texto original: Dorothy, o Espantalho, o Homem de Lata e o Leão a caminho da Cidade das Esmeraldas. Linguagem clara e narração tranquila.", tip: "Na primeira vez, ouça lendo junto. Na segunda, toque em \"Ocultar\" e tente entender só pelo áudio.", url: "https://archive.org/details/wizardofoz_pc_librivox", ico: "sapatos", cor: "#1F9D72", rotulo: "Capítulo",
+  { id: 'livro-oz', kind: 'livro', livro: 'oz', title: "The Wonderful Wizard of Oz", source: "L. Frank Baum · LibriVox, leitura de Phil Chenevert", nivel: "Intermediário", credito: "Áudio: LibriVox, leitura de Phil Chenevert (domínio público). Texto: Project Gutenberg.", desc: "O Mágico de Oz no texto original: Dorothy, o Espantalho, o Homem de Lata e o Leão a caminho da Cidade das Esmeraldas. Linguagem clara e narração tranquila.", tip: "Na primeira vez, ouça lendo junto. Na segunda, toque em \"Ocultar\" e tente entender só pelo áudio.", url: "https://archive.org/details/wizardofoz_pc_librivox", ico: "sapatos", cor: "#1F9D72", capa: "assets/capas/oz.jpg", rotulo: "Capítulo",
     caps: [
       { titulo: "Chapter 1 — The Cyclone", arq: "01", dur: 451, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3" },
       { titulo: "Chapter 2 — The Council with the Munchkins", arq: "02", dur: 728, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_02_baum_64kb.mp3" },
@@ -5652,7 +5692,7 @@ var LIVROS_EN = [
       { titulo: "Chapter 23 — Glinda The Good Witch Grants Dorothy's Wish", arq: "23", dur: 508, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_23_baum_64kb.mp3" },
       { titulo: "Chapter 24 — Home Again", arq: "24", dur: 62, audio: "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_24_baum_64kb.mp3" }
     ] },
-  { id: 'livro-alice', kind: 'livro', livro: 'alice', title: "Alice's Adventures in Wonderland", source: "Lewis Carroll · LibriVox, leitura de Kara Shallenberg", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Alice no País das Maravilhas no texto original, com os jogos de palavras e poemas de Lewis Carroll.", tip: "Muitas piadas são trocadilhos. Se não entender uma frase, use a tradução e ouça de novo.", url: "https://archive.org/details/alices_adventures_1003", ico: "xicara", cor: "#D14A7A", rotulo: "Capítulo",
+  { id: 'livro-alice', kind: 'livro', livro: 'alice', title: "Alice's Adventures in Wonderland", source: "Lewis Carroll · LibriVox, leitura de Kara Shallenberg", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Kara Shallenberg (domínio público). Texto: Project Gutenberg.", desc: "Alice no País das Maravilhas no texto original, com os jogos de palavras e poemas de Lewis Carroll.", tip: "Muitas piadas são trocadilhos. Se não entender uma frase, use a tradução e ouça de novo.", url: "https://archive.org/details/alices_adventures_1003", ico: "xicara", cor: "#D14A7A", capa: "assets/capas/alice.jpg", rotulo: "Capítulo",
     caps: [
       { titulo: "Chapter 1 — Down the Rabbit-Hole", arq: "01", dur: 796, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_01_carroll_64kb.mp3" },
       { titulo: "Chapter 2 — The Pool of Tears", arq: "02", dur: 775, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_02_carroll_64kb.mp3" },
@@ -5667,7 +5707,7 @@ var LIVROS_EN = [
       { titulo: "Chapter 11 — Who Stole the Tarts?", arq: "11", dur: 733, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_11_carroll_64kb.mp3" },
       { titulo: "Chapter 12 — Alice's Evidence", arq: "12", dur: 801, audio: "https://archive.org/download/alices_adventures_1003/alices_adventures_12_carroll_64kb.mp3" }
     ] },
-  { id: 'livro-sherlock', kind: 'livro', livro: 'sherlock', title: "The Adventures of Sherlock Holmes", source: "Arthur Conan Doyle · LibriVox, leitura de Mark F. Smith", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Mark F. Smith (domínio público). Texto: Project Gutenberg.", desc: "Os 12 contos clássicos de Sherlock Holmes no texto original de 1892, de \"A Scandal in Bohemia\" a \"The Copper Beeches\".", tip: "Cada conto tem cerca de uma hora: o app guarda onde você parou. Use 0,9x se estiver rápido.", url: "https://archive.org/details/adventures_sherlockholmes_1007_librivox", ico: "lupa", cor: "#8A5A2B", rotulo: "História",
+  { id: 'livro-sherlock', kind: 'livro', livro: 'sherlock', title: "The Adventures of Sherlock Holmes", source: "Arthur Conan Doyle · LibriVox, leitura de Mark F. Smith", nivel: "Avançado", credito: "Áudio: LibriVox, leitura de Mark F. Smith (domínio público). Texto: Project Gutenberg.", desc: "Os 12 contos clássicos de Sherlock Holmes no texto original de 1892, de \"A Scandal in Bohemia\" a \"The Copper Beeches\".", tip: "Cada conto tem cerca de uma hora: o app guarda onde você parou. Use 0,9x se estiver rápido.", url: "https://archive.org/details/adventures_sherlockholmes_1007_librivox", ico: "lupa", cor: "#8A5A2B", capa: "assets/capas/sherlock.jpg", rotulo: "História",
     caps: [
       { titulo: "A Scandal In Bohemia", arq: "01", dur: 3474, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3" },
       { titulo: "The Red-Headed League", arq: "02", dur: 3600, audio: "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_02_doyle_64kb.mp3" },
@@ -6145,7 +6185,7 @@ class Component extends DCLogic {
         colecoes.forEach(function (m) { m.caps.forEach(function (c, i) { var p = pos[c.audio]; if (p && p.t > 0 && !ok[c.audio]) r.push({ m: m, c: c, i: i, at: p.at, t: p.t }); }); });
         return r.sort(function (a, b) { return b.at - a.at; })[0];
       }
-      var dia = Math.floor(Date.now() / 864e5), chips, cards = [], total = 0, feat = null, r;
+      var dia = Math.floor(Date.now() / 864e5), chips, cards = [], covers = [], total = 0, feat = null, r;
       if (verHist) {
         var col = s.hcol || 'all', todos = [];
         CONTOS_EN.forEach(function (m) { m.caps.forEach(function (c, i) { todos.push({ m: m, c: c, i: i }); }); });
@@ -6166,17 +6206,19 @@ class Component extends DCLogic {
         var nv = s.lcol || 'all', livros = LIVROS_EN.filter(function (m) { return nv === 'all' || m.nivel === nv; });
         function autor(m) { return String(m.source || '').split(' · ')[0]; }
         var achados = livros.filter(function (m) { return bate(m.title, m.source, m.desc, m.nivel); });
-        cards = achados.map(function (m, k) {
+        covers = achados.map(function (m, k) { // estante com as capas (1ª edição em domínio público ou capa desenhada no app)
           var feitos = m.caps.filter(function (c) { return ok[c.audio]; }).length, anda2 = m.caps.some(function (c) { var p = pos[c.audio]; return p && p.t > 0; });
-          var dur = m.caps.reduce(function (a, c) { return a + c.dur; }, 0), rot = (m.rotulo || 'Capítulo').toLowerCase() + (m.caps.length === 1 ? '' : 's');
-          return { cls: 'ht-card ht-livro ht-c-' + m.livro, style: base(k, m.ico, m.cor), badge: m.nivel === 'Intermediário' ? 'Intermed.' : m.nivel, dur: longo(dur), col: autor(m), title: m.title,
-            first: m.caps.length + ' ' + rot + (feitos ? ' · ' + feitos + ' ouvidos' : ''), done: feitos === m.caps.length, hasProg: feitos > 0 && feitos < m.caps.length || (!feitos && anda2),
-            progStyle: 'width:' + Math.max(4, Math.round(feitos / m.caps.length * 100)) + '%', aria: m.title + ', ' + autor(m) + ', ' + m.nivel + ', ' + m.caps.length + ' ' + rot, open: abrirLivro(m) };
+          var rot = (m.rotulo || 'Capítulo').toLowerCase() + (m.caps.length === 1 ? '' : 's');
+          return { style: '--i:' + k + ';--ht:' + m.cor + ';--ico:' + htIcon(m.ico), hasImg: !!m.capa, noImg: !m.capa, img: m.capa || '', title: m.title, author: autor(m),
+            level: m.nivel === 'Intermediário' ? 'Intermed.' : m.nivel, done: feitos === m.caps.length, hasProg: !(feitos === m.caps.length) && (feitos > 0 || anda2),
+            progStyle: 'width:' + Math.max(6, Math.round(feitos / m.caps.length * 100)) + '%', open: abrirLivro(m),
+            aria: m.title + ', ' + autor(m) + ', ' + m.nivel + ', ' + m.caps.length + ' ' + rot + (feitos ? ', ' + feitos + ' ouvidos' : '') };
         });
+        cards = [];
         if (q) { // também acha capítulos pelo título
           livros.forEach(function (m) { m.caps.forEach(function (c, i) { if (bate(c.titulo)) cards.push(capCard(m, c, i, cards.length, m.title)); }); });
         }
-        total = cards.length;
+        total = covers.length + cards.length;
         cards = cards.slice(0, max);
         var anda = emAndamento(LIVROS_EN);
         if (anda) feat = { cls: 'ht-feat ht-c-' + anda.m.livro, style: '--ico:' + htIcon(anda.m.ico) + ';--ht:' + anda.m.cor, title: anda.m.title,
@@ -6190,12 +6232,12 @@ class Component extends DCLogic {
         var ncap = LIVROS_EN.reduce(function (a, m) { return a + m.caps.length; }, 0);
         r = { heroK: 'A library in your pocket', heroT: 'Biblioteca', heroIco: 'livro', unidade: q ? ['resultado', 'resultados'] : ['livro', 'livros'],
           heroSub: LIVROS_EN.length + ' livros clássicos e ' + ncap + ' capítulos, com o texto acompanhando a narração.',
-          credit: 'Áudio: LibriVox e VOA Learning English (domínio público). Textos: Project Gutenberg, Standard Ebooks e VOA. Ilustrações do app.' };
+          credit: 'Áudio: LibriVox e VOA Learning English (domínio público). Textos: Project Gutenberg, Standard Ebooks e VOA. Capas: primeiras edições em domínio público (Wikimedia Commons) e capas desenhadas no app.' };
       }
       r.bookStyle = '--ico:' + htIcon(r.heroIco);
       r.showHero = !q;
       r.gridCls = verLivros ? 'ht-grid is-livros' : 'ht-grid';
-      r.chips = chips; r.cards = cards; r.feat = feat || {}; r.hasFeat = !!feat && !q && (verHist ? (s.hcol || 'all') === 'all' : (s.lcol || 'all') === 'all');
+      r.chips = chips; r.cards = cards; r.covers = covers; r.hasCovers = covers.length > 0; r.hasCards = cards.length > 0; r.feat = feat || {}; r.hasFeat = !!feat && !q && (verHist ? (s.hcol || 'all') === 'all' : (s.lcol || 'all') === 'all');
       r.count = total + ' ' + (total === 1 ? r.unidade[0] : r.unidade[1]) + (q ? ' para “' + oq.trim() + '”' : '');
       r.empty = q && total === 0; r.emptyMsg = 'Nada encontrado para “' + oq.trim() + '”. Tente outra palavra.';
       r.hasMore = total > max; r.more = 'Ver mais (' + (total - max) + ')'; r.goMore = function () { self.setState({ hmax: max + 20 }); };

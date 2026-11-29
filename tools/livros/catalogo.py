@@ -130,6 +130,8 @@ def main():
         extra = ', fonte: %s' % js(b['fonte']) if b.get('fonte') else ''
         ico, cor = {'aesop': ('lobo', '#D9822B'), 'potter': ('coelho', '#4E9F57'), 'justso': ('elefante', '#B98A2E'), 'voa': ('cidade', '#3B6FD8'), 'oz': ('sapatos', '#1F9D72'), 'alice': ('xicara', '#D14A7A'), 'sherlock': ('lupa', '#8A5A2B'), 'ohenry': ('lua', '#5A4FCF'), 'gatsby': ('taca', '#B8860B')}[b['livro']]
         extra += ', ico: %s, cor: %s' % (js(ico), js(cor))
+        if os.path.exists(os.path.join(RAIZ, 'assets', 'capas', b['livro'] + '.jpg')):  # capa de 1ª edição em domínio público
+            extra += ', capa: %s' % js('assets/capas/' + b['livro'] + '.jpg')
         rot = {'aesop': 'Parte', 'oz': 'Capítulo', 'alice': 'Capítulo', 'gatsby': 'Capítulo'}.get(b['livro'], 'História')
         extra += ', rotulo: %s' % js(rot)
         partes.append("  { id: 'livro-%s', kind: 'livro', livro: '%s', %s%s,\n    caps: [\n      %s\n    ] }" % (
