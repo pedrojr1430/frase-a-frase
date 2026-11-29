@@ -1,0 +1,660 @@
+[
+ {
+  "id": "alice_in_wonderland_librivox",
+  "titulo": "Alice's Adventures in Wonderland, by Lewis Carroll",
+  "nota": 4.15,
+  "avaliacoes": 13,
+  "downloads": 24131097,
+  "duracao": "2:58:51",
+  "descricao": "<div><a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Alice's Adventures in Wonderland, by Lewis Carroll.  A children's classic! <br /></div><div><br /></div><div> \n\nFor further information, including links to online text, reader information, RSS feeds, CD cover or other formats (if available), please go to the <a href=\"https://librivox.org/alices-adventures-in-wonderland-by-lewis-carroll/\" rel=\"ugc nofollow\">LibriVox catalog page</a> for this recording. </div><div>For more information or to become a volunteer reader, please visit <a href=\"https://librivox.org/\" rel",
+  "mp3": [
+   {
+    "nome": "wonderland_ch_01_64kb.mp3",
+    "titulo": "wonderland_ch_01",
+    "dur": "10:40",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_02_64kb.mp3",
+    "titulo": "wonderland_ch_02",
+    "dur": "12:15",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_03_64kb.mp3",
+    "titulo": "wonderland_ch_03",
+    "dur": "17:44",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_04_64kb.mp3",
+    "titulo": "wonderland_ch_04",
+    "dur": "19:52",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_05_64kb.mp3",
+    "titulo": "wonderland_ch_05",
+    "dur": "13:29",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_06_64kb.mp3",
+    "titulo": "wonderland_ch_06",
+    "dur": "12:55",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_07_64kb.mp3",
+    "titulo": "wonderland_ch_07",
+    "dur": "17:26",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_08_64kb.mp3",
+    "titulo": "wonderland_ch_08",
+    "dur": "13:19",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_09_64kb.mp3",
+    "titulo": "wonderland_ch_09",
+    "dur": "15:08",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_10_64kb.mp3",
+    "titulo": "wonderland_ch_10",
+    "dur": "22:48",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_11_64kb.mp3",
+    "titulo": "wonderland_ch_11",
+    "dur": "10:19",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_ch_12_64kb.mp3",
+    "titulo": "wonderland_ch_12",
+    "dur": "12:52",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alices_adventures_1003",
+  "titulo": "Alice's Adventures in Wonderland",
+  "nota": 5,
+  "avaliacoes": 6,
+  "downloads": 5374282,
+  "duracao": "2:47:21",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Alice's Adventures in Wonderland, by Lewis Carroll. Read by Kara Shallenberg.\n\nAlice's Adventures in Wonderland tells the story of a girl named Alice who falls down a rabbit hole into a fantasy world populated by peculiar and anthropomorphic creatures. The tale plays with logic in ways that have given the story lasting popularity with adults as well as children. It is considered to be one of the most characteristic examples of the \"literary nonsense\" genre, and its narrative course and structure have been enormously in",
+  "mp3": [
+   {
+    "nome": "alices_adventures_01_carroll_64kb.mp3",
+    "titulo": "01 Down the Rabbit Hole",
+    "dur": "13:16",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_02_carroll_64kb.mp3",
+    "titulo": "02 The Pool of Tears",
+    "dur": "12:55",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_03_carroll_64kb.mp3",
+    "titulo": "03 A Caucus-Race and a Long Tale",
+    "dur": "10:32",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_04_carroll_64kb.mp3",
+    "titulo": "04 The Rabbit Sends in a Little Bill",
+    "dur": "15:36",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_05_carroll_64kb.mp3",
+    "titulo": "05 Advice from a Caterpillar",
+    "dur": "13:51",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_06_carroll_64kb.mp3",
+    "titulo": "06 Pig and Pepper",
+    "dur": "16:27",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_07_carroll_64kb.mp3",
+    "titulo": "07 A Mad Tea-Party",
+    "dur": "14:54",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_08_carroll_64kb.mp3",
+    "titulo": "08 The Queen's Croquet-Ground",
+    "dur": "15:17",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_09_carroll_64kb.mp3",
+    "titulo": "09 The Mock Turtle's Story",
+    "dur": "15:10",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_10_carroll_64kb.mp3",
+    "titulo": "10 The Lobster Quadrille",
+    "dur": "13:50",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_11_carroll_64kb.mp3",
+    "titulo": "11 Who Stole the Tarts?",
+    "dur": "12:12",
+    "autor": ""
+   },
+   {
+    "nome": "alices_adventures_12_carroll_64kb.mp3",
+    "titulo": "12 Alice's Evidence",
+    "dur": "13:21",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "aliceinwonderland_1102_librivox",
+  "titulo": "Alice's Adventures in Wonderland (dramatic reading)",
+  "nota": 5,
+  "avaliacoes": 3,
+  "downloads": 2154115,
+  "duracao": "2:39:14",
+  "descricao": "<a href=\"http://librivox.org\" rel=\"ugc nofollow\">LibriVox</a> recording of <i>Alice's Adventures in Wonderland</i> by Lewis Carroll.  Read by David Goldfarb and a full cast.\n\nThis classic tale by Lewis Carroll has delighted children for generations. Alice falls down a rabbit hole and encounters a wide variety of strange and wonderful creatures in all manner of bizarre situations. Join Alice as she journeys through Wonderland, trying to make sense of what she finds there. This version is read dramatically, with different readers voicing the different characters. (Summary by Lucy Perry)\n\nFor fur",
+  "mp3": [
+   {
+    "nome": "aliceinwonderland_00_carroll_64kb.mp3",
+    "titulo": "00 - Dramatis Personae",
+    "dur": "03:58",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_01_carroll_64kb.mp3",
+    "titulo": "01 - Down the Rabbit-Hole",
+    "dur": "12:20",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_02_carroll_64kb.mp3",
+    "titulo": "02 - The Pool of Tears",
+    "dur": "11:27",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_03_carroll_64kb.mp3",
+    "titulo": "03 - A Caucus-Race and a Long Tale",
+    "dur": "09:47",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_04_carroll_64kb.mp3",
+    "titulo": "04 - The Rabbit Sends in a Little Bill",
+    "dur": "13:29",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_05_carroll_64kb.mp3",
+    "titulo": "05 - Advice From a Caterpillar",
+    "dur": "12:29",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_06_carroll_64kb.mp3",
+    "titulo": "06 - Pig and Pepper",
+    "dur": "15:45",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_07_carroll_64kb.mp3",
+    "titulo": "07 - The Mad Tea-Party",
+    "dur": "14:31",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_08_carroll_64kb.mp3",
+    "titulo": "08 - The Queen's Croquet-Ground",
+    "dur": "13:27",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_09_carroll_64kb.mp3",
+    "titulo": "09 - The Mock Turtle's Story",
+    "dur": "14:25",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_10_carroll_64kb.mp3",
+    "titulo": "10 - The Lobster Quadrille",
+    "dur": "14:59",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_11_carroll_64kb.mp3",
+    "titulo": "11 - Who Stole the Tarts?",
+    "dur": "10:27",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_12_carroll_64kb.mp3",
+    "titulo": "12 - Alice's Evidence",
+    "dur": "12:11",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alice_wonderland_0711_librivox",
+  "titulo": "Alice's Adventures in Wonderland",
+  "nota": 5,
+  "avaliacoes": 1,
+  "downloads": 1860995,
+  "duracao": "2:43:00",
+  "descricao": "\"Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do ...\" .. and from that moment onward we drift with Alice into another world. When she sees a White Rabbit as it runs through the tall grass (looking worriedly at the watch it takes from its waist-coat pocket), she runs after it and drops into a strange dream. The world is full of chatty animals, from a rather stand-offish hookah-smoking caterpillar to the friendly Cheshire Cat which only sometimes goes to the bother of having a body. And everyone seems to be ordering her about ... or telling",
+  "mp3": [
+   {
+    "nome": "alice_01_carroll_64kb.mp3",
+    "titulo": "01 - Down the Rabbit-Hole",
+    "dur": "787.02",
+    "autor": ""
+   },
+   {
+    "nome": "alice_02_carroll_64kb.mp3",
+    "titulo": "02 - The Pool of Tears",
+    "dur": "755.07",
+    "autor": ""
+   },
+   {
+    "nome": "alice_03_carroll_64kb.mp3",
+    "titulo": "03 - A Caucus-Race and a Long Tale",
+    "dur": "619.81",
+    "autor": ""
+   },
+   {
+    "nome": "alice_04_carroll_64kb.mp3",
+    "titulo": "04 - The Rabbit Sends in a Little Bill",
+    "dur": "873.77",
+    "autor": ""
+   },
+   {
+    "nome": "alice_05_carroll_64kb.mp3",
+    "titulo": "05 - Advice From a Caterpillar",
+    "dur": "787.88",
+    "autor": ""
+   },
+   {
+    "nome": "alice_06_carroll_64kb.mp3",
+    "titulo": "06 - Pig and Pepper",
+    "dur": "949.68",
+    "autor": ""
+   },
+   {
+    "nome": "alice_07_carroll_64kb.mp3",
+    "titulo": "07 - A Mad Tea Party",
+    "dur": "851.75",
+    "autor": ""
+   },
+   {
+    "nome": "alice_08_carroll_64kb.mp3",
+    "titulo": "08 - The Queen's Crocquet-Ground",
+    "dur": "857.7",
+    "autor": ""
+   },
+   {
+    "nome": "alice_09_carroll_64kb.mp3",
+    "titulo": "09 - The Mock Turtle's Story",
+    "dur": "862.04",
+    "autor": ""
+   },
+   {
+    "nome": "alice_10_carroll_64kb.mp3",
+    "titulo": "10 - The Lobster Quadrille",
+    "dur": "910.47",
+    "autor": ""
+   },
+   {
+    "nome": "alice_11_carroll_64kb.mp3",
+    "titulo": "11 - Who Stole the Tarts?",
+    "dur": "701.83",
+    "autor": ""
+   },
+   {
+    "nome": "alice_12_carroll_64kb.mp3",
+    "titulo": "12 - Alice's Evidence",
+    "dur": "802.01",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alices_adventures_1005_librivox",
+  "titulo": "Alice's Adventures in Wonderland",
+  "nota": 4,
+  "avaliacoes": 5,
+  "downloads": 972407,
+  "duracao": "2:31:21",
+  "descricao": "<a href=\"http://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Alice's Adventures in Wonderland, by Lewis Carroll. Read by Eric Leach<div><br /></div><div> Alice's Adventures in Wonderland (commonly shortened to Alice in Wonderland) is an 1865 novel written by English author Charles Lutwidge Dodgson under the pseudonym Lewis Carroll. It tells the story of a girl named Alice who falls down a rabbit hole into a fantasy world populated by peculiar and anthropomorphic creatures. The tale is filled with allusions to Dodgson's friends. The tale plays with logic in ways that have given t",
+  "mp3": [
+   {
+    "nome": "wonderland_01_carroll_64kb.mp3",
+    "titulo": "01 - Poem & Down the Rabbit-hole",
+    "dur": "12:08",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_02_carroll_64kb.mp3",
+    "titulo": "02 - The Pool of Tears",
+    "dur": "10:06",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_03_carroll_64kb.mp3",
+    "titulo": "03 - A Caucus-race and a Long Tale",
+    "dur": "09:53",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_04_carroll_64kb.mp3",
+    "titulo": "04 - The Rabbit sends in a Little Bill",
+    "dur": "14:03",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_05_carroll_64kb.mp3",
+    "titulo": "05 - Advice from a Caterpillar",
+    "dur": "12:52",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_06_carroll_64kb.mp3",
+    "titulo": "06 - Pig and Pepper",
+    "dur": "14:23",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_07_carroll_64kb.mp3",
+    "titulo": "07 - A Mad Tea-party",
+    "dur": "13:56",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_08_carroll_64kb.mp3",
+    "titulo": "08 - The Queen's Croquet-ground",
+    "dur": "13:46",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_09_carroll_64kb.mp3",
+    "titulo": "09 - The Mock Turtle's Story",
+    "dur": "13:59",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_10_carroll_64kb.mp3",
+    "titulo": "10 - The Lobster Quadrille",
+    "dur": "13:31",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_11_carroll_64kb.mp3",
+    "titulo": "11 - Who Stole the Tarts?",
+    "dur": "10:36",
+    "autor": ""
+   },
+   {
+    "nome": "wonderland_12_carroll_64kb.mp3",
+    "titulo": "12 - Alice's Evidence",
+    "dur": "12:07",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alices_adventures",
+  "titulo": "Alice's Adventures in Wonderland",
+  "nota": 5,
+  "avaliacoes": 1,
+  "downloads": 486809,
+  "duracao": "58:33",
+  "descricao": "<i>Alice’s Adventures in Wonderland</i> is a work of children’s literature by the English mathematician and author, the Reverend Charles Lutwidge Dodgson, written under the pseudonym Lewis Carroll. It tells the story of a girl named Alice who falls down a rabbit-hole into a fantasy realm populated by grotesque figures like talking playing cards and anthropomorphic creatures. The Wonderland described in the tale plays with logic in ways that have made the story of lasting popularity with adults as well as children. It is considered to be one of the most characteristic examples of the genre of l",
+  "mp3": [
+   {
+    "nome": "aliceinwonderland_01_carroll_64kb.mp3",
+    "titulo": "01 - Down the Rabbit Hole",
+    "dur": "07:22",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_02_carroll_64kb.mp3",
+    "titulo": "02 - The Pool of Tears",
+    "dur": "06:25",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_03_carroll_64kb.mp3",
+    "titulo": "03 - A Caucus Race and A Long Tale",
+    "dur": "06:50",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_04_carroll_64kb.mp3",
+    "titulo": "04 - The Rabbit Sends In A Little Bill",
+    "dur": "07:26",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_05_carroll_64kb.mp3",
+    "titulo": "05 - Advice From a Caterpillar",
+    "dur": "06:32",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_06_carroll_64kb.mp3",
+    "titulo": "06 - Pig and Pepper",
+    "dur": "05:29",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_07_carroll_64kb.mp3",
+    "titulo": "07 - A Mad Tea Party",
+    "dur": "03:38",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_08_carroll_64kb.mp3",
+    "titulo": "08 - The Queen's Croquet Ground",
+    "dur": "07:19",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_09_carroll_64kb.mp3",
+    "titulo": "09 - Who Stole the Tarts?",
+    "dur": "03:44",
+    "autor": ""
+   },
+   {
+    "nome": "aliceinwonderland_10_carroll_64kb.mp3",
+    "titulo": "10 - Alice's Evidence",
+    "dur": "03:48",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alicesadventuresinwonderland_1902_librivox",
+  "titulo": "Alice's Adventures in Wonderland (version 6)",
+  "nota": null,
+  "avaliacoes": null,
+  "downloads": 321572,
+  "duracao": "2:47:18",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Alice's Adventures in Wonderland (version 6) by Lewis Carroll. <br /> Read in English by StudioMike<br /> Alice's Adventures in Wonderland (commonly shortened to Alice in Wonderland) is an 1865 novel written by English author Charles Lutwidge Dodgson under the pseudonym Lewis Carroll. It tells of a girl named Alice falling through a rabbit hole into a fantasy world populated by peculiar, anthropomorphic creatures. The tale plays with logic, giving the story lasting popularity with adults as well as with children. It i",
+  "mp3": [
+   {
+    "nome": "alicesadventuresinwonderland_01_carroll_64kb.mp3",
+    "titulo": "01 - Down The Rabbit-Hole",
+    "dur": "12:08",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_02_carroll_64kb.mp3",
+    "titulo": "02 - The Pool of Tears",
+    "dur": "12:44",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_03_carroll_64kb.mp3",
+    "titulo": "03 - A Caucus-Race and a Long Tale",
+    "dur": "11:00",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_04_carroll_64kb.mp3",
+    "titulo": "04 - The Rabbit Sends in a Little Bill",
+    "dur": "16:14",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_05_carroll_64kb.mp3",
+    "titulo": "05 - Advice from a Caterpillar",
+    "dur": "14:00",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_06_carroll_64kb.mp3",
+    "titulo": "06 - Pig and Pepper",
+    "dur": "16:18",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_07_carroll_64kb.mp3",
+    "titulo": "07 - A Mad Tea-Party",
+    "dur": "15:14",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_08_carroll_64kb.mp3",
+    "titulo": "08 - The Queen’s Croquet-Ground",
+    "dur": "15:10",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_09_carroll_64kb.mp3",
+    "titulo": "09 - The Mock Turtle’s Story",
+    "dur": "15:50",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_10_carroll_64kb.mp3",
+    "titulo": "10 - The Lobster Quadrille",
+    "dur": "14:05",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_11_carroll_64kb.mp3",
+    "titulo": "11 - Who Stole the Tarts?",
+    "dur": "11:37",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_12_carroll_64kb.mp3",
+    "titulo": "12 - Alice’s Evidence",
+    "dur": "12:53",
+    "autor": ""
+   }
+  ]
+ },
+ {
+  "id": "alicesadventuresinwonderland_2005_librivox",
+  "titulo": "Alice's Adventures in Wonderland (Version 7)",
+  "nota": 5,
+  "avaliacoes": 2,
+  "downloads": 203535,
+  "duracao": "03:09:52",
+  "descricao": "<a href=\"https://librivox.org/\" rel=\"ugc nofollow\">LibriVox</a> recording of Alice's Adventures in Wonderland (Version 7) by Lewis Carroll. <br /><div> Read in English by Craig Franklin</div><div><br /></div> Alice’s adventures in Wonderland is probably one of the most well known and popular children's novels in the English language. Written in 1865 by Charles Lutwidge Dodgeson, better known by his pen name ‘Lewis Carrol’. Lewis, a mathematician, poet, photographer and inventor, tells a surreal fantasy tale, of Alice, who visits a world of unnatural logic after following a very smart White Rab",
+  "mp3": [
+   {
+    "nome": "alicesadventuresinwonderland_01_carroll_64kb.mp3",
+    "titulo": "01 - Chapter 1 : Down the rabbit hole.",
+    "dur": "864.31",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_02_carroll_64kb.mp3",
+    "titulo": "02 - Chapter 2 : The pool of tears.",
+    "dur": "880.9",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_03_carroll_64kb.mp3",
+    "titulo": "03 - Chapter 3 : A Caucus-race and a long tale.",
+    "dur": "727.67",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_04_carroll_64kb.mp3",
+    "titulo": "04 - Chapter 4 : The Rabbit Sends in a Little Bill",
+    "dur": "1077.26",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_05_carroll_64kb.mp3",
+    "titulo": "05 - Chapter 5 : Advice from a Caterpillar.",
+    "dur": "955.19",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_06_carroll_64kb.mp3",
+    "titulo": "06 - Chapter 6 : Pig and pepper.",
+    "dur": "1059",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_07_carroll_64kb.mp3",
+    "titulo": "07 - Chapter 7 : A Mad Tea-Party.",
+    "dur": "1001.04",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_08_carroll_64kb.mp3",
+    "titulo": "08 - Chapter 8 : The Queen’s Croquet-Ground.",
+    "dur": "1050.75",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_09_carroll_64kb.mp3",
+    "titulo": "09 - Chapter 9 : The Mock Turtle’s Story.",
+    "dur": "1043.36",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_10_carroll_64kb.mp3",
+    "titulo": "10 - Chapter 10 : The Lobster Quadrille",
+    "dur": "951.14",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_11_carroll_64kb.mp3",
+    "titulo": "11 - Chapter 11 : Who Stole the Tarts?",
+    "dur": "816.74",
+    "autor": ""
+   },
+   {
+    "nome": "alicesadventuresinwonderland_12_carroll_64kb.mp3",
+    "titulo": "12 - Chapter 12 : Alice’s Evidence.",
+    "dur": "965.25",
+    "autor": ""
+   }
+  ]
+ }
+]
