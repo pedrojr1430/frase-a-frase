@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        livro: [aesop, potter, justso, oz, alice, sherlock, ohenry, gatsby, voa]
+        livro: [aesop, potter, justso, oz, alice, sherlock, ohenry, gatsby, voa, jacobs, grimm, perrault, andersen]
     steps:
       - uses: actions/checkout@v5
 

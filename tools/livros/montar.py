@@ -253,16 +253,77 @@ def montar_voa():
     return lista
 
 
+# Contos de fadas (seção Histórias): um MP3 por conto; o título do MP3 acha o título do conto no texto.
+CONTOS = {
+    'jacobs': dict(gravacao='english_fairy_tales_joy_librivox', pular=['Preface'], livro='English Fairy Tales', autor='collected by Joseph Jacobs',
+                   depois=212, fim=r'^NOTES AND REFERENCES'),
+    'grimm': dict(gravacao='grimmsfairytales_2104_librivox', pular=[], livro="Grimms' Fairy Tales", autor='by Jacob and Wilhelm Grimm', depois=124, fim=None),
+    'perrault': dict(gravacao='fairy_tales_perrault_1105_librivox', pular=['Introduction'], livro='The Fairy Tales of Charles Perrault', autor='by Charles Perrault',
+                     depois=440, fim=None),
+    'andersen': dict(gravacao='andersens_fairytales_librivox', pular=[], livro="Andersen's Fairy Tales", autor='by Hans Christian Andersen', depois=58, fim=None),
+}
+MINUSC = {'And', 'The', 'Of', 'In', 'A', 'An', 'With', 'Or', 'To', 'His', 'Her', 'Their', 'At', 'On', 'For', 'From', 'By'}
+
+
+def titulo_bonito(t):
+    t = re.sub(r'[.;:]+$', '', t.replace('_', '').strip())
+    p = t.title().replace("'S", "'s").replace('’S', '’s').split(' ')
+    return ' '.join(w if i == 0 or w not in MINUSC else w.lower() for i, w in enumerate(p)).replace('; Or, ', ', or ').replace('; or, ', ', or ').replace(';', '')
+
+
+def montar_contos(livro):
+    cfg = CONTOS[livro]
+    L = linhas_de(livro)
+    c = json.load(open(os.path.join(AQUI, 'fontes', livro, 'candidatos.json'), encoding='utf-8'))
+    arqs = [m for m in [x for x in c if x['id'] == cfg['gravacao']][0]['mp3']
+            if not any(norm(re.sub(r'^\d+\w?\s*-\s*', '', m['titulo'])) == norm(pl) for pl in cfg['pular'])]
+    fim = fim_do_livro(L)
+    if cfg['fim']:
+        fim = min(fim, next(i for i in range(cfg['depois'] + 100, len(L)) if re.match(cfg['fim'], L[i])))
+
+    def cabecalho(i):  # linha curta isolada por linhas em branco
+        l = L[i].strip()
+        return l and len(l) < 70 and (i == 0 or not L[i - 1].strip()) and (i + 1 >= len(L) or not L[i + 1].strip())
+
+    pos, i = [], cfg['depois']
+    for m in arqs:
+        t = norm(re.sub(r'\(.*?\)', '', re.sub(r'^\d+\w?\s*-\s*', '', m['titulo'])))
+        achou = None
+        for k in range(i, fim):
+            if not cabecalho(k):
+                continue
+            h = norm(re.sub(r'\[.*?\]|\(.*?\)', '', L[k]))
+            if not h:
+                continue
+            if h == t or h.startswith(t) or t.startswith(h) and len(h) > 6 or difflib.SequenceMatcher(None, h, t).ratio() > 0.86:
+                achou = k; break
+        if achou is None:
+            raise SystemExit('%s: conto não achado: %s' % (livro, m['titulo']))
+        pos.append(achou); i = achou + 1
+    pasta = os.path.join(RAIZ, 'content', 'en', 'livros', livro)
+    os.makedirs(pasta, exist_ok=True)
+    lista = []
+    for n, (a, m) in enumerate(zip(pos, arqs), 1):
+        b = pos[n] if n < len(pos) else fim
+        t = titulo_bonito(re.sub(r'\[.*?\]', '', L[a]))
+        corpo = texto_capitulo(L[a:b], True)
+        intro = ['%s, from %s, %s.' % (t, cfg['livro'], cfg['autor']), LV]
+        linhas = ['@' + x for x in intro] + corpo + ['@End of %s.' % t]
+        open(os.path.join(pasta, '%02d.txt' % n), 'w', encoding='utf-8').write('\n'.join(linhas) + '\n')
+        lista.append({'livro': livro, 'n': n, 'titulo': t, 'archive': cfg['gravacao'], 'mp3': m['nome'], 'dur': dur_seg(m['dur']), 'frases': len(corpo)})
+    return lista
+
+
 def main():
-    livros = sys.argv[1:] or list(GRAVACAO) + ['voa']
+    livros = sys.argv[1:] or list(GRAVACAO) + ['voa'] + list(CONTOS)
     arq = os.path.join(AQUI, 'capitulos.json')
     todos = json.load(open(arq, encoding='utf-8')) if os.path.exists(arq) else []
     todos = [c for c in todos if c['livro'] not in livros]
     for lv in livros:
-        caps = montar_voa() if lv == 'voa' else montar(lv)
+        caps = montar_voa() if lv == 'voa' else montar_contos(lv) if lv in CONTOS else montar(lv)
         todos += caps
         print('%-9s %3d capítulos, %5d frases' % (lv, len(caps), sum(c['frases'] for c in caps)))
-    ordem = list(GRAVACAO) + ['voa']
+    ordem = list(GRAVACAO) + ['voa'] + list(CONTOS)
     todos.sort(key=lambda c: (ordem.index(c['livro']), c['n']))
     json.dump(todos, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 

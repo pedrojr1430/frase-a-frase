@@ -1388,5 +1388,1202 @@
   "audio": "https://voa-audio.voanews.eu/vle/2016/11/18/f636fd09-be66-4538-a68b-46000e542332.mp3",
   "dur": 0,
   "frases": 155
+ },
+ {
+  "livro": "jacobs",
+  "n": 1,
+  "titulo": "Tom Tit Tot",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_01_64kb.mp3",
+  "dur": 679,
+  "frases": 121
+ },
+ {
+  "livro": "jacobs",
+  "n": 2,
+  "titulo": "The Three Sillies",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_02_64kb.mp3",
+  "dur": 530,
+  "frases": 53
+ },
+ {
+  "livro": "jacobs",
+  "n": 3,
+  "titulo": "The Rose-Tree",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_03_64kb.mp3",
+  "dur": 417,
+  "frases": 74
+ },
+ {
+  "livro": "jacobs",
+  "n": 4,
+  "titulo": "The Old Woman and her Pig",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_04_64kb.mp3",
+  "dur": 322,
+  "frases": 37
+ },
+ {
+  "livro": "jacobs",
+  "n": 5,
+  "titulo": "How Jack Went to Seek his Fortune",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_05_64kb.mp3",
+  "dur": 296,
+  "frases": 51
+ },
+ {
+  "livro": "jacobs",
+  "n": 6,
+  "titulo": "Mr. Vinegar",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_06_64kb.mp3",
+  "dur": 484,
+  "frases": 60
+ },
+ {
+  "livro": "jacobs",
+  "n": 7,
+  "titulo": "Nix Nought Nothing",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_07_64kb.mp3",
+  "dur": 702,
+  "frases": 82
+ },
+ {
+  "livro": "jacobs",
+  "n": 8,
+  "titulo": "Jack Hannaford",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_08_64kb.mp3",
+  "dur": 283,
+  "frases": 47
+ },
+ {
+  "livro": "jacobs",
+  "n": 9,
+  "titulo": "Binnorie",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_09_64kb.mp3",
+  "dur": 347,
+  "frases": 46
+ },
+ {
+  "livro": "jacobs",
+  "n": 10,
+  "titulo": "Mouse and Mouser",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_10_64kb.mp3",
+  "dur": 173,
+  "frases": 36
+ },
+ {
+  "livro": "jacobs",
+  "n": 11,
+  "titulo": "Cap O' Rushes",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_11_64kb.mp3",
+  "dur": 528,
+  "frases": 102
+ },
+ {
+  "livro": "jacobs",
+  "n": 12,
+  "titulo": "Teeny-Tiny",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_12_64kb.mp3",
+  "dur": 182,
+  "frases": 15
+ },
+ {
+  "livro": "jacobs",
+  "n": 13,
+  "titulo": "Jack and the Beanstalk",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_13_64kb.mp3",
+  "dur": 908,
+  "frases": 132
+ },
+ {
+  "livro": "jacobs",
+  "n": 14,
+  "titulo": "The Story of the Three Little Pigs",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_14_64kb.mp3",
+  "dur": 366,
+  "frases": 67
+ },
+ {
+  "livro": "jacobs",
+  "n": 15,
+  "titulo": "The Master and his Pupil",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_15_64kb.mp3",
+  "dur": 311,
+  "frases": 31
+ },
+ {
+  "livro": "jacobs",
+  "n": 16,
+  "titulo": "Titty Mouse and Tatty Mouse",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_16_64kb.mp3",
+  "dur": 333,
+  "frases": 34
+ },
+ {
+  "livro": "jacobs",
+  "n": 17,
+  "titulo": "Jack and his Golden Snuff-Box",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_17_64kb.mp3",
+  "dur": 1162,
+  "frases": 119
+ },
+ {
+  "livro": "jacobs",
+  "n": 18,
+  "titulo": "The Story of the Three Bears",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_18_64kb.mp3",
+  "dur": 482,
+  "frases": 64
+ },
+ {
+  "livro": "jacobs",
+  "n": 19,
+  "titulo": "Jack the Giant-Killer",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_19_64kb.mp3",
+  "dur": 1375,
+  "frases": 166
+ },
+ {
+  "livro": "jacobs",
+  "n": 20,
+  "titulo": "Henny-Penny",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_20_64kb.mp3",
+  "dur": 325,
+  "frases": 46
+ },
+ {
+  "livro": "jacobs",
+  "n": 21,
+  "titulo": "Childe Rowland",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_21_64kb.mp3",
+  "dur": 671,
+  "frases": 102
+ },
+ {
+  "livro": "jacobs",
+  "n": 22,
+  "titulo": "Molly Whuppie",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_22_64kb.mp3",
+  "dur": 558,
+  "frases": 60
+ },
+ {
+  "livro": "jacobs",
+  "n": 23,
+  "titulo": "The Red Ettin",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_23_64kb.mp3",
+  "dur": 576,
+  "frases": 91
+ },
+ {
+  "livro": "jacobs",
+  "n": 24,
+  "titulo": "The Golden Arm",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_24_64kb.mp3",
+  "dur": 125,
+  "frases": 19
+ },
+ {
+  "livro": "jacobs",
+  "n": 25,
+  "titulo": "The History of Tom Thumb",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_25_64kb.mp3",
+  "dur": 680,
+  "frases": 85
+ },
+ {
+  "livro": "jacobs",
+  "n": 26,
+  "titulo": "Mr. Fox",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_26_64kb.mp3",
+  "dur": 405,
+  "frases": 54
+ },
+ {
+  "livro": "jacobs",
+  "n": 27,
+  "titulo": "Lazy Jack",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_27_64kb.mp3",
+  "dur": 271,
+  "frases": 33
+ },
+ {
+  "livro": "jacobs",
+  "n": 28,
+  "titulo": "Johnny-Cake",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_28_64kb.mp3",
+  "dur": 339,
+  "frases": 35
+ },
+ {
+  "livro": "jacobs",
+  "n": 29,
+  "titulo": "Earl Mar's Daughter",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_29_64kb.mp3",
+  "dur": 416,
+  "frases": 50
+ },
+ {
+  "livro": "jacobs",
+  "n": 30,
+  "titulo": "Mr. Miacca",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_30_64kb.mp3",
+  "dur": 257,
+  "frases": 36
+ },
+ {
+  "livro": "jacobs",
+  "n": 31,
+  "titulo": "Whittington and his Cat",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_31_64kb.mp3",
+  "dur": 1092,
+  "frases": 107
+ },
+ {
+  "livro": "jacobs",
+  "n": 32,
+  "titulo": "The Strange Visitor",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_32_64kb.mp3",
+  "dur": 286,
+  "frases": 48
+ },
+ {
+  "livro": "jacobs",
+  "n": 33,
+  "titulo": "The Laidly Worm of Spindleston Heugh",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_33_64kb.mp3",
+  "dur": 473,
+  "frases": 62
+ },
+ {
+  "livro": "jacobs",
+  "n": 34,
+  "titulo": "The Cat and the Mouse",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_34_64kb.mp3",
+  "dur": 165,
+  "frases": 18
+ },
+ {
+  "livro": "jacobs",
+  "n": 35,
+  "titulo": "The Fish and the Ring",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_35_64kb.mp3",
+  "dur": 422,
+  "frases": 61
+ },
+ {
+  "livro": "jacobs",
+  "n": 36,
+  "titulo": "The Magpie's Nest",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_36_64kb.mp3",
+  "dur": 192,
+  "frases": 27
+ },
+ {
+  "livro": "jacobs",
+  "n": 37,
+  "titulo": "Kate Crackernuts",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_37_64kb.mp3",
+  "dur": 448,
+  "frases": 59
+ },
+ {
+  "livro": "jacobs",
+  "n": 38,
+  "titulo": "The Cauld Lad of Hilton",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_38_64kb.mp3",
+  "dur": 178,
+  "frases": 28
+ },
+ {
+  "livro": "jacobs",
+  "n": 39,
+  "titulo": "The Ass, the Table, and the Stick",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_39_64kb.mp3",
+  "dur": 427,
+  "frases": 53
+ },
+ {
+  "livro": "jacobs",
+  "n": 40,
+  "titulo": "Fairy Ointment",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_40_64kb.mp3",
+  "dur": 295,
+  "frases": 37
+ },
+ {
+  "livro": "jacobs",
+  "n": 41,
+  "titulo": "The Well of the World's End",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_41_64kb.mp3",
+  "dur": 394,
+  "frases": 63
+ },
+ {
+  "livro": "jacobs",
+  "n": 42,
+  "titulo": "Master of All Masters",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_42_64kb.mp3",
+  "dur": 150,
+  "frases": 27
+ },
+ {
+  "livro": "jacobs",
+  "n": 43,
+  "titulo": "The Three Heads of the Well",
+  "archive": "english_fairy_tales_joy_librivox",
+  "mp3": "english_fairy_tales_43_64kb.mp3",
+  "dur": 536,
+  "frases": 70
+ },
+ {
+  "livro": "grimm",
+  "n": 1,
+  "titulo": "The Golden Bird",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_01_grimm_64kb.mp3",
+  "dur": 886,
+  "frases": 79
+ },
+ {
+  "livro": "grimm",
+  "n": 2,
+  "titulo": "Hans in Luck",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_02_grimm_64kb.mp3",
+  "dur": 853,
+  "frases": 119
+ },
+ {
+  "livro": "grimm",
+  "n": 3,
+  "titulo": "Jorinda and Jorindel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_03_grimm_64kb.mp3",
+  "dur": 450,
+  "frases": 57
+ },
+ {
+  "livro": "grimm",
+  "n": 4,
+  "titulo": "The Travelling Musicians",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_04_grimm_64kb.mp3",
+  "dur": 490,
+  "frases": 47
+ },
+ {
+  "livro": "grimm",
+  "n": 5,
+  "titulo": "Old Sultan",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_05_grimm_64kb.mp3",
+  "dur": 318,
+  "frases": 25
+ },
+ {
+  "livro": "grimm",
+  "n": 6,
+  "titulo": "The Straw, the Coal, and the Bean",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_06_grimm_64kb.mp3",
+  "dur": 211,
+  "frases": 23
+ },
+ {
+  "livro": "grimm",
+  "n": 7,
+  "titulo": "Briar Rose",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_07_grimm_64kb.mp3",
+  "dur": 548,
+  "frases": 41
+ },
+ {
+  "livro": "grimm",
+  "n": 8,
+  "titulo": "The Dog and the Sparrow",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_08_grimm_64kb.mp3",
+  "dur": 504,
+  "frases": 59
+ },
+ {
+  "livro": "grimm",
+  "n": 9,
+  "titulo": "The Twelve Dancing Princesses",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_09_grimm_64kb.mp3",
+  "dur": 569,
+  "frases": 51
+ },
+ {
+  "livro": "grimm",
+  "n": 10,
+  "titulo": "The Fisherman and his Wife",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_10_grimm_64kb.mp3",
+  "dur": 793,
+  "frases": 132
+ },
+ {
+  "livro": "grimm",
+  "n": 11,
+  "titulo": "The Willow-Wren and the Bear",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_11_grimm_64kb.mp3",
+  "dur": 357,
+  "frases": 37
+ },
+ {
+  "livro": "grimm",
+  "n": 12,
+  "titulo": "The Frog-Prince",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_12_grimm_64kb.mp3",
+  "dur": 419,
+  "frases": 50
+ },
+ {
+  "livro": "grimm",
+  "n": 13,
+  "titulo": "Cat and Mouse in Partnership",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_13_grimm_64kb.mp3",
+  "dur": 370,
+  "frases": 52
+ },
+ {
+  "livro": "grimm",
+  "n": 14,
+  "titulo": "The Goose-Girl",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_14_grimm_64kb.mp3",
+  "dur": 783,
+  "frases": 107
+ },
+ {
+  "livro": "grimm",
+  "n": 15,
+  "titulo": "The Adventures of Chanticleer and Partlet",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_15_grimm_64kb.mp3",
+  "dur": 663,
+  "frases": 66
+ },
+ {
+  "livro": "grimm",
+  "n": 16,
+  "titulo": "Rapunzel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_16_grimm_64kb.mp3",
+  "dur": 519,
+  "frases": 60
+ },
+ {
+  "livro": "grimm",
+  "n": 17,
+  "titulo": "Fundevogel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_17_grimm_64kb.mp3",
+  "dur": 350,
+  "frases": 45
+ },
+ {
+  "livro": "grimm",
+  "n": 18,
+  "titulo": "The Valiant Little Tailor",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_18_grimm_64kb.mp3",
+  "dur": 1146,
+  "frases": 145
+ },
+ {
+  "livro": "grimm",
+  "n": 19,
+  "titulo": "Hansel and Gretel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_19_grimm_64kb.mp3",
+  "dur": 1026,
+  "frases": 139
+ },
+ {
+  "livro": "grimm",
+  "n": 20,
+  "titulo": "The Mouse, the Bird, and the Sausage",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_20_grimm_64kb.mp3",
+  "dur": 265,
+  "frases": 25
+ },
+ {
+  "livro": "grimm",
+  "n": 21,
+  "titulo": "Mother Holle",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_21_grimm_64kb.mp3",
+  "dur": 459,
+  "frases": 53
+ },
+ {
+  "livro": "grimm",
+  "n": 22,
+  "titulo": "Little Red-Cap",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_22_grimm_64kb.mp3",
+  "dur": 505,
+  "frases": 65
+ },
+ {
+  "livro": "grimm",
+  "n": 23,
+  "titulo": "The Robber Bridegroom",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_23_grimm_64kb.mp3",
+  "dur": 540,
+  "frases": 75
+ },
+ {
+  "livro": "grimm",
+  "n": 24,
+  "titulo": "Tom Thumb",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_24_grimm_64kb.mp3",
+  "dur": 889,
+  "frases": 106
+ },
+ {
+  "livro": "grimm",
+  "n": 25,
+  "titulo": "Rumpelstiltskin",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_25_grimm_64kb.mp3",
+  "dur": 440,
+  "frases": 57
+ },
+ {
+  "livro": "grimm",
+  "n": 26,
+  "titulo": "Clever Gretel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_26_grimm_64kb.mp3",
+  "dur": 346,
+  "frases": 42
+ },
+ {
+  "livro": "grimm",
+  "n": 27,
+  "titulo": "The Old Man and his Grandson",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_27_grimm_64kb.mp3",
+  "dur": 114,
+  "frases": 12
+ },
+ {
+  "livro": "grimm",
+  "n": 28,
+  "titulo": "The Little Peasant",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_28_grimm_64kb.mp3",
+  "dur": 721,
+  "frases": 93
+ },
+ {
+  "livro": "grimm",
+  "n": 29,
+  "titulo": "Frederick and Catherine",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_29_grimm_64kb.mp3",
+  "dur": 661,
+  "frases": 86
+ },
+ {
+  "livro": "grimm",
+  "n": 30,
+  "titulo": "Sweetheart Roland",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_30_grimm_64kb.mp3",
+  "dur": 534,
+  "frases": 59
+ },
+ {
+  "livro": "grimm",
+  "n": 31,
+  "titulo": "Snowdrop",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_31_grimm_64kb.mp3",
+  "dur": 847,
+  "frases": 111
+ },
+ {
+  "livro": "grimm",
+  "n": 32,
+  "titulo": "The Pink",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_32_grimm_64kb.mp3",
+  "dur": 601,
+  "frases": 65
+ },
+ {
+  "livro": "grimm",
+  "n": 33,
+  "titulo": "Clever Elsie",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_33_grimm_64kb.mp3",
+  "dur": 481,
+  "frases": 57
+ },
+ {
+  "livro": "grimm",
+  "n": 34,
+  "titulo": "The Miser in the Bush",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_34_grimm_64kb.mp3",
+  "dur": 419,
+  "frases": 46
+ },
+ {
+  "livro": "grimm",
+  "n": 35,
+  "titulo": "Ashputtel",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_35_grimm_64kb.mp3",
+  "dur": 880,
+  "frases": 110
+ },
+ {
+  "livro": "grimm",
+  "n": 36,
+  "titulo": "The White Snake",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_36_grimm_64kb.mp3",
+  "dur": 561,
+  "frases": 58
+ },
+ {
+  "livro": "grimm",
+  "n": 37,
+  "titulo": "The Wolf and the Seven Little Kids",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_37_grimm_64kb.mp3",
+  "dur": 401,
+  "frases": 56
+ },
+ {
+  "livro": "grimm",
+  "n": 38,
+  "titulo": "The Queen Bee",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_38_grimm_64kb.mp3",
+  "dur": 307,
+  "frases": 29
+ },
+ {
+  "livro": "grimm",
+  "n": 39,
+  "titulo": "The Elves and the Shoemaker",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_39_grimm_64kb.mp3",
+  "dur": 275,
+  "frases": 24
+ },
+ {
+  "livro": "grimm",
+  "n": 40,
+  "titulo": "The Juniper-Tree",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_40_grimm_64kb.mp3",
+  "dur": 1070,
+  "frases": 182
+ },
+ {
+  "livro": "grimm",
+  "n": 41,
+  "titulo": "The Turnip",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_41_grimm_64kb.mp3",
+  "dur": 413,
+  "frases": 42
+ },
+ {
+  "livro": "grimm",
+  "n": 42,
+  "titulo": "Clever Hans",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_42_grimm_64kb.mp3",
+  "dur": 387,
+  "frases": 167
+ },
+ {
+  "livro": "grimm",
+  "n": 43,
+  "titulo": "The Three Languages",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_43_grimm_64kb.mp3",
+  "dur": 340,
+  "frases": 38
+ },
+ {
+  "livro": "grimm",
+  "n": 44,
+  "titulo": "The Fox and the Cat",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_44_grimm_64kb.mp3",
+  "dur": 132,
+  "frases": 22
+ },
+ {
+  "livro": "grimm",
+  "n": 45,
+  "titulo": "The Four Clever Brothers",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_45_grimm_64kb.mp3",
+  "dur": 572,
+  "frases": 57
+ },
+ {
+  "livro": "grimm",
+  "n": 46,
+  "titulo": "Lily and the Lion",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_46_grimm_64kb.mp3",
+  "dur": 816,
+  "frases": 74
+ },
+ {
+  "livro": "grimm",
+  "n": 47,
+  "titulo": "The Fox and the Horse",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_47_grimm_64kb.mp3",
+  "dur": 190,
+  "frases": 19
+ },
+ {
+  "livro": "grimm",
+  "n": 48,
+  "titulo": "The Blue Light",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_48_grimm_64kb.mp3",
+  "dur": 608,
+  "frases": 81
+ },
+ {
+  "livro": "grimm",
+  "n": 49,
+  "titulo": "The Raven",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_49_grimm_64kb.mp3",
+  "dur": 828,
+  "frases": 94
+ },
+ {
+  "livro": "grimm",
+  "n": 50,
+  "titulo": "The Golden Goose",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_50_grimm_64kb.mp3",
+  "dur": 564,
+  "frases": 61
+ },
+ {
+  "livro": "grimm",
+  "n": 51,
+  "titulo": "The Water of Life",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_51_grimm_64kb.mp3",
+  "dur": 939,
+  "frases": 89
+ },
+ {
+  "livro": "grimm",
+  "n": 52,
+  "titulo": "The Twelve Huntsmen",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_52_grimm_64kb.mp3",
+  "dur": 392,
+  "frases": 48
+ },
+ {
+  "livro": "grimm",
+  "n": 53,
+  "titulo": "The King of the Golden Mountain",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_53_grimm_64kb.mp3",
+  "dur": 829,
+  "frases": 91
+ },
+ {
+  "livro": "grimm",
+  "n": 54,
+  "titulo": "Doctor Knowall",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_54_grimm_64kb.mp3",
+  "dur": 284,
+  "frases": 36
+ },
+ {
+  "livro": "grimm",
+  "n": 55,
+  "titulo": "The Seven Ravens",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_55_grimm_64kb.mp3",
+  "dur": 347,
+  "frases": 32
+ },
+ {
+  "livro": "grimm",
+  "n": 56,
+  "titulo": "The Wedding of Mrs Fox",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_56_grimm_64kb.mp3",
+  "dur": 316,
+  "frases": 79
+ },
+ {
+  "livro": "grimm",
+  "n": 57,
+  "titulo": "The Salad",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_57_grimm_64kb.mp3",
+  "dur": 725,
+  "frases": 72
+ },
+ {
+  "livro": "grimm",
+  "n": 58,
+  "titulo": "The Story of the Youth Who Went Forth to Learn What Fear Was",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_58_grimm_64kb.mp3",
+  "dur": 1317,
+  "frases": 212
+ },
+ {
+  "livro": "grimm",
+  "n": 59,
+  "titulo": "King Grisly-Beard",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_59_grimm_64kb.mp3",
+  "dur": 524,
+  "frases": 74
+ },
+ {
+  "livro": "grimm",
+  "n": 60,
+  "titulo": "Iron Hans",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_60_grimm_64kb.mp3",
+  "dur": 1098,
+  "frases": 149
+ },
+ {
+  "livro": "grimm",
+  "n": 61,
+  "titulo": "Cat-Skin",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_61_grimm_64kb.mp3",
+  "dur": 710,
+  "frases": 74
+ },
+ {
+  "livro": "grimm",
+  "n": 62,
+  "titulo": "Snow-White and Rose-Red",
+  "archive": "grimmsfairytales_2104_librivox",
+  "mp3": "fairytales_62_grimm_64kb.mp3",
+  "dur": 844,
+  "frases": 109
+ },
+ {
+  "livro": "perrault",
+  "n": 1,
+  "titulo": "Little Red Riding-Hood",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_01_perrault_64kb.mp3",
+  "dur": 329,
+  "frases": 66
+ },
+ {
+  "livro": "perrault",
+  "n": 2,
+  "titulo": "The Fairy",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_02_perrault_64kb.mp3",
+  "dur": 371,
+  "frases": 54
+ },
+ {
+  "livro": "perrault",
+  "n": 3,
+  "titulo": "Blue Beard",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_03_perrault_64kb.mp3",
+  "dur": 728,
+  "frases": 101
+ },
+ {
+  "livro": "perrault",
+  "n": 4,
+  "titulo": "The Sleeping Beauty in the Wood",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_04_perrault_64kb.mp3",
+  "dur": 1450,
+  "frases": 122
+ },
+ {
+  "livro": "perrault",
+  "n": 5,
+  "titulo": "The Master Cat, or Puss in Boots",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_05_perrault_64kb.mp3",
+  "dur": 728,
+  "frases": 84
+ },
+ {
+  "livro": "perrault",
+  "n": 6,
+  "titulo": "Cinderilla, or the Little Glass Slipper",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_06_perrault_64kb.mp3",
+  "dur": 953,
+  "frases": 133
+ },
+ {
+  "livro": "perrault",
+  "n": 7,
+  "titulo": "Riquet with the Tuft",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_07_perrault_64kb.mp3",
+  "dur": 1042,
+  "frases": 92
+ },
+ {
+  "livro": "perrault",
+  "n": 8,
+  "titulo": "Little Thumb",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_08_perrault_64kb.mp3",
+  "dur": 1412,
+  "frases": 154
+ },
+ {
+  "livro": "perrault",
+  "n": 9,
+  "titulo": "The Ridiculous Wishes",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_09_perrault_64kb.mp3",
+  "dur": 383,
+  "frases": 59
+ },
+ {
+  "livro": "perrault",
+  "n": 10,
+  "titulo": "Donkey-Skin",
+  "archive": "fairy_tales_perrault_1105_librivox",
+  "mp3": "fairytalesofcharlesperrault_10_perrault_64kb.mp3",
+  "dur": 1805,
+  "frases": 189
+ },
+ {
+  "livro": "andersen",
+  "n": 1,
+  "titulo": "The Emperor's New Clothes",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_01_andersen_64kb.mp3",
+  "dur": 811,
+  "frases": 91
+ },
+ {
+  "livro": "andersen",
+  "n": 2,
+  "titulo": "The Swineherd",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_02_andersen_64kb.mp3",
+  "dur": 686,
+  "frases": 101
+ },
+ {
+  "livro": "andersen",
+  "n": 3,
+  "titulo": "The Real Princess",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_03_andersen_64kb.mp3",
+  "dur": 198,
+  "frases": 23
+ },
+ {
+  "livro": "andersen",
+  "n": 4,
+  "titulo": "The Shoes of Fortune",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_04_andersen_64kb.mp3",
+  "dur": 4004,
+  "frases": 616
+ },
+ {
+  "livro": "andersen",
+  "n": 5,
+  "titulo": "The Fir Tree",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_05_andersen_64kb.mp3",
+  "dur": 1538,
+  "frases": 210
+ },
+ {
+  "livro": "andersen",
+  "n": 6,
+  "titulo": "The Snow Queen",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_06_andersen_64kb.mp3",
+  "dur": 4418,
+  "frases": 620
+ },
+ {
+  "livro": "andersen",
+  "n": 7,
+  "titulo": "The Leap-Frog",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_07_andersen_64kb.mp3",
+  "dur": 305,
+  "frases": 29
+ },
+ {
+  "livro": "andersen",
+  "n": 8,
+  "titulo": "The Elderbush",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_08_andersen_64kb.mp3",
+  "dur": 971,
+  "frases": 155
+ },
+ {
+  "livro": "andersen",
+  "n": 9,
+  "titulo": "The Bell",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_09_andersen_64kb.mp3",
+  "dur": 707,
+  "frases": 70
+ },
+ {
+  "livro": "andersen",
+  "n": 10,
+  "titulo": "The Old House",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_10_andersen_64kb.mp3",
+  "dur": 1171,
+  "frases": 129
+ },
+ {
+  "livro": "andersen",
+  "n": 11,
+  "titulo": "The Happy Family",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_11_andersen_64kb.mp3",
+  "dur": 507,
+  "frases": 60
+ },
+ {
+  "livro": "andersen",
+  "n": 12,
+  "titulo": "The Story of a Mother",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_12_andersen_64kb.mp3",
+  "dur": 805,
+  "frases": 94
+ },
+ {
+  "livro": "andersen",
+  "n": 13,
+  "titulo": "The False Collar",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_13_andersen_64kb.mp3",
+  "dur": 487,
+  "frases": 64
+ },
+ {
+  "livro": "andersen",
+  "n": 14,
+  "titulo": "The Shadow",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_14_andersen_64kb.mp3",
+  "dur": 1945,
+  "frases": 266
+ },
+ {
+  "livro": "andersen",
+  "n": 15,
+  "titulo": "The Little Match Girl",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_15_andersen_64kb.mp3",
+  "dur": 418,
+  "frases": 42
+ },
+ {
+  "livro": "andersen",
+  "n": 16,
+  "titulo": "The Dream of Little Tuk",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_16_andersen_64kb.mp3",
+  "dur": 765,
+  "frases": 90
+ },
+ {
+  "livro": "andersen",
+  "n": 17,
+  "titulo": "The Naughty Boy",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_17_andersen_64kb.mp3",
+  "dur": 387,
+  "frases": 49
+ },
+ {
+  "livro": "andersen",
+  "n": 18,
+  "titulo": "The Red Shoes",
+  "archive": "andersens_fairytales_librivox",
+  "mp3": "fairytales_18_andersen_64kb.mp3",
+  "dur": 941,
+  "frases": 103
  }
 ]
