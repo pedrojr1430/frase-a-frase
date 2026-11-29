@@ -1,0 +1,79 @@
+== perrault cap 1: 66 frases, áudio 329s, última frase termina em 322s
+   ! ritmo estranho (5 car/s, 4.84s): "Little Red Riding-Hood"
+   alertas: 1
+   amostra 12.14-16.32  Little Red Riding-Hood
+   amostra 223.38-226.40  "Grand-mamma, what great legs you have got!"
+   amostra 318.90-322.02  Most dangerous of Wolves indeed they be?
+== perrault cap 2: 54 frases, áudio 371s, última frase termina em 364s
+   ! ritmo estranho (3 car/s, 2.60s): "The Fairy"
+   ! ritmo estranho (3 car/s, 2.60s): "The Moral"
+   ! ritmo estranho (4 car/s, 1.92s): "Another"
+   alertas: 3
+   amostra 22.20-23.72  The Fairy
+   amostra 196.74-205.32  She was no sooner at the fountain, than she saw coming out of the wood a lady mo
+   amostra 360.24-363.60  And meets it often when we're not aware.
+== perrault cap 3: 101 frases, áudio 728s, última frase termina em 719s
+   ! ritmo estranho (3 car/s, 2.20s): "Another"
+   alertas: 1
+   amostra 24.64-26.24  Blue Beard
+   amostra 474.78-479.76  "I see nothing but the sun, which makes a dust, and the grass growing green."
+   amostra 711.60-719.40  Which of the two, the man or wife, bears sway.
+== perrault cap 4: 122 frases, áudio 1450s, última frase termina em 1441s
+   ! ritmo estranho (4 car/s, 1.06s): ""Ah!"
+   ! ritmo estranho (4 car/s, 2.02s): "The Moral"
+   alertas: 2
+   amostra 22.62-28.28  The Sleeping Beauty in the Wood
+   amostra 841.72-860.54  In the mean while, all the palace awaked; every one thought upon their particula
+   amostra 1437.36-1440.54  A moral that's beyond their reach.
+== perrault cap 5: 84 frases, áudio 728s, última frase termina em 705s
+   ! ritmo estranho (3 car/s, 9.82s): "The Master Cat; or, Puss in Boots"
+   ! ritmo estranho (3 car/s, 3.20s): "The Moral"
+   ! ritmo estranho (2 car/s, 3.14s): "Another"
+   alertas: 3
+   amostra 16.08-25.90  The Master Cat; or, Puss in Boots
+   amostra 415.48-423.44  The King, who passed by a moment after, would needs know to whom all that corn, 
+   amostra 699.82-705.48  The flames of sweet passion, and tender desire.
+== perrault cap 6: 133 frases, áudio 953s, última frase termina em 944s
+   ! ritmo estranho (34 car/s, 2.04s): "[Footnote 3: 'Pinners' were coifs with two long side-flaps p"
+   ! ritmo estranho (62 car/s, 1.80s): "'Double-pinners' — with two side-flaps on each side — accura"
+   ! ritmo estranho (30 car/s, 1.74s): "[Footnote 4: In Perrault's tale: pantoufles de verre."
+   ! ritmo estranho (55 car/s, 4.58s): "There is no doubt that in the medieval versions of this anci"
+   ! ritmo estranho (40 car/s, 3.76s): "Long before the seventeenth century the word vair had passed"
+   ! ritmo estranho (38 car/s, 4.80s): "Thus the pantoufles de vair of the fairy tale became, in the"
+   ! ritmo estranho (40 car/s, 8.90s): "Being thus decked out, she got up into her coach; but her go"
+   ! ritmo estranho (5 car/s, 1.54s): "Another"
+   alertas: 8
+   amostra 13.00-20.72  Cinderilla; or, The Little Glass Slipper
+   amostra 526.84-540.24  She went and sat down by her sisters, shewing them a thousand civilities, giving
+   amostra 940.40-944.26  Or 'gainst their strict advice too long you stay.
+== perrault cap 7: 92 frases, áudio 1043s, última frase termina em 1028s
+   ! ritmo estranho (3 car/s, 2.68s): "The Moral"
+   ! ritmo estranho (3 car/s, 2.28s): "Another"
+   alertas: 2
+   amostra 21.64-24.54  Riquet with the Tuft
+   amostra 584.44-588.78  Having listened more attentively, she heard one say:
+   amostra 1022.10-1027.62  Love finds that out, to all besides unknown.
+== perrault cap 8: 154 frases, áudio 1412s, última frase termina em 1400s
+   ! ritmo estranho (2 car/s, 4.86s): "Little Thumb"
+   ! ritmo estranho (5 car/s, 2.56s): "Little Thumb"
+   ! ritmo estranho (31 car/s, 1.08s): "[Footnote 5: That is, 'channels.']"
+   ! ritmo estranho (5 car/s, 1.94s): "The Moral"
+   alertas: 4
+   amostra 18.50-23.36  Little Thumb
+   amostra 709.96-715.36  As he spake these words, he got up from the table, and went directly to the bed.
+   amostra 1396.04-1400.04  And fortune bring to all his family.
+== perrault cap 9: 59 frases, áudio 383s, última frase termina em 375s
+   alertas: 0
+   amostra 19.72-21.36  The Ridiculous Wishes
+   amostra 183.98-186.26  I wish we had a black pudding at hand."
+   amostra 372.30-375.20  Bestowed upon him by the heav'nly gods.
+== perrault cap 10: 189 frases, áudio 1805s, última frase termina em 1794s
+   ! ritmo estranho (2 car/s, 4.74s): "Donkey-skin"
+   ! ritmo estranho (2 car/s, 4.50s): "Donkey-skin"
+   ! ritmo estranho (5 car/s, 1.88s): "The Moral"
+   ! ritmo estranho (32 car/s, 0.74s): "THE YEAR'S AT THE SPRING"
+   ! ritmo estranho (41 car/s, 0.70s): "and Twelve in Black and White"
+   alertas: 5
+   amostra 22.00-26.74  Donkey-skin
+   amostra 971.08-987.86  He was told that it was a scullion called Donkey-skin because of the skin which 
+   amostra 1791.62-1793.80  and many Decorations by HARRY CLARKE.

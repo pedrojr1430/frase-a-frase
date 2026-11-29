@@ -1,0 +1,1009 @@
+{
+"audio": "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_42_grimm_64kb.mp3",
+"duracao": 387.8,
+"assinatura": "f0939fa318e7",
+"frases": [
+{
+"i": 0,
+"ini": 18.1,
+"fim": 20.56,
+"en": "CLEVER HANS"
+},
+{
+"i": 1,
+"ini": 20.56,
+"fim": 25.06,
+"en": "The mother of Hans said: 'Whither away, Hans?'"
+},
+{
+"i": 2,
+"ini": 25.06,
+"fim": 27.58,
+"en": "Hans answered: 'To Gretel.'"
+},
+{
+"i": 3,
+"ini": 27.58,
+"fim": 29.54,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 4,
+"ini": 29.54,
+"fim": 31.36,
+"en": "'Oh, I'll behave well."
+},
+{
+"i": 5,
+"ini": 31.36,
+"fim": 32.74,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 6,
+"ini": 32.74,
+"fim": 34.3,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 7,
+"ini": 34.3,
+"fim": 36.06,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 8,
+"ini": 36.06,
+"fim": 37.4,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 9,
+"ini": 37.4,
+"fim": 38.64,
+"en": "'Good day, Hans."
+},
+{
+"i": 10,
+"ini": 38.64,
+"fim": 40.3,
+"en": "What do you bring that is good?'"
+},
+{
+"i": 11,
+"ini": 40.3,
+"fim": 43.72,
+"en": "'I bring nothing, I want to have something given me.'"
+},
+{
+"i": 12,
+"ini": 43.72,
+"fim": 48.84,
+"en": "Gretel presents Hans with a needle, Hans says: 'Goodbye, Gretel.'"
+},
+{
+"i": 13,
+"ini": 48.84,
+"fim": 50.9,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 14,
+"ini": 50.9,
+"fim": 56.26,
+"en": "Hans takes the needle, sticks it into a hay-cart, and follows the cart home."
+},
+{
+"i": 15,
+"ini": 56.26,
+"fim": 57.84,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 16,
+"ini": 57.84,
+"fim": 59.26,
+"en": "'Good evening, Hans."
+},
+{
+"i": 17,
+"ini": 59.26,
+"fim": 60.52,
+"en": "Where have you been?'"
+},
+{
+"i": 18,
+"ini": 60.52,
+"fim": 61.74,
+"en": "'With Gretel.'"
+},
+{
+"i": 19,
+"ini": 61.74,
+"fim": 63.4,
+"en": "'What did you take her?'"
+},
+{
+"i": 20,
+"ini": 63.4,
+"fim": 66.02,
+"en": "'Took nothing; had something given me.'"
+},
+{
+"i": 21,
+"ini": 66.02,
+"fim": 67.82,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 22,
+"ini": 67.82,
+"fim": 69.48,
+"en": "'Gave me a needle.'"
+},
+{
+"i": 23,
+"ini": 69.48,
+"fim": 71.44,
+"en": "'Where is the needle, Hans?'"
+},
+{
+"i": 24,
+"ini": 71.44,
+"fim": 73.2,
+"en": "'Stuck in the hay-cart.'"
+},
+{
+"i": 25,
+"ini": 73.2,
+"fim": 75.16,
+"en": "'That was ill done, Hans."
+},
+{
+"i": 26,
+"ini": 75.16,
+"fim": 77.52,
+"en": "You should have stuck the needle in your sleeve.'"
+},
+{
+"i": 27,
+"ini": 77.52,
+"fim": 80.5,
+"en": "'Never mind, I'll do better next time.'"
+},
+{
+"i": 28,
+"ini": 80.5,
+"fim": 82.78,
+"en": "'Whither away, Hans?'"
+},
+{
+"i": 29,
+"ini": 82.78,
+"fim": 84.22,
+"en": "'To Gretel, mother.'"
+},
+{
+"i": 30,
+"ini": 84.22,
+"fim": 85.86,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 31,
+"ini": 85.86,
+"fim": 87.4,
+"en": "'Oh, I'll behave well."
+},
+{
+"i": 32,
+"ini": 87.4,
+"fim": 88.62,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 33,
+"ini": 88.62,
+"fim": 90.04,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 34,
+"ini": 90.04,
+"fim": 92.06,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 35,
+"ini": 92.06,
+"fim": 93.62,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 36,
+"ini": 93.62,
+"fim": 95.12,
+"en": "'Good day, Hans."
+},
+{
+"i": 37,
+"ini": 95.12,
+"fim": 97.1,
+"en": "What do you bring that is good?'"
+},
+{
+"i": 38,
+"ini": 97.1,
+"fim": 98.44,
+"en": "'I bring nothing."
+},
+{
+"i": 39,
+"ini": 98.44,
+"fim": 100.52,
+"en": "I want to have something given to me.'"
+},
+{
+"i": 40,
+"ini": 100.52,
+"fim": 103.26,
+"en": "Gretel presents Hans with a knife."
+},
+{
+"i": 41,
+"ini": 103.26,
+"fim": 104.64,
+"en": "'Goodbye, Gretel.'"
+},
+{
+"i": 42,
+"ini": 104.64,
+"fim": 106.12,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 43,
+"ini": 106.12,
+"fim": 110.06,
+"en": "Hans takes the knife, sticks it in his sleeve, and goes home."
+},
+{
+"i": 44,
+"ini": 110.06,
+"fim": 111.78,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 45,
+"ini": 111.78,
+"fim": 113.16,
+"en": "'Good evening, Hans."
+},
+{
+"i": 46,
+"ini": 113.16,
+"fim": 114.18,
+"en": "Where have you been?'"
+},
+{
+"i": 47,
+"ini": 114.18,
+"fim": 115.48,
+"en": "'With Gretel.'"
+},
+{
+"i": 48,
+"ini": 115.48,
+"fim": 117.04,
+"en": "What did you take her?'"
+},
+{
+"i": 49,
+"ini": 117.04,
+"fim": 119.58,
+"en": "'Took her nothing, she gave me something.'"
+},
+{
+"i": 50,
+"ini": 119.58,
+"fim": 121.36,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 51,
+"ini": 121.36,
+"fim": 122.94,
+"en": "'Gave me a knife.'"
+},
+{
+"i": 52,
+"ini": 122.94,
+"fim": 124.86,
+"en": "'Where is the knife, Hans?'"
+},
+{
+"i": 53,
+"ini": 124.86,
+"fim": 127.16,
+"en": "'Stuck in my sleeve.'"
+},
+{
+"i": 54,
+"ini": 127.16,
+"fim": 130.64,
+"en": "'That's ill done, Hans, you should have put the knife in your pocket.'"
+},
+{
+"i": 55,
+"ini": 130.64,
+"fim": 133.76,
+"en": "'Never mind, will do better next time.'"
+},
+{
+"i": 56,
+"ini": 133.76,
+"fim": 135.78,
+"en": "'Whither away, Hans?'"
+},
+{
+"i": 57,
+"ini": 135.78,
+"fim": 137.2,
+"en": "'To Gretel, mother.'"
+},
+{
+"i": 58,
+"ini": 137.2,
+"fim": 138.82,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 59,
+"ini": 138.82,
+"fim": 140.24,
+"en": "'Oh, I'll behave well."
+},
+{
+"i": 60,
+"ini": 140.24,
+"fim": 141.38,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 61,
+"ini": 141.38,
+"fim": 142.88,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 62,
+"ini": 142.88,
+"fim": 144.86,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 63,
+"ini": 144.86,
+"fim": 146.36,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 64,
+"ini": 146.36,
+"fim": 147.7,
+"en": "'Good day, Hans."
+},
+{
+"i": 65,
+"ini": 147.7,
+"fim": 149.44,
+"en": "What good thing do you bring?'"
+},
+{
+"i": 66,
+"ini": 149.44,
+"fim": 152.46,
+"en": "'I bring nothing, I want something given me.'"
+},
+{
+"i": 67,
+"ini": 152.46,
+"fim": 155.38,
+"en": "Gretel presents Hans with a young goat."
+},
+{
+"i": 68,
+"ini": 155.38,
+"fim": 156.78,
+"en": "'Goodbye, Gretel.'"
+},
+{
+"i": 69,
+"ini": 156.78,
+"fim": 158.14,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 70,
+"ini": 158.14,
+"fim": 162.68,
+"en": "Hans takes the goat, ties its legs, and puts it in his pocket."
+},
+{
+"i": 71,
+"ini": 162.68,
+"fim": 165.08,
+"en": "When he gets home it is suffocated."
+},
+{
+"i": 72,
+"ini": 165.08,
+"fim": 166.38,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 73,
+"ini": 166.38,
+"fim": 167.56,
+"en": "'Good evening, Hans."
+},
+{
+"i": 74,
+"ini": 167.56,
+"fim": 168.46,
+"en": "Where have you been?'"
+},
+{
+"i": 75,
+"ini": 168.46,
+"fim": 169.56,
+"en": "'With Gretel.'"
+},
+{
+"i": 76,
+"ini": 169.56,
+"fim": 171.12,
+"en": "'What did you take her?'"
+},
+{
+"i": 77,
+"ini": 171.12,
+"fim": 173.66,
+"en": "'Took nothing, she gave me something.'"
+},
+{
+"i": 78,
+"ini": 173.66,
+"fim": 175.36,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 79,
+"ini": 175.36,
+"fim": 177.12,
+"en": "'She gave me a goat.'"
+},
+{
+"i": 80,
+"ini": 177.12,
+"fim": 179.04,
+"en": "'Where is the goat, Hans?'"
+},
+{
+"i": 81,
+"ini": 179.04,
+"fim": 181.04,
+"en": "'Put it in my pocket.'"
+},
+{
+"i": 82,
+"ini": 181.04,
+"fim": 184.9,
+"en": "'That was ill done, Hans, you should have put a rope round the goat's neck.'"
+},
+{
+"i": 83,
+"ini": 184.9,
+"fim": 187.96,
+"en": "'Never mind, will do better next time.'"
+},
+{
+"i": 84,
+"ini": 187.96,
+"fim": 190.12,
+"en": "'Whither away, Hans?'"
+},
+{
+"i": 85,
+"ini": 190.12,
+"fim": 191.44,
+"en": "'To Gretel, mother.'"
+},
+{
+"i": 86,
+"ini": 191.44,
+"fim": 193.06,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 87,
+"ini": 193.06,
+"fim": 194.68,
+"en": "'Oh, I'll behave well."
+},
+{
+"i": 88,
+"ini": 194.68,
+"fim": 195.9,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 89,
+"ini": 195.9,
+"fim": 197.44,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 90,
+"ini": 197.44,
+"fim": 199.3,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 91,
+"ini": 199.3,
+"fim": 200.54,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 92,
+"ini": 200.54,
+"fim": 202.02,
+"en": "'Good day, Hans."
+},
+{
+"i": 93,
+"ini": 202.02,
+"fim": 203.92,
+"en": "What good thing do you bring?'"
+},
+{
+"i": 94,
+"ini": 203.92,
+"fim": 206.88,
+"en": "'I bring nothing, I want something given me.'"
+},
+{
+"i": 95,
+"ini": 206.88,
+"fim": 209.96,
+"en": "Gretel presents Hans with a piece of bacon."
+},
+{
+"i": 96,
+"ini": 209.96,
+"fim": 211.46,
+"en": "'Goodbye, Gretel.'"
+},
+{
+"i": 97,
+"ini": 211.46,
+"fim": 213.16,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 98,
+"ini": 213.16,
+"fim": 217.98,
+"en": "Hans takes the bacon, ties it to a rope, and drags it away behind him."
+},
+{
+"i": 99,
+"ini": 217.98,
+"fim": 220.46,
+"en": "The dogs come and devour the bacon."
+},
+{
+"i": 100,
+"ini": 220.46,
+"fim": 225.84,
+"en": "When he gets home, he has the rope in his hand, and there is no longer anything hanging on to it."
+},
+{
+"i": 101,
+"ini": 225.84,
+"fim": 227.38,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 102,
+"ini": 227.38,
+"fim": 228.44,
+"en": "'Good evening, Hans."
+},
+{
+"i": 103,
+"ini": 228.44,
+"fim": 229.54,
+"en": "Where have you been?'"
+},
+{
+"i": 104,
+"ini": 229.54,
+"fim": 230.84,
+"en": "'With Gretel.'"
+},
+{
+"i": 105,
+"ini": 230.84,
+"fim": 232.28,
+"en": "'What did you take her?'"
+},
+{
+"i": 106,
+"ini": 232.28,
+"fim": 235.08,
+"en": "'I took her nothing, she gave me something.'"
+},
+{
+"i": 107,
+"ini": 235.08,
+"fim": 236.82,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 108,
+"ini": 236.82,
+"fim": 238.82,
+"en": "'Gave me a bit of bacon.'"
+},
+{
+"i": 109,
+"ini": 238.82,
+"fim": 240.92,
+"en": "'Where is the bacon, Hans?'"
+},
+{
+"i": 110,
+"ini": 240.92,
+"fim": 245.16,
+"en": "'I tied it to a rope, brought it home, dogs took it.'"
+},
+{
+"i": 111,
+"ini": 245.16,
+"fim": 250.1,
+"en": "'That was ill done, Hans, you should have carried the bacon on your head.'"
+},
+{
+"i": 112,
+"ini": 250.1,
+"fim": 253.7,
+"en": "'Never mind, will do better next time.'"
+},
+{
+"i": 113,
+"ini": 253.7,
+"fim": 256.14,
+"en": "'Whither away, Hans?'"
+},
+{
+"i": 114,
+"ini": 256.14,
+"fim": 257.54,
+"en": "'To Gretel, mother.'"
+},
+{
+"i": 115,
+"ini": 257.54,
+"fim": 259.16,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 116,
+"ini": 259.16,
+"fim": 260.48,
+"en": "'I'll behave well."
+},
+{
+"i": 117,
+"ini": 260.48,
+"fim": 261.74,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 118,
+"ini": 261.74,
+"fim": 263.36,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 119,
+"ini": 263.36,
+"fim": 265.16,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 120,
+"ini": 265.16,
+"fim": 266.48,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 121,
+"ini": 266.48,
+"fim": 269.8,
+"en": "'Good day, Hans, What good thing do you bring?'"
+},
+{
+"i": 122,
+"ini": 269.8,
+"fim": 273.38,
+"en": "'I bring nothing, but would have something given.'"
+},
+{
+"i": 123,
+"ini": 273.38,
+"fim": 276.16,
+"en": "Gretel presents Hans with a calf."
+},
+{
+"i": 124,
+"ini": 276.16,
+"fim": 277.54,
+"en": "'Goodbye, Gretel.'"
+},
+{
+"i": 125,
+"ini": 277.54,
+"fim": 279.12,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 126,
+"ini": 279.12,
+"fim": 284.92,
+"en": "Hans takes the calf, puts it on his head, and the calf kicks his face."
+},
+{
+"i": 127,
+"ini": 284.92,
+"fim": 286.6,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 128,
+"ini": 286.6,
+"fim": 287.68,
+"en": "'Good evening, Hans."
+},
+{
+"i": 129,
+"ini": 287.68,
+"fim": 288.72,
+"en": "Where have you been?'"
+},
+{
+"i": 130,
+"ini": 288.72,
+"fim": 289.96,
+"en": "'With Gretel.'"
+},
+{
+"i": 131,
+"ini": 289.96,
+"fim": 291.54,
+"en": "'What did you take her?'"
+},
+{
+"i": 132,
+"ini": 291.54,
+"fim": 294.48,
+"en": "'I took nothing, but had something given me.'"
+},
+{
+"i": 133,
+"ini": 294.48,
+"fim": 296.44,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 134,
+"ini": 296.44,
+"fim": 297.76,
+"en": "'A calf.'"
+},
+{
+"i": 135,
+"ini": 297.76,
+"fim": 300.26,
+"en": "'Where have you the calf, Hans?'"
+},
+{
+"i": 136,
+"ini": 300.26,
+"fim": 303.16,
+"en": "'I set it on my head and it kicked my face.'"
+},
+{
+"i": 137,
+"ini": 303.16,
+"fim": 308.02,
+"en": "'That was ill done, Hans, you should have led the calf, and put it in the stall.'"
+},
+{
+"i": 138,
+"ini": 308.02,
+"fim": 311.3,
+"en": "'Never mind, will do better next time.'"
+},
+{
+"i": 139,
+"ini": 311.3,
+"fim": 313.58,
+"en": "'Whither away, Hans?'"
+},
+{
+"i": 140,
+"ini": 313.58,
+"fim": 314.94,
+"en": "'To Gretel, mother.'"
+},
+{
+"i": 141,
+"ini": 314.94,
+"fim": 316.58,
+"en": "'Behave well, Hans.'"
+},
+{
+"i": 142,
+"ini": 316.58,
+"fim": 317.76,
+"en": "'I'll behave well."
+},
+{
+"i": 143,
+"ini": 317.76,
+"fim": 318.78,
+"en": "Goodbye, mother.'"
+},
+{
+"i": 144,
+"ini": 318.78,
+"fim": 320.34,
+"en": "'Goodbye, Hans.'"
+},
+{
+"i": 145,
+"ini": 320.34,
+"fim": 322.22,
+"en": "Hans comes to Gretel."
+},
+{
+"i": 146,
+"ini": 322.22,
+"fim": 323.54,
+"en": "'Good day, Gretel.'"
+},
+{
+"i": 147,
+"ini": 323.54,
+"fim": 324.82,
+"en": "'Good day, Hans."
+},
+{
+"i": 148,
+"ini": 324.82,
+"fim": 326.58,
+"en": "What good thing do you bring?'"
+},
+{
+"i": 149,
+"ini": 326.58,
+"fim": 329.76,
+"en": "'I bring nothing, but would have something given.'"
+},
+{
+"i": 150,
+"ini": 329.76,
+"fim": 332.96,
+"en": "Gretel says to Hans: 'I will go with you.'"
+},
+{
+"i": 151,
+"ini": 332.96,
+"fim": 338.56,
+"en": "Hans takes Gretel, ties her to a rope, leads her to the rack, and binds her fast."
+},
+{
+"i": 152,
+"ini": 338.56,
+"fim": 340.44,
+"en": "Then Hans goes to his mother."
+},
+{
+"i": 153,
+"ini": 340.44,
+"fim": 341.76,
+"en": "'Good evening, mother.'"
+},
+{
+"i": 154,
+"ini": 341.76,
+"fim": 342.84,
+"en": "'Good evening, Hans."
+},
+{
+"i": 155,
+"ini": 342.84,
+"fim": 343.84,
+"en": "Where have you been?'"
+},
+{
+"i": 156,
+"ini": 343.84,
+"fim": 345.02,
+"en": "'With Gretel.'"
+},
+{
+"i": 157,
+"ini": 345.02,
+"fim": 346.52,
+"en": "'What did you take her?'"
+},
+{
+"i": 158,
+"ini": 346.52,
+"fim": 348.0,
+"en": "'I took her nothing.'"
+},
+{
+"i": 159,
+"ini": 348.0,
+"fim": 349.66,
+"en": "'What did Gretel give you?'"
+},
+{
+"i": 160,
+"ini": 349.66,
+"fim": 352.52,
+"en": "'She gave me nothing, she came with me.'"
+},
+{
+"i": 161,
+"ini": 352.52,
+"fim": 354.46,
+"en": "'Where have you left Gretel?'"
+},
+{
+"i": 162,
+"ini": 354.46,
+"fim": 359.1,
+"en": "'I led her by the rope, tied her to the rack, and scattered some grass for her.'"
+},
+{
+"i": 163,
+"ini": 359.1,
+"fim": 363.78,
+"en": "'That was ill done, Hans, you should have cast friendly eyes on her.'"
+},
+{
+"i": 164,
+"ini": 363.78,
+"fim": 366.38,
+"en": "'Never mind, will do better.'"
+},
+{
+"i": 165,
+"ini": 366.38,
+"fim": 372.76,
+"en": "Hans went into the stable, cut out all the calves' and sheep's eyes, and threw them in Gretel's face."
+},
+{
+"i": 166,
+"ini": 372.76,
+"fim": 380.28,
+"en": "Then Gretel became angry, tore herself loose and ran away, and was no longer the bride of Hans."
+}
+]
+}

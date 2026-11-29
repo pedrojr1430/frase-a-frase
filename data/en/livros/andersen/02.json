@@ -1,0 +1,613 @@
+{
+"audio": "https://archive.org/download/andersens_fairytales_librivox/fairytales_02_andersen_64kb.mp3",
+"duracao": 686.5,
+"assinatura": "298d3a326c3c",
+"frases": [
+{
+"i": 0,
+"ini": 21.96,
+"fim": 25.42,
+"en": "THE SWINEHERD"
+},
+{
+"i": 1,
+"ini": 25.42,
+"fim": 30.66,
+"en": "There was once a poor Prince, who had a kingdom."
+},
+{
+"i": 2,
+"ini": 30.66,
+"fim": 38.82,
+"en": "His kingdom was very small, but still quite large enough to marry upon; and he wished to marry."
+},
+{
+"i": 3,
+"ini": 38.82,
+"fim": 44.6,
+"en": "It was certainly rather cool of him to say to the Emperor's daughter, \"Will you have me?\""
+},
+{
+"i": 4,
+"ini": 44.6,
+"fim": 54.32,
+"en": "But so he did; for his name was renowned far and wide; and there were a hundred princesses who would have answered, \"Yes!\" and \"Thank you kindly.\""
+},
+{
+"i": 5,
+"ini": 54.32,
+"fim": 57.74,
+"en": "We shall see what this princess said."
+},
+{
+"i": 6,
+"ini": 57.74,
+"fim": 60.08,
+"en": "Listen!"
+},
+{
+"i": 7,
+"ini": 60.08,
+"fim": 76.64,
+"en": "It happened that where the Prince's father lay buried, there grew a rose tree — a most beautiful rose tree, which blossomed only once in every five years, and even then bore only one flower, but that was a rose!"
+},
+{
+"i": 8,
+"ini": 76.64,
+"fim": 84.14,
+"en": "It smelt so sweet that all cares and sorrows were forgotten by him who inhaled its fragrance."
+},
+{
+"i": 9,
+"ini": 84.14,
+"fim": 94.88,
+"en": "And furthermore, the Prince had a nightingale, who could sing in such a manner that it seemed as though all sweet melodies dwelt in her little throat."
+},
+{
+"i": 10,
+"ini": 94.88,
+"fim": 105.68,
+"en": "So the Princess was to have the rose, and the nightingale; and they were accordingly put into large silver caskets, and sent to her."
+},
+{
+"i": 11,
+"ini": 105.68,
+"fim": 120.32,
+"en": "The Emperor had them brought into a large hall, where the Princess was playing at \"Visiting,\" with the ladies of the court; and when she saw the caskets with the presents, she clapped her hands for joy."
+},
+{
+"i": 12,
+"ini": 120.32,
+"fim": 129.36,
+"en": "\"Ah, if it were but a little pussy-cat!\" said she; but the rose tree, with its beautiful rose came to view."
+},
+{
+"i": 13,
+"ini": 129.36,
+"fim": 134.4,
+"en": "\"Oh, how prettily it is made!\" said all the court ladies."
+},
+{
+"i": 14,
+"ini": 134.4,
+"fim": 140.0,
+"en": "\"It is more than pretty,\" said the Emperor, \"it is charming!\""
+},
+{
+"i": 15,
+"ini": 140.0,
+"fim": 145.0,
+"en": "But the Princess touched it, and was almost ready to cry."
+},
+{
+"i": 16,
+"ini": 145.0,
+"fim": 148.0,
+"en": "\"Fie, papa!\" said she."
+},
+{
+"i": 17,
+"ini": 148.0,
+"fim": 152.5,
+"en": "\"It is not made at all, it is natural!\""
+},
+{
+"i": 18,
+"ini": 152.5,
+"fim": 159.74,
+"en": "\"Let us see what is in the other casket, before we get into a bad humor,\" said the Emperor."
+},
+{
+"i": 19,
+"ini": 159.74,
+"fim": 168.4,
+"en": "So the nightingale came forth and sang so delightfully that at first no one could say anything ill-humored of her."
+},
+{
+"i": 20,
+"ini": 168.4,
+"fim": 169.78,
+"en": "\"Superbe!"
+},
+{
+"i": 21,
+"ini": 169.78,
+"fim": 178.94,
+"en": "Charmant!\" exclaimed the ladies; for they all used to chatter French, each one worse than her neighbor."
+},
+{
+"i": 22,
+"ini": 178.94,
+"fim": 187.12,
+"en": "\"How much the bird reminds me of the musical box that belonged to our blessed Empress,\" said an old knight."
+},
+{
+"i": 23,
+"ini": 187.12,
+"fim": 188.54,
+"en": "\"Oh yes!"
+},
+{
+"i": 24,
+"ini": 188.54,
+"fim": 192.42,
+"en": "These are the same tones, the same execution.\""
+},
+{
+"i": 25,
+"ini": 192.42,
+"fim": 200.06,
+"en": "\"Yes! yes!\" said the Emperor, and he wept like a child at the remembrance."
+},
+{
+"i": 26,
+"ini": 200.06,
+"fim": 206.62,
+"en": "\"I will still hope that it is not a real bird,\" said the Princess."
+},
+{
+"i": 27,
+"ini": 206.62,
+"fim": 211.8,
+"en": "\"Yes, it is a real bird,\" said those who had brought it."
+},
+{
+"i": 28,
+"ini": 211.8,
+"fim": 219.74,
+"en": "\"Well then let the bird fly,\" said the Princess; and she positively refused to see the Prince."
+},
+{
+"i": 29,
+"ini": 219.74,
+"fim": 230.92,
+"en": "However, he was not to be discouraged; he daubed his face over brown and black; pulled his cap over his ears, and knocked at the door."
+},
+{
+"i": 30,
+"ini": 230.92,
+"fim": 234.94,
+"en": "\"Good day to my lord, the Emperor!\" said he."
+},
+{
+"i": 31,
+"ini": 234.94,
+"fim": 237.9,
+"en": "\"Can I have employment at the palace?\""
+},
+{
+"i": 32,
+"ini": 237.9,
+"fim": 240.5,
+"en": "\"Why, yes,\" said the Emperor."
+},
+{
+"i": 33,
+"ini": 240.5,
+"fim": 246.16,
+"en": "\"I want some one to take care of the pigs, for we have a great many of them.\""
+},
+{
+"i": 34,
+"ini": 246.16,
+"fim": 251.38,
+"en": "So the Prince was appointed \"Imperial Swineherd.\""
+},
+{
+"i": 35,
+"ini": 251.38,
+"fim": 259.36,
+"en": "He had a dirty little room close by the pigsty; and there he sat the whole day, and worked."
+},
+{
+"i": 36,
+"ini": 259.36,
+"fim": 263.28,
+"en": "By the evening he had made a pretty little kitchen-pot."
+},
+{
+"i": 37,
+"ini": 263.28,
+"fim": 273.5,
+"en": "Little bells were hung all round it; and when the pot was boiling, these bells tinkled in the most charming manner, and played the old melody,"
+},
+{
+"i": 38,
+"ini": 273.5,
+"fim": 279.36,
+"en": "\"Ach! du lieber Augustin, Alles ist weg, weg, weg!\"*"
+},
+{
+"i": 39,
+"ini": 279.36,
+"fim": 282.86,
+"en": "* \"Ah! dear Augustine!"
+},
+{
+"i": 40,
+"ini": 282.86,
+"fim": 285.98,
+"en": "All is gone, gone, gone!\""
+},
+{
+"i": 41,
+"ini": 285.98,
+"fim": 302.48,
+"en": "But what was still more curious, whoever held his finger in the smoke of the kitchen-pot, immediately smelt all the dishes that were cooking on every hearth in the city — this, you see, was something quite different from the rose."
+},
+{
+"i": 42,
+"ini": 302.48,
+"fim": 318.34,
+"en": "Now the Princess happened to walk that way; and when she heard the tune, she stood quite still, and seemed pleased; for she could play \"Lieber Augustine\"; it was the only piece she knew; and she played it with one finger."
+},
+{
+"i": 43,
+"ini": 318.34,
+"fim": 322.5,
+"en": "\"Why there is my piece,\" said the Princess."
+},
+{
+"i": 44,
+"ini": 322.5,
+"fim": 326.42,
+"en": "\"That swineherd must certainly have been well educated!"
+},
+{
+"i": 45,
+"ini": 326.42,
+"fim": 329.84,
+"en": "Go in and ask him the price of the instrument.\""
+},
+{
+"i": 46,
+"ini": 329.84,
+"fim": 336.82,
+"en": "So one of the court-ladies must run in; however, she drew on wooden slippers first."
+},
+{
+"i": 47,
+"ini": 336.82,
+"fim": 341.74,
+"en": "\"What will you take for the kitchen-pot?\" said the lady."
+},
+{
+"i": 48,
+"ini": 341.74,
+"fim": 347.32,
+"en": "\"I will have ten kisses from the Princess,\" said the swineherd."
+},
+{
+"i": 49,
+"ini": 347.32,
+"fim": 350.94,
+"en": "\"Yes, indeed!\" said the lady."
+},
+{
+"i": 50,
+"ini": 350.94,
+"fim": 355.4,
+"en": "\"I cannot sell it for less,\" rejoined the swineherd."
+},
+{
+"i": 51,
+"ini": 355.4,
+"fim": 365.8,
+"en": "\"He is an impudent fellow!\" said the Princess, and she walked on; but when she had gone a little way, the bells tinkled so prettily"
+},
+{
+"i": 52,
+"ini": 365.8,
+"fim": 370.2,
+"en": "\"Ach! du lieber Augustin, Alles ist weg, weg, weg!\""
+},
+{
+"i": 53,
+"ini": 370.2,
+"fim": 373.12,
+"en": "\"Stay,\" said the Princess."
+},
+{
+"i": 54,
+"ini": 373.12,
+"fim": 377.6,
+"en": "\"Ask him if he will have ten kisses from the ladies of my court.\""
+},
+{
+"i": 55,
+"ini": 377.6,
+"fim": 380.82,
+"en": "\"No, thank you!\" said the swineherd."
+},
+{
+"i": 56,
+"ini": 380.82,
+"fim": 386.56,
+"en": "\"Ten kisses from the Princess, or I keep the kitchen-pot myself.\""
+},
+{
+"i": 57,
+"ini": 386.56,
+"fim": 390.6,
+"en": "\"That must not be, either!\" said the Princess."
+},
+{
+"i": 58,
+"ini": 390.6,
+"fim": 395.2,
+"en": "\"But do you all stand before me that no one may see us.\""
+},
+{
+"i": 59,
+"ini": 395.2,
+"fim": 407.16,
+"en": "And the court-ladies placed themselves in front of her, and spread out their dresses — the swineherd got ten kisses, and the Princess — the kitchen-pot."
+},
+{
+"i": 60,
+"ini": 407.16,
+"fim": 409.32,
+"en": "That was delightful!"
+},
+{
+"i": 61,
+"ini": 409.32,
+"fim": 414.0,
+"en": "The pot was boiling the whole evening, and the whole of the following day."
+},
+{
+"i": 62,
+"ini": 414.0,
+"fim": 424.32,
+"en": "They knew perfectly well what was cooking at every fire throughout the city, from the chamberlain's to the cobbler's; the court-ladies danced and clapped their hands."
+},
+{
+"i": 63,
+"ini": 424.32,
+"fim": 430.8,
+"en": "\"We know who has soup, and who has pancakes for dinner to-day, who has cutlets, and who has eggs."
+},
+{
+"i": 64,
+"ini": 430.8,
+"fim": 433.0,
+"en": "How interesting!\""
+},
+{
+"i": 65,
+"ini": 433.0,
+"fim": 438.48,
+"en": "\"Yes, but keep my secret, for I am an Emperor's daughter.\""
+},
+{
+"i": 66,
+"ini": 438.48,
+"fim": 461.86,
+"en": "The swineherd — that is to say — the Prince, for no one knew that he was other than an ill-favored swineherd, let not a day pass without working at something; he at last constructed a rattle, which, when it was swung round, played all the waltzes and jig tunes, which have ever been heard since the creation of the world."
+},
+{
+"i": 67,
+"ini": 461.86,
+"fim": 467.44,
+"en": "\"Ah, that is superbe!\" said the Princess when she passed by."
+},
+{
+"i": 68,
+"ini": 467.44,
+"fim": 470.96,
+"en": "\"I have never heard prettier compositions!"
+},
+{
+"i": 69,
+"ini": 470.96,
+"fim": 476.72,
+"en": "Go in and ask him the price of the instrument; but mind, he shall have no more kisses!\""
+},
+{
+"i": 70,
+"ini": 476.72,
+"fim": 482.96,
+"en": "\"He will have a hundred kisses from the Princess!\" said the lady who had been to ask."
+},
+{
+"i": 71,
+"ini": 482.96,
+"fim": 492.8,
+"en": "\"I think he is not in his right senses!\" said the Princess, and walked on, but when she had gone a little way, she stopped again."
+},
+{
+"i": 72,
+"ini": 492.8,
+"fim": 498.74,
+"en": "\"One must encourage art,\" said she, \"I am the Emperor's daughter."
+},
+{
+"i": 73,
+"ini": 498.74,
+"fim": 506.46,
+"en": "Tell him he shall, as on yesterday, have ten kisses from me, and may take the rest from the ladies of the court.\""
+},
+{
+"i": 74,
+"ini": 506.46,
+"fim": 511.1,
+"en": "\"Oh — but we should not like that at all!\" said they."
+},
+{
+"i": 75,
+"ini": 511.1,
+"fim": 514.92,
+"en": "\"What are you muttering?\" asked the Princess."
+},
+{
+"i": 76,
+"ini": 514.92,
+"fim": 517.66,
+"en": "\"If I can kiss him, surely you can."
+},
+{
+"i": 77,
+"ini": 517.66,
+"fim": 521.2,
+"en": "Remember that you owe everything to me.\""
+},
+{
+"i": 78,
+"ini": 521.2,
+"fim": 525.5,
+"en": "So the ladies were obliged to go to him again."
+},
+{
+"i": 79,
+"ini": 525.5,
+"fim": 533.02,
+"en": "\"A hundred kisses from the Princess,\" said he, \"or else let everyone keep his own!\""
+},
+{
+"i": 80,
+"ini": 533.02,
+"fim": 541.0,
+"en": "\"Stand round!\" said she; and all the ladies stood round her whilst the kissing was going on."
+},
+{
+"i": 81,
+"ini": 541.0,
+"fim": 554.84,
+"en": "\"What can be the reason for such a crowd close by the pigsty?\" said the Emperor, who happened just then to step out on the balcony; he rubbed his eyes, and put on his spectacles."
+},
+{
+"i": 82,
+"ini": 554.84,
+"fim": 560.68,
+"en": "\"They are the ladies of the court; I must go down and see what they are about!\""
+},
+{
+"i": 83,
+"ini": 560.68,
+"fim": 566.34,
+"en": "So he pulled up his slippers at the heel, for he had trodden them down."
+},
+{
+"i": 84,
+"ini": 566.34,
+"fim": 580.1,
+"en": "As soon as he had got into the court-yard, he moved very softly, and the ladies were so much engrossed with counting the kisses, that all might go on fairly, that they did not perceive the Emperor."
+},
+{
+"i": 85,
+"ini": 580.1,
+"fim": 582.94,
+"en": "He rose on his tiptoes."
+},
+{
+"i": 86,
+"ini": 582.94,
+"fim": 594.72,
+"en": "\"What is all this?\" said he, when he saw what was going on, and he boxed the Princess's ears with his slipper, just as the swineherd was taking the eighty-sixth kiss."
+},
+{
+"i": 87,
+"ini": 594.72,
+"fim": 604.12,
+"en": "\"March out!\" said the Emperor, for he was very angry; and both Princess and swineherd were thrust out of the city."
+},
+{
+"i": 88,
+"ini": 604.12,
+"fim": 612.12,
+"en": "The Princess now stood and wept, the swineherd scolded, and the rain poured down."
+},
+{
+"i": 89,
+"ini": 612.12,
+"fim": 614.22,
+"en": "\"Alas!"
+},
+{
+"i": 90,
+"ini": 614.22,
+"fim": 618.24,
+"en": "Unhappy creature that I am!\" said the Princess."
+},
+{
+"i": 91,
+"ini": 618.24,
+"fim": 621.64,
+"en": "\"If I had but married the handsome young Prince!"
+},
+{
+"i": 92,
+"ini": 621.64,
+"fim": 624.7,
+"en": "Ah! how unfortunate I am!\""
+},
+{
+"i": 93,
+"ini": 624.7,
+"fim": 640.58,
+"en": "And the swineherd went behind a tree, washed the black and brown color from his face, threw off his dirty clothes, and stepped forth in his princely robes; he looked so noble that the Princess could not help bowing before him."
+},
+{
+"i": 94,
+"ini": 640.58,
+"fim": 645.26,
+"en": "\"I am come to despise thee,\" said he."
+},
+{
+"i": 95,
+"ini": 645.26,
+"fim": 648.28,
+"en": "\"Thou would'st not have an honorable Prince!"
+},
+{
+"i": 96,
+"ini": 648.28,
+"fim": 656.68,
+"en": "Thou could'st not prize the rose and the nightingale, but thou wast ready to kiss the swineherd for the sake of a trumpery plaything."
+},
+{
+"i": 97,
+"ini": 656.68,
+"fim": 659.46,
+"en": "Thou art rightly served.\""
+},
+{
+"i": 98,
+"ini": 659.46,
+"fim": 665.78,
+"en": "He then went back to his own little kingdom, and shut the door of his palace in her face."
+},
+{
+"i": 99,
+"ini": 665.78,
+"fim": 668.12,
+"en": "Now she might well sing,"
+},
+{
+"i": 100,
+"ini": 668.12,
+"fim": 681.56,
+"en": "\"Ach! du lieber Augustin, Alles ist weg, weg, weg!\""
+}
+]
+}

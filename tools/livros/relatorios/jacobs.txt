@@ -1,0 +1,241 @@
+== jacobs cap 1: 121 frases, áudio 680s, última frase termina em 674s
+   ! ritmo estranho (3 car/s, 3.40s): "TOM TIT TOT"
+   alertas: 1
+   amostra 26.20-29.60  TOM TIT TOT
+   amostra 374.20-380.86  She upped and she oped it, and there sure enough was the little old thing sittin
+   amostra 664.90-674.48  Well, when that heard her, that gave an awful shriek and away that flew into the
+== jacobs cap 2: 53 frases, áudio 531s, última frase termina em 528s
+   alertas: 0
+   amostra 26.46-28.84  THE THREE SILLIES
+   amostra 299.40-306.54  And the woman was trying to get her cow to go up a ladder to the grass, and the 
+   amostra 513.24-527.80  So the gentleman turned back home again and married the farmer's daughter, and i
+== jacobs cap 3: 74 frases, áudio 418s, última frase termina em 415s
+   ! ritmo estranho (5 car/s, 2.84s): "THE ROSE-TREE"
+   ! ritmo estranho (5 car/s, 1.54s): "Stick!""
+   ! ritmo estranho (5 car/s, 1.68s): ""Stone!""
+   ! ritmo estranho (3 car/s, 2.36s): ""Dead!""
+   alertas: 4
+   amostra 24.76-27.60  THE ROSE-TREE
+   amostra 238.16-240.88  Sits below, and I sing above
+   amostra 390.44-415.28  Then the bird rattled the millstone against the eaves of the house a third time;
+== jacobs cap 4: 37 frases, áudio 322s, última frase termina em 317s
+   alertas: 0
+   amostra 26.70-29.48  THE OLD WOMAN AND HER PIG
+   amostra 123.46-138.94  So she said: "Ox! ox! drink water; water won't quench fire; fire won't burn stic
+   amostra 283.36-317.10  As soon as the cat had lapped up the milk, the cat began to kill the rat; the ra
+== jacobs cap 5: 51 frases, áudio 297s, última frase termina em 290s
+   alertas: 0
+   amostra 26.68-29.92  HOW JACK WENT TO SEEK HIS FORTUNE
+   amostra 119.42-124.86  So on they went, jiggelty-jolt, jiggelty-jolt.
+   amostra 283.54-290.48  Chuck him up to me-e!'" Of course that was the cock-a-doodle-do.
+== jacobs cap 6: 60 frases, áudio 484s, última frase termina em 479s
+   ! ritmo estranho (4 car/s, 1.76s): "VINEGAR"
+   alertas: 1
+   amostra 26.44-26.92  MR.
+   amostra 236.64-241.84  The children followed him about, and he appeared to be pocketing money on all si
+   amostra 463.04-478.76  The stick lodged in the tree, and he returned to his wife without money, cow, ba
+== jacobs cap 7: 82 frases, áudio 702s, última frase termina em 697s
+   alertas: 0
+   amostra 27.34-30.60  NIX NOUGHT NOTHING
+   amostra 351.68-370.16  At first the giant's daughter did not know how to help Nix Nought Nothing; but s
+   amostra 693.20-696.82  And they lived happy all their days.
+== jacobs cap 8: 47 frases, áudio 284s, última frase termina em 281s
+   ! ritmo estranho (4 car/s, 1.94s): ""Where?""
+   alertas: 1
+   amostra 26.12-28.20  JACK HANNAFORD
+   amostra 150.50-165.36  And away went the wife to the parlour chimney, and she pulled the rag with the t
+   amostra 269.42-280.56  "You are a bigger fool than I am," said the wife; "for I did only one foolish th
+== jacobs cap 9: 46 frases, áudio 348s, última frase termina em 345s
+   ! ritmo estranho (2 car/s, 3.60s): "BINNORIE"
+   alertas: 1
+   amostra 26.42-30.02  BINNORIE
+   amostra 193.28-205.16  In her golden hair were pearls and precious stones; you could not see her waist 
+   amostra 336.44-345.12  And the harp snapped and broke, and never sang more.
+== jacobs cap 10: 36 frases, áudio 174s, última frase termina em 169s
+   ! ritmo estranho (3 car/s, 1.84s): "MOUSE."
+   ! ritmo estranho (3 car/s, 1.76s): "MOUSE."
+   ! ritmo estranho (2 car/s, 1.62s): "CAT."
+   ! ritmo estranho (3 car/s, 1.78s): "MOUSE."
+   ! ritmo estranho (2 car/s, 1.70s): "CAT."
+   ! ritmo estranho (3 car/s, 1.72s): "MOUSE."
+   ! ritmo estranho (3 car/s, 1.56s): "CAT."
+   ! ritmo estranho (3 car/s, 2.12s): "MOUSE."
+   ! ritmo estranho (3 car/s, 1.78s): "MOUSE."
+   alertas: 9
+   amostra 26.76-29.44  MOUSE AND MOUSER
+   amostra 93.84-99.44  The richer you were, good body, good body, The richer you were, good body.
+   amostra 165.30-168.72  (Springs upon the mouse and kills it.)
+== jacobs cap 11: 102 frases, áudio 529s, última frase termina em 524s
+   alertas: 0
+   amostra 26.56-28.38  CAP O' RUSHES
+   amostra 324.28-335.36  The master's son he tried every way to find out where the lady was gone, but go 
+   amostra 520.14-523.62  And so they were happy ever after.
+== jacobs cap 12: 15 frases, áudio 182s, última frase termina em 174s
+   ! ritmo estranho (4 car/s, 2.34s): "TEENY-TINY"
+   alertas: 1
+   amostra 21.88-24.22  TEENY-TINY
+   amostra 100.84-110.54  And when this teeny-tiny woman had been to sleep a teeny-tiny time, she was awak
+   amostra 159.54-174.18  And this teeny-tiny woman was a teeny-tiny bit more frightened, but she put her 
+== jacobs cap 13: 132 frases, áudio 909s, última frase termina em 898s
+   alertas: 0
+   amostra 21.24-23.94  JACK AND THE BEANSTALK
+   amostra 393.18-395.20  Ah what's this I smell?
+   amostra 882.64-897.56  Then Jack showed his mother his golden harp, and what with showing that and sell
+== jacobs cap 14: 67 frases, áudio 367s, última frase termina em 357s
+   alertas: 0
+   amostra 21.70-24.98  THE STORY OF THE THREE LITTLE PIGS
+   amostra 164.10-169.00  "Little pig, I know where there is a nice field of turnips."
+   amostra 334.90-356.70  When the little pig saw what he was about, he hung on the pot full of water, and
+== jacobs cap 15: 31 frases, áudio 311s, última frase termina em 308s
+   alertas: 0
+   amostra 21.50-25.18  THE MASTER AND HIS PUPIL
+   amostra 195.88-199.34  The boy only trembled, and his hair stood up.
+   amostra 287.74-307.76  But the master remembered on his journey that he had not locked his book, and th
+== jacobs cap 16: 34 frases, áudio 333s, última frase termina em 328s
+   alertas: 0
+   amostra 21.36-24.26  TITTY MOUSE AND TATTY MOUSE
+   amostra 114.98-124.46  "Oh!" said the door, "Titty's dead, and Tatty weeps, and the stool hops, and the
+   amostra 291.92-327.60  "Oh!" said the old man, "then I'll tumble off the ladder and break my neck," so 
+== jacobs cap 17: 119 frases, áudio 1162s, última frase termina em 1157s
+   alertas: 0
+   amostra 19.54-22.56  JACK AND HIS GOLDEN SNUFF-BOX
+   amostra 564.20-575.32  The old King said to him that he had two other brothers: "One is the King of all
+   amostra 1140.60-1156.92  And off they went, and were not long before they reached their journey's end, wh
+== jacobs cap 18: 64 frases, áudio 483s, última frase termina em 475s
+   alertas: 0
+   amostra 20.30-23.50  THE STORY OF THE THREE BEARS
+   amostra 275.50-278.32  "Somebody has been at my porridge!"
+   amostra 469.50-475.20  But the Three Bears never saw anything more of her.
+== jacobs cap 19: 166 frases, áudio 1375s, última frase termina em 1366s
+   alertas: 0
+   amostra 19.80-22.36  JACK THE GIANT-KILLER
+   amostra 654.14-658.90  "Oh, cousin Jack," said the giant, "this is heavy news indeed!
+   amostra 1353.02-1365.52  Furthermore, the king bestowed on Jack a noble castle, with a very beautiful est
+== jacobs cap 20: 46 frases, áudio 325s, última frase termina em 322s
+   alertas: 0
+   amostra 19.70-21.80  HENNY-PENNY
+   amostra 130.04-137.22  "Oh! we're going to tell the king the sky's a-falling," said Henny-penny, Cocky-
+   amostra 313.18-321.94  So she turned tail and ran back home, so she never told the king the sky was a-f
+== jacobs cap 21: 102 frases, áudio 672s, última frase termina em 664s
+   alertas: 0
+   amostra 18.86-20.70  CHILDE ROWLAND
+   amostra 327.20-328.88  Open, door! open, door!
+   amostra 655.26-663.56  And they reached home, and the good queen, their mother, and Burd Ellen never we
+== jacobs cap 22: 60 frases, áudio 558s, última frase termina em 554s
+   alertas: 0
+   amostra 27.06-29.56  MOLLY WHUPPIE
+   amostra 235.36-242.08  So she went back, and managed to slip into the giant's house, and crept in below
+   amostra 543.00-553.80  So Molly took the ring to the king, and she was married to his youngest son, and
+== jacobs cap 23: 91 frases, áudio 576s, última frase termina em 568s
+   alertas: 0
+   amostra 20.16-21.88  THE RED ETTIN
+   amostra 292.22-302.16  The lad not being able to answer one of these questions, the Red Ettin took a ma
+   amostra 557.70-568.38  And the king married his daughter to the young man that had delivered her, and g
+== jacobs cap 24: 19 frases, áudio 126s, última frase termina em 120s
+   ! ritmo estranho (3 car/s, 4.70s): ""THOU HAST IT!""
+   alertas: 1
+   amostra 19.76-22.24  THE GOLDEN ARM
+   amostra 71.54-80.94  The following night he put the golden arm under his pillow, and was just falling
+   amostra 115.50-120.20  "THOU HAST IT!"
+== jacobs cap 25: 85 frases, áudio 681s, última frase termina em 671s
+   alertas: 0
+   amostra 19.98-22.58  THE HISTORY OF TOM THUMB
+   amostra 356.18-364.00  A large fish swallowed Tom the moment he fell into the sea, which was soon after
+   amostra 667.92-670.70  Tom Thumb is dead!
+== jacobs cap 26: 54 frases, áudio 405s, última frase termina em 399s
+   ! ritmo estranho (2 car/s, 1.54s): "FOX"
+   alertas: 1
+   amostra 21.12-21.60  MR.
+   amostra 226.30-231.60  And when Mr. Fox was seated at table opposite Lady Mary, he looked at her.
+   amostra 388.26-398.76  At once her brothers and her friends drew their swords and cut Mr. Fox into a th
+== jacobs cap 27: 33 frases, áudio 271s, última frase termina em 262s
+   ! ritmo estranho (5 car/s, 1.90s): "LAZY JACK"
+   alertas: 1
+   amostra 19.48-21.38  LAZY JACK
+   amostra 126.94-130.44  "I'll do so another time," replied Jack.
+   amostra 255.10-261.76  They lived in a large house, and Jack's mother lived with them in great happines
+== jacobs cap 28: 35 frases, áudio 339s, última frase termina em 330s
+   alertas: 0
+   amostra 21.46-23.50  JOHNNY-CAKE
+   amostra 156.76-161.42  On went Johnny-cake, and by-and-by he came to a bear.
+   amostra 321.68-329.60  "You can, can you?" yelped the fox, and he snapped up the Johnny-cake in his sha
+== jacobs cap 29: 50 frases, áudio 416s, última frase termina em 407s
+   alertas: 0
+   amostra 18.98-21.18  EARL MAR'S DAUGHTER
+   amostra 183.98-189.32  For the Earl Mar wished to marry his daughter to a noble of high degree who came
+   amostra 384.96-407.48  They saw their pretty bride carried away and away till she and the herons and th
+== jacobs cap 30: 36 frases, áudio 257s, última frase termina em 250s
+   ! ritmo estranho (4 car/s, 1.54s): "MIACCA"
+   alertas: 1
+   amostra 20.32-20.84  MR.
+   amostra 120.90-124.22  "Ah, I loves pudding," says Mrs. Miacca.
+   amostra 240.10-250.16  So Tommy Grimes ran home, and he never went round the corner again till he was o
+== jacobs cap 31: 107 frases, áudio 1093s, última frase termina em 1083s
+   alertas: 0
+   amostra 19.70-22.64  WHITTINGTON AND HIS CAT
+   amostra 557.88-562.32  We must now follow Miss Puss to the coast of Africa.
+   amostra 1069.80-1082.96  The figure of Sir Richard Whittington with his cat in his arms, carved in stone,
+== jacobs cap 32: 48 frases, áudio 286s, última frase termina em 280s
+   alertas: 0
+   amostra 21.20-23.74  THE STRANGE VISITOR
+   amostra 171.40-175.88  "Much tramping, much tramping" (gruffly).
+   amostra 271.88-279.98  (At the top of the voice, with a wave of the arm and a stamp of the feet.)
+== jacobs cap 33: 62 frases, áudio 473s, última frase termina em 467s
+   alertas: 0
+   amostra 20.20-23.74  THE LAIDLY WORM OF SPINDLESTON HEUGH
+   amostra 250.92-256.46  Then they set to work and built a long ship, and its keel they made of the rowan
+   amostra 453.58-466.80  But to this day, the loathsome toad is seen at times, haunting the neighbourhood
+== jacobs cap 34: 18 frases, áudio 165s, última frase termina em 157s
+   alertas: 0
+   amostra 19.36-21.96  THE CAT AND THE MOUSE
+   amostra 61.96-71.88  "Pray, Farmer, give me hay, that I may give cow hay, that cow may give me milk, 
+   amostra 136.78-156.70  Then the baker gave mouse bread, and mouse gave butcher bread, and butcher gave 
+== jacobs cap 35: 61 frases, áudio 423s, última frase termina em 417s
+   alertas: 0
+   amostra 20.92-23.52  THE FISH AND THE RING
+   amostra 215.44-219.20  So they opened this and read it, and thought it a shame.
+   amostra 394.42-416.90  Then at last the Baron saw that no one could fight against Fate, and he handed h
+== jacobs cap 36: 27 frases, áudio 193s, última frase termina em 183s
+   alertas: 0
+   amostra 22.94-25.52  THE MAGPIE'S NEST
+   amostra 79.80-88.34  "Oh that's quite obvious," said the wise owl, and away it flew; and owls have ne
+   amostra 178.62-183.44  And that is why different birds build their nests differently.
+== jacobs cap 37: 59 frases, áudio 449s, última frase termina em 440s
+   alertas: 0
+   amostra 20.20-22.54  KATE CRACKERNUTS
+   amostra 203.14-211.76  The prince went to the stable, saddled his horse, called his hound, jumped into 
+   amostra 428.46-439.74  So the sick son married the well sister, and the well son married the sick siste
+== jacobs cap 38: 28 frases, áudio 179s, última frase termina em 169s
+   alertas: 0
+   amostra 20.48-24.06  THE CAULD LAD OF HILTON
+   amostra 116.28-117.60  The acorn's not yet
+   amostra 163.90-169.26  And with that it vanished, and was never seen or heard of afterwards.
+== jacobs cap 39: 53 frases, áudio 427s, última frase termina em 418s
+   alertas: 0
+   amostra 19.08-22.30  THE ASS, THE TABLE, AND THE STICK
+   amostra 212.64-218.16  The publican opened his eyes, but he said nothing, not he.
+   amostra 411.70-417.68  "Now, lass," he exclaimed, "thou art the richest, and I shall marry thee."
+== jacobs cap 40: 37 frases, áudio 296s, última frase termina em 289s
+   alertas: 0
+   amostra 20.34-22.86  FAIRY OINTMENT
+   amostra 138.50-147.26  Its little brothers and sisters around the bed were flat-nosed imps with pointed
+   amostra 277.14-288.68  And with that he struck her on her right eye, and she couldn't see him any more;
+== jacobs cap 41: 63 frases, áudio 395s, última frase termina em 387s
+   alertas: 0
+   amostra 20.56-23.36  THE WELL OF THE WORLD'S END
+   amostra 226.50-230.30  For she was glad the girl would have to obey a nasty frog.
+   amostra 371.10-386.76  So they were married and went away to live in the castle of the king, his father
+== jacobs cap 42: 27 frases, áudio 150s, última frase termina em 141s
+   ! ritmo estranho (4 car/s, 2.92s): "That's all."
+   alertas: 1
+   amostra 21.98-25.70  MASTER OF ALL MASTERS
+   amostra 75.92-78.98  And what would you call her?" pointing to the cat.
+   amostra 138.40-141.32  That's all.
+== jacobs cap 43: 70 frases, áudio 537s, última frase termina em 531s
+   ! ritmo estranho (36 car/s, 0.64s): "THE ENGLISH FAIRY TALES"
+   ! ritmo estranho (32 car/s, 0.44s): "ARE NOW CLOSED"
+   ! ritmo estranho (31 car/s, 0.68s): "LITTLE BOYS AND GIRLS"
+   alertas: 3
+   amostra 21.04-23.34  THE THREE HEADS OF THE WELL
+   amostra 288.38-294.08  The chariot in which the king and queen rode was adorned with rich gems of gold.
+   amostra 528.84-530.78  MUST NOT READ ANY FURTHER

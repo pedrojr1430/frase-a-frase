@@ -1,0 +1,115 @@
+{
+"audio": "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_34_64kb.mp3",
+"duracao": 165.4,
+"assinatura": "190c0fe2e59f",
+"frases": [
+{
+"i": 0,
+"ini": 19.36,
+"fim": 21.96,
+"en": "THE CAT AND THE MOUSE"
+},
+{
+"i": 1,
+"ini": 21.96,
+"fim": 26.52,
+"en": "The cat and the mouse Play'd in the malt-house:"
+},
+{
+"i": 2,
+"ini": 26.52,
+"fim": 28.66,
+"en": "The cat bit the mouse's tail off."
+},
+{
+"i": 3,
+"ini": 28.66,
+"fim": 31.06,
+"en": "\"Pray, puss, give me my tail.\""
+},
+{
+"i": 4,
+"ini": 31.06,
+"fim": 37.46,
+"en": "\"No,\" says the cat, \"I'll not give you your tail, till you go to the cow, and fetch me some milk.\""
+},
+{
+"i": 5,
+"ini": 37.46,
+"fim": 42.78,
+"en": "First she leapt and then she ran, Till she came to the cow, and thus began:"
+},
+{
+"i": 6,
+"ini": 42.78,
+"fim": 49.32,
+"en": "\"Pray, Cow, give me milk, that I may give cat milk, that cat may give me my own tail again.\""
+},
+{
+"i": 7,
+"ini": 49.32,
+"fim": 56.5,
+"en": "\"No,\" said the cow, \"I will give you no milk, till you go to the farmer, and get me some hay.\""
+},
+{
+"i": 8,
+"ini": 56.5,
+"fim": 61.96,
+"en": "First she leapt, and then she ran, Till she came to the farmer and thus began:"
+},
+{
+"i": 9,
+"ini": 61.96,
+"fim": 71.88,
+"en": "\"Pray, Farmer, give me hay, that I may give cow hay, that cow may give me milk, that I may give cat milk, that cat may give me my own tail again.\""
+},
+{
+"i": 10,
+"ini": 71.88,
+"fim": 78.56,
+"en": "\"No,\" says the farmer, \"I'll give you no hay, till you go to the butcher and fetch me some meat.\""
+},
+{
+"i": 11,
+"ini": 78.56,
+"fim": 84.44,
+"en": "First she leapt, and then she ran, Till she came to the butcher, and thus began:"
+},
+{
+"i": 12,
+"ini": 84.44,
+"fim": 98.3,
+"en": "\"Pray, Butcher, give me meat, that I may give farmer meat, that farmer may give me hay, that I may give cow hay, that cow may give me milk, that I may give cat milk, that cat may give me my own tail again.\""
+},
+{
+"i": 13,
+"ini": 98.3,
+"fim": 105.52,
+"en": "\"No,\" says the butcher, \"I'll give you no meat, till you go to the baker and fetch me some bread.\""
+},
+{
+"i": 14,
+"ini": 105.52,
+"fim": 111.48,
+"en": "First she leapt and then she ran, Till she came to the baker, and thus began:"
+},
+{
+"i": 15,
+"ini": 111.48,
+"fim": 128.9,
+"en": "\"Pray, Baker, give me bread, that I may give butcher bread, that butcher may give me meat, that I may give farmer meat, that farmer may give me hay, that I may give cow hay, that cow may give me milk, that I may give cat milk, that cat may give me my own tail again.\""
+},
+{
+"i": 16,
+"ini": 128.9,
+"fim": 136.78,
+"en": "\"Yes,\" says the baker, \"I'll give you some bread, But if you eat my meal, I'll cut off your head.\""
+},
+{
+"i": 17,
+"ini": 136.78,
+"fim": 156.7,
+"en": "Then the baker gave mouse bread, and mouse gave butcher bread, and butcher gave mouse meat, and mouse gave farmer meat, and farmer gave mouse hay, and mouse gave cow hay, and cow gave mouse milk, and mouse gave cat milk, and cat gave mouse her own tail again!"
+}
+]
+}

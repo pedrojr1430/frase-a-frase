@@ -1,0 +1,137 @@
+== andersen cap 1: 91 frases, áudio 811s, última frase termina em 798s
+   alertas: 0
+   amostra 21.86-25.70  THE EMPEROR'S NEW CLOTHES
+   amostra 415.64-423.14  And now the Emperor himself wished to see the costly manufacture, while it was s
+   amostra 780.62-797.50  And the lords of the bedchamber took greater pains than ever, to appear holding 
+== andersen cap 2: 101 frases, áudio 686s, última frase termina em 682s
+   ! ritmo estranho (4 car/s, 3.46s): "THE SWINEHERD"
+   ! ritmo estranho (3 car/s, 2.34s): "Listen!"
+   ! ritmo estranho (3 car/s, 2.10s): ""Alas!"
+   ! ritmo estranho (4 car/s, 13.44s): ""Ach! du lieber Augustin, Alles ist weg, weg, weg!""
+   alertas: 4
+   amostra 21.96-25.42  THE SWINEHERD
+   amostra 350.94-355.40  "I cannot sell it for less," rejoined the swineherd.
+   amostra 668.12-681.56  "Ach! du lieber Augustin, Alles ist weg, weg, weg!"
+== andersen cap 3: 23 frases, áudio 199s, última frase termina em 192s
+   alertas: 0
+   amostra 22.68-26.06  THE REAL PRINCESS
+   amostra 119.70-129.24  She then laid twenty mattresses one upon another over the three peas, and put tw
+   amostra 186.94-192.40  Wasn't this a lady of real delicacy?
+== andersen cap 4: 616 frases, áudio 4005s, última frase termina em 3998s
+   ! ritmo estranho (2 car/s, 3.60s): "1482-1513"
+   ! ritmo estranho (5 car/s, 0.64s): "Oh!"
+   ! ritmo estranho (4 car/s, 1.02s): ""Ah!"
+   ! ritmo estranho (4 car/s, 0.84s): "Ah!"
+   alertas: 4
+   amostra 18.30-21.96  THE SHOES OF FORTUNE
+   amostra 1971.92-1973.48  I know not what to do.
+   amostra 3993.42-3998.14  She has no doubt taken them for herself, to keep them to all eternity.
+== andersen cap 5: 210 frases, áudio 1539s, última frase termina em 1527s
+   ! ritmo estranho (3 car/s, 4.60s): "THE FIR TREE"
+   ! ritmo estranho (2 car/s, 2.34s): ""Oh!"
+   ! ritmo estranho (4 car/s, 2.24s): "Yes, yes!"
+   ! ritmo estranho (5 car/s, 9.98s): "All, all was over — every tale must end at last."
+   alertas: 4
+   amostra 32.28-36.88  THE FIR TREE
+   amostra 797.92-802.98  A story!" cried the children, drawing a little fat man towards the Tree.
+   amostra 1516.82-1526.80  All, all was over — every tale must end at last.
+== andersen cap 6: 620 frases, áudio 4419s, última frase termina em 4411s
+   ! ritmo estranho (5 car/s, 0.88s): "Bum!"
+   ! ritmo estranho (4 car/s, 1.00s): "Bum!"
+   ! ritmo estranho (4 car/s, 1.20s): "Caw!""
+   ! ritmo estranho (4 car/s, 1.20s): ""Tut!"
+   ! ritmo estranho (3 car/s, 1.20s): "Coo!"
+   ! ritmo estranho (3 car/s, 1.24s): "Coo!"
+   ! ritmo estranho (4 car/s, 1.34s): "Coo!""
+   ! ritmo estranho (4 car/s, 3.20s): "SIXTH STORY."
+   ! ritmo estranho (2 car/s, 1.76s): ""Oh!"
+   alertas: 9
+   amostra 23.26-25.06  THE SNOW QUEEN
+   amostra 2247.52-2252.44  "Patience, patience; we are just come to him.
+   amostra 4398.22-4410.66  There sat the two grown-up persons; grown-up, and yet children; children at leas
+== andersen cap 7: 29 frases, áudio 306s, última frase termina em 299s
+   alertas: 0
+   amostra 23.36-25.72  THE LEAP-FROG
+   amostra 175.12-178.40  Now the trial was to take place.
+   amostra 276.40-299.20  And then he began chirping his peculiar melancholy song, from which we have take
+== andersen cap 8: 155 frases, áudio 971s, última frase termina em 966s
+   ! ritmo estranho (31 car/s, 1.48s): "* A row of buildings for seamen in Copenhagen."
+   alertas: 1
+   amostra 19.06-20.98  THE ELDERBUSH
+   amostra 387.32-397.24  "'Yes, this very day is the fiftieth anniversary of the marriage,' said old Gran
+   amostra 961.80-966.24  "In the tea-pot," said his mother; "and there she may remain."
+== andersen cap 9: 70 frases, áudio 708s, última frase termina em 701s
+   ! ritmo estranho (5 car/s, 1.64s): "THE BELL"
+   alertas: 1
+   amostra 18.14-19.78  THE BELL
+   amostra 360.54-365.18  The long stems twined round the gable, on which there hung a small bell.
+   amostra 683.22-701.24  They ran towards each other, and stood together hand in hand in the vast church 
+== andersen cap 10: 129 frases, áudio 1172s, última frase termina em 1166s
+   ! ritmo estranho (5 car/s, 3.10s): "said the walls."
+   alertas: 1
+   amostra 26.50-28.32  THE OLD HOUSE
+   amostra 614.98-627.16  The little boy returned home happy and pleased, and weeks and days passed away, 
+   amostra 1161.08-1165.68  This the pewter soldier did not believe.
+== andersen cap 11: 60 frases, áudio 507s, última frase termina em 496s
+   alertas: 0
+   amostra 20.94-23.98  THE HAPPY FAMILY
+   amostra 289.74-296.98  "He creeps so carefully; he will afford us much pleasure — and we have nothing b
+   amostra 481.04-496.50  And the rain beat on the dock-leaves to make drum-music for their sake, and the 
+== andersen cap 12: 94 frases, áudio 806s, última frase termina em 804s
+   alertas: 0
+   amostra 22.72-25.70  THE STORY OF A MOTHER
+   amostra 449.94-454.84  You shall have my white hair instead, and that's always something!"
+   amostra 788.08-803.78  And she bowed her head down in her lap, and Death took her child and went with i
+== andersen cap 13: 64 frases, áudio 488s, última frase termina em 480s
+   ! ritmo estranho (3 car/s, 1.72s): ""Yes!"
+   ! ritmo estranho (5 car/s, 0.64s): "Oh!"
+   alertas: 2
+   amostra 24.08-26.76  THE FALSE COLLAR
+   amostra 206.36-209.72  "Rag!" said the box-iron.
+   amostra 446.54-479.96  It would be well for us to beware, that we may not act in a similar manner, for 
+== andersen cap 14: 266 frases, áudio 1945s, última frase termina em 1939s
+   ! ritmo estranho (4 car/s, 2.72s): "THE SHADOW"
+   ! ritmo estranho (53 car/s, 2.64s): "A sailor's wife, who was always proud and fine, in her way, "
+   ! ritmo estranho (44 car/s, 0.84s): ""What of?" asked the neighbor's wife."
+   ! ritmo estranho (44 car/s, 1.00s): ""It is a mahogany splinter," said the other."
+   ! ritmo estranho (36 car/s, 0.28s): ""Mahogany!"
+   ! ritmo estranho (30 car/s, 13.08s): "One night the stranger awoke — he slept with the doors of th"
+   ! ritmo estranho (3 car/s, 1.24s): "Now!"
+   ! ritmo estranho (3 car/s, 1.92s): ""Yes!"
+   ! ritmo estranho (3 car/s, 1.82s): "Poesy!"
+   ! ritmo estranho (44 car/s, 1.24s): ""And what didst thou then see?" asked the learned man."
+   ! ritmo estranho (43 car/s, 5.68s): ""I saw everything, and I shall tell all to you: but — it is "
+   ! ritmo estranho (33 car/s, 5.66s): "This is called drinking "Duus": they are then, "Duus Brodre,"
+   ! ritmo estranho (51 car/s, 1.86s): "Father and mother, sister and brother say thou to one anothe"
+   ! ritmo estranho (31 car/s, 2.28s): ""I beg your pardon," said the learned man; "it is an old hab"
+   alertas: 14
+   amostra 21.14-23.86  THE SHADOW
+   amostra 1010.48-1014.94  Did all the gods of the olden times pass through the large saloons?
+   amostra 1932.76-1939.36  The learned man heard nothing of all this — for they had deprived him of life.
+== andersen cap 15: 42 frases, áudio 419s, última frase termina em 408s
+   alertas: 0
+   amostra 23.04-25.72  THE LITTLE MATCH GIRL
+   amostra 200.76-212.40  The little girl had already stretched out her feet to warm them too; but — the s
+   amostra 393.70-408.28  No one had the slightest suspicion of what beautiful things she had seen; no one
+== andersen cap 16: 90 frases, áudio 766s, última frase termina em 748s
+   ! ritmo estranho (4 car/s, 5.16s): "THE DREAM OF LITTLE TUK"
+   ! ritmo estranho (41 car/s, 1.88s): "And all of a sudden the book under Tuk's pillow began scrapi"
+   ! ritmo estranho (33 car/s, 0.52s): "Yes, and whither?"
+   ! ritmo estranho (31 car/s, 2.58s): "Holberg, Denmark's Moliere, founded here an academy for the "
+   alertas: 4
+   amostra 20.80-25.96  THE DREAM OF LITTLE TUK
+   amostra 449.00-474.42  From out the hill-side spouted fountains in thick streams of water, so that ther
+   amostra 740.48-748.12  Little Tukey did not at all know what he had dreamed, but the loving God knew it
+== andersen cap 17: 49 frases, áudio 388s, última frase termina em 382s
+   ! ritmo estranho (4 car/s, 3.62s): "THE NAUGHTY BOY"
+   alertas: 1
+   amostra 29.46-33.08  THE NAUGHTY BOY
+   amostra 201.68-206.48  "Why, your bow is quite spoiled," said the old poet.
+   amostra 375.32-382.30  But now you know him, and you know, too, how ill-behaved he is!
+== andersen cap 18: 103 frases, áudio 941s, última frase termina em 930s
+   ! ritmo estranho (3 car/s, 4.82s): "THE RED SHOES"
+   ! ritmo estranho (5 car/s, 4.32s): "Dance shalt thou — !""
+   alertas: 2
+   amostra 32.18-37.00  THE RED SHOES
+   amostra 490.42-496.00  She danced, and was forced to dance straight out into the gloomy wood.
+   amostra 917.80-930.22  Her soul flew on the sunshine to God, and there no one asked after the RED SHOES

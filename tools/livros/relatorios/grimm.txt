@@ -1,0 +1,338 @@
+== grimm cap 1: 79 frases, áudio 886s, última frase termina em 879s
+   alertas: 0
+   amostra 26.24-28.78  THE GOLDEN BIRD
+   amostra 480.06-490.50  But it was agreed, that, if he could bring thither the beautiful princess, he sh
+   amostra 866.70-879.08  And at last he did so, and in a moment the fox was changed into a man, and turne
+== grimm cap 2: 119 frases, áudio 853s, última frase termina em 846s
+   ! ritmo estranho (4 car/s, 0.98s): "'Oh!"
+   ! ritmo estranho (5 car/s, 1.04s): "'How?"
+   alertas: 2
+   amostra 19.72-21.68  HANS IN LUCK
+   amostra 503.40-509.62  The countryman then began to tell his tale, and said he was going to take the go
+   amostra 834.24-845.92  Then up he got with a light heart, free from all his troubles, and walked on til
+== grimm cap 3: 57 frases, áudio 451s, última frase termina em 441s
+   alertas: 0
+   amostra 19.26-21.42  JORINDA AND JORINDEL
+   amostra 221.94-228.62  She mumbled something to herself, seized the nightingale, and went away with it 
+   amostra 421.92-441.24  Then he touched all the other birds with the flower, so that they all took their
+== grimm cap 4: 47 frases, áudio 490s, última frase termina em 483s
+   alertas: 0
+   amostra 17.78-20.02  THE TRAVELLING MUSICIANS
+   amostra 204.80-225.30  The ass and the dog laid themselves down under a great tree, and the cat climbed
+   amostra 467.88-482.82  After this the robbers never dared to go back to the house; but the musicians we
+== grimm cap 5: 25 frases, áudio 318s, última frase termina em 311s
+   ! ritmo estranho (5 car/s, 2.22s): "OLD SULTAN"
+   alertas: 1
+   amostra 18.04-20.26  OLD SULTAN
+   amostra 156.54-162.48  Wife, go home, and give him a good dinner, and let him have my old cushion to sl
+   amostra 294.76-311.12  So they looked up, and espied the wolf sitting amongst the branches; and they ca
+== grimm cap 6: 23 frases, áudio 212s, última frase termina em 204s
+   alertas: 0
+   amostra 18.38-21.88  THE STRAW, THE COAL, AND THE BEAN
+   amostra 96.24-111.56  'I think,' answered the bean, 'that as we have so fortunately escaped death, we 
+   amostra 195.18-204.28  The bean thanked him most prettily, but as the tailor used black thread, all bea
+== grimm cap 7: 41 frases, áudio 548s, última frase termina em 540s
+   ! ritmo estranho (4 car/s, 2.42s): "BRIAR ROSE"
+   alertas: 1
+   amostra 18.90-21.32  BRIAR ROSE
+   amostra 254.52-260.08  'Why, how now, good mother,' said the princess; 'what are you doing there?'
+   amostra 530.66-540.16  And then the prince and Briar Rose were married, and the wedding feast was given
+== grimm cap 8: 59 frases, áudio 505s, última frase termina em 497s
+   alertas: 0
+   amostra 18.66-21.74  THE DOG AND THE SPARROW
+   amostra 234.60-237.98  'What an unlucky wretch I am!' cried he.
+   amostra 484.92-496.92  And the wife struck; but she missed her aim, and hit her husband on the head so 
+== grimm cap 9: 51 frases, áudio 570s, última frase termina em 562s
+   alertas: 0
+   amostra 17.42-20.92  THE TWELVE DANCING PRINCESSES
+   amostra 294.80-300.34  'You silly creature!' said the eldest, 'it is nothing but a nail in the wall.'
+   amostra 546.14-562.06  And the king asked the soldier which of them he would choose for his wife; and h
+== grimm cap 10: 132 frases, áudio 793s, última frase termina em 786s
+   alertas: 0
+   amostra 17.98-20.60  THE FISHERMAN AND HIS WIFE
+   amostra 416.66-422.30  'I don't know how that may be,' said she; 'never is a long time.
+   amostra 782.30-785.80  And there they live to this very day.
+== grimm cap 11: 37 frases, áudio 357s, última frase termina em 349s
+   alertas: 0
+   amostra 18.32-21.36  THE WILLOW-WREN AND THE BEAR
+   amostra 163.50-174.86  Thus war was announced to the Bear, and all four-footed animals were summoned to
+   amostra 340.02-349.22  And now at last the young wrens were satisfied, and sat down together and ate an
+== grimm cap 12: 50 frases, áudio 420s, última frase termina em 412s
+   alertas: 0
+   amostra 18.36-20.52  THE FROG-PRINCE
+   amostra 219.86-224.44  While she was speaking the frog knocked again at the door, and said:
+   amostra 397.56-412.16  They then took leave of the king, and got into the coach with eight horses, and 
+== grimm cap 13: 52 frases, áudio 371s, última frase termina em 363s
+   alertas: 0
+   amostra 18.64-21.48  CAT AND MOUSE IN PARTNERSHIP
+   amostra 201.60-203.34  'Half-done!
+   amostra 358.80-362.94  Verily, that is the way of the world.
+== grimm cap 14: 107 frases, áudio 783s, última frase termina em 775s
+   alertas: 0
+   amostra 19.32-20.72  THE GOOSE-GIRL
+   amostra 438.80-441.02  Are all comb'd and curl'd!
+   amostra 761.72-775.26  And the young king was then married to his true wife, and they reigned over the 
+== grimm cap 15: 66 frases, áudio 664s, última frase termina em 655s
+   alertas: 0
+   amostra 18.18-22.56  THE ADVENTURES OF CHANTICLEER AND PARTLET
+   amostra 355.64-357.78  For we are going a visit to pay
+   amostra 646.70-655.48  Then he sat down by the grave, and wept and mourned, till at last he died too; a
+== grimm cap 16: 60 frases, áudio 519s, última frase termina em 511s
+   ! ritmo estranho (3 car/s, 2.34s): "RAPUNZEL"
+   alertas: 1
+   amostra 17.94-20.28  RAPUNZEL
+   amostra 267.10-275.20  Once when he was thus standing behind a tree, he saw that an enchantress came th
+   amostra 502.02-511.12  He led her to his kingdom where he was joyfully received, and they lived for a l
+== grimm cap 17: 45 frases, áudio 350s, última frase termina em 343s
+   ! ritmo estranho (4 car/s, 2.38s): "FUNDEVOGEL"
+   alertas: 1
+   amostra 17.78-20.16  FUNDEVOGEL
+   amostra 190.26-201.74  The children, however, were sitting outside the forest, and when they saw from a
+   amostra 334.80-342.66  Then the children went home together, and were heartily delighted, and if they h
+== grimm cap 18: 145 frases, áudio 1146s, última frase termina em 1139s
+   alertas: 0
+   amostra 18.42-21.30  THE VALIANT LITTLE TAILOR
+   amostra 558.58-566.28  The counsel pleased the king, and he sent one of his courtiers to the little tai
+   amostra 1133.26-1138.68  So the little tailor was and remained a king to the end of his life.
+== grimm cap 19: 139 frases, áudio 1026s, última frase termina em 1019s
+   alertas: 0
+   amostra 18.60-21.24  HANSEL AND GRETEL
+   amostra 555.98-573.78  And when its song was over, it spread its wings and flew away before them, and t
+   amostra 1010.76-1018.94  My tale is done, there runs a mouse; whosoever catches it, may make himself a bi
+== grimm cap 20: 25 frases, áudio 265s, última frase termina em 258s
+   alertas: 0
+   amostra 17.54-21.22  THE MOUSE, THE BIRD, AND THE SAUSAGE
+   amostra 140.42-149.06  They therefore drew lots, and it fell to the sausage to bring in the wood, to th
+   amostra 246.60-257.86  The bird hastened to fetch some water, but his pail fell into the well, and he a
+== grimm cap 21: 53 frases, áudio 460s, última frase termina em 452s
+   alertas: 0
+   amostra 19.16-21.50  MOTHER HOLLE
+   amostra 259.92-269.30  The gate was opened, and as the girl passed through, a shower of gold fell upon 
+   amostra 444.62-452.06  But, try what she would, she could not get the pitch off and it stuck to her as 
+== grimm cap 22: 65 frases, áudio 506s, última frase termina em 498s
+   alertas: 0
+   amostra 18.50-22.56  LITTLE RED-CAP [LITTLE RED RIDING HOOD]
+   amostra 256.96-263.80  She called out: 'Good morning,' but received no answer; so she went to the bed a
+   amostra 490.84-497.66  But Red-Cap went joyously home, and no one ever did anything to harm her again.
+== grimm cap 23: 75 frases, áudio 541s, última frase termina em 533s
+   alertas: 0
+   amostra 18.56-21.08  THE ROBBER BRIDEGROOM
+   amostra 263.20-271.76  Then they tore off her dainty clothing, laid her on a table, and cut her beautif
+   amostra 524.42-533.00  They delivered him up to justice, and he and all his murderous band were condemn
+== grimm cap 24: 106 frases, áudio 890s, última frase termina em 881s
+   ! ritmo estranho (4 car/s, 2.02s): "TOM THUMB"
+   alertas: 1
+   amostra 18.08-20.10  TOM THUMB
+   amostra 428.14-431.72  At this the thieves were frightened, and said, 'Softly, softly!
+   amostra 861.98-881.32  So Master Thumb stayed at home with his father and mother, in peace; for though 
+== grimm cap 25: 57 frases, áudio 441s, última frase termina em 433s
+   alertas: 0
+   amostra 18.64-21.10  RUMPELSTILTSKIN
+   amostra 205.40-208.14  'I have nothing left,' said she.
+   amostra 415.42-432.84  Then he made the best of his way off, while the nurse laughed and the baby crowe
+== grimm cap 26: 42 frases, áudio 347s, última frase termina em 339s
+   alertas: 0
+   amostra 19.48-21.42  CLEVER GRETEL
+   amostra 181.14-184.86  They are perhaps not coming at all, and have turned in somewhere.'
+   amostra 327.78-338.78  The guest, however, thought no otherwise than that he was to give up one of his 
+== grimm cap 27: 12 frases, áudio 114s, última frase termina em 107s
+   alertas: 0
+   amostra 18.70-22.04  THE OLD MAN AND HIS GRANDSON
+   amostra 67.16-73.40  Then they brought him a wooden bowl for a few half-pence, out of which he had to
+   amostra 96.88-106.70  Then they took the old grandfather to the table, and henceforth always let him e
+== grimm cap 28: 93 frases, áudio 722s, última frase termina em 714s
+   alertas: 0
+   amostra 18.64-20.80  THE LITTLE PEASANT
+   amostra 356.88-361.86  'Upon my word!' cried the miller, and went thither, and found the roast meat.
+   amostra 705.28-713.80  Then the entire village was dead, and the small peasant, as sole heir, became a 
+== grimm cap 29: 86 frases, áudio 662s, última frase termina em 654s
+   alertas: 0
+   amostra 18.38-21.34  FREDERICK AND CATHERINE
+   amostra 327.96-335.60  'Well, we will try,' answered he; 'but take some butter and cheese with you, tha
+   amostra 647.00-653.98  So when Frederick and Catherine came down, there they found all their money safe
+== grimm cap 30: 59 frases, áudio 534s, última frase termina em 526s
+   alertas: 0
+   amostra 18.70-21.46  SWEETHEART ROLAND
+   amostra 226.48-238.54  The girl, however, when she saw the old woman striding towards her, changed, wit
+   amostra 518.14-526.48  Then the faithful maiden held her wedding with her sweetheart Roland, and grief 
+== grimm cap 31: 111 frases, áudio 848s, última frase termina em 840s
+   ! ritmo estranho (4 car/s, 1.96s): "SNOWDROP"
+   alertas: 1
+   amostra 18.94-20.90  SNOWDROP
+   amostra 407.14-411.64  'Bless me!' said the old woman, 'how badly your stays are laced!
+   amostra 815.46-840.08  And when she got there, and saw that it was no other than Snowdrop, who, as she 
+== grimm cap 32: 65 frases, áudio 602s, última frase termina em 594s
+   ! ritmo estranho (4 car/s, 2.16s): "THE PINK"
+   alertas: 1
+   amostra 19.22-21.38  THE PINK
+   amostra 298.94-303.40  Then he went away to his own country, and the poodle had to run after him.
+   amostra 584.58-594.10  His son married the beautiful maiden whom he had brought with him as a flower in
+== grimm cap 33: 57 frases, áudio 482s, última frase termina em 474s
+   ! ritmo estranho (5 car/s, 2.52s): "CLEVER ELSIE"
+   alertas: 1
+   amostra 18.56-21.08  CLEVER ELSIE
+   amostra 233.04-240.48  Then said the mother likewise: 'What a clever Elsie we have!' and sat down and w
+   amostra 469.02-474.28  Then she ran out of the village, and no one has seen her since.
+== grimm cap 34: 46 frases, áudio 419s, última frase termina em 411s
+   alertas: 0
+   amostra 18.16-21.00  THE MISER IN THE BUSH
+   amostra 201.00-206.74  'Oh, for heaven's sake!' cried the miser, 'Master! master! pray let the fiddle a
+   amostra 404.50-411.32  Then the countryman stopped his fiddle, and left the miser to take his place at 
+== grimm cap 35: 110 frases, áudio 881s, última frase termina em 873s
+   ! ritmo estranho (4 car/s, 2.08s): "ASHPUTTEL"
+   alertas: 1
+   amostra 18.88-20.96  ASHPUTTEL
+   amostra 461.86-471.20  But she slipped away from him, unawares, and ran off towards home; and as the pr
+   amostra 864.66-872.84  And when the dove had done its song, it came flying, and perched upon her right 
+== grimm cap 36: 58 frases, áudio 561s, última frase termina em 555s
+   alertas: 0
+   amostra 19.40-21.62  THE WHITE SNAKE
+   amostra 268.90-277.24  So he turned on to a side path and the ant-king cried out to him: 'We will remem
+   amostra 542.42-554.90  They cut the Apple of Life in two and ate it together; and then her heart became
+== grimm cap 37: 56 frases, áudio 402s, última frase termina em 392s
+   alertas: 0
+   amostra 18.60-22.14  THE WOLF AND THE SEVEN LITTLE KIDS
+   amostra 221.86-226.18  Soon afterwards the old goat came home again from the forest.
+   amostra 387.66-392.08  The wolf is dead!' and danced for joy round about the well with their mother.
+== grimm cap 38: 29 frases, áudio 307s, última frase termina em 300s
+   alertas: 0
+   amostra 17.92-20.14  THE QUEEN BEE
+   amostra 139.52-152.04  He said nothing, but took hold of them and led them to a beautiful table covered
+   amostra 290.08-300.00  And the dwarf married the youngest and the best of the princesses, and was king 
+== grimm cap 39: 24 frases, áudio 275s, última frase termina em 268s
+   alertas: 0
+   amostra 18.50-21.66  THE ELVES AND THE SHOEMAKER
+   amostra 145.96-156.46  The wife liked the thought; so they left a light burning, and hid themselves in 
+   amostra 259.42-267.68  The good couple saw them no more; but everything went well with them from that t
+== grimm cap 40: 182 frases, áudio 1071s, última frase termina em 1063s
+   alertas: 0
+   amostra 18.02-20.02  THE JUNIPER-TREE
+   amostra 606.00-617.70  The shoemaker heard him, and he jumped up and ran out in his shirt-sleeves, and 
+   amostra 1040.94-1062.82  The father and little Marleen heard the sound and ran out, but they only saw mis
+== grimm cap 41: 42 frases, áudio 414s, última frase termina em 406s
+   alertas: 0
+   amostra 18.60-20.56  THE TURNIP
+   amostra 221.44-237.20  But whilst they were getting all ready, they heard the trampling of a horse at a
+   amostra 396.82-406.20  So saying, he trotted off on the student's nag, and left the poor fellow to gath
+== grimm cap 42: 167 frases, áudio 388s, última frase termina em 380s
+   ! ritmo estranho (4 car/s, 2.46s): "CLEVER HANS"
+   alertas: 1
+   amostra 18.10-20.56  CLEVER HANS
+   amostra 184.90-187.96  'Never mind, will do better next time.'
+   amostra 372.76-380.28  Then Gretel became angry, tore herself loose and ran away, and was no longer the
+== grimm cap 43: 38 frases, áudio 340s, última frase termina em 332s
+   alertas: 0
+   amostra 18.92-21.58  THE THREE LANGUAGES
+   amostra 166.58-173.52  The whole district was in sorrow and dismay because of them, and yet no one coul
+   amostra 323.12-332.46  Then he had to sing a mass, and did not know one word of it, but the two doves s
+== grimm cap 44: 22 frases, áudio 132s, última frase termina em 124s
+   alertas: 0
+   amostra 19.26-22.12  THE FOX AND THE CAT
+   amostra 73.30-76.22  'What art is that?' asked the fox.
+   amostra 119.02-124.12  Had you been able to climb like me, you would not have lost your life.'
+== grimm cap 45: 57 frases, áudio 573s, última frase termina em 565s
+   alertas: 0
+   amostra 17.94-20.74  THE FOUR CLEVER BROTHERS
+   amostra 266.00-277.80  So the cunning thief climbed up the tree, and brought away to his father the fiv
+   amostra 547.88-564.94  And the king then gave to each half a kingdom, as he had said; and they lived ve
+== grimm cap 46: 74 frases, áudio 816s, última frase termina em 809s
+   alertas: 0
+   amostra 18.96-20.90  LILY AND THE LION
+   amostra 386.38-403.74  Then she began to be glad, and thought to herself that the time was fast coming 
+   amostra 798.52-808.74  There they found their child, now grown up to be comely and fair; and after all 
+== grimm cap 47: 19 frases, áudio 191s, última frase termina em 184s
+   alertas: 0
+   amostra 19.64-22.40  THE FOX AND THE HORSE
+   amostra 127.42-134.34  This advice pleased the lion, so he laid himself down quietly for the fox to mak
+   amostra 177.60-183.52  And so the poor old horse had plenty to eat, and lived — till he died.
+== grimm cap 48: 81 frases, áudio 608s, última frase termina em 600s
+   alertas: 0
+   amostra 18.20-20.56  THE BLUE LIGHT
+   amostra 271.30-285.12  When it was ready and the soldier had taken possession of it, he summoned the li
+   amostra 587.88-600.04  The king was terrified; he threw himself on the soldier's mercy, and merely to b
+== grimm cap 49: 94 frases, áudio 828s, última frase termina em 820s
+   ! ritmo estranho (5 car/s, 1.98s): "THE RAVEN"
+   alertas: 1
+   amostra 18.82-20.80  THE RAVEN
+   amostra 430.84-443.70  Again the next day he pursued his way through the forest, and that evening, thin
+   amostra 809.22-820.16  Then he dismounted and took her in his arms; and she kissed him, and said, 'Now 
+== grimm cap 50: 61 frases, áudio 564s, última frase termina em 557s
+   alertas: 0
+   amostra 18.40-20.98  THE GOLDEN GOOSE
+   amostra 265.16-274.30  The next morning Dummling took the goose under his arm and set out, without trou
+   amostra 554.80-556.52  [*] Simpleton
+== grimm cap 51: 89 frases, áudio 939s, última frase termina em 931s
+   alertas: 0
+   amostra 18.70-21.22  THE WATER OF LIFE
+   amostra 458.72-469.66  The prince begged so hard for his brothers, that the dwarf at last set them free
+   amostra 927.72-931.48  And feasted and frolick'd I can't tell how long.
+== grimm cap 52: 48 frases, áudio 392s, última frase termina em 385s
+   alertas: 0
+   amostra 18.60-21.22  THE TWELVE HUNTSMEN
+   amostra 196.94-204.06  'Oh, just let some peas be strewn in the ante-chamber,' answered the lion, 'and 
+   amostra 375.02-384.76  Thereupon the wedding was celebrated, and the lion was again taken into favour, 
+== grimm cap 53: 91 frases, áudio 829s, última frase termina em 821s
+   alertas: 0
+   amostra 18.80-21.98  THE KING OF THE GOLDEN MOUNTAIN
+   amostra 471.14-479.12  Joy and gladness burst forth throughout the castle, the wedding was celebrated, 
+   amostra 811.62-821.44  'Heads Off!' cried he; and with the word the traitors' heads fell before him, an
+== grimm cap 54: 36 frases, áudio 284s, última frase termina em 277s
+   alertas: 0
+   amostra 18.96-21.08  DOCTOR KNOWALL
+   amostra 144.90-160.72  The servant, however, thought he intended by that to say: 'That is the first thi
+   amostra 265.54-276.66  Then Doctor Knowall showed the lord where the money was, but did not say who had
+== grimm cap 55: 32 frases, áudio 348s, última frase termina em 340s
+   alertas: 0
+   amostra 19.26-21.64  THE SEVEN RAVENS
+   amostra 224.02-233.26  Then she felt for the little piece of wood; but when she unwrapped the cloth it 
+   amostra 325.14-339.72  When the little girl heard this (for she stood behind the door all the time and 
+== grimm cap 56: 79 frases, áudio 316s, última frase termina em 309s
+   ! ritmo estranho (5 car/s, 2.26s): "FIRST STORY"
+   ! ritmo estranho (4 car/s, 2.76s): "SECOND STORY"
+   alertas: 2
+   amostra 19.38-21.84  THE WEDDING OF MRS FOX
+   amostra 170.46-173.22  SECOND STORY
+   amostra 298.64-308.92  Then the wedding was solemnized with young Mr Fox, and there was much rejoicing 
+== grimm cap 57: 72 frases, áudio 725s, última frase termina em 718s
+   ! ritmo estranho (5 car/s, 1.92s): "THE SALAD"
+   alertas: 1
+   amostra 19.28-21.20  THE SALAD
+   amostra 375.90-384.82  'It's not worth the trouble,' said the third; 'let him live, he'll go climbing h
+   amostra 711.72-717.54  So they were married, and lived together very happily till they died.
+== grimm cap 58: 212 frases, áudio 1318s, última frase termina em 1310s
+   alertas: 0
+   amostra 19.90-25.02  THE STORY OF THE YOUTH WHO WENT FORTH TO LEARN WHAT FEAR WAS
+   amostra 689.48-699.54  Towards midnight he was about to poke his fire, and as he was blowing it, someth
+   amostra 1304.88-1310.12  Ah! now I know what it is to shudder!'
+== grimm cap 59: 74 frases, áudio 525s, última frase termina em 517s
+   alertas: 0
+   amostra 19.80-22.70  KING GRISLY-BEARD
+   amostra 247.06-249.66  'Where are your servants?' cried she.
+   amostra 509.06-517.32  The feast was grand; they danced and sang; all were merry; and I only wish that 
+== grimm cap 60: 149 frases, áudio 1099s, última frase termina em 1091s
+   ! ritmo estranho (4 car/s, 2.00s): "IRON HANS"
+   alertas: 1
+   amostra 18.80-20.80  IRON HANS
+   amostra 556.64-564.60  Once in summer when he was working alone in the garden, the day was so warm he t
+   amostra 1076.24-1091.02  He went up to the youth, embraced him and said: 'I am Iron Hans, and was by ench
+== grimm cap 61: 74 frases, áudio 710s, última frase termina em 703s
+   ! ritmo estranho (4 car/s, 2.10s): "CAT-SKIN"
+   alertas: 1
+   amostra 19.62-21.72  CAT-SKIN
+   amostra 359.64-369.02  But the king came up to her, and held out his hand and danced with her; and he t
+   amostra 693.64-702.88  And the wedding feast was held, and a merry day it was, as ever was heard of or 
+== grimm cap 62: 109 frases, áudio 845s, última frase termina em 838s
+   ! ritmo estranho (34 car/s, 1.30s): "Now he has got his well-deserved punishment."
+   ! ritmo estranho (36 car/s, 4.40s): "Snow-white was married to him, and Rose-red to his brother, "
+   ! ritmo estranho (77 car/s, 1.00s): "The old mother lived peacefully and happily with her childre"
+   ! ritmo estranho (51 car/s, 2.60s): "She took the two rose-trees with her, and they stood before "
+   ! ritmo estranho (82 car/s, 1.16s): "Throughout their lives they remained close friends, and both"
+   ! ritmo estranho (85 car/s, 2.64s): "Jacob was a pioneer in the study of German philology, and al"
+   ! ritmo estranho (43 car/s, 4.68s): "But they were best (and universally) known for the collectio"
+   ! ritmo estranho (37 car/s, 6.60s): "Although their intention was to preserve such material as pa"
+   ! ritmo estranho (45 car/s, 4.02s): "This was in part due to Edgar Taylor, who made the first Eng"
+   ! ritmo estranho (40 car/s, 1.78s): "They have been an essential ingredient of children's reading"
+   alertas: 10
+   amostra 19.02-22.64  SNOW-WHITE AND ROSE-RED
+   amostra 473.66-480.02  The children tried very hard, but they could not pull the beard out, it was caug
+   amostra 836.10-837.88  They have been an essential ingredient of children's reading ever since.

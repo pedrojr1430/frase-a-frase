@@ -1,0 +1,451 @@
+{
+"audio": "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_59_grimm_64kb.mp3",
+"duracao": 524.7,
+"assinatura": "0a54326c29f7",
+"frases": [
+{
+"i": 0,
+"ini": 19.8,
+"fim": 22.7,
+"en": "KING GRISLY-BEARD"
+},
+{
+"i": 1,
+"ini": 22.7,
+"fim": 39.8,
+"en": "A great king of a land far away in the East had a daughter who was very beautiful, but so proud, and haughty, and conceited, that none of the princes who came to ask her in marriage was good enough for her, and she only made sport of them."
+},
+{
+"i": 2,
+"ini": 39.8,
+"fim": 54.64,
+"en": "Once upon a time the king held a great feast, and asked thither all her suitors; and they all sat in a row, ranged according to their rank — kings, and princes, and dukes, and earls, and counts, and barons, and knights."
+},
+{
+"i": 3,
+"ini": 54.64,
+"fim": 61.26,
+"en": "Then the princess came in, and as she passed by them she had something spiteful to say to every one."
+},
+{
+"i": 4,
+"ini": 61.26,
+"fim": 65.92,
+"en": "The first was too fat: 'He's as round as a tub,' said she."
+},
+{
+"i": 5,
+"ini": 65.92,
+"fim": 70.3,
+"en": "The next was too tall: 'What a maypole!' said she."
+},
+{
+"i": 6,
+"ini": 70.3,
+"fim": 74.5,
+"en": "The next was too short: 'What a dumpling!' said she."
+},
+{
+"i": 7,
+"ini": 74.5,
+"fim": 78.72,
+"en": "The fourth was too pale, and she called him 'Wallface.'"
+},
+{
+"i": 8,
+"ini": 78.72,
+"fim": 82.28,
+"en": "The fifth was too red, so she called him 'Coxcomb.'"
+},
+{
+"i": 9,
+"ini": 82.28,
+"fim": 89.56,
+"en": "The sixth was not straight enough; so she said he was like a green stick, that had been laid to dry over a baker's oven."
+},
+{
+"i": 10,
+"ini": 89.56,
+"fim": 97.72,
+"en": "And thus she had some joke to crack upon every one: but she laughed more than all at a good king who was there."
+},
+{
+"i": 11,
+"ini": 97.72,
+"fim": 104.66,
+"en": "'Look at him,' said she; 'his beard is like an old mop; he shall be called Grisly-beard.'"
+},
+{
+"i": 12,
+"ini": 104.66,
+"fim": 108.7,
+"en": "So the king got the nickname of Grisly-beard."
+},
+{
+"i": 13,
+"ini": 108.7,
+"fim": 124.54,
+"en": "But the old king was very angry when he saw how his daughter behaved, and how she ill-treated all his guests; and he vowed that, willing or unwilling, she should marry the first man, be he prince or beggar, that came to the door."
+},
+{
+"i": 14,
+"ini": 124.54,
+"fim": 135.14,
+"en": "Two days after there came by a travelling fiddler, who began to play under the window and beg alms; and when the king heard him, he said, 'Let him come in.'"
+},
+{
+"i": 15,
+"ini": 135.14,
+"fim": 142.34,
+"en": "So they brought in a dirty-looking fellow; and when he had sung before the king and the princess, he begged a boon."
+},
+{
+"i": 16,
+"ini": 142.34,
+"fim": 147.86,
+"en": "Then the king said, 'You have sung so well, that I will give you my daughter for your wife.'"
+},
+{
+"i": 17,
+"ini": 147.86,
+"fim": 156.16,
+"en": "The princess begged and prayed; but the king said, 'I have sworn to give you to the first comer, and I will keep my word.'"
+},
+{
+"i": 18,
+"ini": 156.16,
+"fim": 163.52,
+"en": "So words and tears were of no avail; the parson was sent for, and she was married to the fiddler."
+},
+{
+"i": 19,
+"ini": 163.52,
+"fim": 170.98,
+"en": "When this was over the king said, 'Now get ready to go — you must not stay here — you must travel on with your husband.'"
+},
+{
+"i": 20,
+"ini": 170.98,
+"fim": 176.84,
+"en": "Then the fiddler went his way, and took her with him, and they soon came to a great wood."
+},
+{
+"i": 21,
+"ini": 176.84,
+"fim": 180.0,
+"en": "'Pray,' said she, 'whose is this wood?'"
+},
+{
+"i": 22,
+"ini": 180.0,
+"fim": 186.46,
+"en": "'It belongs to King Grisly-beard,' answered he; 'hadst thou taken him, all had been thine.'"
+},
+{
+"i": 23,
+"ini": 186.46,
+"fim": 192.5,
+"en": "'Ah! unlucky wretch that I am!' sighed she; 'would that I had married King Grisly-beard!'"
+},
+{
+"i": 24,
+"ini": 192.5,
+"fim": 195.68,
+"en": "Next they came to some fine meadows."
+},
+{
+"i": 25,
+"ini": 195.68,
+"fim": 198.7,
+"en": "'Whose are these beautiful green meadows?' said she."
+},
+{
+"i": 26,
+"ini": 198.7,
+"fim": 203.94,
+"en": "'They belong to King Grisly-beard, hadst thou taken him, they had all been thine.'"
+},
+{
+"i": 27,
+"ini": 203.94,
+"fim": 210.26,
+"en": "'Ah! unlucky wretch that I am!' said she; 'would that I had married King Grisly-beard!'"
+},
+{
+"i": 28,
+"ini": 210.26,
+"fim": 213.38,
+"en": "Then they came to a great city."
+},
+{
+"i": 29,
+"ini": 213.38,
+"fim": 216.24,
+"en": "'Whose is this noble city?' said she."
+},
+{
+"i": 30,
+"ini": 216.24,
+"fim": 221.48,
+"en": "'It belongs to King Grisly-beard; hadst thou taken him, it had all been thine.'"
+},
+{
+"i": 31,
+"ini": 221.48,
+"fim": 226.84,
+"en": "'Ah! wretch that I am!' sighed she; 'why did I not marry King Grisly-beard?'"
+},
+{
+"i": 32,
+"ini": 226.84,
+"fim": 232.0,
+"en": "'That is no business of mine,' said the fiddler: 'why should you wish for another husband?"
+},
+{
+"i": 33,
+"ini": 232.0,
+"fim": 234.48,
+"en": "Am not I good enough for you?'"
+},
+{
+"i": 34,
+"ini": 234.48,
+"fim": 237.72,
+"en": "At last they came to a small cottage."
+},
+{
+"i": 35,
+"ini": 237.72,
+"fim": 242.26,
+"en": "'What a paltry place!' said she; 'to whom does that little dirty hole belong?'"
+},
+{
+"i": 36,
+"ini": 242.26,
+"fim": 247.06,
+"en": "Then the fiddler said, 'That is your and my house, where we are to live.'"
+},
+{
+"i": 37,
+"ini": 247.06,
+"fim": 249.66,
+"en": "'Where are your servants?' cried she."
+},
+{
+"i": 38,
+"ini": 249.66,
+"fim": 255.26,
+"en": "'What do we want with servants?' said he; 'you must do for yourself whatever is to be done."
+},
+{
+"i": 39,
+"ini": 255.26,
+"fim": 260.4,
+"en": "Now make the fire, and put on water and cook my supper, for I am very tired.'"
+},
+{
+"i": 40,
+"ini": 260.4,
+"fim": 266.86,
+"en": "But the princess knew nothing of making fires and cooking, and the fiddler was forced to help her."
+},
+{
+"i": 41,
+"ini": 266.86,
+"fim": 275.9,
+"en": "When they had eaten a very scanty meal they went to bed; but the fiddler called her up very early in the morning to clean the house."
+},
+{
+"i": 42,
+"ini": 275.9,
+"fim": 285.42,
+"en": "Thus they lived for two days: and when they had eaten up all there was in the cottage, the man said, 'Wife, we can't go on thus, spending money and earning nothing."
+},
+{
+"i": 43,
+"ini": 285.42,
+"fim": 287.86,
+"en": "You must learn to weave baskets.'"
+},
+{
+"i": 44,
+"ini": 287.86,
+"fim": 295.02,
+"en": "Then he went out and cut willows, and brought them home, and she began to weave; but it made her fingers very sore."
+},
+{
+"i": 45,
+"ini": 295.02,
+"fim": 301.44,
+"en": "'I see this work won't do,' said he: 'try and spin; perhaps you will do that better.'"
+},
+{
+"i": 46,
+"ini": 301.44,
+"fim": 308.1,
+"en": "So she sat down and tried to spin; but the threads cut her tender fingers till the blood ran."
+},
+{
+"i": 47,
+"ini": 308.1,
+"fim": 315.32,
+"en": "'See now,' said the fiddler, 'you are good for nothing; you can do no work: what a bargain I have got!"
+},
+{
+"i": 48,
+"ini": 315.32,
+"fim": 321.5,
+"en": "However, I'll try and set up a trade in pots and pans, and you shall stand in the market and sell them.'"
+},
+{
+"i": 49,
+"ini": 321.5,
+"fim": 329.88,
+"en": "'Alas!' sighed she, 'if any of my father's court should pass by and see me standing in the market, how they will laugh at me!'"
+},
+{
+"i": 50,
+"ini": 329.88,
+"fim": 336.34,
+"en": "But her husband did not care for that, and said she must work, if she did not wish to die of hunger."
+},
+{
+"i": 51,
+"ini": 336.34,
+"fim": 346.42,
+"en": "At first the trade went well; for many people, seeing such a beautiful woman, went to buy her wares, and paid their money without thinking of taking away the goods."
+},
+{
+"i": 52,
+"ini": 346.42,
+"fim": 363.52,
+"en": "They lived on this as long as it lasted; and then her husband bought a fresh lot of ware, and she sat herself down with it in the corner of the market; but a drunken soldier soon came by, and rode his horse against her stall, and broke all her goods into a thousand pieces."
+},
+{
+"i": 53,
+"ini": 363.52,
+"fim": 367.4,
+"en": "Then she began to cry, and knew not what to do."
+},
+{
+"i": 54,
+"ini": 367.4,
+"fim": 372.32,
+"en": "'Ah! what will become of me?' said she; 'what will my husband say?'"
+},
+{
+"i": 55,
+"ini": 372.32,
+"fim": 375.54,
+"en": "So she ran home and told him all."
+},
+{
+"i": 56,
+"ini": 375.54,
+"fim": 398.28,
+"en": "'Who would have thought you would have been so silly,' said he, 'as to put an earthenware stall in the corner of the market, where everybody passes? but let us have no more crying; I see you are not fit for this sort of work, so I have been to the king's palace, and asked if they did not want a kitchen-maid; and they say they will take you, and there you will have plenty to eat.'"
+},
+{
+"i": 57,
+"ini": 398.28,
+"fim": 409.12,
+"en": "Thus the princess became a kitchen-maid, and helped the cook to do all the dirtiest work; but she was allowed to carry home some of the meat that was left, and on this they lived."
+},
+{
+"i": 58,
+"ini": 409.12,
+"fim": 418.66,
+"en": "She had not been there long before she heard that the king's eldest son was passing by, going to be married; and she went to one of the windows and looked out."
+},
+{
+"i": 59,
+"ini": 418.66,
+"fim": 422.96,
+"en": "Everything was ready, and all the pomp and brightness of the court was there."
+},
+{
+"i": 60,
+"ini": 422.96,
+"fim": 427.92,
+"en": "Then she bitterly grieved for the pride and folly which had brought her so low."
+},
+{
+"i": 61,
+"ini": 427.92,
+"fim": 433.54,
+"en": "And the servants gave her some of the rich meats, which she put into her basket to take home."
+},
+{
+"i": 62,
+"ini": 433.54,
+"fim": 452.24,
+"en": "All on a sudden, as she was going out, in came the king's son in golden clothes; and when he saw a beautiful woman at the door, he took her by the hand, and said she should be his partner in the dance; but she trembled for fear, for she saw that it was King Grisly-beard, who was making sport of her."
+},
+{
+"i": 63,
+"ini": 452.24,
+"fim": 458.88,
+"en": "However, he kept fast hold, and led her in; and the cover of the basket came off, so that the meats in it fell about."
+},
+{
+"i": 64,
+"ini": 458.88,
+"fim": 467.0,
+"en": "Then everybody laughed and jeered at her; and she was so abashed, that she wished herself a thousand feet deep in the earth."
+},
+{
+"i": 65,
+"ini": 467.0,
+"fim": 475.26,
+"en": "She sprang to the door to run away; but on the steps King Grisly-beard overtook her, and brought her back and said, 'Fear me not!"
+},
+{
+"i": 66,
+"ini": 475.26,
+"fim": 478.3,
+"en": "I am the fiddler who has lived with you in the hut."
+},
+{
+"i": 67,
+"ini": 478.3,
+"fim": 481.12,
+"en": "I brought you there because I really loved you."
+},
+{
+"i": 68,
+"ini": 481.12,
+"fim": 484.02,
+"en": "I am also the soldier that overset your stall."
+},
+{
+"i": 69,
+"ini": 484.02,
+"fim": 491.0,
+"en": "I have done all this only to cure you of your silly pride, and to show you the folly of your ill-treatment of me."
+},
+{
+"i": 70,
+"ini": 491.0,
+"fim": 496.54,
+"en": "Now all is over: you have learnt wisdom, and it is time to hold our marriage feast.'"
+},
+{
+"i": 71,
+"ini": 496.54,
+"fim": 505.94,
+"en": "Then the chamberlains came and brought her the most beautiful robes; and her father and his whole court were there already, and welcomed her home on her marriage."
+},
+{
+"i": 72,
+"ini": 505.94,
+"fim": 509.06,
+"en": "Joy was in every face and every heart."
+},
+{
+"i": 73,
+"ini": 509.06,
+"fim": 517.32,
+"en": "The feast was grand; they danced and sang; all were merry; and I only wish that you and I had been of the party."
+}
+]
+}

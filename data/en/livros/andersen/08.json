@@ -1,0 +1,937 @@
+{
+"audio": "https://archive.org/download/andersens_fairytales_librivox/fairytales_08_andersen_64kb.mp3",
+"duracao": 971.2,
+"assinatura": "ddc59ffde523",
+"frases": [
+{
+"i": 0,
+"ini": 19.06,
+"fim": 20.98,
+"en": "THE ELDERBUSH"
+},
+{
+"i": 1,
+"ini": 20.98,
+"fim": 24.52,
+"en": "Once upon a time there was a little boy who had taken cold."
+},
+{
+"i": 2,
+"ini": 24.52,
+"fim": 30.22,
+"en": "He had gone out and got his feet wet; though nobody could imagine how it had happened, for it was quite dry weather."
+},
+{
+"i": 3,
+"ini": 30.22,
+"fim": 36.44,
+"en": "So his mother undressed him, put him to bed, and had the tea-pot brought in, to make him a good cup of Elderflower tea."
+},
+{
+"i": 4,
+"ini": 36.44,
+"fim": 49.16,
+"en": "Just at that moment the merry old man came in who lived up a-top of the house all alone; for he had neither wife nor children — but he liked children very much, and knew so many fairy tales, that it was quite delightful."
+},
+{
+"i": 5,
+"ini": 49.16,
+"fim": 54.14,
+"en": "\"Now drink your tea,\" said the boy's mother; \"then, perhaps, you may hear a fairy tale.\""
+},
+{
+"i": 6,
+"ini": 54.14,
+"fim": 57.14,
+"en": "\"If I had but something new to tell,\" said the old man."
+},
+{
+"i": 7,
+"ini": 57.14,
+"fim": 59.48,
+"en": "\"But how did the child get his feet wet?\""
+},
+{
+"i": 8,
+"ini": 59.48,
+"fim": 62.88,
+"en": "\"That is the very thing that nobody can make out,\" said his mother."
+},
+{
+"i": 9,
+"ini": 62.88,
+"fim": 65.8,
+"en": "\"Am I to hear a fairy tale?\" asked the little boy."
+},
+{
+"i": 10,
+"ini": 65.8,
+"fim": 75.58,
+"en": "\"Yes, if you can tell me exactly — for I must know that first — how deep the gutter is in the little street opposite, that you pass through in going to school.\""
+},
+{
+"i": 11,
+"ini": 75.58,
+"fim": 80.24,
+"en": "\"Just up to the middle of my boot,\" said the child; \"but then I must go into the deep hole.\""
+},
+{
+"i": 12,
+"ini": 80.24,
+"fim": 81.24,
+"en": "\"Ah, ah!"
+},
+{
+"i": 13,
+"ini": 81.24,
+"fim": 84.14,
+"en": "That's where the wet feet came from,\" said the old man."
+},
+{
+"i": 14,
+"ini": 84.14,
+"fim": 88.0,
+"en": "\"I ought now to tell you a story; but I don't know any more.\""
+},
+{
+"i": 15,
+"ini": 88.0,
+"fim": 90.98,
+"en": "\"You can make one in a moment,\" said the little boy."
+},
+{
+"i": 16,
+"ini": 90.98,
+"fim": 97.34,
+"en": "\"My mother says that all you look at can be turned into a fairy tale: and that you can find a story in everything.\""
+},
+{
+"i": 17,
+"ini": 97.34,
+"fim": 100.86,
+"en": "\"Yes, but such tales and stories are good for nothing."
+},
+{
+"i": 18,
+"ini": 100.86,
+"fim": 105.92,
+"en": "The right sort come of themselves; they tap at my forehead and say, 'Here we are.'\""
+},
+{
+"i": 19,
+"ini": 105.92,
+"fim": 108.9,
+"en": "\"Won't there be a tap soon?\" asked the little boy."
+},
+{
+"i": 20,
+"ini": 108.9,
+"fim": 113.88,
+"en": "And his mother laughed, put some Elder-flowers in the tea-pot, and poured boiling water upon them."
+},
+{
+"i": 21,
+"ini": 113.88,
+"fim": 115.8,
+"en": "\"Do tell me something!"
+},
+{
+"i": 22,
+"ini": 115.8,
+"fim": 117.0,
+"en": "Pray do!\""
+},
+{
+"i": 23,
+"ini": 117.0,
+"fim": 123.98,
+"en": "\"Yes, if a fairy tale would come of its own accord; but they are proud and haughty, and come only when they choose."
+},
+{
+"i": 24,
+"ini": 123.98,
+"fim": 126.16,
+"en": "Stop!\" said he, all on a sudden."
+},
+{
+"i": 25,
+"ini": 126.16,
+"fim": 126.96,
+"en": "\"I have it!"
+},
+{
+"i": 26,
+"ini": 126.96,
+"fim": 127.88,
+"en": "Pay attention!"
+},
+{
+"i": 27,
+"ini": 127.88,
+"fim": 129.62,
+"en": "There is one in the tea-pot!\""
+},
+{
+"i": 28,
+"ini": 129.62,
+"fim": 131.78,
+"en": "And the little boy looked at the tea-pot."
+},
+{
+"i": 29,
+"ini": 131.78,
+"fim": 138.32,
+"en": "The cover rose more and more; and the Elder-flowers came forth so fresh and white, and shot up long branches."
+},
+{
+"i": 30,
+"ini": 138.32,
+"fim": 150.36,
+"en": "Out of the spout even did they spread themselves on all sides, and grew larger and larger; it was a splendid Elderbush, a whole tree; and it reached into the very bed, and pushed the curtains aside."
+},
+{
+"i": 31,
+"ini": 150.36,
+"fim": 151.64,
+"en": "How it bloomed!"
+},
+{
+"i": 32,
+"ini": 151.64,
+"fim": 152.9,
+"en": "And what an odour!"
+},
+{
+"i": 33,
+"ini": 152.9,
+"fim": 157.3,
+"en": "In the middle of the bush sat a friendly-looking old woman in a most strange dress."
+},
+{
+"i": 34,
+"ini": 157.3,
+"fim": 168.78,
+"en": "It was quite green, like the leaves of the elder, and was trimmed with large white Elder-flowers; so that at first one could not tell whether it was a stuff, or a natural green and real flowers."
+},
+{
+"i": 35,
+"ini": 168.78,
+"fim": 171.7,
+"en": "\"What's that woman's name?\" asked the little boy."
+},
+{
+"i": 36,
+"ini": 171.7,
+"fim": 177.52,
+"en": "\"The Greeks and Romans,\" said the old man, \"called her a Dryad; but that we do not understand."
+},
+{
+"i": 37,
+"ini": 177.52,
+"fim": 185.44,
+"en": "The people who live in the New Booths [*] have a much better name for her; they call her 'old Granny' — and she it is to whom you are to pay attention."
+},
+{
+"i": 38,
+"ini": 185.44,
+"fim": 189.24,
+"en": "Now listen, and look at the beautiful Elderbush."
+},
+{
+"i": 39,
+"ini": 189.24,
+"fim": 190.72,
+"en": "* A row of buildings for seamen in Copenhagen."
+},
+{
+"i": 40,
+"ini": 190.72,
+"fim": 193.52,
+"en": "\"Just such another large blooming Elder Tree stands near the New Booths."
+},
+{
+"i": 41,
+"ini": 193.52,
+"fim": 205.86,
+"en": "It grew there in the corner of a little miserable court-yard; and under it sat, of an afternoon, in the most splendid sunshine, two old people; an old, old seaman, and his old, old wife."
+},
+{
+"i": 42,
+"ini": 205.86,
+"fim": 218.2,
+"en": "They had great-grand-children, and were soon to celebrate the fiftieth anniversary of their marriage; but they could not exactly recollect the date: and old Granny sat in the tree, and looked as pleased as now."
+},
+{
+"i": 43,
+"ini": 218.2,
+"fim": 224.68,
+"en": "'I know the date,' said she; but those below did not hear her, for they were talking about old times."
+},
+{
+"i": 44,
+"ini": 224.68,
+"fim": 230.44,
+"en": "\"'Yes, can't you remember when we were very little,' said the old seaman, 'and ran and played about?"
+},
+{
+"i": 45,
+"ini": 230.44,
+"fim": 236.94,
+"en": "It was the very same court-yard where we now are, and we stuck slips in the ground, and made a garden.'"
+},
+{
+"i": 46,
+"ini": 236.94,
+"fim": 240.98,
+"en": "\"'I remember it well,' said the old woman; 'I remember it quite well."
+},
+{
+"i": 47,
+"ini": 240.98,
+"fim": 244.4,
+"en": "We watered the slips, and one of them was an Elderbush."
+},
+{
+"i": 48,
+"ini": 244.4,
+"fim": 250.8,
+"en": "It took root, put forth green shoots, and grew up to be the large tree under which we old folks are now sitting.'"
+},
+{
+"i": 49,
+"ini": 250.8,
+"fim": 252.76,
+"en": "\"'To be sure,' said he."
+},
+{
+"i": 50,
+"ini": 252.76,
+"fim": 256.66,
+"en": "'And there in the corner stood a waterpail, where I used to swim my boats.'"
+},
+{
+"i": 51,
+"ini": 256.66,
+"fim": 262.46,
+"en": "\"'True; but first we went to school to learn somewhat,' said she; 'and then we were confirmed."
+},
+{
+"i": 52,
+"ini": 262.46,
+"fim": 275.38,
+"en": "We both cried; but in the afternoon we went up the Round Tower, and looked down on Copenhagen, and far, far away over the water; then we went to Friedericksberg, where the King and the Queen were sailing about in their splendid barges.'"
+},
+{
+"i": 53,
+"ini": 275.38,
+"fim": 283.34,
+"en": "\"'But I had a different sort of sailing to that, later; and that, too, for many a year; a long way off, on great voyages.'"
+},
+{
+"i": 54,
+"ini": 283.34,
+"fim": 287.64,
+"en": "\"'Yes, many a time have I wept for your sake,' said she."
+},
+{
+"i": 55,
+"ini": 287.64,
+"fim": 291.0,
+"en": "'I thought you were dead and gone, and lying down in the deep waters."
+},
+{
+"i": 56,
+"ini": 291.0,
+"fim": 298.46,
+"en": "Many a night have I got up to see if the wind had not changed: and changed it had, sure enough; but you never came."
+},
+{
+"i": 57,
+"ini": 298.46,
+"fim": 314.76,
+"en": "I remember so well one day, when the rain was pouring down in torrents, the scavengers were before the house where I was in service, and I had come up with the dust, and remained standing at the door — it was dreadful weather — when just as I was there, the postman came and gave me a letter."
+},
+{
+"i": 58,
+"ini": 314.76,
+"fim": 316.18,
+"en": "It was from you!"
+},
+{
+"i": 59,
+"ini": 316.18,
+"fim": 318.0,
+"en": "What a tour that letter had made!"
+},
+{
+"i": 60,
+"ini": 318.0,
+"fim": 321.86,
+"en": "I opened it instantly and read: I laughed and wept."
+},
+{
+"i": 61,
+"ini": 321.86,
+"fim": 323.5,
+"en": "I was so happy."
+},
+{
+"i": 62,
+"ini": 323.5,
+"fim": 328.26,
+"en": "In it I read that you were in warm lands where the coffee-tree grows."
+},
+{
+"i": 63,
+"ini": 328.26,
+"fim": 330.38,
+"en": "What a blessed land that must be!"
+},
+{
+"i": 64,
+"ini": 330.38,
+"fim": 336.82,
+"en": "You related so much, and I saw it all the while the rain was pouring down, and I standing there with the dust-box."
+},
+{
+"i": 65,
+"ini": 336.82,
+"fim": 339.88,
+"en": "At the same moment came someone who embraced me.'"
+},
+{
+"i": 66,
+"ini": 339.88,
+"fim": 343.86,
+"en": "\"'Yes; but you gave him a good box on his ear that made it tingle!'"
+},
+{
+"i": 67,
+"ini": 343.86,
+"fim": 345.92,
+"en": "\"'But I did not know it was you."
+},
+{
+"i": 68,
+"ini": 345.92,
+"fim": 357.16,
+"en": "You arrived as soon as your letter, and you were so handsome — that you still are — and had a long yellow silk handkerchief round your neck, and a bran new hat on; oh, you were so dashing!"
+},
+{
+"i": 69,
+"ini": 357.16,
+"fim": 358.26,
+"en": "Good heavens!"
+},
+{
+"i": 70,
+"ini": 358.26,
+"fim": 361.48,
+"en": "What weather it was, and what a state the street was in!'"
+},
+{
+"i": 71,
+"ini": 361.48,
+"fim": 363.32,
+"en": "\"'And then we married,' said he."
+},
+{
+"i": 72,
+"ini": 363.32,
+"fim": 364.44,
+"en": "'Don't you remember?"
+},
+{
+"i": 73,
+"ini": 364.44,
+"fim": 370.24,
+"en": "And then we had our first little boy, and then Mary, and Nicholas, and Peter, and Christian.'"
+},
+{
+"i": 74,
+"ini": 370.24,
+"fim": 376.22,
+"en": "\"'Yes, and how they all grew up to be honest people, and were beloved by everybody.'"
+},
+{
+"i": 75,
+"ini": 376.22,
+"fim": 383.74,
+"en": "\"'And their children also have children,' said the old sailor; 'yes, those are our grand-children, full of strength and vigor."
+},
+{
+"i": 76,
+"ini": 383.74,
+"fim": 387.32,
+"en": "It was, methinks about this season that we had our wedding.'"
+},
+{
+"i": 77,
+"ini": 387.32,
+"fim": 397.24,
+"en": "\"'Yes, this very day is the fiftieth anniversary of the marriage,' said old Granny, sticking her head between the two old people; who thought it was their neighbor who nodded to them."
+},
+{
+"i": 78,
+"ini": 397.24,
+"fim": 400.4,
+"en": "They looked at each other and held one another by the hand."
+},
+{
+"i": 79,
+"ini": 400.4,
+"fim": 416.16,
+"en": "Soon after came their children, and their grand-children; for they knew well enough that it was the day of the fiftieth anniversary, and had come with their gratulations that very morning; but the old people had forgotten it, although they were able to remember all that had happened many years ago."
+},
+{
+"i": 80,
+"ini": 416.16,
+"fim": 424.28,
+"en": "And the Elderbush sent forth a strong odour in the sun, that was just about to set, and shone right in the old people's faces."
+},
+{
+"i": 81,
+"ini": 424.28,
+"fim": 436.22,
+"en": "They both looked so rosy-cheeked; and the youngest of the grandchildren danced around them, and called out quite delighted, that there was to be something very splendid that evening — they were all to have hot potatoes."
+},
+{
+"i": 82,
+"ini": 436.22,
+"fim": 440.62,
+"en": "And old Nanny nodded in the bush, and shouted 'hurrah!' with the rest.\""
+},
+{
+"i": 83,
+"ini": 440.62,
+"fim": 446.1,
+"en": "\"But that is no fairy tale,\" said the little boy, who was listening to the story."
+},
+{
+"i": 84,
+"ini": 446.1,
+"fim": 452.12,
+"en": "\"The thing is, you must understand it,\" said the narrator; \"let us ask old Nanny.\""
+},
+{
+"i": 85,
+"ini": 452.12,
+"fim": 457.44,
+"en": "\"That was no fairy tale, 'tis true,\" said old Nanny; \"but now it's coming."
+},
+{
+"i": 86,
+"ini": 457.44,
+"fim": 466.28,
+"en": "The most wonderful fairy tales grow out of that which is reality; were that not the case, you know, my magnificent Elderbush could not have grown out of the tea-pot.\""
+},
+{
+"i": 87,
+"ini": 466.28,
+"fim": 474.62,
+"en": "And then she took the little boy out of bed, laid him on her bosom, and the branches of the Elder Tree, full of flowers, closed around her."
+},
+{
+"i": 88,
+"ini": 474.62,
+"fim": 478.9,
+"en": "They sat in an aerial dwelling, and it flew with them through the air."
+},
+{
+"i": 89,
+"ini": 478.9,
+"fim": 481.62,
+"en": "Oh, it was wondrous beautiful!"
+},
+{
+"i": 90,
+"ini": 481.62,
+"fim": 491.56,
+"en": "Old Nanny had grown all of a sudden a young and pretty maiden; but her robe was still the same green stuff with white flowers, which she had worn before."
+},
+{
+"i": 91,
+"ini": 491.56,
+"fim": 504.94,
+"en": "On her bosom she had a real Elderflower, and in her yellow waving hair a wreath of the flowers; her eyes were so large and blue that it was a pleasure to look at them; she kissed the boy, and now they were of the same age and felt alike."
+},
+{
+"i": 92,
+"ini": 504.94,
+"fim": 510.32,
+"en": "Hand in hand they went out of the bower, and they were standing in the beautiful garden of their home."
+},
+{
+"i": 93,
+"ini": 510.32,
+"fim": 527.9,
+"en": "Near the green lawn papa's walking-stick was tied, and for the little ones it seemed to be endowed with life; for as soon as they got astride it, the round polished knob was turned into a magnificent neighing head, a long black mane fluttered in the breeze, and four slender yet strong legs shot out."
+},
+{
+"i": 94,
+"ini": 527.9,
+"fim": 533.18,
+"en": "The animal was strong and handsome, and away they went at full gallop round the lawn."
+},
+{
+"i": 95,
+"ini": 533.18,
+"fim": 534.2,
+"en": "\"Huzza!"
+},
+{
+"i": 96,
+"ini": 534.2,
+"fim": 536.64,
+"en": "Now we are riding miles off,\" said the boy."
+},
+{
+"i": 97,
+"ini": 536.64,
+"fim": 541.48,
+"en": "\"We are riding away to the castle where we were last year!\""
+},
+{
+"i": 98,
+"ini": 541.48,
+"fim": 550.36,
+"en": "And on they rode round the grass-plot; and the little maiden, who, we know, was no one else but old Nanny, kept on crying out, \"Now we are in the country!"
+},
+{
+"i": 99,
+"ini": 550.36,
+"fim": 552.26,
+"en": "Don't you see the farm-house yonder?"
+},
+{
+"i": 100,
+"ini": 552.26,
+"fim": 559.38,
+"en": "And there is an Elder Tree standing beside it; and the cock is scraping away the earth for the hens, look, how he struts!"
+},
+{
+"i": 101,
+"ini": 559.38,
+"fim": 561.5,
+"en": "And now we are close to the church."
+},
+{
+"i": 102,
+"ini": 561.5,
+"fim": 566.82,
+"en": "It lies high upon the hill, between the large oak-trees, one of which is half decayed."
+},
+{
+"i": 103,
+"ini": 566.82,
+"fim": 574.96,
+"en": "And now we are by the smithy, where the fire is blazing, and where the half-naked men are banging with their hammers till the sparks fly about."
+},
+{
+"i": 104,
+"ini": 574.96,
+"fim": 576.4,
+"en": "Away! away!"
+},
+{
+"i": 105,
+"ini": 576.4,
+"fim": 578.68,
+"en": "To the beautiful country-seat!\""
+},
+{
+"i": 106,
+"ini": 578.68,
+"fim": 584.6,
+"en": "And all that the little maiden, who sat behind on the stick, spoke of, flew by in reality."
+},
+{
+"i": 107,
+"ini": 584.6,
+"fim": 588.82,
+"en": "The boy saw it all, and yet they were only going round the grass-plot."
+},
+{
+"i": 108,
+"ini": 588.82,
+"fim": 601.1,
+"en": "Then they played in a side avenue, and marked out a little garden on the earth; and they took Elder-blossoms from their hair, planted them, and they grew just like those the old people planted when they were children, as related before."
+},
+{
+"i": 109,
+"ini": 601.1,
+"fim": 614.56,
+"en": "They went hand in hand, as the old people had done when they were children; but not to the Round Tower, or to Friedericksberg; no, the little damsel wound her arms round the boy, and then they flew far away through all Denmark."
+},
+{
+"i": 110,
+"ini": 614.56,
+"fim": 627.64,
+"en": "And spring came, and summer; and then it was autumn, and then winter; and a thousand pictures were reflected in the eye and in the heart of the boy; and the little girl always sang to him, \"This you will never forget.\""
+},
+{
+"i": 111,
+"ini": 627.64,
+"fim": 644.16,
+"en": "And during their whole flight the Elder Tree smelt so sweet and odorous; he remarked the roses and the fresh beeches, but the Elder Tree had a more wondrous fragrance, for its flowers hung on the breast of the little maiden; and there, too, did he often lay his head during the flight."
+},
+{
+"i": 112,
+"ini": 644.16,
+"fim": 647.02,
+"en": "\"It is lovely here in spring!\" said the young maiden."
+},
+{
+"i": 113,
+"ini": 647.02,
+"fim": 657.32,
+"en": "And they stood in a beech-wood that had just put on its first green, where the woodroof [*] at their feet sent forth its fragrance, and the pale-red anemony looked so pretty among the verdure."
+},
+{
+"i": 114,
+"ini": 657.32,
+"fim": 661.44,
+"en": "\"Oh, would it were always spring in the sweetly-smelling Danish beech-forests!\""
+},
+{
+"i": 115,
+"ini": 661.44,
+"fim": 663.14,
+"en": "* Asperula odorata."
+},
+{
+"i": 116,
+"ini": 663.14,
+"fim": 666.08,
+"en": "\"It is lovely here in summer!\" said she."
+},
+{
+"i": 117,
+"ini": 666.08,
+"fim": 678.4,
+"en": "And she flew past old castles of by-gone days of chivalry, where the red walls and the embattled gables were mirrored in the canal, where the swans were swimming, and peered up into the old cool avenues."
+},
+{
+"i": 118,
+"ini": 678.4,
+"fim": 695.0,
+"en": "In the fields the corn was waving like the sea; in the ditches red and yellow flowers were growing; while wild-drone flowers, and blooming convolvuluses were creeping in the hedges; and towards evening the moon rose round and large, and the haycocks in the meadows smelt so sweetly."
+},
+{
+"i": 119,
+"ini": 695.0,
+"fim": 697.12,
+"en": "\"This one never forgets!\""
+},
+{
+"i": 120,
+"ini": 697.12,
+"fim": 699.96,
+"en": "\"It is lovely here in autumn!\" said the little maiden."
+},
+{
+"i": 121,
+"ini": 699.96,
+"fim": 707.14,
+"en": "And suddenly the atmosphere grew as blue again as before; the forest grew red, and green, and yellow-colored."
+},
+{
+"i": 122,
+"ini": 707.14,
+"fim": 715.26,
+"en": "The dogs came leaping along, and whole flocks of wild-fowl flew over the cairn, where blackberry-bushes were hanging round the old stones."
+},
+{
+"i": 123,
+"ini": 715.26,
+"fim": 730.86,
+"en": "The sea was dark blue, covered with ships full of white sails; and in the barn old women, maidens, and children were sitting picking hops into a large cask; the young sang songs, but the old told fairy tales of mountain-sprites and soothsayers."
+},
+{
+"i": 124,
+"ini": 730.86,
+"fim": 733.2,
+"en": "Nothing could be more charming."
+},
+{
+"i": 125,
+"ini": 733.2,
+"fim": 736.62,
+"en": "\"It is delightful here in winter!\" said the little maiden."
+},
+{
+"i": 126,
+"ini": 736.62,
+"fim": 747.88,
+"en": "And all the trees were covered with hoar-frost; they looked like white corals; the snow crackled under foot, as if one had new boots on; and one falling star after the other was seen in the sky."
+},
+{
+"i": 127,
+"ini": 747.88,
+"fim": 753.24,
+"en": "The Christmas-tree was lighted in the room; presents were there, and good-humor reigned."
+},
+{
+"i": 128,
+"ini": 753.24,
+"fim": 763.04,
+"en": "In the country the violin sounded in the room of the peasant; the newly-baked cakes were attacked; even the poorest child said, \"It is really delightful here in winter!\""
+},
+{
+"i": 129,
+"ini": 763.04,
+"fim": 777.16,
+"en": "Yes, it was delightful; and the little maiden showed the boy everything; and the Elder Tree still was fragrant, and the red flag, with the white cross, was still waving: the flag under which the old seaman in the New Booths had sailed."
+},
+{
+"i": 130,
+"ini": 777.16,
+"fim": 820.98,
+"en": "And the boy grew up to be a lad, and was to go forth in the wide world-far, far away to warm lands, where the coffee-tree grows; but at his departure the little maiden took an Elder-blossom from her bosom, and gave it him to keep; and it was placed between the leaves of his Prayer-Book; and when in foreign lands he opened the book, it was always at the place where the keepsake-flower lay; and the more he looked at it, the fresher it became; he felt as it were, the fragrance of the Danish groves; and from among the leaves of the flowers he could distinctly see the little maiden, peeping forth with her bright blue eyes — and then she whispered, \"It is delightful here in Spring, Summer, Autumn, and Winter\"; and a hundred visions glided before his mind."
+},
+{
+"i": 131,
+"ini": 820.98,
+"fim": 827.68,
+"en": "Thus passed many years, and he was now an old man, and sat with his old wife under the blooming tree."
+},
+{
+"i": 132,
+"ini": 827.68,
+"fim": 838.78,
+"en": "They held each other by the hand, as the old grand-father and grand-mother yonder in the New Booths did, and they talked exactly like them of old times, and of the fiftieth anniversary of their wedding."
+},
+{
+"i": 133,
+"ini": 838.78,
+"fim": 849.28,
+"en": "The little maiden, with the blue eyes, and with Elder-blossoms in her hair, sat in the tree, nodded to both of them, and said, \"To-day is the fiftieth anniversary!\""
+},
+{
+"i": 134,
+"ini": 849.28,
+"fim": 852.68,
+"en": "And then she took two flowers out of her hair, and kissed them."
+},
+{
+"i": 135,
+"ini": 852.68,
+"fim": 861.3,
+"en": "First, they shone like silver, then like gold; and when they laid them on the heads of the old people, each flower became a golden crown."
+},
+{
+"i": 136,
+"ini": 861.3,
+"fim": 873.3,
+"en": "So there they both sat, like a king and a queen, under the fragrant tree, that looked exactly like an elder: the old man told his wife the story of \"Old Nanny,\" as it had been told him when a boy."
+},
+{
+"i": 137,
+"ini": 873.3,
+"fim": 880.58,
+"en": "And it seemed to both of them it contained much that resembled their own history; and those parts that were like it pleased them best."
+},
+{
+"i": 138,
+"ini": 880.58,
+"fim": 892.32,
+"en": "\"Thus it is,\" said the little maiden in the tree, \"some call me 'Old Nanny,' others a 'Dryad,' but, in reality, my name is 'Remembrance'; 'tis I who sit in the tree that grows and grows!"
+},
+{
+"i": 139,
+"ini": 892.32,
+"fim": 895.0,
+"en": "I can remember; I can tell things!"
+},
+{
+"i": 140,
+"ini": 895.0,
+"fim": 897.68,
+"en": "Let me see if you have my flower still?\""
+},
+{
+"i": 141,
+"ini": 897.68,
+"fim": 900.18,
+"en": "And the old man opened his Prayer-Book."
+},
+{
+"i": 142,
+"ini": 900.18,
+"fim": 912.28,
+"en": "There lay the Elder-blossom, as fresh as if it had been placed there but a short time before; and Remembrance nodded, and the old people, decked with crowns of gold, sat in the flush of the evening sun."
+},
+{
+"i": 143,
+"ini": 912.28,
+"fim": 915.34,
+"en": "They closed their eyes, and — and — !"
+},
+{
+"i": 144,
+"ini": 915.34,
+"fim": 917.26,
+"en": "Yes, that's the end of the story!"
+},
+{
+"i": 145,
+"ini": 917.26,
+"fim": 924.76,
+"en": "The little boy lay in his bed; he did not know if he had dreamed or not, or if he had been listening while someone told him the story."
+},
+{
+"i": 146,
+"ini": 924.76,
+"fim": 929.44,
+"en": "The tea-pot was standing on the table, but no Elder Tree was growing out of it!"
+},
+{
+"i": 147,
+"ini": 929.44,
+"fim": 935.96,
+"en": "And the old man, who had been talking, was just on the point of going out at the door, and he did go."
+},
+{
+"i": 148,
+"ini": 935.96,
+"fim": 938.74,
+"en": "\"How splendid that was!\" said the little boy."
+},
+{
+"i": 149,
+"ini": 938.74,
+"fim": 941.44,
+"en": "\"Mother, I have been to warm countries.\""
+},
+{
+"i": 150,
+"ini": 941.44,
+"fim": 943.64,
+"en": "\"So I should think,\" said his mother."
+},
+{
+"i": 151,
+"ini": 943.64,
+"fim": 952.96,
+"en": "\"When one has drunk two good cupfuls of Elder-flower tea, 'tis likely enough one goes into warm climates\"; and she tucked him up nicely, least he should take cold."
+},
+{
+"i": 152,
+"ini": 952.96,
+"fim": 958.96,
+"en": "\"You have had a good sleep while I have been sitting here, and arguing with him whether it was a story or a fairy tale.\""
+},
+{
+"i": 153,
+"ini": 958.96,
+"fim": 961.8,
+"en": "\"And where is old Nanny?\" asked the little boy."
+},
+{
+"i": 154,
+"ini": 961.8,
+"fim": 966.24,
+"en": "\"In the tea-pot,\" said his mother; \"and there she may remain.\""
+}
+]
+}
