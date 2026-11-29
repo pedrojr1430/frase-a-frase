@@ -53,6 +53,30 @@
       "nivel": "Avançado",
       "gutenberg": 64317,
       "busca": "great gatsby"
+    },
+    {
+      "id": "jacobs",
+      "nivel": "Intermediário",
+      "gutenberg": 7439,
+      "busca": "english fairy tales"
+    },
+    {
+      "id": "grimm",
+      "nivel": "Intermediário",
+      "gutenberg": 2591,
+      "busca": "grimms fairy tales"
+    },
+    {
+      "id": "perrault",
+      "nivel": "Intermediário",
+      "gutenberg": 29021,
+      "busca": "fairy tales of charles perrault"
+    },
+    {
+      "id": "andersen",
+      "nivel": "Intermediário",
+      "gutenberg": 1597,
+      "busca": "andersen's fairy tales"
     }
   ],
   "capitulos": [
