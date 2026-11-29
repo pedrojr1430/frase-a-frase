@@ -1,13 +1,13 @@
 {
 "audio": "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_10_doyle_64kb.mp3",
 "duracao": 3156.5,
-"assinatura": "bc168bae3125",
+"assinatura": "2d6a1e172cc3",
 "frases": [
 {
 "i": 0,
-"ini": 19.46,
+"ini": 18.48,
 "fim": 23.44,
-"en": "THE ADVENTURE OF THE NOBLE BACHELOR"
+"en": "X. THE ADVENTURE OF THE NOBLE BACHELOR"
 },
 {
 "i": 1,
@@ -60,12 +60,12 @@
 {
 "i": 9,
 "ini": 122.5,
-"fim": 132.2,
+"fim": 132.16,
 "en": "\"Yes, my correspondence has certainly the charm of variety,\" he answered, smiling, \"and the humbler are usually the more interesting."
 },
 {
 "i": 10,
-"ini": 132.2,
+"ini": 132.16,
 "fim": 139.18,
 "en": "This looks like one of those unwelcome social summonses which call upon a man either to be bored or to lie.\""
 },
@@ -3132,53 +3132,47 @@
 {
 "i": 521,
 "ini": 3050.52,
-"fim": 3058.2,
-"en": "In the second one which I visited in Northumberland Avenue, I learned by an inspection of the book that Francis H."
+"fim": 3069.76,
+"en": "In the second one which I visited in Northumberland Avenue, I learned by an inspection of the book that Francis H. Moulton, an American gentleman, had left only the day before, and on looking over the entries against him, I came upon the very items which I had seen in the duplicate bill."
 },
 {
 "i": 522,
-"ini": 3058.2,
-"fim": 3069.76,
-"en": "Moulton, an American gentleman, had left only the day before, and on looking over the entries against him, I came upon the very items which I had seen in the duplicate bill."
-},
-{
-"i": 523,
 "ini": 3069.76,
 "fim": 3094.64,
 "en": "His letters were to be forwarded to 226 Gordon Square; so thither I travelled, and being fortunate enough to find the loving couple at home, I ventured to give them some paternal advice and to point out to them that it would be better in every way that they should make their position a little clearer both to the general public and to Lord St. Simon in particular."
 },
 {
-"i": 524,
+"i": 523,
 "ini": 3094.64,
 "fim": 3100.7,
 "en": "I invited them to meet him here, and, as you see, I made him keep the appointment.\""
 },
 {
-"i": 525,
+"i": 524,
 "ini": 3100.7,
 "fim": 3104.52,
 "en": "\"But with no very good result,\" I remarked."
 },
 {
-"i": 526,
+"i": 525,
 "ini": 3104.52,
 "fim": 3107.94,
 "en": "\"His conduct was certainly not very gracious.\""
 },
 {
-"i": 527,
+"i": 526,
 "ini": 3107.94,
 "fim": 3122.24,
 "en": "\"Ah, Watson,\" said Holmes, smiling, \"perhaps you would not be very gracious either, if, after all the trouble of wooing and wedding, you found yourself deprived in an instant of wife and of fortune."
 },
 {
-"i": 528,
+"i": 527,
 "ini": 3122.24,
 "fim": 3131.92,
 "en": "I think that we may judge Lord St. Simon very mercifully and thank our stars that we are never likely to find ourselves in the same position."
 },
 {
-"i": 529,
+"i": 528,
 "ini": 3131.92,
 "fim": 3143.04,
 "en": "Draw your chair up and hand me my violin, for the only problem we have still to solve is how to while away these bleak autumnal evenings.\""

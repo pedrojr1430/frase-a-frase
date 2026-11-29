@@ -1,838 +1,832 @@
 {
 "audio": "https://voa-audio.voanews.eu/vle/2015/12/15/3ef8f162-92ad-4de9-9f5e-c5da2e32e132.mp3",
 "duracao": 843.2,
-"assinatura": "60abcfc7a1e4",
+"assinatura": "e9c43240c77a",
 "frases": [
 {
 "i": 0,
 "ini": 0.0,
-"fim": 4.56,
-"en": "We present the short story “The Ransom of Red Chief” by O."
+"fim": 4.6,
+"en": "We present the short story “The Ransom of Red Chief” by O. Henry."
 },
 {
 "i": 1,
-"ini": 4.56,
-"fim": 4.6,
-"en": "Henry."
-},
-{
-"i": 2,
 "ini": 4.6,
-"fim": 8.2,
+"fim": 8.48,
 "en": "This story was adapted for VOA Learning English by Shelley Gollust."
 },
 {
-"i": 3,
-"ini": 8.2,
+"i": 2,
+"ini": 8.48,
 "fim": 11.36,
 "en": "It was produced by Lawan Davis."
 },
 {
-"i": 4,
+"i": 3,
 "ini": 11.36,
 "fim": 21.28,
 "en": "Here is Shep O’Neal with the story."
 },
 {
-"i": 5,
+"i": 4,
 "ini": 21.28,
 "fim": 23.04,
 "en": "It looked like a good thing."
 },
 {
-"i": 6,
+"i": 5,
 "ini": 23.04,
-"fim": 27.0,
+"fim": 27.04,
 "en": "But wait till I tell you."
 },
 {
-"i": 7,
-"ini": 27.0,
+"i": 6,
+"ini": 27.04,
 "fim": 35.88,
 "en": "We were down south, in Alabama – Bill Driscoll and myself – when this kidnapping idea struck us."
 },
 {
-"i": 8,
+"i": 7,
 "ini": 35.88,
 "fim": 42.8,
 "en": "There was a town down there, as flat as a pancake, and called Summit."
 },
 {
-"i": 9,
+"i": 8,
 "ini": 42.8,
-"fim": 46.28,
+"fim": 45.86,
 "en": "Bill and I had about $600."
 },
 {
-"i": 10,
-"ini": 46.28,
+"i": 9,
+"ini": 45.86,
 "fim": 52.06,
 "en": "We needed just $2,000 more for an illegal land deal in Illinois."
 },
 {
-"i": 11,
+"i": 10,
 "ini": 52.06,
 "fim": 63.56,
 "en": "We chose for our victim — the only child of an influential citizen named Ebenezer Dorset."
 },
 {
-"i": 12,
+"i": 11,
 "ini": 63.56,
 "fim": 67.62,
 "en": "He was a boy of 10, with red hair."
 },
 {
-"i": 13,
+"i": 12,
 "ini": 67.62,
 "fim": 74.04,
 "en": "Bill and I thought that Ebenezer would pay a ransom of $2,000 to get his boy back."
 },
 {
-"i": 14,
+"i": 13,
 "ini": 74.04,
 "fim": 77.24,
 "en": "But wait till I tell you."
 },
 {
-"i": 15,
+"i": 14,
 "ini": 77.24,
 "fim": 84.02,
 "en": "About 2 miles from Summit was a little mountain, covered with cedar trees."
 },
 {
-"i": 16,
+"i": 15,
 "ini": 84.02,
 "fim": 87.28,
 "en": "There was an opening on the back of the mountain."
 },
 {
-"i": 17,
+"i": 16,
 "ini": 87.28,
 "fim": 91.14,
 "en": "We stored our supplies in that cave."
 },
 {
-"i": 18,
+"i": 17,
 "ini": 91.14,
-"fim": 97.16,
+"fim": 97.2,
 "en": "One night, we drove a horse and carriage past old Dorset’s house."
 },
 {
-"i": 19,
-"ini": 97.16,
+"i": 18,
+"ini": 97.2,
 "fim": 103.04,
 "en": "The boy was in the street, throwing rocks at a cat on the opposite fence."
 },
 {
-"i": 20,
+"i": 19,
 "ini": 103.04,
 "fim": 106.12,
 "en": "“Hey little boy!” says Bill."
 },
 {
-"i": 21,
+"i": 20,
 "ini": 106.12,
 "fim": 110.3,
 "en": "“Would you like to have a bag of candy and a nice ride?”"
 },
 {
-"i": 22,
+"i": 21,
 "ini": 110.3,
 "fim": 117.58,
 "en": "The boy hits Bill directly in the eye with a piece of rock."
 },
 {
-"i": 23,
+"i": 22,
 "ini": 117.58,
-"fim": 120.3,
+"fim": 120.56,
 "en": "That boy put up a fight like a wild animal."
 },
 {
-"i": 24,
-"ini": 120.3,
+"i": 23,
+"ini": 120.56,
 "fim": 127.82,
 "en": "But, at last, we got him down in the bottom of the carriage and drove away."
 },
 {
-"i": 25,
+"i": 24,
 "ini": 127.82,
 "fim": 131.2,
 "en": "We took him up to the cave."
 },
 {
-"i": 26,
+"i": 25,
 "ini": 131.2,
 "fim": 137.0,
 "en": "The boy had two large bird feathers stuck in his hair."
 },
 {
-"i": 27,
+"i": 26,
 "ini": 137.0,
 "fim": 140.56,
 "en": "He points a stick at me and says:"
 },
 {
-"i": 28,
+"i": 27,
 "ini": 140.56,
 "fim": 141.38,
 "en": "“Ha!"
 },
 {
-"i": 29,
+"i": 28,
 "ini": 141.38,
 "fim": 148.34,
 "en": "Paleface, do you dare to enter the camp of Red Chief, the terror of the plains?”"
 },
 {
-"i": 30,
+"i": 29,
 "ini": 148.34,
 "fim": 156.16,
 "en": "“He’s all right now,” says Bill, rolling up his pants and examining wounds on his legs."
 },
 {
-"i": 31,
+"i": 30,
 "ini": 156.16,
 "fim": 158.4,
 "en": "“We’re playing Indian."
 },
 {
-"i": 32,
+"i": 31,
 "ini": 158.4,
 "fim": 162.0,
 "en": "I’m Old Hank, the trapper, Red Chief’s captive."
 },
 {
-"i": 33,
+"i": 32,
 "ini": 162.0,
 "fim": 164.86,
 "en": "I’m going to be scalped at daybreak."
 },
 {
-"i": 34,
+"i": 33,
 "ini": 164.86,
 "fim": 167.1,
 "en": "By Geronimo!"
 },
 {
-"i": 35,
+"i": 34,
 "ini": 167.1,
 "fim": 170.26,
 "en": "That kid can kick hard.”"
 },
 {
-"i": 36,
+"i": 35,
 "ini": 170.26,
 "fim": 176.48,
 "en": "“Red Chief,” says I to the boy, “would you like to go home?”"
 },
 {
-"i": 37,
+"i": 36,
 "ini": 176.48,
 "fim": 179.54,
 "en": "“Aw, what for?” says he."
 },
 {
-"i": 38,
+"i": 37,
 "ini": 179.54,
 "fim": 181.76,
 "en": "“I don’t have any fun at home."
 },
 {
-"i": 39,
+"i": 38,
 "ini": 181.76,
 "fim": 183.4,
 "en": "I hate to go to school."
 },
 {
-"i": 40,
+"i": 39,
 "ini": 183.4,
 "fim": 185.7,
 "en": "I like to camp out."
 },
 {
-"i": 41,
+"i": 40,
 "ini": 185.7,
 "fim": 189.76,
 "en": "You won’t take me back home again, will you?”"
 },
 {
-"i": 42,
+"i": 41,
 "ini": 189.76,
 "fim": 194.3,
 "en": "“Not right away,” says I."
 },
 {
-"i": 43,
+"i": 42,
 "ini": 194.3,
 "fim": 198.22,
 "en": "“We’ll stay here in the cave a while.”"
 },
 {
-"i": 44,
+"i": 43,
 "ini": 198.22,
 "fim": 200.28,
 "en": "“All right!” says he."
 },
 {
-"i": 45,
+"i": 44,
 "ini": 200.28,
 "fim": 202.04,
 "en": "“That’ll be fine."
 },
 {
-"i": 46,
+"i": 45,
 "ini": 202.04,
 "fim": 204.62,
 "en": "I never had such fun in all my life.”"
 },
 {
-"i": 47,
+"i": 46,
 "ini": 204.62,
 "fim": 217.92,
 "en": "We went to bed about 11 o’clock."
 },
 {
-"i": 48,
+"i": 47,
 "ini": 217.92,
-"fim": 226.28,
+"fim": 225.7,
 "en": "Just at daybreak, I was awakened by a series of terrible screams from Bill."
 },
 {
-"i": 49,
-"ini": 226.28,
+"i": 48,
+"ini": 225.7,
 "fim": 232.68,
 "en": "Red Chief was sitting on Bill’s chest, with one hand holding his hair."
 },
 {
-"i": 50,
+"i": 49,
 "ini": 232.68,
 "fim": 235.36,
 "en": "In the other, he had a sharp knife."
 },
 {
-"i": 51,
+"i": 50,
 "ini": 235.36,
 "fim": 243.66,
 "en": "He was attempting to cut off the top of Bill’s head, based on what he had declared the night before."
 },
 {
-"i": 52,
+"i": 51,
 "ini": 243.66,
 "fim": 247.5,
 "en": "I got the knife away from the boy."
 },
 {
-"i": 53,
+"i": 52,
 "ini": 247.5,
 "fim": 252.42,
 "en": "But, after that event, Bill’s spirit was broken."
 },
 {
-"i": 54,
+"i": 53,
 "ini": 252.42,
 "fim": 261.22,
 "en": "He lay down, but he never closed an eye again in sleep as long as that boy was with us."
 },
 {
-"i": 55,
+"i": 54,
 "ini": 261.22,
 "fim": 266.9,
 "en": "“Do you think anybody will pay out money to get a little imp like that back home?”"
 },
 {
-"i": 56,
+"i": 55,
 "ini": 266.9,
 "fim": 268.1,
 "en": "Bill asked."
 },
 {
-"i": 57,
+"i": 56,
 "ini": 268.1,
 "fim": 269.72,
 "en": "“Sure,” I said."
 },
 {
-"i": 58,
+"i": 57,
 "ini": 269.72,
 "fim": 273.44,
 "en": "“A boy like that is just the kind that parents love."
 },
 {
-"i": 59,
+"i": 58,
 "ini": 273.44,
 "fim": 283.74,
 "en": "Now, you and the Chief get up and make something to eat, while I go up on the top of this mountain and look around.”"
 },
 {
-"i": 60,
+"i": 59,
 "ini": 283.74,
 "fim": 287.06,
 "en": "I climbed to the top of the mountain."
 },
 {
-"i": 61,
+"i": 60,
 "ini": 287.06,
-"fim": 294.7,
+"fim": 293.96,
 "en": "Over toward Summit, I expected to see the men of the village searching the countryside."
 },
 {
-"i": 62,
-"ini": 294.7,
+"i": 61,
+"ini": 293.96,
 "fim": 297.36,
 "en": "But all was peaceful."
 },
 {
-"i": 63,
+"i": 62,
 "ini": 297.36,
 "fim": 310.02,
 "en": "“Perhaps,” says I to myself, “it has not yet been discovered that the wolves have taken the lamb from the fold.”"
 },
 {
-"i": 64,
+"i": 63,
 "ini": 310.02,
-"fim": 314.56,
+"fim": 314.6,
 "en": "I went back down the mountain."
 },
 {
-"i": 65,
-"ini": 314.56,
-"fim": 321.64,
+"i": 64,
+"ini": 314.6,
+"fim": 321.24,
 "en": "When I got to the cave, I found Bill backed up against the side of it."
 },
 {
-"i": 66,
-"ini": 321.64,
-"fim": 327.04,
+"i": 65,
+"ini": 321.24,
+"fim": 328.06,
 "en": "He was breathing hard, with the boy threatening to strike him with a rock."
 },
 {
-"i": 67,
-"ini": 327.04,
-"fim": 335.06,
+"i": 66,
+"ini": 328.06,
+"fim": 335.6,
 "en": "“He put a red-hot potato down my back,” explained Bill, “and then crushed it with his foot."
 },
 {
-"i": 68,
-"ini": 335.06,
+"i": 67,
+"ini": 335.6,
 "fim": 337.2,
 "en": "I hit his ears."
 },
 {
-"i": 69,
+"i": 68,
 "ini": 337.2,
 "fim": 341.66,
 "en": "Have you got a gun with you, Sam?”"
 },
 {
-"i": 70,
+"i": 69,
 "ini": 341.66,
 "fim": 347.66,
 "en": "I took the rock away from the boy and ended the argument."
 },
 {
-"i": 71,
+"i": 70,
 "ini": 347.66,
 "fim": 351.1,
 "en": "“I’ll fix you,” says the boy to Bill."
 },
 {
-"i": 72,
+"i": 71,
 "ini": 351.1,
 "fim": 355.6,
 "en": "“No man ever yet struck the Red Chief but what he got paid for it."
 },
 {
-"i": 73,
+"i": 72,
 "ini": 355.6,
 "fim": 357.54,
 "en": "You better be careful!”"
 },
 {
-"i": 74,
+"i": 73,
 "ini": 357.54,
 "fim": 371.94,
 "en": "After eating, the boy takes a leather object with strings tied around it from his clothes and goes outside the cave unwinding it."
 },
 {
-"i": 75,
+"i": 74,
 "ini": 371.94,
 "fim": 375.0,
 "en": "Then we heard a kind of shout."
 },
 {
-"i": 76,
+"i": 75,
 "ini": 375.0,
 "fim": 379.52,
 "en": "It was Red Chief holding a sling in one hand."
 },
 {
-"i": 77,
+"i": 76,
 "ini": 379.52,
 "fim": 384.76,
 "en": "He moved it faster and faster around his head."
 },
 {
-"i": 78,
+"i": 77,
 "ini": 384.76,
 "fim": 393.02,
 "en": "Just then I heard a heavy sound and a deep breath from Bill."
 },
 {
-"i": 79,
+"i": 78,
 "ini": 393.02,
 "fim": 400.54,
 "en": "A rock the size of an egg had hit him just behind his left ear."
 },
 {
-"i": 80,
+"i": 79,
 "ini": 400.54,
 "fim": 408.4,
 "en": "Bill fell in the fire across the frying pan of hot water for washing the dishes."
 },
 {
-"i": 81,
+"i": 80,
 "ini": 408.4,
 "fim": 415.58,
 "en": "I pulled him out and poured cold water on his head for half an hour."
 },
 {
-"i": 82,
+"i": 81,
 "ini": 415.58,
 "fim": 422.06,
 "en": "Then I went out and caught that boy and shook him."
 },
 {
-"i": 83,
+"i": 82,
 "ini": 422.06,
 "fim": 428.34,
 "en": "“If your behavior doesn’t improve,” says I, “I’ll take you straight home."
 },
 {
-"i": 84,
+"i": 83,
 "ini": 428.34,
-"fim": 431.58,
+"fim": 430.92,
 "en": "Now, are you going to be good, or not?”"
 },
 {
-"i": 85,
-"ini": 431.58,
+"i": 84,
+"ini": 430.92,
 "fim": 434.44,
 "en": "“I was only funning,” says he."
 },
 {
-"i": 86,
+"i": 85,
 "ini": 434.44,
-"fim": 436.88,
+"fim": 437.04,
 "en": "“I didn’t mean to hurt Old Hank."
 },
 {
-"i": 87,
-"ini": 436.88,
+"i": 86,
+"ini": 437.04,
 "fim": 439.14,
 "en": "But what did he hit me for?"
 },
 {
-"i": 88,
+"i": 87,
 "ini": 439.14,
 "fim": 442.78,
 "en": "I’ll behave if you don’t send me home.”"
 },
 {
-"i": 89,
+"i": 88,
 "ini": 442.78,
 "fim": 455.32,
 "en": "I thought it best to send a letter to old man Dorset that day, demanding the ransom and telling how it should be paid."
 },
 {
-"i": 90,
+"i": 89,
 "ini": 455.32,
 "fim": 457.92,
 "en": "The letter said:"
 },
 {
-"i": 91,
+"i": 90,
 "ini": 457.92,
-"fim": 465.56,
+"fim": 465.52,
 "en": "“We have your boy hidden in a place far from Summit."
 },
 {
-"i": 92,
-"ini": 465.56,
+"i": 91,
+"ini": 465.52,
 "fim": 479.42,
 "en": "We demand $1,500 for his return; the money to be left at midnight tonight at the same place and in the same box as your answer."
 },
 {
-"i": 93,
+"i": 92,
 "ini": 479.42,
-"fim": 488.48,
+"fim": 489.52,
 "en": "\"If you agree to these terms, send the answer in writing by a messenger tonight at half past 8 o’clock."
 },
 {
-"i": 94,
-"ini": 488.48,
+"i": 93,
+"ini": 489.52,
 "fim": 498.96,
 "en": "After crossing Owl Creek, on the road to Poplar Cove, there are three large trees."
 },
 {
-"i": 95,
+"i": 94,
 "ini": 498.96,
 "fim": 506.24,
 "en": "At the bottom of the fence, opposite the third tree, will be a small box."
 },
 {
-"i": 96,
+"i": 95,
 "ini": 506.24,
 "fim": 514.36,
 "en": "The messenger will place the answer in this box and return immediately to Summit."
 },
 {
-"i": 97,
+"i": 96,
 "ini": 514.36,
-"fim": 521.08,
+"fim": 521.84,
 "en": "If you fail to agree to our demand, you will never see your boy again."
 },
 {
-"i": 98,
-"ini": 521.08,
+"i": 97,
+"ini": 521.84,
 "fim": 534.66,
 "en": "If you pay the money as demanded, he will be returned to you safe and well within three hours.”"
 },
 {
-"i": 99,
+"i": 98,
 "ini": 534.66,
 "fim": 540.7,
 "en": "I took the letter and walked over to Poplar Cove."
 },
 {
-"i": 100,
+"i": 99,
 "ini": 540.7,
 "fim": 546.32,
 "en": "I then sat around the post office and store."
 },
 {
-"i": 101,
+"i": 100,
 "ini": 546.32,
 "fim": 556.66,
 "en": "An old man there says he hears Summit is all worried because of Ebenezer Dorset’s boy having been lost or stolen."
 },
 {
-"i": 102,
+"i": 101,
 "ini": 556.66,
-"fim": 565.08,
+"fim": 559.24,
 "en": "That was all I wanted to know."
 },
 {
-"i": 103,
-"ini": 565.08,
-"fim": 570.2,
+"i": 102,
+"ini": 559.24,
+"fim": 561.76,
 "en": "I mailed my letter and left."
 },
 {
-"i": 104,
-"ini": 570.2,
+"i": 103,
+"ini": 561.76,
 "fim": 584.6,
 "en": "The postmaster said the mail carrier would come by in an hour to take the mail on to Summit."
 },
 {
-"i": 105,
+"i": 104,
 "ini": 584.6,
 "fim": 593.18,
 "en": "At half past eight, I was up in the third tree, waiting for the messenger to arrive."
 },
 {
-"i": 106,
+"i": 105,
 "ini": 593.18,
 "fim": 599.1,
 "en": "Exactly on time, a half-grown boy rides up the road on a bicycle."
 },
 {
-"i": 107,
+"i": 106,
 "ini": 599.1,
 "fim": 602.24,
 "en": "He finds the box at the foot of the fence."
 },
 {
-"i": 108,
+"i": 107,
 "ini": 602.24,
 "fim": 609.66,
 "en": "He puts a folded piece of paper into it and leaves, turning back toward Summit."
 },
 {
-"i": 109,
+"i": 108,
 "ini": 609.66,
 "fim": 617.48,
 "en": "I slid down the tree, got the note and was back at the cave in a half hour."
 },
 {
-"i": 110,
+"i": 109,
 "ini": 617.48,
 "fim": 621.46,
 "en": "I opened the note and read it to Bill."
 },
 {
-"i": 111,
+"i": 110,
 "ini": 621.46,
-"fim": 623.9,
+"fim": 626.32,
 "en": "This is what it said:"
 },
 {
-"i": 112,
-"ini": 623.9,
+"i": 111,
+"ini": 626.32,
 "fim": 634.5,
 "en": "“Gentlemen: I received your letter about the ransom you ask for the return of my son."
 },
 {
-"i": 113,
+"i": 112,
 "ini": 634.5,
 "fim": 638.38,
 "en": "I think you are a little high in your demands."
 },
 {
-"i": 114,
+"i": 113,
 "ini": 638.38,
 "fim": 645.8,
 "en": "I hereby make you a counter-proposal, which I believe you will accept."
 },
 {
-"i": 115,
+"i": 114,
 "ini": 645.8,
 "fim": 655.76,
 "en": "You bring Johnny home and pay me $250, and I agree to take him off your hands."
 },
 {
-"i": 116,
+"i": 115,
 "ini": 655.76,
 "fim": 660.78,
 "en": "You had better come at night because the neighbors believe he is lost."
 },
 {
-"i": 117,
+"i": 116,
 "ini": 660.78,
-"fim": 667.48,
+"fim": 668.48,
 "en": "And, I could not be responsible for what they would do to anybody they saw bringing him back."
 },
 {
-"i": 118,
-"ini": 667.48,
+"i": 117,
+"ini": 668.48,
 "fim": 673.24,
 "en": "Very respectfully, Ebenezer Dorset.”"
 },
 {
-"i": 119,
+"i": 118,
 "ini": 673.24,
 "fim": 682.74,
 "en": "“Great pirates of Penzance!” says I, “of all the nerve…” But I looked at Bill and stopped."
 },
 {
-"i": 120,
+"i": 119,
 "ini": 682.74,
 "fim": 692.62,
 "en": "He had the most appealing look in his eyes I ever saw on the face of a dumb or talking animal."
 },
 {
-"i": 121,
+"i": 120,
 "ini": 692.62,
 "fim": 699.68,
 "en": "“Sam,” says he, “what’s $250, after all?"
 },
 {
-"i": 122,
+"i": 121,
 "ini": 699.68,
 "fim": 701.68,
 "en": "We’ve got the money."
 },
 {
-"i": 123,
+"i": 122,
 "ini": 701.68,
 "fim": 705.56,
 "en": "One more night of this boy will drive me crazy."
 },
 {
-"i": 124,
+"i": 123,
 "ini": 705.56,
-"fim": 708.64,
+"fim": 709.2,
 "en": "I think Mister Dorset is making us a good offer."
 },
 {
-"i": 125,
-"ini": 708.64,
+"i": 124,
+"ini": 709.2,
 "fim": 712.92,
 "en": "You aren’t going to let the chance go, are you?”"
 },
 {
-"i": 126,
+"i": 125,
 "ini": 712.92,
 "fim": 720.4,
 "en": "“Tell you the truth, Bill,” says I, “this little lamb has got on my nerves, too."
 },
 {
-"i": 127,
+"i": 126,
 "ini": 720.4,
 "fim": 725.42,
 "en": "We’ll take him home, pay the ransom and make our get-away.”"
 },
 {
-"i": 128,
+"i": 127,
 "ini": 725.42,
 "fim": 729.76,
 "en": "We took him home that night."
 },
 {
-"i": 129,
+"i": 128,
 "ini": 729.76,
 "fim": 739.48,
 "en": "We got him to go by telling him that his father had bought him a gun and we were going to hunt bears the next day."
 },
 {
-"i": 130,
+"i": 129,
 "ini": 739.48,
 "fim": 745.56,
 "en": "It was 12 o’clock when we knocked on Ebenezer’s front door."
 },
 {
-"i": 131,
+"i": 130,
 "ini": 745.56,
-"fim": 754.44,
+"fim": 752.68,
 "en": "Bill counted out $250 into Dorset’s hand."
 },
 {
-"i": 132,
-"ini": 754.44,
+"i": 131,
+"ini": 752.68,
 "fim": 764.22,
 "en": "When the boy learned we were planning to leave him at home, he started to cry loudly and held himself as tight as he could to Bill’s leg."
 },
 {
-"i": 133,
+"i": 132,
 "ini": 764.22,
 "fim": 767.96,
 "en": "His father pulled him away slowly."
 },
 {
-"i": 134,
+"i": 133,
 "ini": 767.96,
 "fim": 773.48,
 "en": "“How long can you hold him?” asks Bill."
 },
 {
-"i": 135,
+"i": 134,
 "ini": 773.48,
 "fim": 781.22,
 "en": "“I’m not as strong as I used to be,” says old Dorset, “but I think I can promise you 10 minutes.”"
 },
 {
-"i": 136,
+"i": 135,
 "ini": 781.22,
 "fim": 783.54,
 "en": "“Enough,” says Bill."
 },
 {
-"i": 137,
+"i": 136,
 "ini": 783.54,
 "fim": 793.52,
 "en": "“In 10 minutes, I shall cross the Central, Southern and Middle Western states, and be running for the Canadian border.”"
 },
 {
-"i": 138,
+"i": 137,
 "ini": 793.52,
 "fim": 843.12,
 "en": "And, as dark as it was, and as fat as Bill was, and as good a runner as I am, he was a good mile and a half out of Summit before I could catch up with him."

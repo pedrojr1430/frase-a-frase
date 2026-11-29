@@ -1,14 +1,4 @@
-== sherlock cap 1: 662 frases, áudio 3474s, última frase termina em 3461s
-   ! ritmo estranho (5 car/s, 1.64s): ""And I.""
-   ! ritmo estranho (5 car/s, 1.02s): ""Hum!"
-   ! ritmo estranho (5 car/s, 2.06s): ""And why?""
-   ! ritmo estranho (4 car/s, 1.44s): ""Yes.""
-   ! ritmo estranho (4 car/s, 1.40s): ""Yes.""
-   alertas: 5
-   amostra 26.40-28.02  ADVENTURE I.
-   amostra 1818.90-1823.70  It was a delicate point, and it widened the field of my inquiry.
-   amostra 3450.56-3460.96  And when he speaks of Irene Adler, or when he refers to her photograph, it is al
-== sherlock cap 2: 564 frases, áudio 3600s, última frase termina em 3586s
+== sherlock cap 2: 561 frases, áudio 3600s, última frase termina em 3586s
    ! ritmo estranho (3 car/s, 3.80s): "ADVENTURE II."
    ! ritmo estranho (5 car/s, 1.52s): "I asks."
    ! ritmo estranho (4 car/s, 0.56s): "IS"
@@ -19,71 +9,26 @@
    ! ritmo estranho (3 car/s, 1.80s): ""Alas!"
    alertas: 8
    amostra 16.42-20.22  ADVENTURE II.
-   amostra 1799.74-1802.54  "At half-wages, in fact."
+   amostra 1802.54-1804.08  "Yes."
    amostra 3572.90-3585.98  "Well, perhaps, after all, it is of some little use," he remarked. "'L'homme c'e
-== sherlock cap 3: 391 frases, áudio 2718s, última frase termina em 2705s
-   ! ritmo estranho (4 car/s, 1.62s): ""I see."
-   ! ritmo estranho (3 car/s, 1.52s): ""No?""
-   ! ritmo estranho (4 car/s, 1.56s): ""None.""
-   ! ritmo estranho (5 car/s, 1.04s): ""Yes."
-   alertas: 4
-   amostra 18.68-20.38  ADVENTURE III.
-   amostra 1319.88-1323.92  "Mr. Angel's address you never had, I understand.
-   amostra 2697.84-2704.58  There is as much sense in Hafiz as in Horace, and as much knowledge of the world
-== sherlock cap 4: 628 frases, áudio 3778s, última frase termina em 3764s
-   ! ritmo estranho (5 car/s, 2.70s): "ADVENTURE IV."
-   ! ritmo estranho (3 car/s, 0.88s): "Oh!"
-   ! ritmo estranho (4 car/s, 1.02s): ""Ha!"
-   ! ritmo estranho (5 car/s, 1.92s): ""Ah! who?"
-   ! ritmo estranho (5 car/s, 3.04s): ""ARAT," I read."
-   ! ritmo estranho (4 car/s, 0.94s): "Why?"
-   alertas: 6
-   amostra 17.96-20.66  ADVENTURE IV.
-   amostra 1982.22-1993.30  It was sheer frenzy of this sort which made him throw his hands up into the air 
-   amostra 3747.76-3764.00  Old Turner lived for seven months after our interview, but he is now dead; and t
-== sherlock cap 5: 472 frases, áudio 2811s, última frase termina em 2797s
-   ! ritmo estranho (4 car/s, 0.46s): "K."
-   ! ritmo estranho (4 car/s, 0.48s): "K."
-   ! ritmo estranho (4 car/s, 0.48s): "K."
+== sherlock cap 5: 455 frases, áudio 2811s, última frase termina em 2797s
    ! ritmo estranho (5 car/s, 1.08s): ""Ah!""
    ! ritmo estranho (5 car/s, 1.04s): ""4th."
    ! ritmo estranho (4 car/s, 1.16s): ""7th."
    ! ritmo estranho (4 car/s, 1.12s): ""9th."
    ! ritmo estranho (5 car/s, 1.22s): ""12th."
-   ! ritmo estranho (5 car/s, 0.44s): "K."
-   ! ritmo estranho (3 car/s, 0.92s): "O.""
    ! ritmo estranho (4 car/s, 1.40s): ""Yes?""
-   alertas: 11
-   amostra 18.64-19.58  ADVENTURE V.
+   alertas: 6
+   amostra 18.64-22.88  ADVENTURE V. THE FIVE ORANGE PIPS
    amostra 1489.78-1491.00  "12th.
-   amostra 2789.60-2797.46  S." carved upon it, and that is all which we shall ever know of the fate of the 
-== sherlock cap 6: 576 frases, áudio 3585s, última frase termina em 3572s
-   ! ritmo estranho (4 car/s, 2.00s): ""So I am."
-   ! ritmo estranho (3 car/s, 1.46s): ""No.""
-   ! ritmo estranho (4 car/s, 1.64s): ""I do.""
-   ! ritmo estranho (4 car/s, 1.48s): ""One?""
-   ! ritmo estranho (3 car/s, 1.16s): "Hum!"
-   ! ritmo estranho (3 car/s, 1.08s): "Ha!"
-   ! ritmo estranho (5 car/s, 1.26s): ""None."
-   ! ritmo estranho (3 car/s, 1.48s): ""No.""
-   ! ritmo estranho (4 car/s, 1.58s): ""Yes.""
-   ! ritmo estranho (5 car/s, 1.32s): ""Yes.""
-   ! ritmo estranho (4 car/s, 1.12s): ""Yes."
-   ! ritmo estranho (4 car/s, 1.70s): ""Yes.""
-   ! ritmo estranho (3 car/s, 1.44s): ""Yes."
-   ! ritmo estranho (5 car/s, 1.62s): ""He! he!"
-   ! ritmo estranho (3 car/s, 0.96s): "4d."
-   alertas: 15
-   amostra 20.04-21.16  ADVENTURE VI.
-   amostra 2065.66-2068.46  "Do not trouble about my feelings.
-   amostra 3565.32-3572.50  I think, Watson, that if we drive to Baker Street we shall just be in time for b
-== sherlock cap 7: 547 frases, áudio 3101s, última frase termina em 3088s
+   amostra 2779.22-2797.46  We did at last hear that somewhere far out in the Atlantic a shattered stern-pos
+== sherlock cap 7: 545 frases, áudio 3101s, última frase termina em 3088s
    ! ritmo estranho (5 car/s, 1.72s): ""No, no."
    ! ritmo estranho (5 car/s, 1.26s): ""Yes.""
    ! ritmo estranho (4 car/s, 1.16s): ""No.""
    ! ritmo estranho (5 car/s, 0.82s): ""Eh?"
    ! ritmo estranho (5 car/s, 1.20s): ""Very."
-   ! ritmo estranho (4 car/s, 1.42s): ""Yes."
+   ! ritmo estranho (3 car/s, 1.46s): ""Yes."
    ! ritmo estranho (4 car/s, 0.98s): ""Ah!"
    ! ritmo estranho (4 car/s, 1.86s): "So now!""
    ! ritmo estranho (5 car/s, 1.30s): ""Warm!"
@@ -94,23 +39,9 @@
    ! ritmo estranho (5 car/s, 2.66s): "God help me!""
    alertas: 14
    amostra 19.12-22.64  THE ADVENTURE OF THE BLUE CARBUNCLE
-   amostra 1745.38-1746.84  Which was it?"
+   amostra 1746.84-1749.24  "Breckinridge is his name."
    amostra 3076.22-3087.54  If you will have the goodness to touch the bell, Doctor, we will begin another i
-== sherlock cap 8: 598 frases, áudio 3768s, última frase termina em 3755s
-   ! ritmo estranho (3 car/s, 1.08s): "Ha!"
-   ! ritmo estranho (4 car/s, 0.96s): ""Ha!"
-   ! ritmo estranho (4 car/s, 1.36s): ""No.""
-   alertas: 3
-   amostra 19.52-23.26  THE ADVENTURE OF THE SPECKLED BAND
-   amostra 2004.44-2010.92  From amid the branches there jutted out the grey gables and high roof-tree of a 
-   amostra 3742.56-3754.86  In this way I am no doubt indirectly responsible for Dr. Grimesby Roylott's deat
-== sherlock cap 9: 489 frases, áudio 3169s, última frase termina em 3156s
-   ! ritmo estranho (2 car/s, 1.28s): "Ha!"
-   alertas: 1
-   amostra 20.56-24.70  THE ADVENTURE OF THE ENGINEER'S THUMB
-   amostra 1609.46-1612.30  It was a wonderfully silent house.
-   amostra 3143.26-3155.54  "Indirectly it may be of value, you know; you have only to put it into words to 
-== sherlock cap 10: 530 frases, áudio 3156s, última frase termina em 3143s
+== sherlock cap 10: 529 frases, áudio 3156s, última frase termina em 3143s
    ! ritmo estranho (4 car/s, 1.10s): "Hum!"
    ! ritmo estranho (3 car/s, 0.86s): "Ha!"
    ! ritmo estranho (4 car/s, 1.52s): ""Yes.""
@@ -122,24 +53,6 @@
    ! ritmo estranho (4 car/s, 1.70s): "F.H.M.'"
    ! ritmo estranho (4 car/s, 0.78s): "Ha!"
    alertas: 10
-   amostra 19.46-23.44  THE ADVENTURE OF THE NOBLE BACHELOR
-   amostra 1550.76-1554.68  Pray what is your own theory as to what took place?"
+   amostra 18.48-23.44  X. THE ADVENTURE OF THE NOBLE BACHELOR
+   amostra 1545.74-1550.76  "Still, jealousy is a strange transformer of characters.
    amostra 3131.92-3143.04  Draw your chair up and hand me my violin, for the only problem we have still to 
-== sherlock cap 11: 609 frases, áudio 3560s, última frase termina em 3546s
-   ! ritmo estranho (4 car/s, 1.38s): ""Yes.""
-   ! ritmo estranho (4 car/s, 1.64s): ""Yes.""
-   ! ritmo estranho (4 car/s, 1.64s): ""I see."
-   ! ritmo estranho (4 car/s, 1.28s): ""Yes."
-   ! ritmo estranho (4 car/s, 0.98s): ""Ha!"
-   alertas: 5
-   amostra 19.70-23.24  THE ADVENTURE OF THE BERYL CORONET
-   amostra 1896.16-1899.84  "Why is he silent, then, if he is innocent?"
-   amostra 3537.80-3546.14  It is equally certain, too, that whatever her sins are, they will soon receive a
-== sherlock cap 12: 596 frases, áudio 3766s, última frase termina em 3749s
-   ! ritmo estranho (5 car/s, 1.66s): "HUNTER.""
-   ! ritmo estranho (4 car/s, 1.20s): ""Yes."
-   ! ritmo estranho (4 car/s, 1.52s): ""Yes.""
-   alertas: 3
-   amostra 21.24-25.16  THE ADVENTURE OF THE COPPER BEECHES
-   amostra 1956.88-1960.94  We shall now see how the electric-blue dress will become you.
-   amostra 3728.78-3749.22  As to Miss Violet Hunter, my friend Holmes, rather to my disappointment, manifes

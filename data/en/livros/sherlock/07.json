@@ -1,7 +1,7 @@
 {
 "audio": "https://archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_07_doyle_64kb.mp3",
 "duracao": 3101.3,
-"assinatura": "e5673fdaa766",
+"assinatura": "71fce0de1c12",
 "frases": [
 {
 "i": 0,
@@ -228,3059 +228,3047 @@
 {
 "i": 37,
 "ini": 291.14,
-"fim": 301.64,
-"en": "It is true that 'For Mrs. Henry Baker' was printed upon a small card which was tied to the bird's left leg, and it is also true that the initials 'H."
+"fim": 316.04,
+"en": "It is true that 'For Mrs. Henry Baker' was printed upon a small card which was tied to the bird's left leg, and it is also true that the initials 'H. B.' are legible upon the lining of this hat, but as there are some thousands of Bakers, and some hundreds of Henry Bakers in this city of ours, it is not easy to restore lost property to any one of them.\""
 },
 {
 "i": 38,
-"ini": 301.64,
-"fim": 316.04,
-"en": "B.' are legible upon the lining of this hat, but as there are some thousands of Bakers, and some hundreds of Henry Bakers in this city of ours, it is not easy to restore lost property to any one of them.\""
-},
-{
-"i": 39,
 "ini": 316.04,
 "fim": 318.94,
 "en": "\"What, then, did Peterson do?\""
 },
 {
-"i": 40,
+"i": 39,
 "ini": 318.94,
-"fim": 327.36,
+"fim": 326.88,
 "en": "\"He brought round both hat and goose to me on Christmas morning, knowing that even the smallest problems are of interest to me."
 },
 {
-"i": 41,
-"ini": 327.36,
+"i": 40,
+"ini": 326.88,
 "fim": 337.44,
 "en": "The goose we retained until this morning, when there were signs that, in spite of the slight frost, it would be well that it should be eaten without unnecessary delay."
 },
 {
-"i": 42,
+"i": 41,
 "ini": 337.44,
 "fim": 348.86,
 "en": "Its finder has carried it off, therefore, to fulfil the ultimate destiny of a goose, while I continue to retain the hat of the unknown gentleman who lost his Christmas dinner.\""
 },
 {
-"i": 43,
+"i": 42,
 "ini": 348.86,
 "fim": 351.3,
 "en": "\"Did he not advertise?\""
 },
 {
-"i": 44,
+"i": 43,
 "ini": 351.3,
 "fim": 352.46,
 "en": "\"No.\""
 },
 {
-"i": 45,
+"i": 44,
 "ini": 352.46,
 "fim": 356.42,
 "en": "\"Then, what clue could you have as to his identity?\""
 },
 {
-"i": 46,
+"i": 45,
 "ini": 356.42,
 "fim": 359.74,
 "en": "\"Only as much as we can deduce.\""
 },
 {
-"i": 47,
+"i": 46,
 "ini": 359.74,
 "fim": 361.46,
 "en": "\"From his hat?\""
 },
 {
-"i": 48,
+"i": 47,
 "ini": 361.46,
 "fim": 363.28,
 "en": "\"Precisely.\""
 },
 {
-"i": 49,
+"i": 48,
 "ini": 363.28,
 "fim": 365.44,
 "en": "\"But you are joking."
 },
 {
-"i": 50,
+"i": 49,
 "ini": 365.44,
 "fim": 369.1,
 "en": "What can you gather from this old battered felt?\""
 },
 {
-"i": 51,
+"i": 50,
 "ini": 369.1,
 "fim": 370.92,
 "en": "\"Here is my lens."
 },
 {
-"i": 52,
+"i": 51,
 "ini": 370.92,
 "fim": 372.54,
 "en": "You know my methods."
 },
 {
-"i": 53,
+"i": 52,
 "ini": 372.54,
 "fim": 378.66,
 "en": "What can you gather yourself as to the individuality of the man who has worn this article?\""
 },
 {
-"i": 54,
+"i": 53,
 "ini": 378.66,
 "fim": 383.84,
 "en": "I took the tattered object in my hands and turned it over rather ruefully."
 },
 {
-"i": 55,
+"i": 54,
 "ini": 383.84,
 "fim": 390.72,
 "en": "It was a very ordinary black hat of the usual round shape, hard and much the worse for wear."
 },
 {
-"i": 56,
+"i": 55,
 "ini": 390.72,
 "fim": 395.5,
 "en": "The lining had been of red silk, but was a good deal discoloured."
 },
 {
-"i": 57,
+"i": 56,
 "ini": 395.5,
-"fim": 401.04,
-"en": "There was no maker's name; but, as Holmes had remarked, the initials \"H."
-},
-{
-"i": 58,
-"ini": 401.04,
 "fim": 403.54,
-"en": "B.\" were scrawled upon one side."
+"en": "There was no maker's name; but, as Holmes had remarked, the initials \"H. B.\" were scrawled upon one side."
 },
 {
-"i": 59,
+"i": 57,
 "ini": 403.54,
 "fim": 408.88,
 "en": "It was pierced in the brim for a hat-securer, but the elastic was missing."
 },
 {
-"i": 60,
+"i": 58,
 "ini": 408.88,
 "fim": 421.92,
 "en": "For the rest, it was cracked, exceedingly dusty, and spotted in several places, although there seemed to have been some attempt to hide the discoloured patches by smearing them with ink."
 },
 {
-"i": 61,
+"i": 59,
 "ini": 421.92,
 "fim": 427.28,
 "en": "\"I can see nothing,\" said I, handing it back to my friend."
 },
 {
-"i": 62,
+"i": 60,
 "ini": 427.28,
 "fim": 431.48,
 "en": "\"On the contrary, Watson, you can see everything."
 },
 {
-"i": 63,
+"i": 61,
 "ini": 431.48,
 "fim": 435.02,
 "en": "You fail, however, to reason from what you see."
 },
 {
-"i": 64,
+"i": 62,
 "ini": 435.02,
 "fim": 438.36,
 "en": "You are too timid in drawing your inferences.\""
 },
 {
-"i": 65,
+"i": 63,
 "ini": 438.36,
 "fim": 443.32,
 "en": "\"Then, pray tell me what it is that you can infer from this hat?\""
 },
 {
-"i": 66,
+"i": 64,
 "ini": 443.32,
 "fim": 450.5,
 "en": "He picked it up and gazed at it in the peculiar introspective fashion which was characteristic of him."
 },
 {
-"i": 67,
+"i": 65,
 "ini": 450.5,
 "fim": 464.08,
 "en": "\"It is perhaps less suggestive than it might have been,\" he remarked, \"and yet there are a few inferences which are very distinct, and a few others which represent at least a strong balance of probability."
 },
 {
-"i": 68,
+"i": 66,
 "ini": 464.08,
 "fim": 476.24,
 "en": "That the man was highly intellectual is of course obvious upon the face of it, and also that he was fairly well-to-do within the last three years, although he has now fallen upon evil days."
 },
 {
-"i": 69,
+"i": 67,
 "ini": 476.24,
 "fim": 491.82,
 "en": "He had foresight, but has less now than formerly, pointing to a moral retrogression, which, when taken with the decline of his fortunes, seems to indicate some evil influence, probably drink, at work upon him."
 },
 {
-"i": 70,
+"i": 68,
 "ini": 491.82,
 "fim": 497.08,
 "en": "This may account also for the obvious fact that his wife has ceased to love him.\""
 },
 {
-"i": 71,
+"i": 69,
 "ini": 497.08,
 "fim": 499.62,
 "en": "\"My dear Holmes!\""
 },
 {
-"i": 72,
+"i": 70,
 "ini": 499.62,
 "fim": 507.08,
 "en": "\"He has, however, retained some degree of self-respect,\" he continued, disregarding my remonstrance."
 },
 {
-"i": 73,
+"i": 71,
 "ini": 507.08,
 "fim": 522.26,
 "en": "\"He is a man who leads a sedentary life, goes out little, is out of training entirely, is middle-aged, has grizzled hair which he has had cut within the last few days, and which he anoints with lime-cream."
 },
 {
-"i": 74,
+"i": 72,
 "ini": 522.26,
 "fim": 526.64,
 "en": "These are the more patent facts which are to be deduced from his hat."
 },
 {
-"i": 75,
+"i": 73,
 "ini": 526.64,
 "fim": 532.96,
 "en": "Also, by the way, that it is extremely improbable that he has gas laid on in his house.\""
 },
 {
-"i": 76,
+"i": 74,
 "ini": 532.96,
 "fim": 536.4,
 "en": "\"You are certainly joking, Holmes.\""
 },
 {
-"i": 77,
+"i": 75,
 "ini": 536.4,
 "fim": 538.1,
 "en": "\"Not in the least."
 },
 {
-"i": 78,
+"i": 76,
 "ini": 538.1,
 "fim": 545.82,
 "en": "Is it possible that even now, when I give you these results, you are unable to see how they are attained?\""
 },
 {
-"i": 79,
+"i": 77,
 "ini": 545.82,
 "fim": 552.5,
 "en": "\"I have no doubt that I am very stupid, but I must confess that I am unable to follow you."
 },
 {
-"i": 80,
+"i": 78,
 "ini": 552.5,
 "fim": 557.8,
 "en": "For example, how did you deduce that this man was intellectual?\""
 },
 {
-"i": 81,
+"i": 79,
 "ini": 557.8,
 "fim": 561.5,
 "en": "For answer Holmes clapped the hat upon his head."
 },
 {
-"i": 82,
+"i": 80,
 "ini": 561.5,
 "fim": 566.32,
 "en": "It came right over the forehead and settled upon the bridge of his nose."
 },
 {
-"i": 83,
+"i": 81,
 "ini": 566.32,
 "fim": 574.42,
 "en": "\"It is a question of cubic capacity,\" said he; \"a man with so large a brain must have something in it.\""
 },
 {
-"i": 84,
+"i": 82,
 "ini": 574.42,
 "fim": 577.5,
 "en": "\"The decline of his fortunes, then?\""
 },
 {
-"i": 85,
+"i": 83,
 "ini": 577.5,
 "fim": 580.04,
 "en": "\"This hat is three years old."
 },
 {
-"i": 86,
+"i": 84,
 "ini": 580.04,
 "fim": 583.74,
 "en": "These flat brims curled at the edge came in then."
 },
 {
-"i": 87,
+"i": 85,
 "ini": 583.74,
-"fim": 586.42,
+"fim": 586.76,
 "en": "It is a hat of the very best quality."
 },
 {
-"i": 88,
-"ini": 586.42,
+"i": 86,
+"ini": 586.76,
 "fim": 590.46,
 "en": "Look at the band of ribbed silk and the excellent lining."
 },
 {
-"i": 89,
+"i": 87,
 "ini": 590.46,
 "fim": 600.38,
 "en": "If this man could afford to buy so expensive a hat three years ago, and has had no hat since, then he has assuredly gone down in the world.\""
 },
 {
-"i": 90,
+"i": 88,
 "ini": 600.38,
 "fim": 604.14,
 "en": "\"Well, that is clear enough, certainly."
 },
 {
-"i": 91,
+"i": 89,
 "ini": 604.14,
 "fim": 608.28,
 "en": "But how about the foresight and the moral retrogression?\""
 },
 {
-"i": 92,
+"i": 90,
 "ini": 608.28,
-"fim": 610.52,
+"fim": 611.12,
 "en": "Sherlock Holmes laughed."
 },
 {
-"i": 93,
-"ini": 610.52,
+"i": 91,
+"ini": 611.12,
 "fim": 618.42,
 "en": "\"Here is the foresight,\" said he putting his finger upon the little disc and loop of the hat-securer."
 },
 {
-"i": 94,
+"i": 92,
 "ini": 618.42,
 "fim": 621.04,
 "en": "\"They are never sold upon hats."
 },
 {
-"i": 95,
+"i": 93,
 "ini": 621.04,
 "fim": 629.8,
 "en": "If this man ordered one, it is a sign of a certain amount of foresight, since he went out of his way to take this precaution against the wind."
 },
 {
-"i": 96,
+"i": 94,
 "ini": 629.8,
 "fim": 642.54,
 "en": "But since we see that he has broken the elastic and has not troubled to replace it, it is obvious that he has less foresight now than formerly, which is a distinct proof of a weakening nature."
 },
 {
-"i": 97,
+"i": 95,
 "ini": 642.54,
 "fim": 654.52,
 "en": "On the other hand, he has endeavoured to conceal some of these stains upon the felt by daubing them with ink, which is a sign that he has not entirely lost his self-respect.\""
 },
 {
-"i": 98,
+"i": 96,
 "ini": 654.52,
 "fim": 658.02,
 "en": "\"Your reasoning is certainly plausible.\""
 },
 {
-"i": 99,
+"i": 97,
 "ini": 658.02,
 "fim": 673.16,
 "en": "\"The further points, that he is middle-aged, that his hair is grizzled, that it has been recently cut, and that he uses lime-cream, are all to be gathered from a close examination of the lower part of the lining."
 },
 {
-"i": 100,
+"i": 98,
 "ini": 673.16,
 "fim": 679.78,
 "en": "The lens discloses a large number of hair-ends, clean cut by the scissors of the barber."
 },
 {
-"i": 101,
+"i": 99,
 "ini": 679.78,
 "fim": 685.1,
 "en": "They all appear to be adhesive, and there is a distinct odour of lime-cream."
 },
 {
-"i": 102,
+"i": 100,
 "ini": 685.1,
 "fim": 707.16,
 "en": "This dust, you will observe, is not the gritty, grey dust of the street but the fluffy brown dust of the house, showing that it has been hung up indoors most of the time, while the marks of moisture upon the inside are proof positive that the wearer perspired very freely, and could therefore, hardly be in the best of training.\""
 },
 {
-"i": 103,
+"i": 101,
 "ini": 707.16,
 "fim": 712.16,
 "en": "\"But his wife — you said that she had ceased to love him.\""
 },
 {
-"i": 104,
+"i": 102,
 "ini": 712.16,
 "fim": 715.5,
 "en": "\"This hat has not been brushed for weeks."
 },
 {
-"i": 105,
+"i": 103,
 "ini": 715.5,
 "fim": 729.8,
 "en": "When I see you, my dear Watson, with a week's accumulation of dust upon your hat, and when your wife allows you to go out in such a state, I shall fear that you also have been unfortunate enough to lose your wife's affection.\""
 },
 {
-"i": 106,
+"i": 104,
 "ini": 729.8,
 "fim": 732.38,
 "en": "\"But he might be a bachelor.\""
 },
 {
-"i": 107,
+"i": 105,
 "ini": 732.38,
 "fim": 737.32,
 "en": "\"Nay, he was bringing home the goose as a peace-offering to his wife."
 },
 {
-"i": 108,
+"i": 106,
 "ini": 737.32,
 "fim": 740.46,
 "en": "Remember the card upon the bird's leg.\""
 },
 {
-"i": 109,
+"i": 107,
 "ini": 740.46,
 "fim": 743.82,
 "en": "\"You have an answer to everything."
 },
 {
-"i": 110,
+"i": 108,
 "ini": 743.82,
 "fim": 748.94,
 "en": "But how on earth do you deduce that the gas is not laid on in his house?\""
 },
 {
-"i": 111,
+"i": 109,
 "ini": 748.94,
 "fim": 769.5,
 "en": "\"One tallow stain, or even two, might come by chance; but when I see no less than five, I think that there can be little doubt that the individual must be brought into frequent contact with burning tallow — walks upstairs at night probably with his hat in one hand and a guttering candle in the other."
 },
 {
-"i": 112,
+"i": 110,
 "ini": 769.5,
 "fim": 773.26,
 "en": "Anyhow, he never got tallow-stains from a gas-jet."
 },
 {
-"i": 113,
+"i": 111,
 "ini": 773.26,
 "fim": 775.12,
 "en": "Are you satisfied?\""
 },
 {
-"i": 114,
+"i": 112,
 "ini": 775.12,
 "fim": 791.54,
 "en": "\"Well, it is very ingenious,\" said I, laughing; \"but since, as you said just now, there has been no crime committed, and no harm done save the loss of a goose, all this seems to be rather a waste of energy.\""
 },
 {
-"i": 115,
+"i": 113,
 "ini": 791.54,
 "fim": 804.6,
 "en": "Sherlock Holmes had opened his mouth to reply, when the door flew open, and Peterson, the commissionaire, rushed into the apartment with flushed cheeks and the face of a man who is dazed with astonishment."
 },
 {
-"i": 116,
+"i": 114,
 "ini": 804.6,
 "fim": 806.64,
 "en": "\"The goose, Mr. Holmes!"
 },
 {
-"i": 117,
+"i": 115,
 "ini": 806.64,
 "fim": 809.14,
 "en": "The goose, sir!\" he gasped."
 },
 {
-"i": 118,
+"i": 116,
 "ini": 809.14,
 "fim": 809.96,
 "en": "\"Eh?"
 },
 {
-"i": 119,
+"i": 117,
 "ini": 809.96,
 "fim": 811.14,
 "en": "What of it, then?"
 },
 {
-"i": 120,
+"i": 118,
 "ini": 811.14,
 "fim": 815.0,
 "en": "Has it returned to life and flapped off through the kitchen window?\""
 },
 {
-"i": 121,
+"i": 119,
 "ini": 815.0,
 "fim": 820.96,
 "en": "Holmes twisted himself round upon the sofa to get a fairer view of the man's excited face."
 },
 {
-"i": 122,
+"i": 120,
 "ini": 820.96,
 "fim": 822.46,
 "en": "\"See here, sir!"
 },
 {
-"i": 123,
+"i": 121,
 "ini": 822.46,
 "fim": 825.02,
 "en": "See what my wife found in its crop!\""
 },
 {
-"i": 124,
+"i": 122,
 "ini": 825.02,
 "fim": 841.22,
 "en": "He held out his hand and displayed upon the centre of the palm a brilliantly scintillating blue stone, rather smaller than a bean in size, but of such purity and radiance that it twinkled like an electric point in the dark hollow of his hand."
 },
 {
-"i": 125,
+"i": 123,
 "ini": 841.22,
 "fim": 843.98,
 "en": "Sherlock Holmes sat up with a whistle."
 },
 {
-"i": 126,
+"i": 124,
 "ini": 843.98,
 "fim": 850.0,
 "en": "\"By Jove, Peterson!\" said he, \"this is treasure trove indeed."
 },
 {
-"i": 127,
+"i": 125,
 "ini": 850.0,
 "fim": 852.54,
 "en": "I suppose you know what you have got?\""
 },
 {
-"i": 128,
+"i": 126,
 "ini": 852.54,
 "fim": 854.32,
 "en": "\"A diamond, sir?"
 },
 {
-"i": 129,
+"i": 127,
 "ini": 854.32,
 "fim": 856.02,
 "en": "A precious stone."
 },
 {
-"i": 130,
+"i": 128,
 "ini": 856.02,
 "fim": 858.88,
 "en": "It cuts into glass as though it were putty.\""
 },
 {
-"i": 131,
+"i": 129,
 "ini": 858.88,
 "fim": 861.54,
 "en": "\"It's more than a precious stone."
 },
 {
-"i": 132,
+"i": 130,
 "ini": 861.54,
 "fim": 864.18,
 "en": "It is the precious stone.\""
 },
 {
-"i": 133,
+"i": 131,
 "ini": 864.18,
 "fim": 868.28,
 "en": "\"Not the Countess of Morcar's blue carbuncle!\""
 },
 {
-"i": 134,
+"i": 132,
 "ini": 868.28,
 "fim": 869.98,
 "en": "I ejaculated."
 },
 {
-"i": 135,
+"i": 133,
 "ini": 869.98,
 "fim": 872.0,
 "en": "\"Precisely so."
 },
 {
-"i": 136,
+"i": 134,
 "ini": 872.0,
 "fim": 879.16,
 "en": "I ought to know its size and shape, seeing that I have read the advertisement about it in The Times every day lately."
 },
 {
-"i": 137,
+"i": 135,
 "ini": 879.16,
 "fim": 891.58,
 "en": "It is absolutely unique, and its value can only be conjectured, but the reward offered of 1000 pounds is certainly not within a twentieth part of the market price.\""
 },
 {
-"i": 138,
+"i": 136,
 "ini": 891.58,
 "fim": 894.04,
 "en": "\"A thousand pounds!"
 },
 {
-"i": 139,
+"i": 137,
 "ini": 894.04,
 "fim": 896.2,
 "en": "Great Lord of mercy!\""
 },
 {
-"i": 140,
+"i": 138,
 "ini": 896.2,
 "fim": 901.74,
 "en": "The commissionaire plumped down into a chair and stared from one to the other of us."
 },
 {
-"i": 141,
+"i": 139,
 "ini": 901.74,
 "fim": 914.52,
 "en": "\"That is the reward, and I have reason to know that there are sentimental considerations in the background which would induce the Countess to part with half her fortune if she could but recover the gem.\""
 },
 {
-"i": 142,
+"i": 140,
 "ini": 914.52,
 "fim": 921.44,
 "en": "\"It was lost, if I remember aright, at the Hotel Cosmopolitan,\" I remarked."
 },
 {
-"i": 143,
+"i": 141,
 "ini": 921.44,
 "fim": 926.94,
 "en": "\"Precisely so, on December 22nd, just five days ago."
 },
 {
-"i": 144,
+"i": 142,
 "ini": 926.94,
 "fim": 933.26,
 "en": "John Horner, a plumber, was accused of having abstracted it from the lady's jewel-case."
 },
 {
-"i": 145,
+"i": 143,
 "ini": 933.26,
 "fim": 938.82,
 "en": "The evidence against him was so strong that the case has been referred to the Assizes."
 },
 {
-"i": 146,
+"i": 144,
 "ini": 938.82,
 "fim": 942.16,
 "en": "I have some account of the matter here, I believe.\""
 },
 {
-"i": 147,
+"i": 145,
 "ini": 942.16,
 "fim": 951.24,
 "en": "He rummaged amid his newspapers, glancing over the dates, until at last he smoothed one out, doubled it over, and read the following paragraph:"
 },
 {
-"i": 148,
+"i": 146,
 "ini": 951.24,
 "fim": 954.32,
 "en": "\"Hotel Cosmopolitan Jewel Robbery."
 },
 {
-"i": 149,
+"i": 147,
 "ini": 954.32,
 "fim": 969.0,
 "en": "John Horner, 26, plumber, was brought up upon the charge of having upon the 22nd inst., abstracted from the jewel-case of the Countess of Morcar the valuable gem known as the blue carbuncle."
 },
 {
-"i": 150,
+"i": 148,
 "ini": 969.0,
 "fim": 985.14,
 "en": "James Ryder, upper-attendant at the hotel, gave his evidence to the effect that he had shown Horner up to the dressing-room of the Countess of Morcar upon the day of the robbery in order that he might solder the second bar of the grate, which was loose."
 },
 {
-"i": 151,
+"i": 149,
 "ini": 985.14,
 "fim": 989.94,
 "en": "He had remained with Horner some little time, but had finally been called away."
 },
 {
-"i": 152,
+"i": 150,
 "ini": 989.94,
 "fim": 1006.38,
 "en": "On returning, he found that Horner had disappeared, that the bureau had been forced open, and that the small morocco casket in which, as it afterwards transpired, the Countess was accustomed to keep her jewel, was lying empty upon the dressing-table."
 },
 {
-"i": 153,
+"i": 151,
 "ini": 1006.38,
 "fim": 1016.46,
 "en": "Ryder instantly gave the alarm, and Horner was arrested the same evening; but the stone could not be found either upon his person or in his rooms."
 },
 {
-"i": 154,
+"i": 152,
 "ini": 1016.46,
 "fim": 1030.28,
 "en": "Catherine Cusack, maid to the Countess, deposed to having heard Ryder's cry of dismay on discovering the robbery, and to having rushed into the room, where she found matters as described by the last witness."
 },
 {
-"i": 155,
+"i": 153,
 "ini": 1030.28,
 "fim": 1041.7,
 "en": "Inspector Bradstreet, B division, gave evidence as to the arrest of Horner, who struggled frantically, and protested his innocence in the strongest terms."
 },
 {
-"i": 156,
+"i": 154,
 "ini": 1041.7,
 "fim": 1052.8,
 "en": "Evidence of a previous conviction for robbery having been given against the prisoner, the magistrate refused to deal summarily with the offence, but referred it to the Assizes."
 },
 {
-"i": 157,
+"i": 155,
 "ini": 1052.8,
 "fim": 1061.54,
 "en": "Horner, who had shown signs of intense emotion during the proceedings, fainted away at the conclusion and was carried out of court.\""
 },
 {
-"i": 158,
+"i": 156,
 "ini": 1061.54,
 "fim": 1062.48,
 "en": "\"Hum!"
 },
 {
-"i": 159,
+"i": 157,
 "ini": 1062.48,
 "fim": 1068.44,
 "en": "So much for the police-court,\" said Holmes thoughtfully, tossing aside the paper."
 },
 {
-"i": 160,
+"i": 158,
 "ini": 1068.44,
 "fim": 1080.38,
 "en": "\"The question for us now to solve is the sequence of events leading from a rifled jewel-case at one end to the crop of a goose in Tottenham Court Road at the other."
 },
 {
-"i": 161,
+"i": 159,
 "ini": 1080.38,
 "fim": 1088.3,
 "en": "You see, Watson, our little deductions have suddenly assumed a much more important and less innocent aspect."
 },
 {
-"i": 162,
+"i": 160,
 "ini": 1088.3,
 "fim": 1100.76,
 "en": "Here is the stone; the stone came from the goose, and the goose came from Mr. Henry Baker, the gentleman with the bad hat and all the other characteristics with which I have bored you."
 },
 {
-"i": 163,
+"i": 161,
 "ini": 1100.76,
 "fim": 1109.56,
 "en": "So now we must set ourselves very seriously to finding this gentleman and ascertaining what part he has played in this little mystery."
 },
 {
-"i": 164,
+"i": 162,
 "ini": 1109.56,
 "fim": 1118.36,
 "en": "To do this, we must try the simplest means first, and these lie undoubtedly in an advertisement in all the evening papers."
 },
 {
-"i": 165,
+"i": 163,
 "ini": 1118.36,
 "fim": 1122.28,
 "en": "If this fail, I shall have recourse to other methods.\""
 },
 {
-"i": 166,
+"i": 164,
 "ini": 1122.28,
 "fim": 1124.48,
 "en": "\"What will you say?\""
 },
 {
-"i": 167,
+"i": 165,
 "ini": 1124.48,
 "fim": 1127.9,
 "en": "\"Give me a pencil and that slip of paper."
 },
 {
-"i": 168,
+"i": 166,
 "ini": 1127.9,
 "fim": 1135.84,
 "en": "Now, then: 'Found at the corner of Goodge Street, a goose and a black felt hat."
 },
 {
-"i": 169,
+"i": 167,
 "ini": 1135.84,
 "fim": 1144.38,
 "en": "Mr. Henry Baker can have the same by applying at 6:30 this evening at 221B, Baker Street.'"
 },
 {
-"i": 170,
+"i": 168,
 "ini": 1144.38,
 "fim": 1147.18,
 "en": "That is clear and concise.\""
 },
 {
-"i": 171,
+"i": 169,
 "ini": 1147.18,
 "fim": 1148.38,
 "en": "\"Very."
 },
 {
-"i": 172,
+"i": 170,
 "ini": 1148.38,
 "fim": 1150.22,
 "en": "But will he see it?\""
 },
 {
-"i": 173,
+"i": 171,
 "ini": 1150.22,
 "fim": 1158.06,
 "en": "\"Well, he is sure to keep an eye on the papers, since, to a poor man, the loss was a heavy one."
 },
 {
-"i": 174,
+"i": 172,
 "ini": 1158.06,
 "fim": 1171.84,
 "en": "He was clearly so scared by his mischance in breaking the window and by the approach of Peterson that he thought of nothing but flight, but since then he must have bitterly regretted the impulse which caused him to drop his bird."
 },
 {
-"i": 175,
+"i": 173,
 "ini": 1171.84,
 "fim": 1180.74,
 "en": "Then, again, the introduction of his name will cause him to see it, for everyone who knows him will direct his attention to it."
 },
 {
-"i": 176,
+"i": 174,
 "ini": 1180.74,
 "fim": 1187.9,
 "en": "Here you are, Peterson, run down to the advertising agency and have this put in the evening papers.\""
 },
 {
-"i": 177,
+"i": 175,
 "ini": 1187.9,
 "fim": 1189.8,
 "en": "\"In which, sir?\""
 },
 {
-"i": 178,
+"i": 176,
 "ini": 1189.8,
 "fim": 1201.58,
 "en": "\"Oh, in the Globe, Star, Pall Mall, St. James's, Evening News, Standard, Echo, and any others that occur to you.\""
 },
 {
-"i": 179,
+"i": 177,
 "ini": 1201.58,
 "fim": 1203.48,
 "en": "\"Very well, sir."
 },
 {
-"i": 180,
+"i": 178,
 "ini": 1203.48,
 "fim": 1205.34,
 "en": "And this stone?\""
 },
 {
-"i": 181,
+"i": 179,
 "ini": 1205.34,
 "fim": 1208.54,
 "en": "\"Ah, yes, I shall keep the stone."
 },
 {
-"i": 182,
+"i": 180,
 "ini": 1208.54,
 "fim": 1209.3,
 "en": "Thank you."
 },
 {
-"i": 183,
+"i": 181,
 "ini": 1209.3,
 "fim": 1221.14,
 "en": "And, I say, Peterson, just buy a goose on your way back and leave it here with me, for we must have one to give to this gentleman in place of the one which your family is now devouring.\""
 },
 {
-"i": 184,
+"i": 182,
 "ini": 1221.14,
 "fim": 1227.68,
 "en": "When the commissionaire had gone, Holmes took up the stone and held it against the light."
 },
 {
-"i": 185,
+"i": 183,
 "ini": 1227.68,
 "fim": 1230.56,
 "en": "\"It's a bonny thing,\" said he."
 },
 {
-"i": 186,
+"i": 184,
 "ini": 1230.56,
 "fim": 1233.64,
 "en": "\"Just see how it glints and sparkles."
 },
 {
-"i": 187,
+"i": 185,
 "ini": 1233.64,
 "fim": 1236.92,
 "en": "Of course it is a nucleus and focus of crime."
 },
 {
-"i": 188,
+"i": 186,
 "ini": 1236.92,
 "fim": 1239.26,
 "en": "Every good stone is."
 },
 {
-"i": 189,
+"i": 187,
 "ini": 1239.26,
 "fim": 1241.68,
 "en": "They are the devil's pet baits."
 },
 {
-"i": 190,
+"i": 188,
 "ini": 1241.68,
 "fim": 1247.22,
 "en": "In the larger and older jewels every facet may stand for a bloody deed."
 },
 {
-"i": 191,
+"i": 189,
 "ini": 1247.22,
 "fim": 1250.56,
 "en": "This stone is not yet twenty years old."
 },
 {
-"i": 192,
+"i": 190,
 "ini": 1250.56,
 "fim": 1262.48,
 "en": "It was found in the banks of the Amoy River in southern China and is remarkable in having every characteristic of the carbuncle, save that it is blue in shade instead of ruby red."
 },
 {
-"i": 193,
+"i": 191,
 "ini": 1262.48,
 "fim": 1267.34,
 "en": "In spite of its youth, it has already a sinister history."
 },
 {
-"i": 194,
+"i": 192,
 "ini": 1267.34,
 "fim": 1278.5,
 "en": "There have been two murders, a vitriol-throwing, a suicide, and several robberies brought about for the sake of this forty-grain weight of crystallised charcoal."
 },
 {
-"i": 195,
+"i": 193,
 "ini": 1278.5,
 "fim": 1284.62,
 "en": "Who would think that so pretty a toy would be a purveyor to the gallows and the prison?"
 },
 {
-"i": 196,
+"i": 194,
 "ini": 1284.62,
 "fim": 1290.54,
 "en": "I'll lock it up in my strong box now and drop a line to the Countess to say that we have it.\""
 },
 {
-"i": 197,
+"i": 195,
 "ini": 1290.54,
 "fim": 1294.5,
 "en": "\"Do you think that this man Horner is innocent?\""
 },
 {
-"i": 198,
+"i": 196,
 "ini": 1294.5,
 "fim": 1296.38,
 "en": "\"I cannot tell.\""
 },
 {
-"i": 199,
+"i": 197,
 "ini": 1296.38,
 "fim": 1303.76,
 "en": "\"Well, then, do you imagine that this other one, Henry Baker, had anything to do with the matter?\""
 },
 {
-"i": 200,
+"i": 198,
 "ini": 1303.76,
 "fim": 1318.04,
 "en": "\"It is, I think, much more likely that Henry Baker is an absolutely innocent man, who had no idea that the bird which he was carrying was of considerably more value than if it were made of solid gold."
 },
 {
-"i": 201,
+"i": 199,
 "ini": 1318.04,
 "fim": 1324.8,
 "en": "That, however, I shall determine by a very simple test if we have an answer to our advertisement.\""
 },
 {
-"i": 202,
+"i": 200,
 "ini": 1324.8,
 "fim": 1327.66,
 "en": "\"And you can do nothing until then?\""
 },
 {
-"i": 203,
+"i": 201,
 "ini": 1327.66,
 "fim": 1328.82,
 "en": "\"Nothing.\""
 },
 {
-"i": 204,
+"i": 202,
 "ini": 1328.82,
 "fim": 1333.16,
 "en": "\"In that case I shall continue my professional round."
 },
 {
-"i": 205,
+"i": 203,
 "ini": 1333.16,
 "fim": 1341.24,
 "en": "But I shall come back in the evening at the hour you have mentioned, for I should like to see the solution of so tangled a business.\""
 },
 {
-"i": 206,
+"i": 204,
 "ini": 1341.24,
 "fim": 1343.32,
 "en": "\"Very glad to see you."
 },
 {
-"i": 207,
+"i": 205,
 "ini": 1343.32,
 "fim": 1344.96,
 "en": "I dine at seven."
 },
 {
-"i": 208,
+"i": 206,
 "ini": 1344.96,
 "fim": 1347.18,
 "en": "There is a woodcock, I believe."
 },
 {
-"i": 209,
+"i": 207,
 "ini": 1347.18,
 "fim": 1355.3,
 "en": "By the way, in view of recent occurrences, perhaps I ought to ask Mrs. Hudson to examine its crop.\""
 },
 {
-"i": 210,
+"i": 208,
 "ini": 1355.3,
 "fim": 1363.56,
 "en": "I had been delayed at a case, and it was a little after half-past six when I found myself in Baker Street once more."
 },
 {
-"i": 211,
+"i": 209,
 "ini": 1363.56,
 "fim": 1375.38,
 "en": "As I approached the house I saw a tall man in a Scotch bonnet with a coat which was buttoned up to his chin waiting outside in the bright semicircle which was thrown from the fanlight."
 },
 {
-"i": 212,
+"i": 210,
 "ini": 1375.38,
 "fim": 1381.66,
 "en": "Just as I arrived the door was opened, and we were shown up together to Holmes' room."
 },
 {
-"i": 213,
+"i": 211,
 "ini": 1381.66,
 "fim": 1392.84,
 "en": "\"Mr. Henry Baker, I believe,\" said he, rising from his armchair and greeting his visitor with the easy air of geniality which he could so readily assume."
 },
 {
-"i": 214,
+"i": 212,
 "ini": 1392.84,
 "fim": 1396.14,
 "en": "\"Pray take this chair by the fire, Mr. Baker."
 },
 {
-"i": 215,
+"i": 213,
 "ini": 1396.14,
 "fim": 1402.76,
 "en": "It is a cold night, and I observe that your circulation is more adapted for summer than for winter."
 },
 {
-"i": 216,
+"i": 214,
 "ini": 1402.76,
 "fim": 1406.34,
 "en": "Ah, Watson, you have just come at the right time."
 },
 {
-"i": 217,
+"i": 215,
 "ini": 1406.34,
 "fim": 1409.1,
 "en": "Is that your hat, Mr. Baker?\""
 },
 {
-"i": 218,
+"i": 216,
 "ini": 1409.1,
 "fim": 1413.34,
 "en": "\"Yes, sir, that is undoubtedly my hat.\""
 },
 {
-"i": 219,
+"i": 217,
 "ini": 1413.34,
 "fim": 1423.58,
 "en": "He was a large man with rounded shoulders, a massive head, and a broad, intelligent face, sloping down to a pointed beard of grizzled brown."
 },
 {
-"i": 220,
+"i": 218,
 "ini": 1423.58,
 "fim": 1433.06,
 "en": "A touch of red in nose and cheeks, with a slight tremor of his extended hand, recalled Holmes' surmise as to his habits."
 },
 {
-"i": 221,
+"i": 219,
 "ini": 1433.06,
 "fim": 1444.08,
 "en": "His rusty black frock-coat was buttoned right up in front, with the collar turned up, and his lank wrists protruded from his sleeves without a sign of cuff or shirt."
 },
 {
-"i": 222,
+"i": 220,
 "ini": 1444.08,
 "fim": 1457.7,
 "en": "He spoke in a slow staccato fashion, choosing his words with care, and gave the impression generally of a man of learning and letters who had had ill-usage at the hands of fortune."
 },
 {
-"i": 223,
+"i": 221,
 "ini": 1457.7,
 "fim": 1468.16,
 "en": "\"We have retained these things for some days,\" said Holmes, \"because we expected to see an advertisement from you giving your address."
 },
 {
-"i": 224,
+"i": 222,
 "ini": 1468.16,
 "fim": 1472.22,
 "en": "I am at a loss to know now why you did not advertise.\""
 },
 {
-"i": 225,
+"i": 223,
 "ini": 1472.22,
 "fim": 1476.18,
 "en": "Our visitor gave a rather shamefaced laugh."
 },
 {
-"i": 226,
+"i": 224,
 "ini": 1476.18,
 "fim": 1483.42,
 "en": "\"Shillings have not been so plentiful with me as they once were,\" he remarked."
 },
 {
-"i": 227,
+"i": 225,
 "ini": 1483.42,
 "fim": 1490.96,
 "en": "\"I had no doubt that the gang of roughs who assaulted me had carried off both my hat and the bird."
 },
 {
-"i": 228,
+"i": 226,
 "ini": 1490.96,
 "fim": 1496.8,
 "en": "I did not care to spend more money in a hopeless attempt at recovering them.\""
 },
 {
-"i": 229,
+"i": 227,
 "ini": 1496.8,
 "fim": 1498.56,
 "en": "\"Very naturally."
 },
 {
-"i": 230,
+"i": 228,
 "ini": 1498.56,
 "fim": 1503.86,
 "en": "By the way, about the bird, we were compelled to eat it.\""
 },
 {
-"i": 231,
+"i": 229,
 "ini": 1503.86,
 "fim": 1505.68,
 "en": "\"To eat it!\""
 },
 {
-"i": 232,
+"i": 230,
 "ini": 1505.68,
 "fim": 1509.62,
 "en": "Our visitor half rose from his chair in his excitement."
 },
 {
-"i": 233,
+"i": 231,
 "ini": 1509.62,
 "fim": 1514.58,
 "en": "\"Yes, it would have been of no use to anyone had we not done so."
 },
 {
-"i": 234,
+"i": 232,
 "ini": 1514.58,
 "fim": 1523.62,
 "en": "But I presume that this other goose upon the sideboard, which is about the same weight and perfectly fresh, will answer your purpose equally well?\""
 },
 {
-"i": 235,
+"i": 233,
 "ini": 1523.62,
 "fim": 1530.36,
 "en": "\"Oh, certainly, certainly,\" answered Mr. Baker with a sigh of relief."
 },
 {
-"i": 236,
+"i": 234,
 "ini": 1530.36,
 "fim": 1537.52,
 "en": "\"Of course, we still have the feathers, legs, crop, and so on of your own bird, so if you wish — \""
 },
 {
-"i": 237,
+"i": 235,
 "ini": 1537.52,
 "fim": 1539.96,
 "en": "The man burst into a hearty laugh."
 },
 {
-"i": 238,
+"i": 236,
 "ini": 1539.96,
 "fim": 1555.76,
 "en": "\"They might be useful to me as relics of my adventure,\" said he, \"but beyond that I can hardly see what use the disjecta membra of my late acquaintance are going to be to me."
 },
 {
-"i": 239,
+"i": 237,
 "ini": 1555.76,
 "fim": 1566.34,
 "en": "No, sir, I think that, with your permission, I will confine my attentions to the excellent bird which I perceive upon the sideboard.\""
 },
 {
-"i": 240,
+"i": 238,
 "ini": 1566.34,
 "fim": 1571.76,
 "en": "Sherlock Holmes glanced sharply across at me with a slight shrug of his shoulders."
 },
 {
-"i": 241,
+"i": 239,
 "ini": 1571.76,
 "fim": 1576.3,
 "en": "\"There is your hat, then, and there your bird,\" said he."
 },
 {
-"i": 242,
+"i": 240,
 "ini": 1576.3,
 "fim": 1581.52,
 "en": "\"By the way, would it bore you to tell me where you got the other one from?"
 },
 {
-"i": 243,
+"i": 241,
 "ini": 1581.52,
 "fim": 1587.32,
 "en": "I am somewhat of a fowl fancier, and I have seldom seen a better grown goose.\""
 },
 {
-"i": 244,
+"i": 242,
 "ini": 1587.32,
 "fim": 1594.18,
 "en": "\"Certainly, sir,\" said Baker, who had risen and tucked his newly gained property under his arm."
 },
 {
-"i": 245,
+"i": 243,
 "ini": 1594.18,
 "fim": 1605.0,
 "en": "\"There are a few of us who frequent the Alpha Inn, near the Museum — we are to be found in the Museum itself during the day, you understand."
 },
 {
-"i": 246,
+"i": 244,
 "ini": 1605.0,
 "fim": 1619.46,
 "en": "This year our good host, Windigate by name, instituted a goose club, by which, on consideration of some few pence every week, we were each to receive a bird at Christmas."
 },
 {
-"i": 247,
+"i": 245,
 "ini": 1619.46,
 "fim": 1624.08,
 "en": "My pence were duly paid, and the rest is familiar to you."
 },
 {
-"i": 248,
+"i": 246,
 "ini": 1624.08,
 "fim": 1632.7,
 "en": "I am much indebted to you, sir, for a Scotch bonnet is fitted neither to my years nor my gravity.\""
 },
 {
-"i": 249,
+"i": 247,
 "ini": 1632.7,
 "fim": 1640.24,
 "en": "With a comical pomposity of manner he bowed solemnly to both of us and strode off upon his way."
 },
 {
-"i": 250,
+"i": 248,
 "ini": 1640.24,
 "fim": 1646.5,
 "en": "\"So much for Mr. Henry Baker,\" said Holmes when he had closed the door behind him."
 },
 {
-"i": 251,
+"i": 249,
 "ini": 1646.5,
 "fim": 1650.86,
 "en": "\"It is quite certain that he knows nothing whatever about the matter."
 },
 {
-"i": 252,
+"i": 250,
 "ini": 1650.86,
 "fim": 1652.98,
 "en": "Are you hungry, Watson?\""
 },
 {
-"i": 253,
+"i": 251,
 "ini": 1652.98,
 "fim": 1655.14,
 "en": "\"Not particularly.\""
 },
 {
-"i": 254,
+"i": 252,
 "ini": 1655.14,
 "fim": 1661.74,
 "en": "\"Then I suggest that we turn our dinner into a supper and follow up this clue while it is still hot.\""
 },
 {
-"i": 255,
+"i": 253,
 "ini": 1661.74,
 "fim": 1664.06,
 "en": "\"By all means.\""
 },
 {
-"i": 256,
+"i": 254,
 "ini": 1664.06,
 "fim": 1670.4,
 "en": "It was a bitter night, so we drew on our ulsters and wrapped cravats about our throats."
 },
 {
-"i": 257,
+"i": 255,
 "ini": 1670.4,
 "fim": 1680.3,
 "en": "Outside, the stars were shining coldly in a cloudless sky, and the breath of the passers-by blew out into smoke like so many pistol shots."
 },
 {
-"i": 258,
+"i": 256,
 "ini": 1680.3,
 "fim": 1692.24,
 "en": "Our footfalls rang out crisply and loudly as we swung through the doctors' quarter, Wimpole Street, Harley Street, and so through Wigmore Street into Oxford Street."
 },
 {
-"i": 259,
+"i": 257,
 "ini": 1692.24,
 "fim": 1702.96,
 "en": "In a quarter of an hour we were in Bloomsbury at the Alpha Inn, which is a small public-house at the corner of one of the streets which runs down into Holborn."
 },
 {
-"i": 260,
+"i": 258,
 "ini": 1702.96,
 "fim": 1711.44,
 "en": "Holmes pushed open the door of the private bar and ordered two glasses of beer from the ruddy-faced, white-aproned landlord."
 },
 {
-"i": 261,
+"i": 259,
 "ini": 1711.44,
 "fim": 1717.18,
 "en": "\"Your beer should be excellent if it is as good as your geese,\" said he."
 },
 {
-"i": 262,
+"i": 260,
 "ini": 1717.18,
 "fim": 1719.04,
 "en": "\"My geese!\""
 },
 {
-"i": 263,
+"i": 261,
 "ini": 1719.04,
 "fim": 1721.74,
 "en": "The man seemed surprised."
 },
 {
-"i": 264,
+"i": 262,
 "ini": 1721.74,
-"fim": 1723.16,
+"fim": 1723.2,
 "en": "\"Yes."
 },
 {
-"i": 265,
-"ini": 1723.16,
+"i": 263,
+"ini": 1723.2,
 "fim": 1729.42,
 "en": "I was speaking only half an hour ago to Mr. Henry Baker, who was a member of your goose club.\""
 },
 {
-"i": 266,
+"i": 264,
 "ini": 1729.42,
 "fim": 1732.34,
 "en": "\"Ah! yes, I see."
 },
 {
-"i": 267,
+"i": 265,
 "ini": 1732.34,
 "fim": 1735.82,
 "en": "But you see, sir, them's not our geese.\""
 },
 {
-"i": 268,
+"i": 266,
 "ini": 1735.82,
 "fim": 1737.02,
 "en": "\"Indeed!"
 },
 {
-"i": 269,
+"i": 267,
 "ini": 1737.02,
 "fim": 1738.22,
 "en": "Whose, then?\""
 },
 {
-"i": 270,
+"i": 268,
 "ini": 1738.22,
 "fim": 1742.56,
 "en": "\"Well, I got the two dozen from a salesman in Covent Garden.\""
 },
 {
-"i": 271,
+"i": 269,
 "ini": 1742.56,
 "fim": 1743.94,
 "en": "\"Indeed?"
 },
 {
-"i": 272,
+"i": 270,
 "ini": 1743.94,
 "fim": 1745.38,
 "en": "I know some of them."
 },
 {
-"i": 273,
+"i": 271,
 "ini": 1745.38,
 "fim": 1746.84,
 "en": "Which was it?\""
 },
 {
-"i": 274,
+"i": 272,
 "ini": 1746.84,
 "fim": 1749.24,
 "en": "\"Breckinridge is his name.\""
 },
 {
-"i": 275,
+"i": 273,
 "ini": 1749.24,
 "fim": 1750.22,
 "en": "\"Ah!"
 },
 {
-"i": 276,
+"i": 274,
 "ini": 1750.22,
 "fim": 1751.9,
 "en": "I don't know him."
 },
 {
-"i": 277,
+"i": 275,
 "ini": 1751.9,
 "fim": 1757.24,
 "en": "Well, here's your good health landlord, and prosperity to your house."
 },
 {
-"i": 278,
+"i": 276,
 "ini": 1757.24,
 "fim": 1758.78,
 "en": "Good-night.\""
 },
 {
-"i": 279,
+"i": 277,
 "ini": 1758.78,
 "fim": 1766.16,
 "en": "\"Now for Mr. Breckinridge,\" he continued, buttoning up his coat as we came out into the frosty air."
 },
 {
-"i": 280,
+"i": 278,
 "ini": 1766.16,
 "fim": 1780.4,
 "en": "\"Remember, Watson that though we have so homely a thing as a goose at one end of this chain, we have at the other a man who will certainly get seven years' penal servitude unless we can establish his innocence."
 },
 {
-"i": 281,
+"i": 279,
 "ini": 1780.4,
 "fim": 1793.1,
 "en": "It is possible that our inquiry may but confirm his guilt; but, in any case, we have a line of investigation which has been missed by the police, and which a singular chance has placed in our hands."
 },
 {
-"i": 282,
+"i": 280,
 "ini": 1793.1,
 "fim": 1795.96,
 "en": "Let us follow it out to the bitter end."
 },
 {
-"i": 283,
+"i": 281,
 "ini": 1795.96,
 "fim": 1799.96,
 "en": "Faces to the south, then, and quick march!\""
 },
 {
-"i": 284,
+"i": 282,
 "ini": 1799.96,
 "fim": 1808.0,
 "en": "We passed across Holborn, down Endell Street, and so through a zigzag of slums to Covent Garden Market."
 },
 {
-"i": 285,
+"i": 283,
 "ini": 1808.0,
 "fim": 1820.34,
 "en": "One of the largest stalls bore the name of Breckinridge upon it, and the proprietor a horsey-looking man, with a sharp face and trim side-whiskers was helping a boy to put up the shutters."
 },
 {
-"i": 286,
+"i": 284,
 "ini": 1820.34,
 "fim": 1821.72,
 "en": "\"Good-evening."
 },
 {
-"i": 287,
+"i": 285,
 "ini": 1821.72,
 "fim": 1824.88,
 "en": "It's a cold night,\" said Holmes."
 },
 {
-"i": 288,
+"i": 286,
 "ini": 1824.88,
 "fim": 1829.78,
 "en": "The salesman nodded and shot a questioning glance at my companion."
 },
 {
-"i": 289,
+"i": 287,
 "ini": 1829.78,
 "fim": 1836.38,
 "en": "\"Sold out of geese, I see,\" continued Holmes, pointing at the bare slabs of marble."
 },
 {
-"i": 290,
+"i": 288,
 "ini": 1836.38,
 "fim": 1840.14,
 "en": "\"Let you have five hundred to-morrow morning.\""
 },
 {
-"i": 291,
+"i": 289,
 "ini": 1840.14,
 "fim": 1842.08,
 "en": "\"That's no good.\""
 },
 {
-"i": 292,
+"i": 290,
 "ini": 1842.08,
 "fim": 1846.2,
 "en": "\"Well, there are some on the stall with the gas-flare.\""
 },
 {
-"i": 293,
+"i": 291,
 "ini": 1846.2,
 "fim": 1849.72,
 "en": "\"Ah, but I was recommended to you.\""
 },
 {
-"i": 294,
+"i": 292,
 "ini": 1849.72,
 "fim": 1851.4,
 "en": "\"Who by?\""
 },
 {
-"i": 295,
+"i": 293,
 "ini": 1851.4,
 "fim": 1853.76,
 "en": "\"The landlord of the Alpha.\""
 },
 {
-"i": 296,
+"i": 294,
 "ini": 1853.76,
 "fim": 1857.94,
 "en": "\"Oh, yes; I sent him a couple of dozen.\""
 },
 {
-"i": 297,
+"i": 295,
 "ini": 1857.94,
 "fim": 1860.62,
 "en": "\"Fine birds they were, too."
 },
 {
-"i": 298,
+"i": 296,
 "ini": 1860.62,
 "fim": 1863.0,
 "en": "Now where did you get them from?\""
 },
 {
-"i": 299,
+"i": 297,
 "ini": 1863.0,
 "fim": 1868.6,
 "en": "To my surprise the question provoked a burst of anger from the salesman."
 },
 {
-"i": 300,
+"i": 298,
 "ini": 1868.6,
 "fim": 1876.8,
 "en": "\"Now, then, mister,\" said he, with his head cocked and his arms akimbo, \"what are you driving at?"
 },
 {
-"i": 301,
+"i": 299,
 "ini": 1876.8,
 "fim": 1879.18,
 "en": "Let's have it straight, now.\""
 },
 {
-"i": 302,
+"i": 300,
 "ini": 1879.18,
 "fim": 1880.98,
 "en": "\"It is straight enough."
 },
 {
-"i": 303,
+"i": 301,
 "ini": 1880.98,
 "fim": 1885.46,
 "en": "I should like to know who sold you the geese which you supplied to the Alpha.\""
 },
 {
-"i": 304,
+"i": 302,
 "ini": 1885.46,
 "fim": 1888.38,
 "en": "\"Well then, I shan't tell you."
 },
 {
-"i": 305,
+"i": 303,
 "ini": 1888.38,
 "fim": 1890.24,
 "en": "So now!\""
 },
 {
-"i": 306,
+"i": 304,
 "ini": 1890.24,
 "fim": 1897.28,
 "en": "\"Oh, it is a matter of no importance; but I don't know why you should be so warm over such a trifle.\""
 },
 {
-"i": 307,
+"i": 305,
 "ini": 1897.28,
 "fim": 1898.58,
 "en": "\"Warm!"
 },
 {
-"i": 308,
+"i": 306,
 "ini": 1898.58,
 "fim": 1902.84,
 "en": "You'd be as warm, maybe, if you were as pestered as I am."
 },
 {
-"i": 309,
+"i": 307,
 "ini": 1902.84,
 "fim": 1915.96,
 "en": "When I pay good money for a good article there should be an end of the business; but it's 'Where are the geese?' and 'Who did you sell the geese to?' and 'What will you take for the geese?'"
 },
 {
-"i": 310,
+"i": 308,
 "ini": 1915.96,
 "fim": 1922.0,
 "en": "One would think they were the only geese in the world, to hear the fuss that is made over them.\""
 },
 {
-"i": 311,
+"i": 309,
 "ini": 1922.0,
 "fim": 1929.26,
 "en": "\"Well, I have no connection with any other people who have been making inquiries,\" said Holmes carelessly."
 },
 {
-"i": 312,
+"i": 310,
 "ini": 1929.26,
 "fim": 1932.68,
 "en": "\"If you won't tell us the bet is off, that is all."
 },
 {
-"i": 313,
+"i": 311,
 "ini": 1932.68,
 "fim": 1940.84,
 "en": "But I'm always ready to back my opinion on a matter of fowls, and I have a fiver on it that the bird I ate is country bred.\""
 },
 {
-"i": 314,
+"i": 312,
 "ini": 1940.84,
 "fim": 1946.96,
 "en": "\"Well, then, you've lost your fiver, for it's town bred,\" snapped the salesman."
 },
 {
-"i": 315,
+"i": 313,
 "ini": 1946.96,
 "fim": 1949.3,
 "en": "\"It's nothing of the kind.\""
 },
 {
-"i": 316,
+"i": 314,
 "ini": 1949.3,
 "fim": 1951.52,
 "en": "\"I say it is.\""
 },
 {
-"i": 317,
+"i": 315,
 "ini": 1951.52,
 "fim": 1953.46,
 "en": "\"I don't believe it.\""
 },
 {
-"i": 318,
+"i": 316,
 "ini": 1953.46,
 "fim": 1959.92,
 "en": "\"D'you think you know more about fowls than I, who have handled them ever since I was a nipper?"
 },
 {
-"i": 319,
+"i": 317,
 "ini": 1959.92,
 "fim": 1965.44,
 "en": "I tell you, all those birds that went to the Alpha were town bred.\""
 },
 {
-"i": 320,
+"i": 318,
 "ini": 1965.44,
 "fim": 1968.4,
 "en": "\"You'll never persuade me to believe that.\""
 },
 {
-"i": 321,
+"i": 319,
 "ini": 1968.4,
 "fim": 1970.72,
 "en": "\"Will you bet, then?\""
 },
 {
-"i": 322,
+"i": 320,
 "ini": 1970.72,
 "fim": 1974.62,
 "en": "\"It's merely taking your money, for I know that I am right."
 },
 {
-"i": 323,
+"i": 321,
 "ini": 1974.62,
 "fim": 1979.5,
 "en": "But I'll have a sovereign on with you, just to teach you not to be obstinate.\""
 },
 {
-"i": 324,
+"i": 322,
 "ini": 1979.5,
 "fim": 1982.2,
 "en": "The salesman chuckled grimly."
 },
 {
-"i": 325,
+"i": 323,
 "ini": 1982.2,
 "fim": 1985.84,
 "en": "\"Bring me the books, Bill,\" said he."
 },
 {
-"i": 326,
+"i": 324,
 "ini": 1985.84,
 "fim": 1994.74,
 "en": "The small boy brought round a small thin volume and a great greasy-backed one, laying them out together beneath the hanging lamp."
 },
 {
-"i": 327,
+"i": 325,
 "ini": 1994.74,
 "fim": 2007.44,
 "en": "\"Now then, Mr. Cocksure,\" said the salesman, \"I thought that I was out of geese, but before I finish you'll find that there is still one left in my shop."
 },
 {
-"i": 328,
+"i": 326,
 "ini": 2007.44,
 "fim": 2009.78,
 "en": "You see this little book?\""
 },
 {
-"i": 329,
+"i": 327,
 "ini": 2009.78,
 "fim": 2011.18,
 "en": "\"Well?\""
 },
 {
-"i": 330,
+"i": 328,
 "ini": 2011.18,
 "fim": 2014.54,
 "en": "\"That's the list of the folk from whom I buy."
 },
 {
-"i": 331,
+"i": 329,
 "ini": 2014.54,
 "fim": 2015.86,
 "en": "D'you see?"
 },
 {
-"i": 332,
+"i": 330,
 "ini": 2015.86,
 "fim": 2024.96,
 "en": "Well, then, here on this page are the country folk, and the numbers after their names are where their accounts are in the big ledger."
 },
 {
-"i": 333,
+"i": 331,
 "ini": 2024.96,
 "fim": 2026.24,
 "en": "Now, then!"
 },
 {
-"i": 334,
+"i": 332,
 "ini": 2026.24,
 "fim": 2029.22,
 "en": "You see this other page in red ink?"
 },
 {
-"i": 335,
+"i": 333,
 "ini": 2029.22,
 "fim": 2032.74,
 "en": "Well, that is a list of my town suppliers."
 },
 {
-"i": 336,
+"i": 334,
 "ini": 2032.74,
 "fim": 2035.1,
 "en": "Now, look at that third name."
 },
 {
-"i": 337,
+"i": 335,
 "ini": 2035.1,
 "fim": 2037.64,
 "en": "Just read it out to me.\""
 },
 {
-"i": 338,
+"i": 336,
 "ini": 2037.64,
 "fim": 2045.14,
 "en": "\"Mrs. Oakshott, 117, Brixton Road — 249,\" read Holmes."
 },
 {
-"i": 339,
+"i": 337,
 "ini": 2045.14,
 "fim": 2046.76,
 "en": "\"Quite so."
 },
 {
-"i": 340,
+"i": 338,
 "ini": 2046.76,
 "fim": 2049.58,
 "en": "Now turn that up in the ledger.\""
 },
 {
-"i": 341,
+"i": 339,
 "ini": 2049.58,
 "fim": 2052.66,
 "en": "Holmes turned to the page indicated."
 },
 {
-"i": 342,
+"i": 340,
 "ini": 2052.66,
 "fim": 2060.22,
 "en": "\"Here you are, 'Mrs. Oakshott, 117, Brixton Road, egg and poultry supplier.'\""
 },
 {
-"i": 343,
+"i": 341,
 "ini": 2060.22,
 "fim": 2063.58,
 "en": "\"Now, then, what's the last entry?\""
 },
 {
-"i": 344,
+"i": 342,
 "ini": 2063.58,
 "fim": 2065.86,
 "en": "\"'December 22nd."
 },
 {
-"i": 345,
+"i": 343,
 "ini": 2065.86,
 "fim": 2068.32,
 "en": "Twenty-four geese at 7s."
 },
 {
-"i": 346,
+"i": 344,
 "ini": 2068.32,
 "fim": 2069.72,
 "en": "6d.'\""
 },
 {
-"i": 347,
+"i": 345,
 "ini": 2069.72,
 "fim": 2071.04,
 "en": "\"Quite so."
 },
 {
-"i": 348,
+"i": 346,
 "ini": 2071.04,
 "fim": 2072.46,
 "en": "There you are."
 },
 {
-"i": 349,
+"i": 347,
 "ini": 2072.46,
 "fim": 2074.2,
 "en": "And underneath?\""
 },
 {
-"i": 350,
+"i": 348,
 "ini": 2074.2,
 "fim": 2079.24,
 "en": "\"'Sold to Mr. Windigate of the Alpha, at 12s.'\""
 },
 {
-"i": 351,
+"i": 349,
 "ini": 2079.24,
 "fim": 2082.38,
 "en": "\"What have you to say now?\""
 },
 {
-"i": 352,
+"i": 350,
 "ini": 2082.38,
 "fim": 2085.54,
 "en": "Sherlock Holmes looked deeply chagrined."
 },
 {
-"i": 353,
+"i": 351,
 "ini": 2085.54,
 "fim": 2094.56,
 "en": "He drew a sovereign from his pocket and threw it down upon the slab, turning away with the air of a man whose disgust is too deep for words."
 },
 {
-"i": 354,
+"i": 352,
 "ini": 2094.56,
 "fim": 2101.88,
 "en": "A few yards off he stopped under a lamp-post and laughed in the hearty, noiseless fashion which was peculiar to him."
 },
 {
-"i": 355,
+"i": 353,
 "ini": 2101.88,
 "fim": 2113.64,
 "en": "\"When you see a man with whiskers of that cut and the 'Pink 'un' protruding out of his pocket, you can always draw him by a bet,\" said he."
 },
 {
-"i": 356,
+"i": 354,
 "ini": 2113.64,
 "fim": 2125.94,
 "en": "\"I daresay that if I had put 100 pounds down in front of him, that man would not have given me such complete information as was drawn from him by the idea that he was doing me on a wager."
 },
 {
-"i": 357,
+"i": 355,
 "ini": 2125.94,
 "fim": 2140.66,
 "en": "Well, Watson, we are, I fancy, nearing the end of our quest, and the only point which remains to be determined is whether we should go on to this Mrs. Oakshott to-night, or whether we should reserve it for to-morrow."
 },
 {
-"i": 358,
+"i": 356,
 "ini": 2140.66,
 "fim": 2149.22,
 "en": "It is clear from what that surly fellow said that there are others besides ourselves who are anxious about the matter, and I should — \""
 },
 {
-"i": 359,
+"i": 357,
 "ini": 2149.22,
 "fim": 2156.3,
 "en": "His remarks were suddenly cut short by a loud hubbub which broke out from the stall which we had just left."
 },
 {
-"i": 360,
+"i": 358,
 "ini": 2156.3,
 "fim": 2172.64,
 "en": "Turning round we saw a little rat-faced fellow standing in the centre of the circle of yellow light which was thrown by the swinging lamp, while Breckinridge, the salesman, framed in the door of his stall, was shaking his fists fiercely at the cringing figure."
 },
 {
-"i": 361,
+"i": 359,
 "ini": 2172.64,
 "fim": 2177.16,
 "en": "\"I've had enough of you and your geese,\" he shouted."
 },
 {
-"i": 362,
+"i": 360,
 "ini": 2177.16,
 "fim": 2180.16,
 "en": "\"I wish you were all at the devil together."
 },
 {
-"i": 363,
+"i": 361,
 "ini": 2180.16,
 "fim": 2185.36,
 "en": "If you come pestering me any more with your silly talk I'll set the dog at you."
 },
 {
-"i": 364,
+"i": 362,
 "ini": 2185.36,
 "fim": 2191.3,
 "en": "You bring Mrs. Oakshott here and I'll answer her, but what have you to do with it?"
 },
 {
-"i": 365,
+"i": 363,
 "ini": 2191.3,
 "fim": 2194.24,
 "en": "Did I buy the geese off you?\""
 },
 {
-"i": 366,
+"i": 364,
 "ini": 2194.24,
 "fim": 2200.12,
 "en": "\"No; but one of them was mine all the same,\" whined the little man."
 },
 {
-"i": 367,
+"i": 365,
 "ini": 2200.12,
 "fim": 2203.84,
 "en": "\"Well, then, ask Mrs. Oakshott for it.\""
 },
 {
-"i": 368,
+"i": 366,
 "ini": 2203.84,
 "fim": 2206.7,
 "en": "\"She told me to ask you.\""
 },
 {
-"i": 369,
+"i": 367,
 "ini": 2206.7,
 "fim": 2210.78,
 "en": "\"Well, you can ask the King of Proosia, for all I care."
 },
 {
-"i": 370,
+"i": 368,
 "ini": 2210.78,
 "fim": 2212.54,
 "en": "I've had enough of it."
 },
 {
-"i": 371,
+"i": 369,
 "ini": 2212.54,
 "fim": 2214.1,
 "en": "Get out of this!\""
 },
 {
-"i": 372,
+"i": 370,
 "ini": 2214.1,
 "fim": 2219.4,
 "en": "He rushed fiercely forward, and the inquirer flitted away into the darkness."
 },
 {
-"i": 373,
+"i": 371,
 "ini": 2219.4,
 "fim": 2225.56,
 "en": "\"Ha! this may save us a visit to Brixton Road,\" whispered Holmes."
 },
 {
-"i": 374,
+"i": 372,
 "ini": 2225.56,
 "fim": 2229.66,
 "en": "\"Come with me, and we will see what is to be made of this fellow.\""
 },
 {
-"i": 375,
+"i": 373,
 "ini": 2229.66,
 "fim": 2240.26,
 "en": "Striding through the scattered knots of people who lounged round the flaring stalls, my companion speedily overtook the little man and touched him upon the shoulder."
 },
 {
-"i": 376,
+"i": 374,
 "ini": 2240.26,
 "fim": 2247.48,
 "en": "He sprang round, and I could see in the gas-light that every vestige of colour had been driven from his face."
 },
 {
-"i": 377,
+"i": 375,
 "ini": 2247.48,
 "fim": 2249.92,
 "en": "\"Who are you, then?"
 },
 {
-"i": 378,
+"i": 376,
 "ini": 2249.92,
 "fim": 2254.06,
 "en": "What do you want?\" he asked in a quavering voice."
 },
 {
-"i": 379,
+"i": 377,
 "ini": 2254.06,
 "fim": 2262.96,
 "en": "\"You will excuse me,\" said Holmes blandly, \"but I could not help overhearing the questions which you put to the salesman just now."
 },
 {
-"i": 380,
+"i": 378,
 "ini": 2262.96,
 "fim": 2266.26,
 "en": "I think that I could be of assistance to you.\""
 },
 {
-"i": 381,
+"i": 379,
 "ini": 2266.26,
 "fim": 2267.66,
 "en": "\"You?"
 },
 {
-"i": 382,
+"i": 380,
 "ini": 2267.66,
 "fim": 2269.04,
 "en": "Who are you?"
 },
 {
-"i": 383,
+"i": 381,
 "ini": 2269.04,
 "fim": 2272.02,
 "en": "How could you know anything of the matter?\""
 },
 {
-"i": 384,
+"i": 382,
 "ini": 2272.02,
 "fim": 2274.72,
 "en": "\"My name is Sherlock Holmes."
 },
 {
-"i": 385,
+"i": 383,
 "ini": 2274.72,
 "fim": 2278.38,
 "en": "It is my business to know what other people don't know.\""
 },
 {
-"i": 386,
+"i": 384,
 "ini": 2278.38,
 "fim": 2281.64,
 "en": "\"But you can know nothing of this?\""
 },
 {
-"i": 387,
+"i": 385,
 "ini": 2281.64,
 "fim": 2284.68,
 "en": "\"Excuse me, I know everything of it."
 },
 {
-"i": 388,
+"i": 386,
 "ini": 2284.68,
 "fim": 2301.22,
 "en": "You are endeavouring to trace some geese which were sold by Mrs. Oakshott, of Brixton Road, to a salesman named Breckinridge, by him in turn to Mr. Windigate, of the Alpha, and by him to his club, of which Mr. Henry Baker is a member.\""
 },
 {
-"i": 389,
+"i": 387,
 "ini": 2301.22,
 "fim": 2310.38,
 "en": "\"Oh, sir, you are the very man whom I have longed to meet,\" cried the little fellow with outstretched hands and quivering fingers."
 },
 {
-"i": 390,
+"i": 388,
 "ini": 2310.38,
 "fim": 2314.94,
 "en": "\"I can hardly explain to you how interested I am in this matter.\""
 },
 {
-"i": 391,
+"i": 389,
 "ini": 2314.94,
 "fim": 2318.84,
 "en": "Sherlock Holmes hailed a four-wheeler which was passing."
 },
 {
-"i": 392,
+"i": 390,
 "ini": 2318.84,
 "fim": 2326.82,
 "en": "\"In that case we had better discuss it in a cosy room rather than in this wind-swept market-place,\" said he."
 },
 {
-"i": 393,
+"i": 391,
 "ini": 2326.82,
 "fim": 2332.6,
 "en": "\"But pray tell me, before we go farther, who it is that I have the pleasure of assisting.\""
 },
 {
-"i": 394,
+"i": 392,
 "ini": 2332.6,
 "fim": 2335.46,
 "en": "The man hesitated for an instant."
 },
 {
-"i": 395,
+"i": 393,
 "ini": 2335.46,
 "fim": 2341.02,
 "en": "\"My name is John Robinson,\" he answered with a sidelong glance."
 },
 {
-"i": 396,
+"i": 394,
 "ini": 2341.02,
 "fim": 2345.9,
 "en": "\"No, no; the real name,\" said Holmes sweetly."
 },
 {
-"i": 397,
+"i": 395,
 "ini": 2345.9,
 "fim": 2350.02,
 "en": "\"It is always awkward doing business with an alias.\""
 },
 {
-"i": 398,
+"i": 396,
 "ini": 2350.02,
 "fim": 2353.76,
 "en": "A flush sprang to the white cheeks of the stranger."
 },
 {
-"i": 399,
+"i": 397,
 "ini": 2353.76,
 "fim": 2359.4,
 "en": "\"Well then,\" said he, \"my real name is James Ryder.\""
 },
 {
-"i": 400,
+"i": 398,
 "ini": 2359.4,
 "fim": 2361.3,
 "en": "\"Precisely so."
 },
 {
-"i": 401,
+"i": 399,
 "ini": 2361.3,
 "fim": 2364.56,
 "en": "Head attendant at the Hotel Cosmopolitan."
 },
 {
-"i": 402,
+"i": 400,
 "ini": 2364.56,
 "fim": 2371.1,
 "en": "Pray step into the cab, and I shall soon be able to tell you everything which you would wish to know.\""
 },
 {
-"i": 403,
+"i": 401,
 "ini": 2371.1,
 "fim": 2383.86,
 "en": "The little man stood glancing from one to the other of us with half-frightened, half-hopeful eyes, as one who is not sure whether he is on the verge of a windfall or of a catastrophe."
 },
 {
-"i": 404,
+"i": 402,
 "ini": 2383.86,
 "fim": 2389.6,
 "en": "Then he stepped into the cab, and in half an hour we were back in the sitting-room at Baker Street."
 },
 {
-"i": 405,
+"i": 403,
 "ini": 2389.6,
 "fim": 2401.4,
 "en": "Nothing had been said during our drive, but the high, thin breathing of our new companion, and the claspings and unclaspings of his hands, spoke of the nervous tension within him."
 },
 {
-"i": 406,
+"i": 404,
 "ini": 2401.4,
 "fim": 2406.48,
 "en": "\"Here we are!\" said Holmes cheerily as we filed into the room."
 },
 {
-"i": 407,
+"i": 405,
 "ini": 2406.48,
 "fim": 2409.48,
 "en": "\"The fire looks very seasonable in this weather."
 },
 {
-"i": 408,
+"i": 406,
 "ini": 2409.48,
 "fim": 2411.9,
 "en": "You look cold, Mr. Ryder."
 },
 {
-"i": 409,
+"i": 407,
 "ini": 2411.9,
 "fim": 2413.9,
 "en": "Pray take the basket-chair."
 },
 {
-"i": 410,
+"i": 408,
 "ini": 2413.9,
 "fim": 2418.94,
 "en": "I will just put on my slippers before we settle this little matter of yours."
 },
 {
-"i": 411,
+"i": 409,
 "ini": 2418.94,
 "fim": 2420.36,
 "en": "Now, then!"
 },
 {
-"i": 412,
+"i": 410,
 "ini": 2420.36,
 "fim": 2423.38,
 "en": "You want to know what became of those geese?\""
 },
 {
-"i": 413,
+"i": 411,
 "ini": 2423.38,
 "fim": 2425.0,
 "en": "\"Yes, sir.\""
 },
 {
-"i": 414,
+"i": 412,
 "ini": 2425.0,
 "fim": 2428.56,
 "en": "\"Or rather, I fancy, of that goose."
 },
 {
-"i": 415,
+"i": 413,
 "ini": 2428.56,
 "fim": 2436.28,
 "en": "It was one bird, I imagine in which you were interested — white, with a black bar across the tail.\""
 },
 {
-"i": 416,
+"i": 414,
 "ini": 2436.28,
 "fim": 2438.88,
 "en": "Ryder quivered with emotion."
 },
 {
-"i": 417,
+"i": 415,
 "ini": 2438.88,
 "fim": 2444.08,
 "en": "\"Oh, sir,\" he cried, \"can you tell me where it went to?\""
 },
 {
-"i": 418,
+"i": 416,
 "ini": 2444.08,
 "fim": 2446.04,
 "en": "\"It came here.\""
 },
 {
-"i": 419,
+"i": 417,
 "ini": 2446.04,
 "fim": 2447.38,
 "en": "\"Here?\""
 },
 {
-"i": 420,
+"i": 418,
 "ini": 2447.38,
 "fim": 2451.58,
 "en": "\"Yes, and a most remarkable bird it proved."
 },
 {
-"i": 421,
+"i": 419,
 "ini": 2451.58,
 "fim": 2454.58,
 "en": "I don't wonder that you should take an interest in it."
 },
 {
-"i": 422,
+"i": 420,
 "ini": 2454.58,
 "fim": 2461.42,
 "en": "It laid an egg after it was dead — the bonniest, brightest little blue egg that ever was seen."
 },
 {
-"i": 423,
+"i": 421,
 "ini": 2461.42,
 "fim": 2464.1,
 "en": "I have it here in my museum.\""
 },
 {
-"i": 424,
+"i": 422,
 "ini": 2464.1,
 "fim": 2469.9,
 "en": "Our visitor staggered to his feet and clutched the mantelpiece with his right hand."
 },
 {
-"i": 425,
+"i": 423,
 "ini": 2469.9,
 "fim": 2479.72,
 "en": "Holmes unlocked his strong-box and held up the blue carbuncle, which shone out like a star, with a cold, brilliant, many-pointed radiance."
 },
 {
-"i": 426,
+"i": 424,
 "ini": 2479.72,
 "fim": 2486.1,
 "en": "Ryder stood glaring with a drawn face, uncertain whether to claim or to disown it."
 },
 {
-"i": 427,
+"i": 425,
 "ini": 2486.1,
 "fim": 2490.06,
 "en": "\"The game's up, Ryder,\" said Holmes quietly."
 },
 {
-"i": 428,
+"i": 426,
 "ini": 2490.06,
 "fim": 2493.46,
 "en": "\"Hold up, man, or you'll be into the fire!"
 },
 {
-"i": 429,
+"i": 427,
 "ini": 2493.46,
 "fim": 2496.22,
 "en": "Give him an arm back into his chair, Watson."
 },
 {
-"i": 430,
+"i": 428,
 "ini": 2496.22,
 "fim": 2500.46,
 "en": "He's not got blood enough to go in for felony with impunity."
 },
 {
-"i": 431,
+"i": 429,
 "ini": 2500.46,
 "fim": 2502.64,
 "en": "Give him a dash of brandy."
 },
 {
-"i": 432,
+"i": 430,
 "ini": 2502.64,
 "fim": 2503.92,
 "en": "So!"
 },
 {
-"i": 433,
+"i": 431,
 "ini": 2503.92,
 "fim": 2506.58,
 "en": "Now he looks a little more human."
 },
 {
-"i": 434,
+"i": 432,
 "ini": 2506.58,
 "fim": 2509.62,
 "en": "What a shrimp it is, to be sure!\""
 },
 {
-"i": 435,
+"i": 433,
 "ini": 2509.62,
 "fim": 2520.3,
 "en": "For a moment he had staggered and nearly fallen, but the brandy brought a tinge of colour into his cheeks, and he sat staring with frightened eyes at his accuser."
 },
 {
-"i": 436,
+"i": 434,
 "ini": 2520.3,
 "fim": 2528.92,
 "en": "\"I have almost every link in my hands, and all the proofs which I could possibly need, so there is little which you need tell me."
 },
 {
-"i": 437,
+"i": 435,
 "ini": 2528.92,
 "fim": 2533.42,
 "en": "Still, that little may as well be cleared up to make the case complete."
 },
 {
-"i": 438,
+"i": 436,
 "ini": 2533.42,
 "fim": 2538.46,
 "en": "You had heard, Ryder, of this blue stone of the Countess of Morcar's?\""
 },
 {
-"i": 439,
+"i": 437,
 "ini": 2538.46,
 "fim": 2545.3,
 "en": "\"It was Catherine Cusack who told me of it,\" said he in a crackling voice."
 },
 {
-"i": 440,
+"i": 438,
 "ini": 2545.3,
 "fim": 2548.86,
 "en": "\"I see — her ladyship's waiting-maid."
 },
 {
-"i": 441,
+"i": 439,
 "ini": 2548.86,
 "fim": 2560.58,
 "en": "Well, the temptation of sudden wealth so easily acquired was too much for you, as it has been for better men before you; but you were not very scrupulous in the means you used."
 },
 {
-"i": 442,
+"i": 440,
 "ini": 2560.58,
 "fim": 2566.0,
 "en": "It seems to me, Ryder, that there is the making of a very pretty villain in you."
 },
 {
-"i": 443,
+"i": 441,
 "ini": 2566.0,
 "fim": 2575.82,
 "en": "You knew that this man Horner, the plumber, had been concerned in some such matter before, and that suspicion would rest the more readily upon him."
 },
 {
-"i": 444,
+"i": 442,
 "ini": 2575.82,
 "fim": 2577.6,
 "en": "What did you do, then?"
 },
 {
-"i": 445,
+"i": 443,
 "ini": 2577.6,
 "fim": 2586.56,
 "en": "You made some small job in my lady's room — you and your confederate Cusack — and you managed that he should be the man sent for."
 },
 {
-"i": 446,
+"i": 444,
 "ini": 2586.56,
 "fim": 2594.78,
 "en": "Then, when he had left, you rifled the jewel-case, raised the alarm, and had this unfortunate man arrested."
 },
 {
-"i": 447,
+"i": 445,
 "ini": 2594.78,
 "fim": 2596.06,
 "en": "You then — \""
 },
 {
-"i": 448,
+"i": 446,
 "ini": 2596.06,
 "fim": 2601.66,
 "en": "Ryder threw himself down suddenly upon the rug and clutched at my companion's knees."
 },
 {
-"i": 449,
+"i": 447,
 "ini": 2601.66,
 "fim": 2605.9,
 "en": "\"For God's sake, have mercy!\" he shrieked."
 },
 {
-"i": 450,
+"i": 448,
 "ini": 2605.9,
 "fim": 2607.7,
 "en": "\"Think of my father!"
 },
 {
-"i": 451,
+"i": 449,
 "ini": 2607.7,
 "fim": 2609.12,
 "en": "Of my mother!"
 },
 {
-"i": 452,
+"i": 450,
 "ini": 2609.12,
 "fim": 2611.44,
 "en": "It would break their hearts."
 },
 {
-"i": 453,
+"i": 451,
 "ini": 2611.44,
 "fim": 2613.82,
 "en": "I never went wrong before!"
 },
 {
-"i": 454,
+"i": 452,
 "ini": 2613.82,
 "fim": 2615.36,
 "en": "I never will again."
 },
 {
-"i": 455,
+"i": 453,
 "ini": 2615.36,
 "fim": 2616.66,
 "en": "I swear it."
 },
 {
-"i": 456,
+"i": 454,
 "ini": 2616.66,
 "fim": 2618.68,
 "en": "I'll swear it on a Bible."
 },
 {
-"i": 457,
+"i": 455,
 "ini": 2618.68,
 "fim": 2621.18,
 "en": "Oh, don't bring it into court!"
 },
 {
-"i": 458,
+"i": 456,
 "ini": 2621.18,
 "fim": 2623.64,
 "en": "For Christ's sake, don't!\""
 },
 {
-"i": 459,
+"i": 457,
 "ini": 2623.64,
 "fim": 2628.12,
 "en": "\"Get back into your chair!\" said Holmes sternly."
 },
 {
-"i": 460,
+"i": 458,
 "ini": 2628.12,
 "fim": 2636.9,
 "en": "\"It is very well to cringe and crawl now, but you thought little enough of this poor Horner in the dock for a crime of which he knew nothing.\""
 },
 {
-"i": 461,
+"i": 459,
 "ini": 2636.9,
 "fim": 2639.44,
 "en": "\"I will fly, Mr. Holmes."
 },
 {
-"i": 462,
+"i": 460,
 "ini": 2639.44,
 "fim": 2641.46,
 "en": "I will leave the country, sir."
 },
 {
-"i": 463,
+"i": 461,
 "ini": 2641.46,
 "fim": 2644.34,
 "en": "Then the charge against him will break down.\""
 },
 {
-"i": 464,
+"i": 462,
 "ini": 2644.34,
 "fim": 2645.32,
 "en": "\"Hum!"
 },
 {
-"i": 465,
+"i": 463,
 "ini": 2645.32,
 "fim": 2647.2,
 "en": "We will talk about that."
 },
 {
-"i": 466,
+"i": 464,
 "ini": 2647.2,
 "fim": 2650.5,
 "en": "And now let us hear a true account of the next act."
 },
 {
-"i": 467,
+"i": 465,
 "ini": 2650.5,
 "fim": 2655.88,
 "en": "How came the stone into the goose, and how came the goose into the open market?"
 },
 {
-"i": 468,
+"i": 466,
 "ini": 2655.88,
 "fim": 2660.72,
 "en": "Tell us the truth, for there lies your only hope of safety.\""
 },
 {
-"i": 469,
+"i": 467,
 "ini": 2660.72,
 "fim": 2664.76,
 "en": "Ryder passed his tongue over his parched lips."
 },
 {
-"i": 470,
+"i": 468,
 "ini": 2664.76,
 "fim": 2669.78,
 "en": "\"I will tell you it just as it happened, sir,\" said he."
 },
 {
-"i": 471,
+"i": 469,
 "ini": 2669.78,
 "fim": 2683.46,
 "en": "\"When Horner had been arrested, it seemed to me that it would be best for me to get away with the stone at once, for I did not know at what moment the police might not take it into their heads to search me and my room."
 },
 {
-"i": 472,
+"i": 470,
 "ini": 2683.46,
 "fim": 2687.06,
 "en": "There was no place about the hotel where it would be safe."
 },
 {
-"i": 473,
+"i": 471,
 "ini": 2687.06,
 "fim": 2692.68,
 "en": "I went out, as if on some commission, and I made for my sister's house."
 },
 {
-"i": 474,
+"i": 472,
 "ini": 2692.68,
 "fim": 2699.86,
 "en": "She had married a man named Oakshott, and lived in Brixton Road, where she fattened fowls for the market."
 },
 {
-"i": 475,
+"i": 473,
 "ini": 2699.86,
 "fim": 2713.42,
 "en": "All the way there every man I met seemed to me to be a policeman or a detective; and, for all that it was a cold night, the sweat was pouring down my face before I came to the Brixton Road."
 },
 {
-"i": 476,
+"i": 474,
 "ini": 2713.42,
 "fim": 2723.56,
 "en": "My sister asked me what was the matter, and why I was so pale; but I told her that I had been upset by the jewel robbery at the hotel."
 },
 {
-"i": 477,
+"i": 475,
 "ini": 2723.56,
 "fim": 2729.44,
 "en": "Then I went into the back yard and smoked a pipe and wondered what it would be best to do."
 },
 {
-"i": 478,
+"i": 476,
 "ini": 2729.44,
 "fim": 2737.58,
 "en": "\"I had a friend once called Maudsley, who went to the bad, and has just been serving his time in Pentonville."
 },
 {
-"i": 479,
+"i": 477,
 "ini": 2737.58,
 "fim": 2745.72,
 "en": "One day he had met me, and fell into talk about the ways of thieves, and how they could get rid of what they stole."
 },
 {
-"i": 480,
+"i": 478,
 "ini": 2745.72,
 "fim": 2757.18,
 "en": "I knew that he would be true to me, for I knew one or two things about him; so I made up my mind to go right on to Kilburn, where he lived, and take him into my confidence."
 },
 {
-"i": 481,
+"i": 479,
 "ini": 2757.18,
 "fim": 2760.3,
 "en": "He would show me how to turn the stone into money."
 },
 {
-"i": 482,
+"i": 480,
 "ini": 2760.3,
 "fim": 2763.18,
 "en": "But how to get to him in safety?"
 },
 {
-"i": 483,
+"i": 481,
 "ini": 2763.18,
 "fim": 2767.26,
 "en": "I thought of the agonies I had gone through in coming from the hotel."
 },
 {
-"i": 484,
+"i": 482,
 "ini": 2767.26,
 "fim": 2772.86,
 "en": "I might at any moment be seized and searched, and there would be the stone in my waistcoat pocket."
 },
 {
-"i": 485,
+"i": 483,
 "ini": 2772.86,
 "fim": 2787.5,
 "en": "I was leaning against the wall at the time and looking at the geese which were waddling about round my feet, and suddenly an idea came into my head which showed me how I could beat the best detective that ever lived."
 },
 {
-"i": 486,
+"i": 484,
 "ini": 2787.5,
 "fim": 2797.58,
 "en": "\"My sister had told me some weeks before that I might have the pick of her geese for a Christmas present, and I knew that she was always as good as her word."
 },
 {
-"i": 487,
+"i": 485,
 "ini": 2797.58,
 "fim": 2802.98,
 "en": "I would take my goose now, and in it I would carry my stone to Kilburn."
 },
 {
-"i": 488,
+"i": 486,
 "ini": 2802.98,
 "fim": 2811.66,
 "en": "There was a little shed in the yard, and behind this I drove one of the birds — a fine big one, white, with a barred tail."
 },
 {
-"i": 489,
+"i": 487,
 "ini": 2811.66,
 "fim": 2819.26,
 "en": "I caught it, and prying its bill open, I thrust the stone down its throat as far as my finger could reach."
 },
 {
-"i": 490,
+"i": 488,
 "ini": 2819.26,
 "fim": 2826.0,
 "en": "The bird gave a gulp, and I felt the stone pass along its gullet and down into its crop."
 },
 {
-"i": 491,
+"i": 489,
 "ini": 2826.0,
 "fim": 2832.18,
 "en": "But the creature flapped and struggled, and out came my sister to know what was the matter."
 },
 {
-"i": 492,
+"i": 490,
 "ini": 2832.18,
 "fim": 2838.0,
 "en": "As I turned to speak to her the brute broke loose and fluttered off among the others."
 },
 {
-"i": 493,
+"i": 491,
 "ini": 2838.0,
 "fim": 2842.62,
 "en": "\"'Whatever were you doing with that bird, Jem?' says she."
 },
 {
-"i": 494,
+"i": 492,
 "ini": 2842.62,
 "fim": 2849.74,
 "en": "\"'Well,' said I, 'you said you'd give me one for Christmas, and I was feeling which was the fattest.'"
 },
 {
-"i": 495,
+"i": 493,
 "ini": 2849.74,
 "fim": 2855.74,
 "en": "\"'Oh,' says she, 'we've set yours aside for you — Jem's bird, we call it."
 },
 {
-"i": 496,
+"i": 494,
 "ini": 2855.74,
 "fim": 2858.14,
 "en": "It's the big white one over yonder."
 },
 {
-"i": 497,
+"i": 495,
 "ini": 2858.14,
 "fim": 2865.32,
 "en": "There's twenty-six of them, which makes one for you, and one for us, and two dozen for the market.'"
 },
 {
-"i": 498,
+"i": 496,
 "ini": 2865.32,
 "fim": 2872.92,
 "en": "\"'Thank you, Maggie,' says I; 'but if it is all the same to you, I'd rather have that one I was handling just now.'"
 },
 {
-"i": 499,
+"i": 497,
 "ini": 2872.92,
 "fim": 2880.4,
 "en": "\"'The other is a good three pound heavier,' said she, 'and we fattened it expressly for you.'"
 },
 {
-"i": 500,
+"i": 498,
 "ini": 2880.4,
 "fim": 2881.7,
 "en": "\"'Never mind."
 },
 {
-"i": 501,
+"i": 499,
 "ini": 2881.7,
 "fim": 2885.68,
 "en": "I'll have the other, and I'll take it now,' said I."
 },
 {
-"i": 502,
+"i": 500,
 "ini": 2885.68,
 "fim": 2890.3,
 "en": "\"'Oh, just as you like,' said she, a little huffed."
 },
 {
-"i": 503,
+"i": 501,
 "ini": 2890.3,
 "fim": 2892.6,
 "en": "'Which is it you want, then?'"
 },
 {
-"i": 504,
+"i": 502,
 "ini": 2892.6,
 "fim": 2897.12,
 "en": "\"'That white one with the barred tail, right in the middle of the flock.'"
 },
 {
-"i": 505,
+"i": 503,
 "ini": 2897.12,
 "fim": 2898.64,
 "en": "\"'Oh, very well."
 },
 {
-"i": 506,
+"i": 504,
 "ini": 2898.64,
 "fim": 2900.46,
 "en": "Kill it and take it with you.'"
 },
 {
-"i": 507,
+"i": 505,
 "ini": 2900.46,
 "fim": 2906.86,
 "en": "\"Well, I did what she said, Mr. Holmes, and I carried the bird all the way to Kilburn."
 },
 {
-"i": 508,
+"i": 506,
 "ini": 2906.86,
 "fim": 2912.96,
 "en": "I told my pal what I had done, for he was a man that it was easy to tell a thing like that to."
 },
 {
-"i": 509,
+"i": 507,
 "ini": 2912.96,
 "fim": 2917.92,
 "en": "He laughed until he choked, and we got a knife and opened the goose."
 },
 {
-"i": 510,
+"i": 508,
 "ini": 2917.92,
 "fim": 2925.42,
 "en": "My heart turned to water, for there was no sign of the stone, and I knew that some terrible mistake had occurred."
 },
 {
-"i": 511,
+"i": 509,
 "ini": 2925.42,
 "fim": 2930.62,
 "en": "I left the bird, rushed back to my sister's, and hurried into the back yard."
 },
 {
-"i": 512,
+"i": 510,
 "ini": 2930.62,
 "fim": 2933.26,
 "en": "There was not a bird to be seen there."
 },
 {
-"i": 513,
+"i": 511,
 "ini": 2933.26,
 "fim": 2935.42,
 "en": "\"'Where are they all, Maggie?'"
 },
 {
-"i": 514,
+"i": 512,
 "ini": 2935.42,
 "fim": 2936.5,
 "en": "I cried."
 },
 {
-"i": 515,
+"i": 513,
 "ini": 2936.5,
 "fim": 2938.82,
 "en": "\"'Gone to the dealer's, Jem.'"
 },
 {
-"i": 516,
+"i": 514,
 "ini": 2938.82,
 "fim": 2940.58,
 "en": "\"'Which dealer's?'"
 },
 {
-"i": 517,
+"i": 515,
 "ini": 2940.58,
 "fim": 2943.32,
 "en": "\"'Breckinridge, of Covent Garden.'"
 },
 {
-"i": 518,
+"i": 516,
 "ini": 2943.32,
 "fim": 2946.14,
 "en": "\"'But was there another with a barred tail?'"
 },
 {
-"i": 519,
+"i": 517,
 "ini": 2946.14,
 "fim": 2949.56,
 "en": "I asked, 'the same as the one I chose?'"
 },
 {
-"i": 520,
+"i": 518,
 "ini": 2949.56,
 "fim": 2955.8,
 "en": "\"'Yes, Jem; there were two barred-tailed ones, and I could never tell them apart.'"
 },
 {
-"i": 521,
+"i": 519,
 "ini": 2955.8,
 "fim": 2968.88,
 "en": "\"Well, then, of course I saw it all, and I ran off as hard as my feet would carry me to this man Breckinridge; but he had sold the lot at once, and not one word would he tell me as to where they had gone."
 },
 {
-"i": 522,
+"i": 520,
 "ini": 2968.88,
 "fim": 2971.18,
 "en": "You heard him yourselves to-night."
 },
 {
-"i": 523,
+"i": 521,
 "ini": 2971.18,
 "fim": 2975.1,
 "en": "Well, he has always answered me like that."
 },
 {
-"i": 524,
+"i": 522,
 "ini": 2975.1,
 "fim": 2978.08,
 "en": "My sister thinks that I am going mad."
 },
 {
-"i": 525,
+"i": 523,
 "ini": 2978.08,
 "fim": 2981.02,
 "en": "Sometimes I think that I am myself."
 },
 {
-"i": 526,
+"i": 524,
 "ini": 2981.02,
-"fim": 2988.84,
+"fim": 2988.02,
 "en": "And now — and now I am myself a branded thief, without ever having touched the wealth for which I sold my character."
 },
 {
-"i": 527,
-"ini": 2988.84,
+"i": 525,
+"ini": 2988.02,
 "fim": 2990.2,
 "en": "God help me!"
 },
 {
-"i": 528,
+"i": 526,
 "ini": 2990.2,
 "fim": 2992.86,
 "en": "God help me!\""
 },
 {
-"i": 529,
+"i": 527,
 "ini": 2992.86,
 "fim": 2998.84,
 "en": "He burst into convulsive sobbing, with his face buried in his hands."
 },
 {
-"i": 530,
+"i": 528,
 "ini": 2998.84,
 "fim": 3009.12,
 "en": "There was a long silence, broken only by his heavy breathing and by the measured tapping of Sherlock Holmes' finger-tips upon the edge of the table."
 },
 {
-"i": 531,
+"i": 529,
 "ini": 3009.12,
 "fim": 3012.34,
 "en": "Then my friend rose and threw open the door."
 },
 {
-"i": 532,
+"i": 530,
 "ini": 3012.34,
 "fim": 3015.18,
 "en": "\"Get out!\" said he."
 },
 {
-"i": 533,
+"i": 531,
 "ini": 3015.18,
 "fim": 3016.58,
 "en": "\"What, sir!"
 },
 {
-"i": 534,
+"i": 532,
 "ini": 3016.58,
 "fim": 3019.08,
 "en": "Oh, Heaven bless you!\""
 },
 {
-"i": 535,
+"i": 533,
 "ini": 3019.08,
 "fim": 3020.5,
 "en": "\"No more words."
 },
 {
-"i": 536,
+"i": 534,
 "ini": 3020.5,
 "fim": 3021.76,
 "en": "Get out!\""
 },
 {
-"i": 537,
+"i": 535,
 "ini": 3021.76,
 "fim": 3024.06,
 "en": "And no more words were needed."
 },
 {
-"i": 538,
+"i": 536,
 "ini": 3024.06,
 "fim": 3032.2,
 "en": "There was a rush, a clatter upon the stairs, the bang of a door, and the crisp rattle of running footfalls from the street."
 },
 {
-"i": 539,
+"i": 537,
 "ini": 3032.2,
 "fim": 3042.62,
 "en": "\"After all, Watson,\" said Holmes, reaching up his hand for his clay pipe, \"I am not retained by the police to supply their deficiencies."
 },
 {
-"i": 540,
+"i": 538,
 "ini": 3042.62,
 "fim": 3050.6,
 "en": "If Horner were in danger it would be another thing; but this fellow will not appear against him, and the case must collapse."
 },
 {
-"i": 541,
+"i": 539,
 "ini": 3050.6,
 "fim": 3057.2,
 "en": "I suppose that I am commuting a felony, but it is just possible that I am saving a soul."
 },
 {
-"i": 542,
+"i": 540,
 "ini": 3057.2,
 "fim": 3061.86,
 "en": "This fellow will not go wrong again; he is too terribly frightened."
 },
 {
-"i": 543,
+"i": 541,
 "ini": 3061.86,
 "fim": 3066.12,
 "en": "Send him to gaol now, and you make him a gaol-bird for life."
 },
 {
-"i": 544,
+"i": 542,
 "ini": 3066.12,
 "fim": 3069.5,
 "en": "Besides, it is the season of forgiveness."
 },
 {
-"i": 545,
+"i": 543,
 "ini": 3069.5,
 "fim": 3076.22,
 "en": "Chance has put in our way a most singular and whimsical problem, and its solution is its own reward."
 },
 {
-"i": 546,
+"i": 544,
 "ini": 3076.22,
 "fim": 3087.54,
 "en": "If you will have the goodness to touch the bell, Doctor, we will begin another investigation, in which, also a bird will be the chief feature.\""
