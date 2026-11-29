@@ -3,3 +3,6 @@ oz File:The Wonderful Wizard of Oz Book Cover.jpg Public domain https://commons.
 potter File:Peter Rabbit first edition 1902a.jpg Public domain https://commons.wikimedia.org/wiki/File:Peter_Rabbit_first_edition_1902a.jpg
 sherlock File:Adventures of sherlock holmes.jpg Public domain https://commons.wikimedia.org/wiki/File:Adventures_of_sherlock_holmes.jpg
 justso File:Just So Stories Kipling 1902.jpg Public domain https://commons.wikimedia.org/wiki/File:Just_So_Stories_Kipling_1902.jpg
+grimm File:018 1898 - 1909 Cover of Grimm's Fairy Tales.jpg Public domain https://commons.wikimedia.org/wiki/File:018_1898_-_1909_Cover_of_Grimm%27s_Fairy_Tales.jpg
+perrault File:Les Contes de Perrault MET Dore LesContesdePerrault Cover 69-708-32.jpg CC0 https://commons.wikimedia.org/wiki/File:Les_Contes_de_Perrault_MET_Dore_LesContesdePerrault_Cover_69-708-32.jpg
+andersen File:Hans Andersen's fairy tales, illustrated with over 100 designs by Arthur J. Gaskin ... - L. F. Hurd. LCCN2014649705.jpg Public domain https://commons.wikimedia.org/wiki/File:Hans_Andersen%27s_fairy_tales,_illustrated_with_over_100_designs_by_Arthur_J._Gaskin_..._-_L._F._Hurd._LCCN2014649705.jpg

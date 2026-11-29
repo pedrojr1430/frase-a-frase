@@ -101,6 +101,10 @@ def contos_bloco(caps):
             continue
         total += len(cs)
         campos = ', '.join('%s: %s' % (k, js(b[k])) for k in ('title', 'curto', 'source', 'credito', 'desc', 'url'))
+        campos += ', cor: %s, ico: %s' % (js({'jacobs': '#2E9C6A', 'grimm': '#C2412D', 'perrault': '#7C5CE0', 'andersen': '#2A8BC9'}[b['livro']]),
+                                          js({'jacobs': 'feijao', 'grimm': 'lobo', 'perrault': 'sapato', 'andersen': 'cisne'}[b['livro']]))
+        if os.path.exists(os.path.join(RAIZ, 'assets', 'capas', b['livro'] + '.jpg')):
+            campos += ', capa: %s' % js('assets/capas/' + b['livro'] + '.jpg')
         partes.append("  { id: 'conto-%s', kind: 'conto', conto: true, livro: '%s', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', %s,\n    caps: [\n      %s\n    ] }" % (
             b['livro'], b['livro'], campos, ',\n      '.join(cs)))
     bloco = ('// <contos-en> gerado por tools/livros/catalogo.py — não editar à mão\nvar CONTOS_EN = [\n' + ',\n'.join(partes) + '\n];\n// </contos-en>')

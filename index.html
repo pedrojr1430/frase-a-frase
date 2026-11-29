@@ -249,7 +249,7 @@ a.faf-btn-light{color:var(--text)}
 .ht-shelf{padding:14px 12px 16px;border-radius:22px;background:var(--brand-deep);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
 .ht-covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}
 .ht-book-item{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;padding:0;border:none;background:transparent;color:#FFFFFF;text-align:center;animation:htCover .55s var(--ease-out,ease) backwards;animation-delay:calc(var(--i,0) * 60ms)}
-.ht-cover{position:relative;display:block;width:100%;aspect-ratio:2/3;border-radius:4px 8px 8px 4px;overflow:hidden;background:color-mix(in srgb,var(--ht) 42%,#0F1D3D);box-shadow:0 10px 18px -8px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.25);transition:transform .25s var(--ease-out,ease),box-shadow .25s}
+.ht-cover{position:relative;display:block;width:100%;aspect-ratio:2/3;border-radius:4px 8px 8px 4px;overflow:hidden;background:color-mix(in srgb,var(--ht) var(--mx,42%),#0F1D3D);box-shadow:0 10px 18px -8px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.25);transition:transform .25s var(--ease-out,ease),box-shadow .25s}
 .ht-cap-t{width:100%;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:12px;line-height:1.2;color:rgba(255,255,255,.92);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ht-cap-lv{padding:2px 8px;border-radius:999px;background:rgba(242,179,61,.16);color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .ht-cover::before{content:'';position:absolute;inset:0 auto 0 0;width:9%;z-index:2;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.12) 55%,rgba(0,0,0,0));pointer-events:none}
@@ -264,6 +264,12 @@ a.faf-btn-light{color:var(--text)}
 .ht-gen-a{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:10.5px;line-height:1.2;color:color-mix(in srgb,var(--gold) 85%,#fff)}
 .ht-cover-lv{position:absolute;left:6px;bottom:6px;z-index:3;padding:2px 7px;border-radius:999px;background:rgba(15,29,61,.82);color:#FFFFFF;font-size:10px;font-weight:700;letter-spacing:.02em}
 .ht-cover-ok{position:absolute;top:6px;right:6px;z-index:3;width:22px;height:22px;border-radius:999px;background:var(--green-bg,#14915D);color:#FFFFFF;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.ht-shelf-h{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 12px;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:17px;color:#FFFFFF}
+.ht-shelf-h span{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:11.5px;color:rgba(255,255,255,.6)}
+.ht-covers-4{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 8px}
+.ht-covers-4 .ht-cap-lv{white-space:nowrap;font-size:9px;padding:2px 6px;letter-spacing:.01em}.ht-covers-4 .ht-gen-t{font-size:10px}.ht-covers-4 .ht-gen-a{font-size:9px}.ht-covers-4 .ht-cap-t{font-size:11px}
+.ht-book-item.is-on .ht-cover{outline:3px solid var(--gold);outline-offset:2px}
+.ht-book-item.is-on .ht-cap-lv{background:var(--gold);color:#14244A}
 .ht-cover-prog{position:absolute;left:0;right:0;bottom:0;z-index:3;height:4px;background:rgba(0,0,0,.35)}
 .ht-cover-prog i{display:block;height:100%;background:var(--gold)}
 @keyframes htCover{from{opacity:0;transform:translateY(18px) rotate(-3deg) scale(.94)}to{opacity:1;transform:none}}
@@ -2117,11 +2123,29 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
     </sc-if>
     <span style="font-size: 13px; color: var(--muted)">{{hist.count}}</span>
     <sc-if value="{{hist.empty}}" hint-placeholder-val="{{ false }}"><p class="ouv-vazio">{{hist.emptyMsg}}</p></sc-if>
+    <sc-if value="{{hist.hasCols}}" hint-placeholder-val="{{ false }}">
+    <div class="ht-shelf ht-shelf-cols">
+      <div class="ht-shelf-h">Coleções <span>toque para filtrar</span></div>
+      <div class="ht-covers ht-covers-4">
+        <sc-for list="{{hist.colecoes}}" as="b">
+          <button class="{{b.cls}}" style="{{b.style}}" onClick="{{b.open}}" aria-label="{{b.aria}}" aria-pressed="{{b.on}}">
+           <span class="ht-cover">
+            <sc-if value="{{b.hasImg}}" hint-placeholder-val="{{ false }}"><img class="ht-cover-img" src="{{b.img}}" alt="" loading="lazy" decoding="async"></sc-if>
+            <sc-if value="{{b.noImg}}" hint-placeholder-val="{{ false }}"><span class="ht-gen"><span class="ht-gen-t">{{b.title}}</span><span class="ht-gen-ico"></span><span class="ht-gen-a">{{b.author}}</span></span></sc-if>
+            <sc-if value="{{b.hasProg}}" hint-placeholder-val="{{ false }}"><span class="ht-cover-prog"><i style="{{b.progStyle}}"></i></span></sc-if>
+           </span>
+           <span class="ht-cap-t">{{b.title}}</span>
+           <span class="ht-cap-lv">{{b.cap2}}</span>
+          </button>
+        </sc-for>
+      </div>
+    </div>
+    </sc-if>
     <sc-if value="{{hist.hasCovers}}" hint-placeholder-val="{{ false }}">
     <div class="ht-shelf">
       <div class="ht-covers">
         <sc-for list="{{hist.covers}}" as="b" hint-placeholder-count="6">
-          <button class="ht-book-item" style="{{b.style}}" onClick="{{b.open}}" aria-label="{{b.aria}}">
+          <button class="{{b.cls}}" style="{{b.style}}" onClick="{{b.open}}" aria-label="{{b.aria}}">
            <span class="ht-cover">
             <sc-if value="{{b.hasImg}}" hint-placeholder-val="{{ false }}"><img class="ht-cover-img" src="{{b.img}}" alt="" loading="lazy" decoding="async"></sc-if>
             <sc-if value="{{b.noImg}}" hint-placeholder-val="{{ false }}"><span class="ht-gen"><span class="ht-gen-t">{{b.title}}</span><span class="ht-gen-ico"></span><span class="ht-gen-a">{{b.author}}</span></span></sc-if>
@@ -2129,7 +2153,7 @@ html[data-theme="dark"] #faf-course.cx{--cxg:#F5C66A}
             <sc-if value="{{b.hasProg}}" hint-placeholder-val="{{ false }}"><span class="ht-cover-prog"><i style="{{b.progStyle}}"></i></span></sc-if>
            </span>
            <span class="ht-cap-t">{{b.title}}</span>
-           <span class="ht-cap-lv">{{b.level}}</span>
+           <span class="ht-cap-lv">{{b.cap2}}</span>
           </button>
         </sc-for>
       </div>
@@ -5766,7 +5790,7 @@ var LIVROS_EN = [
 // </livros-en>
 // <contos-en> gerado por tools/livros/catalogo.py — não editar à mão
 var CONTOS_EN = [
-  { id: 'conto-jacobs', kind: 'conto', conto: true, livro: 'jacobs', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "English Fairy Tales", curto: "Contos ingleses", source: "Joseph Jacobs · LibriVox, leitura de Joy Chan", credito: "Áudio: LibriVox, leitura de Joy Chan (domínio público). Texto: Project Gutenberg.", desc: "João e o Pé de Feijão, Os Três Porquinhos, Cachinhos Dourados e outros contos ingleses tradicionais.", url: "https://archive.org/details/english_fairy_tales_joy_librivox",
+  { id: 'conto-jacobs', kind: 'conto', conto: true, livro: 'jacobs', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "English Fairy Tales", curto: "Contos ingleses", source: "Joseph Jacobs · LibriVox, leitura de Joy Chan", credito: "Áudio: LibriVox, leitura de Joy Chan (domínio público). Texto: Project Gutenberg.", desc: "João e o Pé de Feijão, Os Três Porquinhos, Cachinhos Dourados e outros contos ingleses tradicionais.", url: "https://archive.org/details/english_fairy_tales_joy_librivox", cor: "#2E9C6A", ico: "feijao",
     caps: [
       { titulo: "Tom Tit Tot", arq: "01", dur: 680, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_01_64kb.mp3", ini: "Once upon a time there was a woman, and she baked five pies.", ico: "estrela" },
       { titulo: "The Three Sillies", arq: "02", dur: 531, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_02_64kb.mp3", ini: "Once upon a time there was a farmer and his wife who had one daughter, and she was courted by a gentleman.", ico: "casa" },
@@ -5812,7 +5836,7 @@ var CONTOS_EN = [
       { titulo: "Master of All Masters", arq: "42", dur: 150, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_42_64kb.mp3", ini: "A girl once went to the fair to hire herself for servant.", ico: "estrela" },
       { titulo: "The Three Heads of the Well", arq: "43", dur: 537, audio: "https://archive.org/download/english_fairy_tales_joy_librivox/english_fairy_tales_43_64kb.mp3", ini: "Long before Arthur and the Knights of the Round Table, there reigned in the eastern part of England a king who kept…", ico: "gigante" }
     ] },
-  { id: 'conto-grimm', kind: 'conto', conto: true, livro: 'grimm', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Grimms' Fairy Tales", curto: "Grimm", source: "Irmãos Grimm · LibriVox, leitura de Cliff Stone", credito: "Áudio: LibriVox, leitura de Cliff Stone (domínio público). Texto: Project Gutenberg.", desc: "João e Maria, Rapunzel, Chapeuzinho Vermelho, Rumpelstiltskin e mais 58 contos dos irmãos Grimm.", url: "https://archive.org/details/grimmsfairytales_2104_librivox",
+  { id: 'conto-grimm', kind: 'conto', conto: true, livro: 'grimm', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Grimms' Fairy Tales", curto: "Grimm", source: "Irmãos Grimm · LibriVox, leitura de Cliff Stone", credito: "Áudio: LibriVox, leitura de Cliff Stone (domínio público). Texto: Project Gutenberg.", desc: "João e Maria, Rapunzel, Chapeuzinho Vermelho, Rumpelstiltskin e mais 58 contos dos irmãos Grimm.", url: "https://archive.org/details/grimmsfairytales_2104_librivox", cor: "#C2412D", ico: "lobo", capa: "assets/capas/grimm.jpg",
     caps: [
       { titulo: "The Golden Bird", arq: "01", dur: 886, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_01_grimm_64kb.mp3", ini: "A certain king had a beautiful garden, and in the garden stood a tree which bore golden apples.", ico: "passaro" },
       { titulo: "Hans in Luck", arq: "02", dur: 853, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_02_grimm_64kb.mp3", ini: "Some men are born to good luck: all they do or try to do comes right — all that falls to them is so much gain — all…", ico: "livro" },
@@ -5877,7 +5901,7 @@ var CONTOS_EN = [
       { titulo: "Cat-Skin", arq: "61", dur: 710, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_61_grimm_64kb.mp3", ini: "There was once a king, whose queen had hair of the purest gold, and was so beautiful that her match was not to be…", ico: "gato" },
       { titulo: "Snow-White and Rose-Red", arq: "62", dur: 845, audio: "https://archive.org/download/grimmsfairytales_2104_librivox/fairytales_62_grimm_64kb.mp3", ini: "There was once a poor widow who lived in a lonely cottage.", ico: "neve" }
     ] },
-  { id: 'conto-perrault', kind: 'conto', conto: true, livro: 'perrault', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "The Fairy Tales of Charles Perrault", curto: "Perrault", source: "Charles Perrault · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "Cinderela, A Bela Adormecida, O Gato de Botas e Barba Azul na coletânea que deu início aos contos de fadas.", url: "https://archive.org/details/fairy_tales_perrault_1105_librivox",
+  { id: 'conto-perrault', kind: 'conto', conto: true, livro: 'perrault', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "The Fairy Tales of Charles Perrault", curto: "Perrault", source: "Charles Perrault · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "Cinderela, A Bela Adormecida, O Gato de Botas e Barba Azul na coletânea que deu início aos contos de fadas.", url: "https://archive.org/details/fairy_tales_perrault_1105_librivox", cor: "#7C5CE0", ico: "sapato", capa: "assets/capas/perrault.jpg",
     caps: [
       { titulo: "Little Red Riding-Hood", arq: "01", dur: 329, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_01_perrault_64kb.mp3", ini: "Once upon a time, there lived in a certain village, a little country girl, the prettiest creature was ever seen.", ico: "lobo" },
       { titulo: "The Fairy", arq: "02", dur: 371, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_02_perrault_64kb.mp3", ini: "There was, once upon a time, a widow, who had two daughters.", ico: "estrela" },
@@ -5890,7 +5914,7 @@ var CONTOS_EN = [
       { titulo: "The Ridiculous Wishes", arq: "09", dur: 383, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_09_perrault_64kb.mp3", ini: "In days long past there lived a poor woodcutter who found life very hard.", ico: "estrela" },
       { titulo: "Donkey-Skin", arq: "10", dur: 1805, audio: "https://archive.org/download/fairy_tales_perrault_1105_librivox/fairytalesofcharlesperrault_10_perrault_64kb.mp3", ini: "Once upon a time there was a King, so great, so beloved by his people, and so respected by all his neighbours and…", ico: "arvore" }
     ] },
-  { id: 'conto-andersen', kind: 'conto', conto: true, livro: 'andersen', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Andersen's Fairy Tales", curto: "Andersen", source: "Hans Christian Andersen · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "A Roupa Nova do Imperador, A Rainha da Neve, A Pequena Vendedora de Fósforos e outros contos de Andersen.", url: "https://archive.org/details/andersens_fairytales_librivox",
+  { id: 'conto-andersen', kind: 'conto', conto: true, livro: 'andersen', nivel: 'Intermediário', rotulo: 'Conto', tip: 'Toque numa frase para ouvir a partir dela.', title: "Andersen's Fairy Tales", curto: "Andersen", source: "Hans Christian Andersen · LibriVox", credito: "Áudio: LibriVox, voluntários (domínio público). Texto: Project Gutenberg.", desc: "A Roupa Nova do Imperador, A Rainha da Neve, A Pequena Vendedora de Fósforos e outros contos de Andersen.", url: "https://archive.org/details/andersens_fairytales_librivox", cor: "#2A8BC9", ico: "cisne", capa: "assets/capas/andersen.jpg",
     caps: [
       { titulo: "The Emperor's New Clothes", arq: "01", dur: 811, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_01_andersen_64kb.mp3", ini: "Many years ago, there was an Emperor, who was so excessively fond of new clothes, that he spent all his money in dress.", ico: "coroa" },
       { titulo: "The Swineherd", arq: "02", dur: 686, audio: "https://archive.org/download/andersens_fairytales_librivox/fairytales_02_andersen_64kb.mp3", ini: "There was once a poor Prince, who had a kingdom.", ico: "lua" },
@@ -6185,17 +6209,30 @@ class Component extends DCLogic {
         colecoes.forEach(function (m) { m.caps.forEach(function (c, i) { var p = pos[c.audio]; if (p && p.t > 0 && !ok[c.audio]) r.push({ m: m, c: c, i: i, at: p.at, t: p.t }); }); });
         return r.sort(function (a, b) { return b.at - a.at; })[0];
       }
-      var dia = Math.floor(Date.now() / 864e5), chips, cards = [], covers = [], total = 0, feat = null, r;
+      var dia = Math.floor(Date.now() / 864e5), chips, cards = [], covers = [], colecoes = [], total = 0, feat = null, r;
       if (verHist) {
         var col = s.hcol || 'all', todos = [];
         CONTOS_EN.forEach(function (m) { m.caps.forEach(function (c, i) { todos.push({ m: m, c: c, i: i }); }); });
         var lista = todos.filter(function (x) { return (col === 'all' ? true : col === 'curtos' ? x.c.dur <= 360 : x.m.livro === col) && bate(x.c.titulo, x.m.curto, x.m.title, x.c.ini); });
         total = lista.length;
-        cards = lista.slice(0, max).map(function (x, k) { return capCard(x.m, x.c, x.i, k, x.m.curto); });
+        covers = lista.slice(0, max).map(function (x, k) { // estante de contos: capa desenhada na cor da coleção
+          var p = pos[x.c.audio], t = p ? p.t : 0, done = !!ok[x.c.audio];
+          return { cls: 'ht-book-item', style: '--i:' + (k % 20) + ';--ht:' + x.m.cor + ';--mx:' + [42, 30, 54, 36, 48][x.i % 5] + '%;--ico:' + htIcon(x.c.ico), hasImg: false, noImg: true, img: '',
+            title: x.c.titulo, author: x.m.curto, cap2: mins(x.c.dur), done: done, hasProg: !done && t > 0,
+            progStyle: 'width:' + Math.max(6, Math.round(Math.min(1, t / (x.c.dur || 1)) * 100)) + '%', open: tocar(x.m, x.i),
+            aria: x.c.titulo + ', ' + x.m.curto + ', ' + mins(x.c.dur) + (done ? ', lido' : '') };
+        });
+        colecoes = CONTOS_EN.map(function (m, k) { // capas antigas das coleções (domínio público) — tocar filtra
+          var on = col === m.livro, lidos2 = m.caps.filter(function (c) { return ok[c.audio]; }).length;
+          return { on: String(on), cls: 'ht-book-item' + (on ? ' is-on' : ''), style: '--i:' + k + ';--ht:' + m.cor + ';--ico:' + htIcon(m.ico), hasImg: !!m.capa, noImg: !m.capa, img: m.capa || '',
+            title: m.curto, author: String(m.source || '').split(' · ')[0], cap2: m.caps.length + ' contos', done: false, hasProg: lidos2 > 0,
+            progStyle: 'width:' + Math.max(6, Math.round(lidos2 / m.caps.length * 100)) + '%', open: function () { self.setState({ hcol: on ? 'all' : m.livro, hmax: 20 }); },
+            aria: m.title + ', ' + m.caps.length + ' contos' + (on ? ', filtro ativo' : '') };
+        });
         var anda = emAndamento(CONTOS_EN), fx = anda || todos[(dia * 7) % (todos.length || 1)];
         if (fx) feat = { cls: 'ht-feat ht-c-' + fx.m.livro, style: '--ico:' + htIcon(fx.c.ico), title: fx.c.titulo, first: aspas(fx.c.ini),
           tag: anda ? 'Continue a história' : 'Conto do dia', go: anda ? 'Continuar' : 'Ouvir agora', open: tocar(fx.m, fx.i), aria: (anda ? 'Continuar: ' : 'Conto do dia: ') + fx.c.titulo };
-        chips = [['all', 'Todos']].concat(CONTOS_EN.map(function (m) { return [m.livro, m.curto]; })).concat([['curtos', 'Curtos (até 6 min)']]).map(function (c) {
+        chips = [['all', 'Todos'], ['curtos', 'Curtos (até 6 min)']].map(function (c) {
           return { label: c[1], pressed: String(col === c[0]), go: function () { self.setState({ hcol: c[0], hmax: 20 }); } };
         });
         var lidos = todos.filter(function (x) { return ok[x.c.audio]; }).length;
@@ -6210,7 +6247,7 @@ class Component extends DCLogic {
           var feitos = m.caps.filter(function (c) { return ok[c.audio]; }).length, anda2 = m.caps.some(function (c) { var p = pos[c.audio]; return p && p.t > 0; });
           var rot = (m.rotulo || 'Capítulo').toLowerCase() + (m.caps.length === 1 ? '' : 's');
           return { style: '--i:' + k + ';--ht:' + m.cor + ';--ico:' + htIcon(m.ico), hasImg: !!m.capa, noImg: !m.capa, img: m.capa || '', title: m.title, author: autor(m),
-            level: m.nivel === 'Intermediário' ? 'Intermed.' : m.nivel, done: feitos === m.caps.length, hasProg: !(feitos === m.caps.length) && (feitos > 0 || anda2),
+            cls: 'ht-book-item', cap2: m.nivel === 'Intermediário' ? 'Intermed.' : m.nivel, done: feitos === m.caps.length, hasProg: !(feitos === m.caps.length) && (feitos > 0 || anda2),
             progStyle: 'width:' + Math.max(6, Math.round(feitos / m.caps.length * 100)) + '%', open: abrirLivro(m),
             aria: m.title + ', ' + autor(m) + ', ' + m.nivel + ', ' + m.caps.length + ' ' + rot + (feitos ? ', ' + feitos + ' ouvidos' : '') };
         });
@@ -6237,7 +6274,8 @@ class Component extends DCLogic {
       r.bookStyle = '--ico:' + htIcon(r.heroIco);
       r.showHero = !q;
       r.gridCls = verLivros ? 'ht-grid is-livros' : 'ht-grid';
-      r.chips = chips; r.cards = cards; r.covers = covers; r.hasCovers = covers.length > 0; r.hasCards = cards.length > 0; r.feat = feat || {}; r.hasFeat = !!feat && !q && (verHist ? (s.hcol || 'all') === 'all' : (s.lcol || 'all') === 'all');
+      r.chips = chips; r.cards = cards; r.covers = covers; r.hasCovers = covers.length > 0; r.hasCards = cards.length > 0;
+      r.colecoes = colecoes; r.hasCols = colecoes.length > 0 && !q; r.feat = feat || {}; r.hasFeat = !!feat && !q && (verHist ? (s.hcol || 'all') === 'all' : (s.lcol || 'all') === 'all');
       r.count = total + ' ' + (total === 1 ? r.unidade[0] : r.unidade[1]) + (q ? ' para “' + oq.trim() + '”' : '');
       r.empty = q && total === 0; r.emptyMsg = 'Nada encontrado para “' + oq.trim() + '”. Tente outra palavra.';
       r.hasMore = total > max; r.more = 'Ver mais (' + (total - max) + ')'; r.goMore = function () { self.setState({ hmax: max + 20 }); };
