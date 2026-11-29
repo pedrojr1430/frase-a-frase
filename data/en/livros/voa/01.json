@@ -1,0 +1,931 @@
+{
+"audio": "https://voa-audio.voanews.eu/vle/2015/01/24/efddbc3a-094b-40f7-9d43-499f837ee43e.mp3",
+"duracao": 758.7,
+"assinatura": "deeebac376e1",
+"frases": [
+{
+"i": 0,
+"ini": 0.0,
+"fim": 8.6,
+"en": "Today we present the short story \"The Tell-Tale Heart\" by Edgar Allan Poe."
+},
+{
+"i": 1,
+"ini": 8.6,
+"fim": 12.22,
+"en": "Here is Shep O'Neal with the story."
+},
+{
+"i": 2,
+"ini": 12.22,
+"fim": 13.32,
+"en": "True!"
+},
+{
+"i": 3,
+"ini": 13.32,
+"fim": 18.18,
+"en": "Nervous — very, very nervous I had been and am!"
+},
+{
+"i": 4,
+"ini": 18.18,
+"fim": 21.72,
+"en": "But why will you say that I am mad?"
+},
+{
+"i": 5,
+"ini": 21.72,
+"fim": 27.38,
+"en": "The disease had sharpened my senses — not destroyed them."
+},
+{
+"i": 6,
+"ini": 27.38,
+"fim": 32.04,
+"en": "Above all was the sense of hearing."
+},
+{
+"i": 7,
+"ini": 32.04,
+"fim": 37.44,
+"en": "I heard all things in the heaven and in the earth."
+},
+{
+"i": 8,
+"ini": 37.44,
+"fim": 40.58,
+"en": "I heard many things in the underworld."
+},
+{
+"i": 9,
+"ini": 40.58,
+"fim": 42.42,
+"en": "How, then, am I mad?"
+},
+{
+"i": 10,
+"ini": 42.42,
+"fim": 50.58,
+"en": "Observe how healthily — how calmly I can tell you the whole story."
+},
+{
+"i": 11,
+"ini": 50.58,
+"fim": 56.4,
+"en": "It is impossible to say how first the idea entered my brain."
+},
+{
+"i": 12,
+"ini": 56.4,
+"fim": 58.76,
+"en": "I loved the old man."
+},
+{
+"i": 13,
+"ini": 58.76,
+"fim": 60.76,
+"en": "He had never wronged me."
+},
+{
+"i": 14,
+"ini": 60.76,
+"fim": 63.16,
+"en": "He had never given me insult."
+},
+{
+"i": 15,
+"ini": 63.16,
+"fim": 68.06,
+"en": "For his gold I had no desire."
+},
+{
+"i": 16,
+"ini": 68.06,
+"fim": 72.24,
+"en": "I think it was his eye!"
+},
+{
+"i": 17,
+"ini": 72.24,
+"fim": 74.92,
+"en": "Yes, it was this!"
+},
+{
+"i": 18,
+"ini": 74.92,
+"fim": 83.24,
+"en": "He had the eye of a bird, a vulture — a pale blue eye, with a film over it."
+},
+{
+"i": 19,
+"ini": 83.24,
+"fim": 100.34,
+"en": "Whenever it fell on me, my blood ran cold; and so — very slowly — I made up my mind to take the life of the old man, and free myself of the eye forever."
+},
+{
+"i": 20,
+"ini": 100.34,
+"fim": 103.02,
+"en": "Now this is the point."
+},
+{
+"i": 21,
+"ini": 103.02,
+"fim": 106.28,
+"en": "You think that I am mad."
+},
+{
+"i": 22,
+"ini": 106.28,
+"fim": 110.24,
+"en": "Madmen know nothing."
+},
+{
+"i": 23,
+"ini": 110.24,
+"fim": 112.84,
+"en": "But you should have seen me."
+},
+{
+"i": 24,
+"ini": 112.84,
+"fim": 120.08,
+"en": "You should have seen how wisely and carefully I went to work!"
+},
+{
+"i": 25,
+"ini": 120.08,
+"fim": 126.36,
+"en": "I was never kinder to the old man than during the whole week before I killed him."
+},
+{
+"i": 26,
+"ini": 126.36,
+"fim": 139.58,
+"en": "And every night, late at night, I turned the lock of his door and opened it – oh, so gently!"
+},
+{
+"i": 27,
+"ini": 139.58,
+"fim": 155.74,
+"en": "And then, when I had made an opening big enough for my head, I put in a dark lantern, all closed that no light shone out, and then I stuck in my head."
+},
+{
+"i": 28,
+"ini": 155.74,
+"fim": 165.1,
+"en": "I moved it slowly, very slowly, so that I might not interfere with the old man's sleep."
+},
+{
+"i": 29,
+"ini": 165.1,
+"fim": 179.46,
+"en": "And then, when my head was well in the room, I undid the lantern just so much that a single thin ray of light fell upon the vulture eye."
+},
+{
+"i": 30,
+"ini": 179.46,
+"fim": 199.26,
+"en": "And this I did for seven long nights — but I found the eye always closed; and so it was impossible to do the work; for it was not the old man who was a problem for me, but his Evil Eye."
+},
+{
+"i": 31,
+"ini": 199.26,
+"fim": 206.08,
+"en": "On the eighth night, I was more than usually careful in opening the door."
+},
+{
+"i": 32,
+"ini": 206.08,
+"fim": 215.2,
+"en": "I had my head in and was about to open the lantern, when my finger slid on a piece of metal and made a noise."
+},
+{
+"i": 33,
+"ini": 215.2,
+"fim": 221.2,
+"en": "The old man sat up in bed, crying out \"Who's there?\""
+},
+{
+"i": 34,
+"ini": 221.2,
+"fim": 224.48,
+"en": "I kept still and said nothing."
+},
+{
+"i": 35,
+"ini": 224.48,
+"fim": 227.64,
+"en": "I did not move a muscle for a whole hour."
+},
+{
+"i": 36,
+"ini": 227.64,
+"fim": 231.26,
+"en": "During that time, I did not hear him lie down."
+},
+{
+"i": 37,
+"ini": 231.26,
+"fim": 240.94,
+"en": "He was still sitting up in the bed listening — just as I have done, night after night."
+},
+{
+"i": 38,
+"ini": 240.94,
+"fim": 247.92,
+"en": "Then I heard a noise, and I knew it was the sound of human terror."
+},
+{
+"i": 39,
+"ini": 247.92,
+"fim": 253.0,
+"en": "It was the low sound that arises from the bottom of the soul."
+},
+{
+"i": 40,
+"ini": 253.0,
+"fim": 256.14,
+"en": "I knew the sound well."
+},
+{
+"i": 41,
+"ini": 256.14,
+"fim": 264.44,
+"en": "Many a night, late at night, when all the world slept, it has welled up from deep within my own chest."
+},
+{
+"i": 42,
+"ini": 264.44,
+"fim": 266.14,
+"en": "I say I knew it well."
+},
+{
+"i": 43,
+"ini": 266.14,
+"fim": 273.16,
+"en": "I knew what the old man felt, and felt sorry for him, although I laughed to myself."
+},
+{
+"i": 44,
+"ini": 273.16,
+"fim": 278.96,
+"en": "I knew that he had been lying awake ever since the first noise, when he had turned in the bed."
+},
+{
+"i": 45,
+"ini": 278.96,
+"fim": 283.26,
+"en": "His fears had been ever since growing upon him."
+},
+{
+"i": 46,
+"ini": 283.26,
+"fim": 298.04,
+"en": "When I had waited a long time, without hearing him lie down, I decided to open a little — a very, very little — crack in the lantern."
+},
+{
+"i": 47,
+"ini": 298.04,
+"fim": 300.24,
+"en": "So I opened it."
+},
+{
+"i": 48,
+"ini": 300.24,
+"fim": 304.96,
+"en": "You cannot imagine how carefully, carefully."
+},
+{
+"i": 49,
+"ini": 304.96,
+"fim": 313.02,
+"en": "Finally, a single ray of light shot from out and fell full upon the vulture eye."
+},
+{
+"i": 50,
+"ini": 313.02,
+"fim": 319.56,
+"en": "It was open — wide, wide open — and I grew angry as I looked at it."
+},
+{
+"i": 51,
+"ini": 319.56,
+"fim": 332.2,
+"en": "I saw it clearly — all a dull blue, with a horrible veil over it that chilled my bones; but I could see nothing else of the old man's face or person."
+},
+{
+"i": 52,
+"ini": 332.2,
+"fim": 340.6,
+"en": "For I had directed the light exactly upon the damned spot."
+},
+{
+"i": 53,
+"ini": 340.6,
+"fim": 347.52,
+"en": "And have I not told you that what you mistake for madness is but a kind of over-sensitivity?"
+},
+{
+"i": 54,
+"ini": 347.52,
+"fim": 357.88,
+"en": "Now, there came to my ears a low, dull, quick sound, such as a watch makes when inside a piece of cotton."
+},
+{
+"i": 55,
+"ini": 357.88,
+"fim": 360.72,
+"en": "I knew that sound well, too."
+},
+{
+"i": 56,
+"ini": 360.72,
+"fim": 363.16,
+"en": "It was the beating of the old man's heart."
+},
+{
+"i": 57,
+"ini": 363.16,
+"fim": 365.7,
+"en": "It increased my anger."
+},
+{
+"i": 58,
+"ini": 365.7,
+"fim": 368.36,
+"en": "But even yet I kept still."
+},
+{
+"i": 59,
+"ini": 368.36,
+"fim": 371.02,
+"en": "I hardly breathed."
+},
+{
+"i": 60,
+"ini": 371.02,
+"fim": 374.26,
+"en": "I held the lantern motionless."
+},
+{
+"i": 61,
+"ini": 374.26,
+"fim": 378.02,
+"en": "I attempted to keep the ray of light upon the eye."
+},
+{
+"i": 62,
+"ini": 378.02,
+"fim": 381.26,
+"en": "But the beating of the heart increased."
+},
+{
+"i": 63,
+"ini": 381.26,
+"fim": 386.72,
+"en": "It grew quicker and quicker, and louder and louder every second."
+},
+{
+"i": 64,
+"ini": 386.72,
+"fim": 390.12,
+"en": "The old man's terror must have been extreme!"
+},
+{
+"i": 65,
+"ini": 390.12,
+"fim": 393.94,
+"en": "The beating grew louder, I say, louder every moment!"
+},
+{
+"i": 66,
+"ini": 393.94,
+"fim": 405.28,
+"en": "And now at the dead hour of the night, in the horrible silence of that old house, so strange a noise as this excited me to uncontrollable terror."
+},
+{
+"i": 67,
+"ini": 405.28,
+"fim": 408.16,
+"en": "Yet, for some minutes longer I stood still."
+},
+{
+"i": 68,
+"ini": 408.16,
+"fim": 411.2,
+"en": "But the beating grew louder, louder!"
+},
+{
+"i": 69,
+"ini": 411.2,
+"fim": 413.64,
+"en": "I thought the heart must burst."
+},
+{
+"i": 70,
+"ini": 413.64,
+"fim": 419.06,
+"en": "And now a new fear seized me — the sound would be heard by a neighbor!"
+},
+{
+"i": 71,
+"ini": 419.06,
+"fim": 422.18,
+"en": "The old man's hour had come!"
+},
+{
+"i": 72,
+"ini": 422.18,
+"fim": 427.44,
+"en": "With a loud shout, I threw open the lantern and burst into the room."
+},
+{
+"i": 73,
+"ini": 427.44,
+"fim": 431.16,
+"en": "He cried once — once only."
+},
+{
+"i": 74,
+"ini": 431.16,
+"fim": 436.28,
+"en": "Without delay, I forced him to the floor, and pulled the heavy bed over him."
+},
+{
+"i": 75,
+"ini": 436.28,
+"fim": 443.72,
+"en": "I then smiled, to find the action so far done."
+},
+{
+"i": 76,
+"ini": 443.72,
+"fim": 451.08,
+"en": "But, for many minutes, the heart beat on with a quiet sound."
+},
+{
+"i": 77,
+"ini": 451.08,
+"fim": 457.34,
+"en": "This, however, did not concern me; it would not be heard through the wall."
+},
+{
+"i": 78,
+"ini": 457.34,
+"fim": 460.82,
+"en": "At length, it stopped."
+},
+{
+"i": 79,
+"ini": 460.82,
+"fim": 463.88,
+"en": "The old man was dead."
+},
+{
+"i": 80,
+"ini": 463.88,
+"fim": 470.08,
+"en": "I removed the bed and examined the body."
+},
+{
+"i": 81,
+"ini": 470.08,
+"fim": 474.92,
+"en": "I placed my hand over his heart and held it there many minutes."
+},
+{
+"i": 82,
+"ini": 474.92,
+"fim": 476.58,
+"en": "There was no movement."
+},
+{
+"i": 83,
+"ini": 476.58,
+"fim": 478.84,
+"en": "He was stone dead."
+},
+{
+"i": 84,
+"ini": 478.84,
+"fim": 492.38,
+"en": "His eye would trouble me no more."
+},
+{
+"i": 85,
+"ini": 492.38,
+"fim": 501.7,
+"en": "If still you think me mad, you will think so no longer when I describe the wise steps I took for hiding the body."
+},
+{
+"i": 86,
+"ini": 501.7,
+"fim": 505.3,
+"en": "I worked quickly, but in silence."
+},
+{
+"i": 87,
+"ini": 505.3,
+"fim": 508.22,
+"en": "First of all, I took apart the body."
+},
+{
+"i": 88,
+"ini": 508.22,
+"fim": 513.56,
+"en": "I cut off the head and the arms and the legs."
+},
+{
+"i": 89,
+"ini": 513.56,
+"fim": 520.04,
+"en": "I then took up three pieces of wood from the flooring, and placed his body parts under the room."
+},
+{
+"i": 90,
+"ini": 520.04,
+"fim": 529.7,
+"en": "I then replaced the wooden boards so well that no human eye — not even his — could have seen anything wrong."
+},
+{
+"i": 91,
+"ini": 529.7,
+"fim": 539.24,
+"en": "There was nothing to wash out — no mark of any kind — no blood whatever."
+},
+{
+"i": 92,
+"ini": 539.24,
+"fim": 541.22,
+"en": "I had been too smart for that."
+},
+{
+"i": 93,
+"ini": 541.22,
+"fim": 544.84,
+"en": "A tub had caught all — ha! ha!"
+},
+{
+"i": 94,
+"ini": 544.84,
+"fim": 549.16,
+"en": "When I had made an end of these labors, it was four o'clock in the morning."
+},
+{
+"i": 95,
+"ini": 549.16,
+"fim": 554.38,
+"en": "As a clock sounded the hour, there came a noise at the street door."
+},
+{
+"i": 96,
+"ini": 554.38,
+"fim": 559.7,
+"en": "I went down to open it with a light heart — for what had I now to fear?"
+},
+{
+"i": 97,
+"ini": 559.7,
+"fim": 565.24,
+"en": "There entered three men, who said they were officers of the police."
+},
+{
+"i": 98,
+"ini": 565.24,
+"fim": 579.28,
+"en": "A cry had been heard by a neighbor during the night; suspicion of a crime had been aroused; information had been given at the police office, and the officers had been sent to search the building."
+},
+{
+"i": 99,
+"ini": 579.28,
+"fim": 584.76,
+"en": "I smiled — for what had I to fear?"
+},
+{
+"i": 100,
+"ini": 584.76,
+"fim": 589.3,
+"en": "The cry, I said, was my own in a dream."
+},
+{
+"i": 101,
+"ini": 589.3,
+"fim": 593.74,
+"en": "The old man, I said, was not in the country."
+},
+{
+"i": 102,
+"ini": 593.74,
+"fim": 597.32,
+"en": "I took my visitors all over the house."
+},
+{
+"i": 103,
+"ini": 597.32,
+"fim": 599.84,
+"en": "I told them to search — search well."
+},
+{
+"i": 104,
+"ini": 599.84,
+"fim": 603.82,
+"en": "I led them, at length, to his room."
+},
+{
+"i": 105,
+"ini": 603.82,
+"fim": 608.72,
+"en": "I brought chairs there, and told them to rest."
+},
+{
+"i": 106,
+"ini": 608.72,
+"fim": 614.78,
+"en": "I placed my own seat upon the very place under which lay the body of the victim."
+},
+{
+"i": 107,
+"ini": 614.78,
+"fim": 618.72,
+"en": "The officers were satisfied."
+},
+{
+"i": 108,
+"ini": 618.72,
+"fim": 621.74,
+"en": "I was completely at ease."
+},
+{
+"i": 109,
+"ini": 621.74,
+"fim": 628.64,
+"en": "They sat, and while I answered happily, they talked of common things."
+},
+{
+"i": 110,
+"ini": 628.64,
+"fim": 633.34,
+"en": "But, after a while, I felt myself getting weak and wished them gone."
+},
+{
+"i": 111,
+"ini": 633.34,
+"fim": 638.66,
+"en": "My head hurt, and I had a ringing in my ears; but still they sat and talked."
+},
+{
+"i": 112,
+"ini": 638.66,
+"fim": 641.22,
+"en": "The ringing became more severe."
+},
+{
+"i": 113,
+"ini": 641.22,
+"fim": 644.48,
+"en": "I talked more freely to do away with the feeling."
+},
+{
+"i": 114,
+"ini": 644.48,
+"fim": 649.28,
+"en": "But it continued until, at length, I found that the noise was not within my ears."
+},
+{
+"i": 115,
+"ini": 649.28,
+"fim": 652.24,
+"en": "I talked more and with a heightened voice."
+},
+{
+"i": 116,
+"ini": 652.24,
+"fim": 655.68,
+"en": "Yet the sound increased — and what could I do?"
+},
+{
+"i": 117,
+"ini": 655.68,
+"fim": 661.96,
+"en": "It was a low, dull, quick sound like a watch makes when inside a piece of cotton."
+},
+{
+"i": 118,
+"ini": 661.96,
+"fim": 665.46,
+"en": "I had trouble breathing — and yet the officers heard it not."
+},
+{
+"i": 119,
+"ini": 665.46,
+"fim": 669.48,
+"en": "I talked more quickly — more loudly; but the noise increased."
+},
+{
+"i": 120,
+"ini": 669.48,
+"fim": 675.4,
+"en": "I stood up and argued about silly things, in a high voice and with violent hand movements."
+},
+{
+"i": 121,
+"ini": 675.4,
+"fim": 677.74,
+"en": "But the noise kept increasing."
+},
+{
+"i": 122,
+"ini": 677.74,
+"fim": 680.92,
+"en": "Why would they not be gone?"
+},
+{
+"i": 123,
+"ini": 680.92,
+"fim": 690.4,
+"en": "I walked across the floor with heavy steps, as if excited to anger by the observations of the men — but the noise increased."
+},
+{
+"i": 124,
+"ini": 690.4,
+"fim": 691.92,
+"en": "What could I do?"
+},
+{
+"i": 125,
+"ini": 691.92,
+"fim": 698.92,
+"en": "I swung my chair and moved it upon the floor, but the noise continually increased."
+},
+{
+"i": 126,
+"ini": 698.92,
+"fim": 702.78,
+"en": "It grew louder — louder — louder!"
+},
+{
+"i": 127,
+"ini": 702.78,
+"fim": 707.78,
+"en": "And still the men talked pleasantly, and smiled."
+},
+{
+"i": 128,
+"ini": 707.78,
+"fim": 711.66,
+"en": "Was it possible they heard not?"
+},
+{
+"i": 129,
+"ini": 711.66,
+"fim": 712.6,
+"en": "No, no!"
+},
+{
+"i": 130,
+"ini": 712.6,
+"fim": 713.36,
+"en": "They heard!"
+},
+{
+"i": 131,
+"ini": 713.36,
+"fim": 714.64,
+"en": "They suspected!"
+},
+{
+"i": 132,
+"ini": 714.64,
+"fim": 715.52,
+"en": "They knew!"
+},
+{
+"i": 133,
+"ini": 715.52,
+"fim": 718.12,
+"en": "They were making a joke of my horror!"
+},
+{
+"i": 134,
+"ini": 718.12,
+"fim": 720.92,
+"en": "This I thought, and this I think."
+},
+{
+"i": 135,
+"ini": 720.92,
+"fim": 725.16,
+"en": "But anything was better than this pain!"
+},
+{
+"i": 136,
+"ini": 725.16,
+"fim": 728.08,
+"en": "I could bear those smiles no longer!"
+},
+{
+"i": 137,
+"ini": 728.08,
+"fim": 731.22,
+"en": "I felt that I must scream or die!"
+},
+{
+"i": 138,
+"ini": 731.22,
+"fim": 732.82,
+"en": "And now — again!"
+},
+{
+"i": 139,
+"ini": 732.82,
+"fim": 733.4,
+"en": "Louder!"
+},
+{
+"i": 140,
+"ini": 733.4,
+"fim": 734.0,
+"en": "Louder!"
+},
+{
+"i": 141,
+"ini": 734.0,
+"fim": 734.36,
+"en": "Louder!"
+},
+{
+"i": 142,
+"ini": 734.36,
+"fim": 734.94,
+"en": "\"Villains!\""
+},
+{
+"i": 143,
+"ini": 734.94,
+"fim": 738.12,
+"en": "I cried, \"Pretend no more!"
+},
+{
+"i": 144,
+"ini": 738.12,
+"fim": 738.36,
+"en": "I admit the deed!"
+},
+{
+"i": 145,
+"ini": 738.36,
+"fim": 739.92,
+"en": "Tear up the floor boards!"
+},
+{
+"i": 146,
+"ini": 739.92,
+"fim": 740.68,
+"en": "Here, here!"
+},
+{
+"i": 147,
+"ini": 740.68,
+"fim": 742.12,
+"en": "It is the beating of his hideous heart!\""
+},
+{
+"i": 148,
+"ini": 742.12,
+"fim": 744.0,
+"en": "You have heard the story \"The Tell-Tale Heart\" by Edgar Allan Poe."
+},
+{
+"i": 149,
+"ini": 744.0,
+"fim": 745.16,
+"en": "Your storyteller was Shep O'Neal."
+},
+{
+"i": 150,
+"ini": 745.16,
+"fim": 747.4,
+"en": "This story was adapted by Shelley Gollust."
+},
+{
+"i": 151,
+"ini": 747.4,
+"fim": 748.32,
+"en": "It was produced by Lawan Davis."
+},
+{
+"i": 152,
+"ini": 748.32,
+"fim": 755.36,
+"en": "Listen again next week for another American story at VOA Learning English."
+},
+{
+"i": 153,
+"ini": 755.36,
+"fim": 758.64,
+"en": "I'm Faith Lapidus."
+}
+]
+}

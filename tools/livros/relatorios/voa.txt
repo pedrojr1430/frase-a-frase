@@ -1,0 +1,52 @@
+== voa cap 1: 154 frases, áudio 759s, última frase termina em 759s
+   ! ritmo estranho (5 car/s, 1.10s): "True!"
+   ! ritmo estranho (2 car/s, 13.54s): "His eye would trouble me no more."
+   ! ritmo estranho (71 car/s, 0.24s): "I admit the deed!"
+   ! ritmo estranho (35 car/s, 1.88s): "You have heard the story "The Tell-Tale Heart" by Edgar Alla"
+   ! ritmo estranho (34 car/s, 0.92s): "It was produced by Lawan Davis."
+   alertas: 5
+   amostra 0.00-8.60  Today we present the short story "The Tell-Tale Heart" by Edgar Allan Poe.
+   amostra 451.08-457.34  This, however, did not concern me; it would not be heard through the wall.
+   amostra 755.36-758.64  I'm Faith Lapidus.
+== voa cap 2: 107 frases, áudio 811s, última frase termina em 811s
+   ! ritmo estranho (3 car/s, 10.20s): "Here is Shep O'Neal with the story."
+   ! ritmo estranho (3 car/s, 2.36s): "Smiley."
+   ! ritmo estranho (3 car/s, 11.74s): "This is the story Simon Wheeler told."
+   ! ritmo estranho (4 car/s, 20.52s): "However, lacking both time and interest, I did not wait to h"
+   ! ritmo estranho (5 car/s, 2.46s): "I just left."
+   ! ritmo estranho (4 car/s, 21.72s): "This story was written by Mark Twain and adapted for Learnin"
+   alertas: 6
+   amostra 0.00-7.40  Our story is called "The Celebrated Jumping Frog of Calaveras County."
+   amostra 387.60-396.82  And so he never done nothing for three months but sit in his back yard and teach
+   amostra 789.40-811.12  This story was written by Mark Twain and adapted for Learning English by Karen L
+== voa cap 3: 139 frases, áudio 843s, última frase termina em 843s
+   ! ritmo estranho (150 car/s, 0.04s): "Henry."
+   ! ritmo estranho (4 car/s, 9.92s): "Here is Shep O’Neal with the story."
+   ! ritmo estranho (5 car/s, 0.82s): "“Ha!"
+   ! ritmo estranho (2 car/s, 13.30s): "We went to bed about 11 o’clock."
+   ! ritmo estranho (4 car/s, 8.42s): "That was all I wanted to know."
+   ! ritmo estranho (5 car/s, 8.88s): "Bill counted out $250 into Dorset’s hand."
+   ! ritmo estranho (3 car/s, 49.60s): "And, as dark as it was, and as fat as Bill was, and as good "
+   alertas: 7
+   amostra 0.00-4.56  We present the short story “The Ransom of Red Chief” by O.
+   amostra 337.20-341.66  Have you got a gun with you, Sam?”
+   amostra 793.52-843.12  And, as dark as it was, and as fat as Bill was, and as good a runner as I am, he
+== voa cap 4: 147 frases, áudio 832s, última frase termina em 832s
+   ! ritmo estranho (111 car/s, 0.44s): "Our story today is called “One Thousand Dollars.”"
+   ! ritmo estranho (71 car/s, 0.28s): "It was written by O."
+   ! ritmo estranho (4 car/s, 9.28s): "Here is Steve Ember with the story."
+   ! ritmo estranho (3 car/s, 8.02s): "The theater was crowded."
+   ! ritmo estranho (5 car/s, 11.84s): ""You may drive to the law offices of Tolman and Sharp.”"
+   ! ritmo estranho (4 car/s, 20.18s): "They heard him whistling happily in the hallway as he waited"
+   alertas: 6
+   amostra 0.00-0.44  Our story today is called “One Thousand Dollars.”
+   amostra 379.62-383.86  "Open a drinking place," said the driver, quickly.
+   amostra 811.34-831.52  They heard him whistling happily in the hallway as he waited for the elevator.
+== voa cap 5: 157 frases, áudio 760s, última frase termina em 760s
+   ! ritmo estranho (3 car/s, 1.82s): "Henry."
+   ! ritmo estranho (2 car/s, 1.96s): "Yes."
+   ! ritmo estranho (4 car/s, 3.68s): "Then he fell."
+   alertas: 3
+   amostra 0.00-4.16  We present the short story "Two Thanksgiving Day Gentlemen," by O.
+   amostra 371.54-377.44  It proved that a tradition was at least possible in America.
+   amostra 749.42-759.60  He told me he has had nothing to eat for three days.”
