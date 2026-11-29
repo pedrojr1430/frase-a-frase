@@ -60,6 +60,9 @@ jobs:
       - name: Etapa 1 — gravações de livros novos
         run: python tools/livros/descobrir.py
 
+      - name: Capas candidatas (Wikimedia Commons)
+        run: python tools/livros/capas.py || true
+
       - uses: actions/download-artifact@v4
         with:
           path: baixado
