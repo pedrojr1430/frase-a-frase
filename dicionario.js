@@ -1,7 +1,6 @@
 /* Frase a Frase — DICIONÁRIO (protótipo, 29/11/2026). Só na versão em inglês.
    Segure o dedo numa palavra em qualquer texto do app: abre um cartão com pronúncia,
-   tradução, definição, forma base e a frase. Dá para salvar a palavra e pedir à Lía
-   uma explicação no contexto.
+   tradução, definição, forma base e a frase. Dá para salvar a palavra.
 
    PARA DESLIGAR RÁPIDO: troque DICIONARIO_LIGADO para false (e suba o ?v= no index.html).
    PARA REMOVER DE VEZ: apague a linha <script src="dicionario.js…"> do index.html,
@@ -13,7 +12,6 @@
   var DICIONARIO_LIGADO = true;
   if (!DICIONARIO_LIGADO || window.FAF_IDIOMA !== 'en') return;
 
-  var LIA_URL = 'https://lia.pedrolima1430.workers.dev';
   var KEY = 'fraseafrase.palavras'; // no inglês o app grava como fraseafrase.en.palavras
   var SEGURAR_MS = 450, MOVER_PX = 10;
   var cache = {}, timer = null, start = null, travaClique = false;
@@ -41,11 +39,8 @@
     '.dic-en{font-size:13px;line-height:1.4;color:var(--muted,#5B6684);font-style:italic}',
     '.dic-frase{margin-top:14px;padding:12px 14px;border-left:3px solid var(--gold,#F2B33D);border-radius:0 12px 12px 0;background:var(--deck2,#F1F3F8);font-family:Fraunces,Georgia,serif;font-size:15px;line-height:1.5;color:var(--text2,#3A4566)}',
     '.dic-frase mark{background:color-mix(in srgb,var(--gold,#F2B33D) 40%,transparent);color:inherit;border-radius:4px;padding:0 2px}',
-    '.dic-exp{margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--tint-purple,#F1EDFF);color:var(--text,#0F1B3D);font-size:14.5px;line-height:1.5}',
-    '.dic-exp b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-t2,#5B3DF5);margin-bottom:4px}',
-    '.dic-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}',
+    '.dic-btns{display:grid;grid-template-columns:1fr;gap:8px;margin-top:16px}',
     '.dic-b{min-height:48px;border-radius:14px;border:1px solid var(--line2,#D3D9E6);background:var(--deck,#fff);color:var(--text,#0F1B3D);font-size:14px;font-weight:700}',
-    '.dic-b.is-main{background:var(--brand,#14244A);border-color:var(--brand,#14244A);color:#fff}',
     '.dic-b.is-on{background:var(--tint-green,#E6F6EE);border-color:var(--line-green,#BFE8D3);color:var(--green-t,#0E7A4D)}',
     '.dic-link{display:block;width:100%;margin-top:10px;min-height:42px;border:none;background:transparent;color:var(--muted,#5B6684);font-size:13.5px;font-weight:600;text-decoration:underline}',
     '.dic-vazio{margin-top:14px;font-size:14.5px;line-height:1.5;color:var(--text2,#3A4566)}',
@@ -194,7 +189,7 @@
       });
       corpo.appendChild(box);
     } else {
-      corpo.appendChild(el('p', 'dic-vazio', '<b>' + esc(palavra) + '</b> não está no dicionário do app (pode ser nome próprio, palavra rara ou antiga). Veja a tradução automática ou peça a explicação da Lía no contexto.'));
+      corpo.appendChild(el('p', 'dic-vazio', '<b>' + esc(palavra) + '</b> não está no dicionário do app (pode ser nome próprio, palavra rara ou antiga). Veja a tradução automática.'));
     }
     if (!temPt) { // sem português no Wiktionary: tradução automática da palavra (MyMemory, serviço gratuito)
       var auto = el('div', 'dic-sense'); auto.innerHTML = '<span class="dic-cls">tradução automática</span><div class="dic-pt">…</div>';
@@ -208,7 +203,6 @@
       var i = frase.toLowerCase().indexOf(palavra.toLowerCase());
       corpo.appendChild(el('div', 'dic-frase', esc(frase.slice(0, i)) + '<mark>' + esc(frase.substr(i, palavra.length)) + '</mark>' + esc(frase.slice(i + palavra.length))));
     }
-    var exp = el('div'); corpo.appendChild(exp);
     var btns = el('div', 'dic-btns');
     var lista = salvas(), chave = palavra.toLowerCase();
     var ja = lista.some(function (p) { return p.w === chave; });
@@ -224,27 +218,10 @@
       gravar(l);
       var lk = corpo.querySelector('.dic-link'); if (lk) lk.textContent = 'Minhas palavras (' + l.length + ')';
     };
-    var bE = el('button', 'dic-b is-main', 'Explicar no contexto'); bE.type = 'button';
-    bE.onclick = function () { explicar(palavra, frase, exp, bE); };
-    btns.appendChild(bS); btns.appendChild(bE); corpo.appendChild(btns);
+    btns.appendChild(bS); corpo.appendChild(btns);
     var bL = el('button', 'dic-link', 'Minhas palavras (' + salvas().length + ')'); bL.type = 'button'; bL.onclick = minhas;
     corpo.appendChild(bL);
     corpo.appendChild(el('div', 'dic-cred', 'Protótipo · Dicionário: Wiktionary (CC BY-SA 4.0) · tradução automática: MyMemory'));
-  }
-
-  function explicar(palavra, frase, box, btn) {
-    btn.disabled = true; btn.textContent = 'A Lía está pensando…';
-    box.innerHTML = '';
-    fetch(LIA_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lang: 'en', explicar: { palavra: palavra, frase: frase || '' } }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (res) {
-        var t = res.j && res.j.explicacao;
-        if (t) box.appendChild(el('div', 'dic-exp', '<b>Lía explica</b>' + esc(t).replace(/\n/g, '<br>')));
-        else if (res.j && res.j.error === 'rate_limited') box.appendChild(el('div', 'dic-exp', '<b>Lía</b>Muitas perguntas seguidas. Tente de novo em alguns minutos.'));
-        else box.appendChild(el('div', 'dic-exp', '<b>Lía</b>A explicação no contexto precisa da atualização da Lía no Cloudflare (modo "explicar" no ia/worker.js).'));
-      })
-      .catch(function () { box.appendChild(el('div', 'dic-exp', '<b>Lía</b>Sem conexão com a Lía agora.')); })
-      .then(function () { btn.disabled = false; btn.textContent = 'Explicar no contexto'; });
   }
 
   function minhas() {

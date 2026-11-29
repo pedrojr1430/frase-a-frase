@@ -9,8 +9,9 @@ Criado em 29/11/2026. Só funciona na versão em **inglês**. Segure o dedo numa
 ## Remover de vez
 1. `index.html`: apague a linha `<script src="dicionario.js?v=…" defer></script>` (tem um comentário DICIONÁRIO ao lado).
 2. Apague `dicionario.js`, a pasta `data/en/dic/`, a pasta `tools/dicionario/` e `.github/workflows/dicionario.yml`.
-3. `ia/worker.js`: apague o bloco que começa em `// Dicionário (protótipo` (modo `explicar`) e publique a Lía de novo no Cloudflare.
-4. Suba a versão do service worker em `sw.js`.
+3. Suba a versão do service worker em `sw.js`.
+
+O dicionário não usa a Lía (o modo "explicar" foi retirado em 29/11/2026).
 
 Nada mais no app depende do dicionário. As palavras salvas ficam em `localStorage` (`fraseafrase.en.palavras`) e não afetam o resto; podem ficar ou ser apagadas.
 
