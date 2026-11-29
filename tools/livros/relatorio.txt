@@ -1,0 +1,20 @@
+== aesop cap 3: 46 frases, áudio 324s, última frase termina em 314s
+   alertas: 0
+   amostra 22.10-24.52  HERCULES AND THE WAGONER
+   amostra 166.06-171.78  They then went to bed in a cozy nest in the hedgerow and slept in quiet and comf
+   amostra 306.72-314.44  There are many who pretend to despise and belittle that which is beyond their re
+== oz cap 1: 57 frases, áudio 451s, última frase termina em 444s
+   alertas: 0
+   amostra 19.82-21.44  The Cyclone
+   amostra 234.18-244.64  There now came a sharp whistling in the air from the south, and as they turned t
+   amostra 435.06-443.98  In spite of the swaying of the house and the wailing of the wind, Dorothy soon c
+== sherlock cap 1: 662 frases, áudio 3474s, última frase termina em 3461s
+   ! ritmo estranho (5 car/s, 1.64s): ""And I.""
+   ! ritmo estranho (5 car/s, 1.02s): ""Hum!"
+   ! ritmo estranho (5 car/s, 2.06s): ""And why?""
+   ! ritmo estranho (4 car/s, 1.44s): ""Yes.""
+   ! ritmo estranho (4 car/s, 1.40s): ""Yes.""
+   alertas: 5
+   amostra 26.40-28.02  ADVENTURE I.
+   amostra 1818.90-1823.70  It was a delicate point, and it widened the field of my inquiry.
+   amostra 3450.56-3460.96  And when he speaks of Irene Adler, or when he refers to her photograph, it is al
