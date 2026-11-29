@@ -128,6 +128,8 @@ def main():
         total += len(cs)
         campos = ', '.join('%s: %s' % (k, js(b[k])) for k in ('title', 'source', 'nivel', 'credito', 'desc', 'tip', 'url'))
         extra = ', fonte: %s' % js(b['fonte']) if b.get('fonte') else ''
+        ico, cor = {'aesop': ('lobo', '#D9822B'), 'potter': ('coelho', '#4E9F57'), 'justso': ('elefante', '#B98A2E'), 'voa': ('cidade', '#3B6FD8'), 'oz': ('sapatos', '#1F9D72'), 'alice': ('xicara', '#D14A7A'), 'sherlock': ('lupa', '#8A5A2B'), 'ohenry': ('lua', '#5A4FCF'), 'gatsby': ('taca', '#B8860B')}[b['livro']]
+        extra += ', ico: %s, cor: %s' % (js(ico), js(cor))
         rot = {'aesop': 'Parte', 'oz': 'Capítulo', 'alice': 'Capítulo', 'gatsby': 'Capítulo'}.get(b['livro'], 'História')
         extra += ', rotulo: %s' % js(rot)
         partes.append("  { id: 'livro-%s', kind: 'livro', livro: '%s', %s%s,\n    caps: [\n      %s\n    ] }" % (
